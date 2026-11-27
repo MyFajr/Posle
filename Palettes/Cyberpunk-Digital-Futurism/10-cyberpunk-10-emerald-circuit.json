@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-10-emerald-circuit",
     "defaultBlocks": "blocks-cyberpunk-10-emerald-circuit",
     "roles": {
-      "en": "#95FEC8",
-      "letter": "#8DFEC4",
-      "ipa": "#439479",
-      "translation": "#9FFDCE",
-      "term": "#82FEBE",
-      "definition": "#5EA48D",
-      "focus": "#82FEBE",
-      "secondary": "#6CAB97",
-      "soft": "#A7FDD3",
-      "heading": "#7DFFBB",
-      "ink": "#F5F7FF"
+      "en": "#EAFFF4",
+      "letter": "#E8FFF3",
+      "ipa": "#D9EAE4",
+      "translation": "#ECFFF5",
+      "term": "#E6FFF2",
+      "definition": "#DFEDE8",
+      "focus": "#E6FFF2",
+      "secondary": "#E2EEEA",
+      "soft": "#EDFFF6",
+      "heading": "#E5FFF1",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
