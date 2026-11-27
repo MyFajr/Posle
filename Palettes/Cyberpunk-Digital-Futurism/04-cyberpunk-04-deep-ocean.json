@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-04-deep-ocean",
     "defaultBlocks": "blocks-cyberpunk-04-deep-ocean",
     "roles": {
-      "en": "#5CE2DC",
-      "letter": "#4FE0D9",
-      "ipa": "#38949C",
-      "translation": "#6CE4E0",
-      "term": "#3EDDD6",
-      "definition": "#54A3AB",
-      "focus": "#3EDDD6",
-      "secondary": "#63ABB2",
-      "soft": "#79E6E3",
-      "heading": "#36DCD4",
-      "ink": "#F5F7FF"
+      "en": "#DEF9F8",
+      "letter": "#DCF9F7",
+      "ipa": "#D7EAEB",
+      "translation": "#E2FAF9",
+      "term": "#D8F8F7",
+      "definition": "#DDEDEE",
+      "focus": "#D8F8F7",
+      "secondary": "#E0EEF0",
+      "soft": "#E4FAF9",
+      "heading": "#D7F8F6",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
