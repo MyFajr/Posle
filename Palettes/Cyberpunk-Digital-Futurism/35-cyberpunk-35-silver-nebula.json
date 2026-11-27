@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-35-silver-nebula",
     "defaultBlocks": "blocks-cyberpunk-35-silver-nebula",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#8E96A9",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#9EA5B6",
-      "focus": "#FEFEFF",
-      "secondary": "#A6ADBC",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#E8EAEE",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#ECEDF0",
+      "focus": "#FFFFFF",
+      "secondary": "#EDEFF2",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
