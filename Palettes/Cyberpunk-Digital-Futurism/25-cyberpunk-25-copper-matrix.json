@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-25-copper-matrix",
+    "name": "Copper Matrix — Медная матрица",
+    "mood": "Киберпанк и цифровой футуризм: медная матрица, неоновое свечение и цифровая глубина.",
+    "description": "Авторская палитра ESDS. Фон — главный слой: тёмная хроматическая основа, цветовые световые поля и направленный цифровой градиент. Текстовые роли и блоки контрастны; оформление не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#A36B42",
+      "#F6C28A",
+      "#1B171A",
+      "#2A201E",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-25-copper-matrix",
+    "defaultBlocks": "blocks-cyberpunk-25-copper-matrix",
+    "roles": {
+      "en": "#F6D1A8",
+      "letter": "#F6CDA1",
+      "ipa": "#B48868",
+      "translation": "#F6D5B2",
+      "term": "#F6C998",
+      "definition": "#BE997E",
+      "focus": "#F6C998",
+      "secondary": "#C3A18A",
+      "soft": "#F6D8B9",
+      "heading": "#F6C693",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        163,
+        107,
+        66
+      ],
+      "example": [
+        246,
+        194,
+        138
+      ],
+      "important": [
+        170,
+        118,
+        81
+      ],
+      "tip": [
+        246,
+        198,
+        147
+      ],
+      "warning": [
+        163,
+        107,
+        66
+      ],
+      "question": [
+        246,
+        194,
+        138
+      ],
+      "practice": [
+        173,
+        124,
+        89
+      ],
+      "success": [
+        246,
+        201,
+        152
+      ],
+      "info": [
+        163,
+        107,
+        66
+      ],
+      "note": [
+        246,
+        194,
+        138
+      ],
+      "quote": [
+        167,
+        114,
+        75
+      ],
+      "abstract": [
+        246,
+        197,
+        144
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        69,
+        49,
+        38
+      ],
+      "example": [
+        87,
+        68,
+        54
+      ],
+      "important": [
+        70,
+        51,
+        41
+      ],
+      "tip": [
+        87,
+        69,
+        56
+      ],
+      "warning": [
+        69,
+        49,
+        38
+      ],
+      "question": [
+        87,
+        68,
+        54
+      ],
+      "practice": [
+        71,
+        52,
+        43
+      ],
+      "success": [
+        87,
+        69,
+        57
+      ],
+      "info": [
+        69,
+        49,
+        38
+      ],
+      "note": [
+        87,
+        68,
+        54
+      ],
+      "quote": [
+        70,
+        50,
+        40
+      ],
+      "abstract": [
+        87,
+        68,
+        55
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        187,
+        147,
+        119
+      ],
+      "example": [
+        246,
+        210,
+        171
+      ],
+      "important": [
+        192,
+        155,
+        130
+      ],
+      "tip": [
+        246,
+        213,
+        177
+      ],
+      "warning": [
+        187,
+        147,
+        119
+      ],
+      "question": [
+        246,
+        210,
+        171
+      ],
+      "practice": [
+        194,
+        159,
+        135
+      ],
+      "success": [
+        246,
+        215,
+        181
+      ],
+      "info": [
+        187,
+        147,
+        119
+      ],
+      "note": [
+        246,
+        210,
+        171
+      ],
+      "quote": [
+        189,
+        152,
+        125
+      ],
+      "abstract": [
+        246,
+        212,
+        175
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        170,
+        119,
+        81
+      ],
+      "example": [
+        247,
+        199,
+        147
+      ],
+      "important": [
+        177,
+        129,
+        95
+      ],
+      "tip": [
+        247,
+        203,
+        156
+      ],
+      "warning": [
+        170,
+        119,
+        81
+      ],
+      "question": [
+        247,
+        199,
+        147
+      ],
+      "practice": [
+        180,
+        134,
+        102
+      ],
+      "success": [
+        247,
+        205,
+        160
+      ],
+      "info": [
+        170,
+        119,
+        81
+      ],
+      "note": [
+        247,
+        199,
+        147
+      ],
+      "quote": [
+        174,
+        125,
+        89
+      ],
+      "abstract": [
+        247,
+        202,
+        153
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-25-copper-matrix",
+    "name": "Copper Matrix — Медная матрица — фон",
+    "label": "Copper Matrix — Медная матрица — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(246,194,138,0.2) 0%, rgba(246,194,138,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B171A 0%, #2A201E 48%, #111117 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(246,194,138,0.2) 0%, rgba(246,194,138,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B171A 0%, #2A201E 48%, #111117 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-25-copper-matrix",
+    "name": "Copper Matrix — Медная матрица — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом и выразительными рамками.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
