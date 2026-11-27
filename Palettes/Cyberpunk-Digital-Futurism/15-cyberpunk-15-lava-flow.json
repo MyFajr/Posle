@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-15-lava-flow",
+    "name": "Lava Flow — Лавовый поток",
+    "mood": "Киберпанк и цифровой футуризм: лавовый поток, неоновое свечение и многослойная цифровая глубина.",
+    "description": "Полноценная авторская палитра ESDS категории «Киберпанк и цифровой футуризм». Фон — главный визуальный слой: тёмная хроматическая основа, два цветовых световых поля и направленный цифровой градиент. Текстовые роли рассчитаны на чтение поверх тёмного фона; оформление фиксировано и не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#B9471B",
+      "#FFE65C",
+      "#1D1215",
+      "#2F1816",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-15-lava-flow",
+    "defaultBlocks": "blocks-cyberpunk-15-lava-flow",
+    "roles": {
+      "en": "#FDEB86",
+      "letter": "#FDEA7D",
+      "ipa": "#C56B49",
+      "translation": "#FCED93",
+      "term": "#FEE870",
+      "definition": "#CD8064",
+      "focus": "#FEE870",
+      "secondary": "#D18B72",
+      "soft": "#FCEE9D",
+      "heading": "#FEE869",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        185,
+        71,
+        27
+      ],
+      "example": [
+        255,
+        230,
+        92
+      ],
+      "important": [
+        190,
+        85,
+        45
+      ],
+      "tip": [
+        254,
+        232,
+        105
+      ],
+      "warning": [
+        185,
+        71,
+        27
+      ],
+      "question": [
+        255,
+        230,
+        92
+      ],
+      "practice": [
+        192,
+        92,
+        54
+      ],
+      "success": [
+        254,
+        232,
+        112
+      ],
+      "info": [
+        185,
+        71,
+        27
+      ],
+      "note": [
+        255,
+        230,
+        92
+      ],
+      "quote": [
+        188,
+        80,
+        38
+      ],
+      "abstract": [
+        255,
+        231,
+        100
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        77,
+        34,
+        23
+      ],
+      "example": [
+        93,
+        69,
+        37
+      ],
+      "important": [
+        78,
+        37,
+        27
+      ],
+      "tip": [
+        93,
+        70,
+        40
+      ],
+      "warning": [
+        77,
+        34,
+        23
+      ],
+      "question": [
+        93,
+        69,
+        37
+      ],
+      "practice": [
+        79,
+        39,
+        29
+      ],
+      "success": [
+        93,
+        70,
+        42
+      ],
+      "info": [
+        77,
+        34,
+        23
+      ],
+      "note": [
+        93,
+        69,
+        37
+      ],
+      "quote": [
+        78,
+        36,
+        26
+      ],
+      "abstract": [
+        93,
+        70,
+        39
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        202,
+        121,
+        91
+      ],
+      "example": [
+        253,
+        236,
+        138
+      ],
+      "important": [
+        206,
+        131,
+        104
+      ],
+      "tip": [
+        252,
+        237,
+        147
+      ],
+      "warning": [
+        202,
+        121,
+        91
+      ],
+      "question": [
+        253,
+        236,
+        138
+      ],
+      "practice": [
+        207,
+        136,
+        110
+      ],
+      "success": [
+        252,
+        237,
+        152
+      ],
+      "info": [
+        202,
+        121,
+        91
+      ],
+      "note": [
+        253,
+        236,
+        138
+      ],
+      "quote": [
+        205,
+        128,
+        99
+      ],
+      "abstract": [
+        253,
+        236,
+        143
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        191,
+        86,
+        45
+      ],
+      "example": [
+        255,
+        232,
+        105
+      ],
+      "important": [
+        195,
+        99,
+        62
+      ],
+      "tip": [
+        254,
+        234,
+        117
+      ],
+      "warning": [
+        191,
+        86,
+        45
+      ],
+      "question": [
+        255,
+        232,
+        105
+      ],
+      "practice": [
+        197,
+        105,
+        70
+      ],
+      "success": [
+        254,
+        234,
+        123
+      ],
+      "info": [
+        191,
+        86,
+        45
+      ],
+      "note": [
+        255,
+        232,
+        105
+      ],
+      "quote": [
+        193,
+        94,
+        55
+      ],
+      "abstract": [
+        255,
+        233,
+        112
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-15-lava-flow",
+    "name": "Lava Flow — Лавовый поток — фон",
+    "label": "Lava Flow — Лавовый поток — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(185,71,27,0.24) 0%, rgba(185,71,27,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,230,92,0.2) 0%, rgba(255,230,92,0.08) 26%, transparent 62%), linear-gradient(137deg, #1D1215 0%, #2F1816 48%, #130F14 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(185,71,27,0.24) 0%, rgba(185,71,27,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,230,92,0.2) 0%, rgba(255,230,92,0.08) 26%, transparent 62%), linear-gradient(137deg, #1D1215 0%, #2F1816 48%, #130F14 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-15-lava-flow",
+    "name": "Lava Flow — Лавовый поток — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом, выразительными рамками и читаемой типографикой.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
