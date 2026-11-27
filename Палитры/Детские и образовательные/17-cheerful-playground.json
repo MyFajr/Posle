@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-17-cheerful-playground",
+    "name": "Cheerful Playground — Весёлый площадка",
+    "mood": "Детские и образовательные: Весёлый площадка. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#1C9233",
+      "#164643",
+      "#0B2D22",
+      "#F7F8FC",
+      "#ADB8EB"
+    ],
+    "defaultBackground": "bg-custom-kids-education-17-cheerful-playground",
+    "defaultBlocks": "user-blocks-kids-education-17-cheerful-playground",
+    "roles": {
+      "en": "#C1EBE7",
+      "letter": "#BFEED1",
+      "ipa": "#C3DDEA",
+      "translation": "#BFEDC5",
+      "term": "#C2C9EB",
+      "definition": "#CFC8E4",
+      "focus": "#CEEFBD",
+      "secondary": "#DEC6E7",
+      "soft": "#E8C4DF",
+      "heading": "#D7F4ED",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        688,
+        -61,
+        1035
+      ],
+      "example": [
+        768,
+        733,
+        252
+      ],
+      "important": [
+        260,
+        260,
+        255
+      ],
+      "tip": [
+        952,
+        532,
+        252
+      ],
+      "warning": [
+        859,
+        -99,
+        1302
+      ],
+      "question": [
+        306,
+        303,
+        255
+      ],
+      "practice": [
+        787,
+        95,
+        1108
+      ],
+      "success": [
+        952,
+        800,
+        252
+      ],
+      "info": [
+        261,
+        260,
+        254
+      ],
+      "note": [
+        431,
+        127,
+        572
+      ],
+      "quote": [
+        264,
+        256,
+        252
+      ],
+      "abstract": [
+        263,
+        262,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        44
+      ],
+      "example": [
+        60,
+        22,
+        50
+      ],
+      "important": [
+        63,
+        27,
+        23
+      ],
+      "tip": [
+        57,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        47,
+        56
+      ],
+      "question": [
+        60,
+        22,
+        25
+      ],
+      "practice": [
+        23,
+        37,
+        63
+      ],
+      "success": [
+        64,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        27,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        32
+      ],
+      "quote": [
+        53,
+        63,
+        23
+      ],
+      "abstract": [
+        67,
+        61,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        233
+      ],
+      "example": [
+        240,
+        219,
+        234
+      ],
+      "important": [
+        240,
+        221,
+        219
+      ],
+      "tip": [
+        235,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        235,
+        240
+      ],
+      "question": [
+        240,
+        219,
+        221
+      ],
+      "practice": [
+        219,
+        226,
+        240
+      ],
+      "success": [
+        238,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        223,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        225
+      ],
+      "quote": [
+        235,
+        240,
+        219
+      ],
+      "abstract": [
+        240,
+        237,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        191
+      ],
+      "example": [
+        236,
+        101,
+        200
+      ],
+      "important": [
+        236,
+        112,
+        101
+      ],
+      "tip": [
+        204,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        202,
+        236
+      ],
+      "question": [
+        236,
+        101,
+        110
+      ],
+      "practice": [
+        101,
+        146,
+        236
+      ],
+      "success": [
+        227,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        123,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        137
+      ],
+      "quote": [
+        202,
+        236,
+        101
+      ],
+      "abstract": [
+        236,
+        216,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-17-cheerful-playground",
+    "name": "Cheerful Playground — Весёлый площадка — фон",
+    "label": "Cheerful Playground — Весёлый площадка — фон",
+    "group": "Детские и образовательные",
+    "light": "conic-gradient(from 8deg at 30% 25%, #0B2D22 0%, #164643 30%, #0B2D22 60%, #164643 100%)",
+    "dark": "conic-gradient(from 8deg at 30% 25%, #0B2D22 0%, #164643 30%, #0B2D22 60%, #164643 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-17-cheerful-playground",
+    "name": "Cheerful Playground — Весёлый площадка — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Cheerful Playground»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

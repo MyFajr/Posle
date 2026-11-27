@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-08-playful-pencil",
+    "name": "Playful Pencil — Игривый карандаш",
+    "mood": "Детские и образовательные: Игривый карандаш. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#926E1C",
+      "#314616",
+      "#272D0B",
+      "#F7F8FC",
+      "#ADEBC2"
+    ],
+    "defaultBackground": "bg-custom-kids-education-08-playful-pencil",
+    "defaultBlocks": "user-blocks-kids-education-08-playful-pencil",
+    "roles": {
+      "en": "#DAEBC1",
+      "letter": "#EEE9BF",
+      "ipa": "#C9EAC3",
+      "translation": "#EDDCBF",
+      "term": "#C2EBCF",
+      "definition": "#C8E4DD",
+      "focus": "#EFC5BD",
+      "secondary": "#C6DEE7",
+      "soft": "#C4CDE8",
+      "heading": "#ECF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        258,
+        252
+      ],
+      "example": [
+        770,
+        144,
+        1060
+      ],
+      "important": [
+        952,
+        252,
+        252
+      ],
+      "tip": [
+        856,
+        -92,
+        1295
+      ],
+      "warning": [
+        264,
+        252,
+        261
+      ],
+      "question": [
+        952,
+        252,
+        497
+      ],
+      "practice": [
+        364,
+        175,
+        452
+      ],
+      "success": [
+        827,
+        -12,
+        1216
+      ],
+      "info": [
+        952,
+        380,
+        252
+      ],
+      "note": [
+        263,
+        262,
+        252
+      ],
+      "quote": [
+        429,
+        418,
+        254
+      ],
+      "abstract": [
+        711,
+        681,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        50,
+        56,
+        21
+      ],
+      "example": [
+        22,
+        31,
+        60
+      ],
+      "important": [
+        47,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        56,
+        67
+      ],
+      "warning": [
+        29,
+        56,
+        21
+      ],
+      "question": [
+        38,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        30
+      ],
+      "success": [
+        25,
+        49,
+        67
+      ],
+      "info": [
+        44,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        51,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        33
+      ],
+      "abstract": [
+        67,
+        25,
+        52
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        236,
+        240,
+        219
+      ],
+      "example": [
+        219,
+        224,
+        240
+      ],
+      "important": [
+        231,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        234,
+        240
+      ],
+      "warning": [
+        224,
+        240,
+        219
+      ],
+      "question": [
+        228,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        223
+      ],
+      "success": [
+        219,
+        231,
+        240
+      ],
+      "info": [
+        233,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        235,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        224
+      ],
+      "abstract": [
+        240,
+        219,
+        233
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        213,
+        236,
+        101
+      ],
+      "example": [
+        101,
+        132,
+        236
+      ],
+      "important": [
+        180,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        200,
+        236
+      ],
+      "warning": [
+        134,
+        236,
+        101
+      ],
+      "question": [
+        159,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        123
+      ],
+      "success": [
+        101,
+        177,
+        236
+      ],
+      "info": [
+        191,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        204,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        134
+      ],
+      "abstract": [
+        236,
+        101,
+        189
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-08-playful-pencil",
+    "name": "Playful Pencil — Игривый карандаш — фон",
+    "label": "Playful Pencil — Игривый карандаш — фон",
+    "group": "Детские и образовательные",
+    "light": "linear-gradient(180deg, #314616 0%, #272D0B 70%, #04050A 100%)",
+    "dark": "linear-gradient(180deg, #314616 0%, #272D0B 70%, #04050A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-08-playful-pencil",
+    "name": "Playful Pencil — Игривый карандаш — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Playful Pencil»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

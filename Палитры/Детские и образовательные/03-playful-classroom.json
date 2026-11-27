@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-03-playful-classroom",
+    "name": "Playful Classroom — Игривый класс",
+    "mood": "Детские и образовательные: Игривый класс. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#921C2B",
+      "#463316",
+      "#2D160B",
+      "#F7F8FC",
+      "#CCEBAD"
+    ],
+    "defaultBackground": "bg-custom-kids-education-03-playful-classroom",
+    "defaultBlocks": "user-blocks-kids-education-03-playful-classroom",
+    "roles": {
+      "en": "#EBD9C1",
+      "letter": "#EEC2BF",
+      "ipa": "#EAEAC3",
+      "translation": "#EDBFC8",
+      "term": "#D6EBC2",
+      "definition": "#CBE4C8",
+      "focus": "#EFBDDF",
+      "secondary": "#C6E7D3",
+      "soft": "#C4E8E5",
+      "heading": "#F4E4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        261,
+        261,
+        254
+      ],
+      "example": [
+        859,
+        -185,
+        1343
+      ],
+      "important": [
+        772,
+        137,
+        1067
+      ],
+      "tip": [
+        536,
+        50,
+        761
+      ],
+      "warning": [
+        263,
+        263,
+        252
+      ],
+      "question": [
+        799,
+        64,
+        1139
+      ],
+      "practice": [
+        264,
+        254,
+        252
+      ],
+      "success": [
+        645,
+        -29,
+        958
+      ],
+      "info": [
+        758,
+        175,
+        1028
+      ],
+      "note": [
+        306,
+        303,
+        255
+      ],
+      "quote": [
+        952,
+        777,
+        252
+      ],
+      "abstract": [
+        952,
+        252,
+        357
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        32,
+        21
+      ],
+      "example": [
+        22,
+        60,
+        57
+      ],
+      "important": [
+        23,
+        33,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        43
+      ],
+      "warning": [
+        56,
+        53,
+        21
+      ],
+      "question": [
+        22,
+        37,
+        60
+      ],
+      "practice": [
+        50,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        50
+      ],
+      "info": [
+        21,
+        27,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        25
+      ],
+      "quote": [
+        60,
+        23,
+        63
+      ],
+      "abstract": [
+        47,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        226,
+        219
+      ],
+      "example": [
+        219,
+        240,
+        238
+      ],
+      "important": [
+        219,
+        224,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        228
+      ],
+      "warning": [
+        240,
+        238,
+        219
+      ],
+      "question": [
+        219,
+        227,
+        240
+      ],
+      "practice": [
+        233,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        232
+      ],
+      "info": [
+        219,
+        223,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        221
+      ],
+      "quote": [
+        238,
+        219,
+        240
+      ],
+      "abstract": [
+        230,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        146,
+        101
+      ],
+      "example": [
+        101,
+        236,
+        227
+      ],
+      "important": [
+        101,
+        134,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        159
+      ],
+      "warning": [
+        236,
+        225,
+        101
+      ],
+      "question": [
+        101,
+        155,
+        236
+      ],
+      "practice": [
+        191,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        182
+      ],
+      "info": [
+        101,
+        123,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        110
+      ],
+      "quote": [
+        225,
+        101,
+        236
+      ],
+      "abstract": [
+        171,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-03-playful-classroom",
+    "name": "Playful Classroom — Игривый класс — фон",
+    "label": "Playful Classroom — Игривый класс — фон",
+    "group": "Детские и образовательные",
+    "light": "conic-gradient(from 46deg at 30% 25%, #2D160B 0%, #463316 30%, #2D160B 60%, #463316 100%)",
+    "dark": "conic-gradient(from 46deg at 30% 25%, #2D160B 0%, #463316 30%, #2D160B 60%, #463316 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-03-playful-classroom",
+    "name": "Playful Classroom — Игривый класс — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Playful Classroom»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

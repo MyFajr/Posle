@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-14-sunny-balloon",
+    "name": "Sunny Balloon — Солнечный шарик",
+    "mood": "Детские и образовательные: Солнечный шарик. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#3F921C",
+      "#16462B",
+      "#0B2D11",
+      "#F7F8FC",
+      "#ADD6EB"
+    ],
+    "defaultBackground": "bg-custom-kids-education-14-sunny-balloon",
+    "defaultBlocks": "user-blocks-kids-education-14-sunny-balloon",
+    "roles": {
+      "en": "#C1EBD2",
+      "letter": "#C3EEBF",
+      "ipa": "#C3EAE3",
+      "translation": "#D0EDBF",
+      "term": "#C2DDEB",
+      "definition": "#C8CFE4",
+      "focus": "#E7EFBD",
+      "secondary": "#CEC6E7",
+      "soft": "#DFC4E8",
+      "heading": "#D7F4DF",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        364,
+        175,
+        452
+      ],
+      "example": [
+        952,
+        532,
+        252
+      ],
+      "important": [
+        547,
+        528,
+        254
+      ],
+      "tip": [
+        952,
+        252,
+        754
+      ],
+      "warning": [
+        740,
+        -99,
+        1129
+      ],
+      "question": [
+        650,
+        623,
+        253
+      ],
+      "practice": [
+        873,
+        -137,
+        1340
+      ],
+      "success": [
+        952,
+        252,
+        497
+      ],
+      "info": [
+        491,
+        475,
+        254
+      ],
+      "note": [
+        264,
+        252,
+        261
+      ],
+      "quote": [
+        263,
+        262,
+        252
+      ],
+      "abstract": [
+        261,
+        261,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        27
+      ],
+      "example": [
+        51,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        40
+      ],
+      "tip": [
+        36,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        47
+      ],
+      "question": [
+        60,
+        22,
+        43
+      ],
+      "practice": [
+        23,
+        57,
+        63
+      ],
+      "success": [
+        43,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        32
+      ],
+      "note": [
+        31,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        53,
+        23
+      ],
+      "abstract": [
+        67,
+        40,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        223
+      ],
+      "example": [
+        235,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        228
+      ],
+      "tip": [
+        225,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        235
+      ],
+      "question": [
+        240,
+        219,
+        231
+      ],
+      "practice": [
+        219,
+        236,
+        240
+      ],
+      "success": [
+        228,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        226
+      ],
+      "note": [
+        224,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        235,
+        219
+      ],
+      "abstract": [
+        240,
+        226,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        123
+      ],
+      "example": [
+        204,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        157
+      ],
+      "tip": [
+        137,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        202
+      ],
+      "question": [
+        236,
+        101,
+        177
+      ],
+      "practice": [
+        101,
+        213,
+        236
+      ],
+      "success": [
+        159,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        146
+      ],
+      "note": [
+        132,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        202,
+        101
+      ],
+      "abstract": [
+        236,
+        148,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-14-sunny-balloon",
+    "name": "Sunny Balloon — Солнечный шарик — фон",
+    "label": "Sunny Balloon — Солнечный шарик — фон",
+    "group": "Детские и образовательные",
+    "light": "conic-gradient(from 29deg at 70% 70%, #0B2D11 0%, #16462B 25%, #3F921C 50%, #16462B 75%, #0B2D11 100%)",
+    "dark": "conic-gradient(from 29deg at 70% 70%, #0B2D11 0%, #16462B 25%, #3F921C 50%, #16462B 75%, #0B2D11 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-14-sunny-balloon",
+    "name": "Sunny Balloon — Солнечный шарик — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunny Balloon»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
