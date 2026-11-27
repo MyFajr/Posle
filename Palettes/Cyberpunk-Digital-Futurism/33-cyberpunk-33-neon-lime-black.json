@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        81,
-        92,
-        79
+        212,
+        214,
+        211
       ],
       "example": [
-        219,
-        254,
-        71
+        246,
+        255,
+        209
       ],
       "important": [
-        94,
-        105,
-        93
+        215,
+        218,
+        215
       ],
       "tip": [
-        221,
-        254,
-        86
+        247,
+        255,
+        213
       ],
       "warning": [
-        81,
-        92,
-        79
+        212,
+        214,
+        211
       ],
       "question": [
-        219,
-        254,
-        71
+        246,
+        255,
+        209
       ],
       "practice": [
-        102,
-        111,
-        99
+        217,
+        219,
+        216
       ],
       "success": [
-        223,
-        253,
-        94
+        247,
+        255,
+        215
       ],
       "info": [
-        81,
-        92,
-        79
+        212,
+        214,
+        211
       ],
       "note": [
-        219,
-        254,
-        71
+        246,
+        255,
+        209
       ],
       "quote": [
-        90,
-        100,
-        87
+        214,
+        216,
+        213
       ],
       "abstract": [
-        220,
-        254,
-        81
+        246,
+        255,
+        212
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Neon Lime Black — Неоновый лайм на чёрном — фон",
     "label": "Neon Lime Black — Неоновый лайм на чёрном — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(17,31,10,0.24) 0%, rgba(17,31,10,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(208,255,0,0.2) 0%, rgba(208,255,0,0.08) 26%, transparent 62%), linear-gradient(137deg, #090D13 0%, #0A0F12 48%, #090C13 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(17,31,10,0.24) 0%, rgba(17,31,10,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(208,255,0,0.2) 0%, rgba(208,255,0,0.08) 26%, transparent 62%), linear-gradient(137deg, #090D13 0%, #0A0F12 48%, #090C13 100%)",
+    "light": "radial-gradient(ellipse at 52% 51%, rgba(17,31,10,0.24) 0%, rgba(17,31,10,0.1) 28%, transparent 65%), linear-gradient(145deg, transparent 34%, rgba(208,255,0,0.06) 45%, rgba(208,255,0,0.22) 50%, rgba(208,255,0,0.06) 55%, transparent 66%), linear-gradient(218deg, #090d13 0%, #0A0D17 52%, #141a13 100%)",
+    "dark": "radial-gradient(ellipse at 52% 51%, rgba(17,31,10,0.24) 0%, rgba(17,31,10,0.1) 28%, transparent 65%), linear-gradient(145deg, transparent 34%, rgba(208,255,0,0.06) 45%, rgba(208,255,0,0.22) 50%, rgba(208,255,0,0.06) 55%, transparent 66%), linear-gradient(218deg, #090d13 0%, #0A0D17 52%, #141a13 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
