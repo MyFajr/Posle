@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-16-mint-dimension",
+    "name": "Mint Dimension — Мятное измерение",
+    "mood": "Киберпанк и цифровой футуризм: мятное измерение, неоновое свечение и многослойная цифровая глубина.",
+    "description": "Полноценная авторская палитра ESDS категории «Киберпанк и цифровой футуризм». Фон — главный визуальный слой: тёмная хроматическая основа, два цветовых световых поля и направленный цифровой градиент. Текстовые роли рассчитаны на чтение поверх тёмного фона; оформление фиксировано и не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#9BDCCB",
+      "#E1FFF1",
+      "#1A242A",
+      "#28393C",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-16-mint-dimension",
+    "defaultBlocks": "blocks-cyberpunk-16-mint-dimension",
+    "roles": {
+      "en": "#E7FEF5",
+      "letter": "#E5FEF4",
+      "ipa": "#ADE2D5",
+      "translation": "#E8FDF6",
+      "term": "#E4FEF3",
+      "definition": "#B8E6DC",
+      "focus": "#E4FEF3",
+      "secondary": "#BEE7DF",
+      "soft": "#EAFDF7",
+      "heading": "#E3FFF2",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        155,
+        220,
+        203
+      ],
+      "example": [
+        225,
+        255,
+        241
+      ],
+      "important": [
+        162,
+        222,
+        207
+      ],
+      "tip": [
+        227,
+        255,
+        242
+      ],
+      "warning": [
+        155,
+        220,
+        203
+      ],
+      "question": [
+        225,
+        255,
+        241
+      ],
+      "practice": [
+        166,
+        224,
+        209
+      ],
+      "success": [
+        228,
+        254,
+        243
+      ],
+      "info": [
+        155,
+        220,
+        203
+      ],
+      "note": [
+        225,
+        255,
+        241
+      ],
+      "quote": [
+        160,
+        222,
+        206
+      ],
+      "abstract": [
+        226,
+        255,
+        242
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        65,
+        93,
+        91
+      ],
+      "example": [
+        81,
+        101,
+        100
+      ],
+      "important": [
+        67,
+        93,
+        92
+      ],
+      "tip": [
+        81,
+        101,
+        100
+      ],
+      "warning": [
+        65,
+        93,
+        91
+      ],
+      "question": [
+        81,
+        101,
+        100
+      ],
+      "practice": [
+        68,
+        94,
+        93
+      ],
+      "success": [
+        81,
+        100,
+        100
+      ],
+      "info": [
+        65,
+        93,
+        91
+      ],
+      "note": [
+        81,
+        101,
+        100
+      ],
+      "quote": [
+        66,
+        93,
+        92
+      ],
+      "abstract": [
+        81,
+        101,
+        100
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        181,
+        228,
+        218
+      ],
+      "example": [
+        231,
+        254,
+        245
+      ],
+      "important": [
+        186,
+        230,
+        220
+      ],
+      "tip": [
+        233,
+        254,
+        246
+      ],
+      "warning": [
+        181,
+        228,
+        218
+      ],
+      "question": [
+        231,
+        254,
+        245
+      ],
+      "practice": [
+        189,
+        231,
+        222
+      ],
+      "success": [
+        233,
+        253,
+        246
+      ],
+      "info": [
+        181,
+        228,
+        218
+      ],
+      "note": [
+        231,
+        254,
+        245
+      ],
+      "quote": [
+        184,
+        230,
+        220
+      ],
+      "abstract": [
+        232,
+        254,
+        246
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        163,
+        223,
+        207
+      ],
+      "example": [
+        227,
+        255,
+        242
+      ],
+      "important": [
+        169,
+        225,
+        211
+      ],
+      "tip": [
+        229,
+        255,
+        243
+      ],
+      "warning": [
+        163,
+        223,
+        207
+      ],
+      "question": [
+        227,
+        255,
+        242
+      ],
+      "practice": [
+        173,
+        226,
+        213
+      ],
+      "success": [
+        230,
+        254,
+        244
+      ],
+      "info": [
+        163,
+        223,
+        207
+      ],
+      "note": [
+        227,
+        255,
+        242
+      ],
+      "quote": [
+        168,
+        225,
+        210
+      ],
+      "abstract": [
+        228,
+        255,
+        243
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-16-mint-dimension",
+    "name": "Mint Dimension — Мятное измерение — фон",
+    "label": "Mint Dimension — Мятное измерение — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(155,220,203,0.24) 0%, rgba(155,220,203,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(225,255,241,0.2) 0%, rgba(225,255,241,0.08) 26%, transparent 62%), linear-gradient(137deg, #1A242A 0%, #28393C 48%, #11181F 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(155,220,203,0.24) 0%, rgba(155,220,203,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(225,255,241,0.2) 0%, rgba(225,255,241,0.08) 26%, transparent 62%), linear-gradient(137deg, #1A242A 0%, #28393C 48%, #11181F 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-16-mint-dimension",
+    "name": "Mint Dimension — Мятное измерение — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом, выразительными рамками и читаемой типографикой.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
