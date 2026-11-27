@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-42-violet-velvet",
+    "name": "Violet Velvet — Фиолетовый бархат",
+    "mood": "Киберпанк и цифровой футуризм: фиолетовый бархат, неоновое свечение и цифровая глубина.",
+    "description": "Авторская палитра ESDS. Фон — главный слой: тёмная хроматическая основа, цветовые световые поля и направленный цифровой градиент. Текстовые роли и блоки контрастны; оформление не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#4B174F",
+      "#E7A2D8",
+      "#100C1B",
+      "#170E21",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-42-violet-velvet",
+    "defaultBlocks": "blocks-cyberpunk-42-violet-velvet",
+    "roles": {
+      "en": "#EBB9E2",
+      "letter": "#EAB4E0",
+      "ipa": "#6D4472",
+      "translation": "#ECC0E5",
+      "term": "#E9ADDD",
+      "definition": "#826087",
+      "focus": "#E9ADDD",
+      "secondary": "#8C6D92",
+      "soft": "#EDC5E8",
+      "heading": "#E8A9DB",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        75,
+        23,
+        79
+      ],
+      "example": [
+        231,
+        162,
+        216
+      ],
+      "important": [
+        89,
+        41,
+        93
+      ],
+      "tip": [
+        232,
+        169,
+        219
+      ],
+      "warning": [
+        75,
+        23,
+        79
+      ],
+      "question": [
+        231,
+        162,
+        216
+      ],
+      "practice": [
+        96,
+        50,
+        100
+      ],
+      "success": [
+        233,
+        173,
+        221
+      ],
+      "info": [
+        75,
+        23,
+        79
+      ],
+      "note": [
+        231,
+        162,
+        216
+      ],
+      "quote": [
+        84,
+        34,
+        88
+      ],
+      "abstract": [
+        232,
+        166,
+        218
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        34,
+        16,
+        43
+      ],
+      "example": [
+        69,
+        47,
+        73
+      ],
+      "important": [
+        38,
+        20,
+        46
+      ],
+      "tip": [
+        69,
+        48,
+        74
+      ],
+      "warning": [
+        34,
+        16,
+        43
+      ],
+      "question": [
+        69,
+        47,
+        73
+      ],
+      "practice": [
+        39,
+        22,
+        48
+      ],
+      "success": [
+        69,
+        49,
+        74
+      ],
+      "info": [
+        34,
+        16,
+        43
+      ],
+      "note": [
+        69,
+        47,
+        73
+      ],
+      "quote": [
+        36,
+        18,
+        45
+      ],
+      "abstract": [
+        69,
+        47,
+        74
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        123,
+        87,
+        128
+      ],
+      "example": [
+        235,
+        187,
+        227
+      ],
+      "important": [
+        133,
+        100,
+        138
+      ],
+      "tip": [
+        236,
+        192,
+        229
+      ],
+      "warning": [
+        123,
+        87,
+        128
+      ],
+      "question": [
+        235,
+        187,
+        227
+      ],
+      "practice": [
+        138,
+        106,
+        143
+      ],
+      "success": [
+        237,
+        195,
+        231
+      ],
+      "info": [
+        123,
+        87,
+        128
+      ],
+      "note": [
+        235,
+        187,
+        227
+      ],
+      "quote": [
+        130,
+        94,
+        135
+      ],
+      "abstract": [
+        236,
+        190,
+        228
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        89,
+        42,
+        93
+      ],
+      "example": [
+        233,
+        169,
+        219
+      ],
+      "important": [
+        102,
+        58,
+        106
+      ],
+      "tip": [
+        234,
+        176,
+        222
+      ],
+      "warning": [
+        89,
+        42,
+        93
+      ],
+      "question": [
+        233,
+        169,
+        219
+      ],
+      "practice": [
+        109,
+        66,
+        112
+      ],
+      "success": [
+        235,
+        180,
+        224
+      ],
+      "info": [
+        89,
+        42,
+        93
+      ],
+      "note": [
+        233,
+        169,
+        219
+      ],
+      "quote": [
+        98,
+        52,
+        101
+      ],
+      "abstract": [
+        234,
+        173,
+        221
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-42-violet-velvet",
+    "name": "Violet Velvet — Фиолетовый бархат — фон",
+    "label": "Violet Velvet — Фиолетовый бархат — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(231,162,216,0.2) 0%, rgba(231,162,216,0.08) 26%, transparent 62%), linear-gradient(137deg, #100C1B 0%, #170E21 48%, #0C0C18 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(231,162,216,0.2) 0%, rgba(231,162,216,0.08) 26%, transparent 62%), linear-gradient(137deg, #100C1B 0%, #170E21 48%, #0C0C18 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-42-violet-velvet",
+    "name": "Violet Velvet — Фиолетовый бархат — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом и выразительными рамками.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
