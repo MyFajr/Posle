@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        188,
-        101,
-        116
+        238,
+        217,
+        220
       ],
       "example": [
-        253,
-        143,
-        128
+        255,
+        227,
+        223
       ],
       "important": [
-        193,
-        113,
-        127
+        240,
+        220,
+        223
       ],
       "tip": [
-        252,
-        151,
-        138
+        254,
+        229,
+        226
       ],
       "warning": [
-        188,
-        101,
-        116
+        238,
+        217,
+        220
       ],
       "question": [
-        253,
-        143,
-        128
+        255,
+        227,
+        223
       ],
       "practice": [
-        195,
-        119,
-        133
+        240,
+        221,
+        225
       ],
       "success": [
-        252,
-        156,
-        143
+        254,
+        230,
+        227
       ],
       "info": [
-        188,
-        101,
-        116
+        238,
+        217,
+        220
       ],
       "note": [
-        253,
-        143,
-        128
+        255,
+        227,
+        223
       ],
       "quote": [
-        191,
-        108,
-        123
+        239,
+        218,
+        222
       ],
       "abstract": [
-        253,
-        148,
-        135
+        255,
+        228,
+        225
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Crimson Reactor — Багровый реактор — фон",
     "label": "Crimson Reactor — Багровый реактор — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(165,43,62,0.24) 0%, rgba(165,43,62,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,101,79,0.2) 0%, rgba(255,101,79,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B0F19 0%, #2B121D 48%, #110D17 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(165,43,62,0.24) 0%, rgba(165,43,62,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,101,79,0.2) 0%, rgba(255,101,79,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B0F19 0%, #2B121D 48%, #110D17 100%)",
+    "light": "radial-gradient(ellipse at 33% 23%, rgba(165,43,62,0.24) 0%, rgba(165,43,62,0.1) 28%, transparent 65%), linear-gradient(41deg, transparent 34%, rgba(255,101,79,0.06) 45%, rgba(255,101,79,0.22) 50%, rgba(255,101,79,0.06) 55%, transparent 66%), linear-gradient(114deg, #180e18 0%, #0A0D17 52%, #171018 100%)",
+    "dark": "radial-gradient(ellipse at 33% 23%, rgba(165,43,62,0.24) 0%, rgba(165,43,62,0.1) 28%, transparent 65%), linear-gradient(41deg, transparent 34%, rgba(255,101,79,0.06) 45%, rgba(255,101,79,0.22) 50%, rgba(255,101,79,0.06) 55%, transparent 66%), linear-gradient(114deg, #180e18 0%, #0A0D17 52%, #171018 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
