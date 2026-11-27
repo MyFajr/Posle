@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        201,
-        158,
-        160
+        242,
+        231,
+        231
       ],
       "example": [
-        253,
-        231,
-        223
+        255,
+        249,
+        247
       ],
       "important": [
-        205,
-        165,
-        168
+        243,
+        233,
+        233
       ],
       "tip": [
-        252,
-        233,
-        225
+        254,
+        250,
+        248
       ],
       "warning": [
-        201,
-        158,
-        160
+        242,
+        231,
+        231
       ],
       "question": [
-        253,
-        231,
-        223
+        255,
+        249,
+        247
       ],
       "practice": [
-        207,
-        169,
-        171
+        243,
+        234,
+        234
       ],
       "success": [
-        252,
-        233,
-        226
+        254,
+        250,
+        248
       ],
       "info": [
-        201,
-        158,
-        160
+        242,
+        231,
+        231
       ],
       "note": [
-        253,
-        231,
-        223
+        255,
+        249,
+        247
       ],
       "quote": [
-        203,
-        162,
-        165
+        242,
+        232,
+        233
       ],
       "abstract": [
-        253,
-        232,
-        224
+        255,
+        249,
+        247
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Rose Gold Interface — Интерфейс из розового золота — фон",
     "label": "Rose Gold Interface — Интерфейс из розового золота — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(183,122,123,0.24) 0%, rgba(183,122,123,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,224,210,0.2) 0%, rgba(255,224,210,0.08) 26%, transparent 62%), linear-gradient(137deg, #1D1820 0%, #2F232B 48%, #13121A 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(183,122,123,0.24) 0%, rgba(183,122,123,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,224,210,0.2) 0%, rgba(255,224,210,0.08) 26%, transparent 62%), linear-gradient(137deg, #1D1820 0%, #2F232B 48%, #13121A 100%)",
+    "light": "radial-gradient(ellipse at 35% 22%, rgba(183,122,123,0.24) 0%, rgba(183,122,123,0.1) 28%, transparent 65%), linear-gradient(108deg, transparent 34%, rgba(255,224,210,0.06) 45%, rgba(255,224,210,0.22) 50%, rgba(255,224,210,0.06) 55%, transparent 66%), linear-gradient(181deg, #19161e 0%, #0A0D17 52%, #17181f 100%)",
+    "dark": "radial-gradient(ellipse at 35% 22%, rgba(183,122,123,0.24) 0%, rgba(183,122,123,0.1) 28%, transparent 65%), linear-gradient(108deg, transparent 34%, rgba(255,224,210,0.06) 45%, rgba(255,224,210,0.22) 50%, rgba(255,224,210,0.06) 55%, transparent 66%), linear-gradient(181deg, #19161e 0%, #0A0D17 52%, #17181f 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
