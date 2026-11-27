@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-08-honey-meadow",
+    "name": "Honey Meadow — Медовый луг",
+    "mood": "Тёплые и солнечные: Медовый луг. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#938D1A",
+      "#254715",
+      "#1F2D0B",
+      "#F7F8FC",
+      "#ADEBD1"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-08-honey-meadow",
+    "defaultBlocks": "user-blocks-warm-sunny-08-honey-meadow",
+    "roles": {
+      "en": "#D0EBC1",
+      "letter": "#E7EEBF",
+      "ipa": "#C3EAC6",
+      "translation": "#EDE8BF",
+      "term": "#C2EBDA",
+      "definition": "#C8E4E4",
+      "focus": "#EFD2BD",
+      "secondary": "#C6D6E7",
+      "soft": "#C4C4E8",
+      "heading": "#E5F4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        252
+      ],
+      "example": [
+        754,
+        252,
+        952
+      ],
+      "important": [
+        952,
+        637,
+        252
+      ],
+      "tip": [
+        813,
+        26,
+        1177
+      ],
+      "warning": [
+        260,
+        252,
+        264
+      ],
+      "question": [
+        952,
+        403,
+        252
+      ],
+      "practice": [
+        526,
+        57,
+        743
+      ],
+      "success": [
+        785,
+        102,
+        1101
+      ],
+      "info": [
+        952,
+        777,
+        252
+      ],
+      "note": [
+        264,
+        262,
+        252
+      ],
+      "quote": [
+        260,
+        260,
+        255
+      ],
+      "abstract": [
+        537,
+        518,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        41,
+        56,
+        21
+      ],
+      "example": [
+        23,
+        22,
+        60
+      ],
+      "important": [
+        57,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        45,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        21
+      ],
+      "question": [
+        48,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        40
+      ],
+      "success": [
+        25,
+        38,
+        67
+      ],
+      "info": [
+        53,
+        21,
+        56
+      ],
+      "note": [
+        59,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        42
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        231,
+        240,
+        219
+      ],
+      "example": [
+        220,
+        219,
+        240
+      ],
+      "important": [
+        236,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        229,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        219
+      ],
+      "question": [
+        233,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        228
+      ],
+      "success": [
+        219,
+        226,
+        240
+      ],
+      "info": [
+        238,
+        219,
+        240
+      ],
+      "note": [
+        239,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        227
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        180,
+        236,
+        101
+      ],
+      "example": [
+        103,
+        101,
+        236
+      ],
+      "important": [
+        213,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        166,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        101
+      ],
+      "question": [
+        193,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        157
+      ],
+      "success": [
+        101,
+        144,
+        236
+      ],
+      "info": [
+        225,
+        101,
+        236
+      ],
+      "note": [
+        234,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        155
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-08-honey-meadow",
+    "name": "Honey Meadow — Медовый луг — фон",
+    "label": "Honey Meadow — Медовый луг — фон",
+    "group": "Тёплые и солнечные",
+    "light": "linear-gradient(180deg, #254715 0%, #1F2D0B 70%, #04050A 100%)",
+    "dark": "linear-gradient(180deg, #254715 0%, #1F2D0B 70%, #04050A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-08-honey-meadow",
+    "name": "Honey Meadow — Медовый луг — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Honey Meadow»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

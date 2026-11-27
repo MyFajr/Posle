@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-07-sunlit-meadow",
+    "name": "Sunlit Meadow — Солнечный луг",
+    "mood": "Тёплые и солнечные: Солнечный луг. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#937B1A",
+      "#2C4715",
+      "#242D0B",
+      "#F7F8FC",
+      "#ADEBC8"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-07-sunlit-meadow",
+    "defaultBlocks": "user-blocks-warm-sunny-07-sunlit-meadow",
+    "roles": {
+      "en": "#D6EBC1",
+      "letter": "#EEEEBF",
+      "ipa": "#C5EAC3",
+      "translation": "#EDE1BF",
+      "term": "#C2EBD3",
+      "definition": "#C8E4E0",
+      "focus": "#EFCABD",
+      "secondary": "#C6DBE7",
+      "soft": "#C4CAE8",
+      "heading": "#E9F4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        256,
+        252
+      ],
+      "example": [
+        753,
+        189,
+        1014
+      ],
+      "important": [
+        952,
+        403,
+        252
+      ],
+      "tip": [
+        838,
+        -43,
+        1247
+      ],
+      "warning": [
+        264,
+        252,
+        263
+      ],
+      "question": [
+        952,
+        252,
+        333
+      ],
+      "practice": [
+        431,
+        127,
+        572
+      ],
+      "success": [
+        810,
+        33,
+        1171
+      ],
+      "info": [
+        952,
+        532,
+        252
+      ],
+      "note": [
+        263,
+        262,
+        252
+      ],
+      "quote": [
+        363,
+        355,
+        254
+      ],
+      "abstract": [
+        639,
+        614,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        46,
+        56,
+        21
+      ],
+      "example": [
+        22,
+        27,
+        60
+      ],
+      "important": [
+        51,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        52,
+        67
+      ],
+      "warning": [
+        26,
+        56,
+        21
+      ],
+      "question": [
+        42,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        34
+      ],
+      "success": [
+        25,
+        44,
+        67
+      ],
+      "info": [
+        48,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        55,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        29
+      ],
+      "abstract": [
+        67,
+        25,
+        48
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        234,
+        240,
+        219
+      ],
+      "example": [
+        219,
+        222,
+        240
+      ],
+      "important": [
+        233,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        232,
+        240
+      ],
+      "warning": [
+        222,
+        240,
+        219
+      ],
+      "question": [
+        230,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        225
+      ],
+      "success": [
+        219,
+        229,
+        240
+      ],
+      "info": [
+        235,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        237,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        222
+      ],
+      "abstract": [
+        240,
+        219,
+        231
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        200,
+        236,
+        101
+      ],
+      "example": [
+        101,
+        119,
+        236
+      ],
+      "important": [
+        193,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        186,
+        236
+      ],
+      "warning": [
+        121,
+        236,
+        101
+      ],
+      "question": [
+        173,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        137
+      ],
+      "success": [
+        101,
+        164,
+        236
+      ],
+      "info": [
+        204,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        218,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        121
+      ],
+      "abstract": [
+        236,
+        101,
+        175
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-07-sunlit-meadow",
+    "name": "Sunlit Meadow — Солнечный луг — фон",
+    "label": "Sunlit Meadow — Солнечный луг — фон",
+    "group": "Тёплые и солнечные",
+    "light": "repeating-linear-gradient(183deg, #242D0B 0px, #242D0B 26px, #2C4715 26px, #2C4715 52px), linear-gradient(138deg, #937B1A 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(183deg, #242D0B 0px, #242D0B 26px, #2C4715 26px, #2C4715 52px), linear-gradient(138deg, #937B1A 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-07-sunlit-meadow",
+    "name": "Sunlit Meadow — Солнечный луг — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunlit Meadow»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

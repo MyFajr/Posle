@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-11-amber-harvest",
+    "name": "Amber Harvest — Янтарный жатва",
+    "mood": "Тёплые и солнечные: Янтарный жатва. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#CAED97",
+      "#C8EFCD",
+      "#E9F9E6",
+      "#23262F",
+      "#1F777A"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-11-amber-harvest",
+    "defaultBlocks": "user-blocks-warm-sunny-11-amber-harvest",
+    "roles": {
+      "en": "#216928",
+      "letter": "#3D6D1D",
+      "ipa": "#246647",
+      "translation": "#526B1E",
+      "term": "#226567",
+      "definition": "#2D475C",
+      "focus": "#70641A",
+      "secondary": "#292C60",
+      "soft": "#422763",
+      "heading": "#1B5719",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        158,
+        104,
+        -46
+      ],
+      "example": [
+        475,
+        418,
+        510
+      ],
+      "important": [
+        367,
+        328,
+        327
+      ],
+      "tip": [
+        406,
+        480,
+        523
+      ],
+      "warning": [
+        268,
+        232,
+        212
+      ],
+      "question": [
+        442,
+        377,
+        374
+      ],
+      "practice": [
+        130,
+        482,
+        686
+      ],
+      "success": [
+        418,
+        443,
+        510
+      ],
+      "info": [
+        327,
+        302,
+        301
+      ],
+      "note": [
+        -2,
+        158,
+        -46
+      ],
+      "quote": [
+        3,
+        105,
+        109
+      ],
+      "abstract": [
+        39,
+        72,
+        73
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        222,
+        245,
+        219
+      ],
+      "example": [
+        229,
+        215,
+        244
+      ],
+      "important": [
+        243,
+        211,
+        234
+      ],
+      "tip": [
+        219,
+        220,
+        245
+      ],
+      "warning": [
+        215,
+        244,
+        228
+      ],
+      "question": [
+        243,
+        211,
+        239
+      ],
+      "practice": [
+        219,
+        245,
+        242
+      ],
+      "success": [
+        219,
+        215,
+        244
+      ],
+      "info": [
+        243,
+        211,
+        231
+      ],
+      "note": [
+        233,
+        245,
+        219
+      ],
+      "quote": [
+        244,
+        228,
+        215
+      ],
+      "abstract": [
+        243,
+        212,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        35,
+        97,
+        26
+      ],
+      "example": [
+        59,
+        26,
+        97
+      ],
+      "important": [
+        97,
+        26,
+        77
+      ],
+      "tip": [
+        26,
+        28,
+        97
+      ],
+      "warning": [
+        26,
+        97,
+        58
+      ],
+      "question": [
+        97,
+        26,
+        87
+      ],
+      "practice": [
+        26,
+        97,
+        87
+      ],
+      "success": [
+        35,
+        26,
+        97
+      ],
+      "info": [
+        97,
+        26,
+        71
+      ],
+      "note": [
+        64,
+        97,
+        26
+      ],
+      "quote": [
+        97,
+        58,
+        26
+      ],
+      "abstract": [
+        97,
+        29,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        44,
+        182,
+        22
+      ],
+      "example": [
+        97,
+        22,
+        182
+      ],
+      "important": [
+        182,
+        22,
+        136
+      ],
+      "tip": [
+        22,
+        28,
+        182
+      ],
+      "warning": [
+        22,
+        182,
+        94
+      ],
+      "question": [
+        182,
+        22,
+        160
+      ],
+      "practice": [
+        22,
+        182,
+        160
+      ],
+      "success": [
+        44,
+        22,
+        182
+      ],
+      "info": [
+        182,
+        22,
+        123
+      ],
+      "note": [
+        107,
+        182,
+        22
+      ],
+      "quote": [
+        182,
+        94,
+        22
+      ],
+      "abstract": [
+        182,
+        30,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-11-amber-harvest",
+    "name": "Amber Harvest — Янтарный жатва — фон",
+    "label": "Amber Harvest — Янтарный жатва — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #E9F9E6 41%, #C8EFCD 100%), radial-gradient(ellipse at 50% 45%, #CAED97 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #E9F9E6 41%, #C8EFCD 100%), radial-gradient(ellipse at 50% 45%, #CAED97 0%, transparent 38%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-11-amber-harvest",
+    "name": "Amber Harvest — Янтарный жатва — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Amber Harvest»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

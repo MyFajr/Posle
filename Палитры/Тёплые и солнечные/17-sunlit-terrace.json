@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-17-sunlit-terrace",
+    "name": "Sunlit Terrace — Солнечный бриз",
+    "mood": "Тёплые и солнечные: Солнечный бриз. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#1A933E",
+      "#154547",
+      "#0B2D25",
+      "#F7F8FC",
+      "#ADB1EB"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-17-sunlit-terrace",
+    "defaultBlocks": "user-blocks-warm-sunny-17-sunlit-terrace",
+    "roles": {
+      "en": "#C1EBEB",
+      "letter": "#BFEED6",
+      "ipa": "#C3D9EA",
+      "translation": "#BFEDCA",
+      "term": "#C2C5EB",
+      "definition": "#D2C8E4",
+      "focus": "#C9EFBD",
+      "secondary": "#E2C6E7",
+      "soft": "#E8C4DC",
+      "heading": "#D7F4F0",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        750,
+        -106,
+        1146
+      ],
+      "example": [
+        696,
+        666,
+        253
+      ],
+      "important": [
+        261,
+        260,
+        254
+      ],
+      "tip": [
+        952,
+        695,
+        252
+      ],
+      "warning": [
+        842,
+        -54,
+        1257
+      ],
+      "question": [
+        260,
+        260,
+        255
+      ],
+      "practice": [
+        770,
+        144,
+        1060
+      ],
+      "success": [
+        926,
+        881,
+        252
+      ],
+      "info": [
+        261,
+        261,
+        254
+      ],
+      "note": [
+        493,
+        82,
+        683
+      ],
+      "quote": [
+        264,
+        253,
+        252
+      ],
+      "abstract": [
+        263,
+        263,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        48
+      ],
+      "example": [
+        60,
+        22,
+        46
+      ],
+      "important": [
+        63,
+        31,
+        23
+      ],
+      "tip": [
+        61,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        44,
+        56
+      ],
+      "question": [
+        60,
+        23,
+        22
+      ],
+      "practice": [
+        23,
+        33,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        66
+      ],
+      "info": [
+        56,
+        30,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        36
+      ],
+      "quote": [
+        49,
+        63,
+        23
+      ],
+      "abstract": [
+        67,
+        65,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        235
+      ],
+      "example": [
+        240,
+        219,
+        232
+      ],
+      "important": [
+        240,
+        223,
+        219
+      ],
+      "tip": [
+        237,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        233,
+        240
+      ],
+      "question": [
+        240,
+        220,
+        219
+      ],
+      "practice": [
+        219,
+        224,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        239
+      ],
+      "info": [
+        240,
+        225,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        227
+      ],
+      "quote": [
+        233,
+        240,
+        219
+      ],
+      "abstract": [
+        240,
+        239,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        204
+      ],
+      "example": [
+        236,
+        101,
+        186
+      ],
+      "important": [
+        236,
+        125,
+        101
+      ],
+      "tip": [
+        218,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        189,
+        236
+      ],
+      "question": [
+        236,
+        105,
+        101
+      ],
+      "practice": [
+        101,
+        132,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        231
+      ],
+      "info": [
+        236,
+        137,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        150
+      ],
+      "quote": [
+        189,
+        236,
+        101
+      ],
+      "abstract": [
+        236,
+        229,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-17-sunlit-terrace",
+    "name": "Sunlit Terrace — Солнечный бриз — фон",
+    "label": "Sunlit Terrace — Солнечный бриз — фон",
+    "group": "Тёплые и солнечные",
+    "light": "conic-gradient(from 8deg at 30% 25%, #0B2D25 0%, #154547 30%, #0B2D25 60%, #154547 100%)",
+    "dark": "conic-gradient(from 8deg at 30% 25%, #0B2D25 0%, #154547 30%, #0B2D25 60%, #154547 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-17-sunlit-terrace",
+    "name": "Sunlit Terrace — Солнечный бриз — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunlit Terrace»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

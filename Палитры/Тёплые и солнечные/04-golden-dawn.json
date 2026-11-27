@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-04-golden-dawn",
+    "name": "Golden Dawn — Золотой рассвет",
+    "mood": "Тёплые и солнечные: Золотой рассвет. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#93441A",
+      "#434715",
+      "#2D270B",
+      "#F7F8FC",
+      "#AEEBAD"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-04-golden-dawn",
+    "defaultBlocks": "user-blocks-warm-sunny-04-golden-dawn",
+    "roles": {
+      "en": "#E9EBC1",
+      "letter": "#EED9BF",
+      "ipa": "#D7EAC3",
+      "translation": "#EDCCBF",
+      "term": "#C2EBC2",
+      "definition": "#C8E4D3",
+      "focus": "#EFBDC6",
+      "secondary": "#C6E7E3",
+      "soft": "#C4DAE8",
+      "heading": "#F4F1D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        263,
+        262,
+        252
+      ],
+      "example": [
+        831,
+        -22,
+        1226
+      ],
+      "important": [
+        952,
+        252,
+        812
+      ],
+      "tip": [
+        850,
+        -178,
+        1326
+      ],
+      "warning": [
+        264,
+        252,
+        252
+      ],
+      "question": [
+        859,
+        252,
+        952
+      ],
+      "practice": [
+        264,
+        252,
+        263
+      ],
+      "success": [
+        888,
+        -178,
+        1382
+      ],
+      "info": [
+        952,
+        252,
+        672
+      ],
+      "note": [
+        262,
+        261,
+        254
+      ],
+      "quote": [
+        675,
+        647,
+        253
+      ],
+      "abstract": [
+        952,
+        905,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        49,
+        21
+      ],
+      "example": [
+        22,
+        44,
+        60
+      ],
+      "important": [
+        33,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        63
+      ],
+      "warning": [
+        42,
+        56,
+        21
+      ],
+      "question": [
+        25,
+        22,
+        60
+      ],
+      "practice": [
+        31,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        63,
+        67
+      ],
+      "info": [
+        32,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        38,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        47
+      ],
+      "abstract": [
+        67,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        236,
+        219
+      ],
+      "example": [
+        219,
+        231,
+        240
+      ],
+      "important": [
+        224,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        238
+      ],
+      "warning": [
+        232,
+        240,
+        219
+      ],
+      "question": [
+        221,
+        219,
+        240
+      ],
+      "practice": [
+        223,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        238,
+        240
+      ],
+      "info": [
+        226,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        228,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        232
+      ],
+      "abstract": [
+        240,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        211,
+        101
+      ],
+      "example": [
+        101,
+        180,
+        236
+      ],
+      "important": [
+        132,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        225
+      ],
+      "warning": [
+        182,
+        236,
+        101
+      ],
+      "question": [
+        112,
+        101,
+        236
+      ],
+      "practice": [
+        125,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        225,
+        236
+      ],
+      "info": [
+        144,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        157,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        182
+      ],
+      "abstract": [
+        236,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-04-golden-dawn",
+    "name": "Golden Dawn — Золотой рассвет — фон",
+    "label": "Golden Dawn — Золотой рассвет — фон",
+    "group": "Тёплые и солнечные",
+    "light": "linear-gradient(69deg, #2D270B 0%, #434715 45%, #93441A 100%)",
+    "dark": "linear-gradient(69deg, #2D270B 0%, #434715 45%, #93441A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-04-golden-dawn",
+    "name": "Golden Dawn — Золотой рассвет — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Golden Dawn»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

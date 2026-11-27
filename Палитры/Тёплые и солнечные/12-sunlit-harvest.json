@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-12-sunlit-harvest",
+    "name": "Sunlit Harvest — Солнечный жатва",
+    "mood": "Тёплые и солнечные: Солнечный жатва. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#51931A",
+      "#154723",
+      "#0B2D0B",
+      "#F7F8FC",
+      "#ADDFEB"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-12-sunlit-harvest",
+    "defaultBlocks": "user-blocks-warm-sunny-12-sunlit-harvest",
+    "roles": {
+      "en": "#C1EBCC",
+      "letter": "#CAEEBF",
+      "ipa": "#C3EADD",
+      "translation": "#D7EDBF",
+      "term": "#C2E3EB",
+      "definition": "#C8D3E4",
+      "focus": "#EFEFBD",
+      "secondary": "#C9C6E7",
+      "soft": "#DAC4E8",
+      "heading": "#D7F4DB",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        269,
+        245,
+        281
+      ],
+      "example": [
+        952,
+        298,
+        252
+      ],
+      "important": [
+        650,
+        623,
+        253
+      ],
+      "tip": [
+        905,
+        252,
+        952
+      ],
+      "warning": [
+        645,
+        -29,
+        958
+      ],
+      "question": [
+        757,
+        724,
+        253
+      ],
+      "practice": [
+        899,
+        -210,
+        1413
+      ],
+      "success": [
+        952,
+        252,
+        730
+      ],
+      "info": [
+        593,
+        571,
+        253
+      ],
+      "note": [
+        264,
+        252,
+        257
+      ],
+      "quote": [
+        262,
+        262,
+        253
+      ],
+      "abstract": [
+        261,
+        260,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        21
+      ],
+      "example": [
+        45,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        46
+      ],
+      "tip": [
+        30,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        42
+      ],
+      "question": [
+        60,
+        22,
+        49
+      ],
+      "practice": [
+        23,
+        63,
+        63
+      ],
+      "success": [
+        37,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        38
+      ],
+      "note": [
+        36,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        47,
+        23
+      ],
+      "abstract": [
+        67,
+        33,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        220
+      ],
+      "example": [
+        232,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        231
+      ],
+      "tip": [
+        222,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        232
+      ],
+      "question": [
+        240,
+        219,
+        234
+      ],
+      "practice": [
+        219,
+        239,
+        240
+      ],
+      "success": [
+        225,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        229
+      ],
+      "note": [
+        227,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        232,
+        219
+      ],
+      "abstract": [
+        240,
+        223,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        103
+      ],
+      "example": [
+        184,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        177
+      ],
+      "tip": [
+        116,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        182
+      ],
+      "question": [
+        236,
+        101,
+        198
+      ],
+      "practice": [
+        101,
+        234,
+        236
+      ],
+      "success": [
+        139,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        166
+      ],
+      "note": [
+        153,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        182,
+        101
+      ],
+      "abstract": [
+        236,
+        128,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-12-sunlit-harvest",
+    "name": "Sunlit Harvest — Солнечный жатва — фон",
+    "label": "Sunlit Harvest — Солнечный жатва — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(circle at 20% 30%, #30611A 0%, transparent 40%), radial-gradient(circle at 75% 70%, #51931A 0%, transparent 45%), linear-gradient(253deg, #154723 0%, #0B2D0B 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #30611A 0%, transparent 40%), radial-gradient(circle at 75% 70%, #51931A 0%, transparent 45%), linear-gradient(253deg, #154723 0%, #0B2D0B 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-12-sunlit-harvest",
+    "name": "Sunlit Harvest — Солнечный жатва — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunlit Harvest»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
