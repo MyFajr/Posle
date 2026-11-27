@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-30-marble-terminal",
+    "name": "Marble Terminal — Мраморный терминал",
+    "mood": "Архитектурные и индустриальные: Мраморный терминал. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#743965",
+      "#362626",
+      "#231519",
+      "#F7F8FC",
+      "#EBE3AD"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-30-marble-terminal",
+    "defaultBlocks": "user-blocks-architecture-industrial-30-marble-terminal",
+    "roles": {
+      "en": "#EBC1C3",
+      "letter": "#EEBFD9",
+      "ipa": "#EAD2C3",
+      "translation": "#EDBFE5",
+      "term": "#EBE6C2",
+      "definition": "#DCE4C8",
+      "focus": "#E1BDEF",
+      "secondary": "#CCE7C6",
+      "soft": "#C4E8CF",
+      "heading": "#F4D7DD",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        455,
+        442,
+        254
+      ],
+      "example": [
+        464,
+        102,
+        632
+      ],
+      "important": [
+        879,
+        -154,
+        1358
+      ],
+      "tip": [
+        264,
+        252,
+        263
+      ],
+      "warning": [
+        261,
+        261,
+        254
+      ],
+      "question": [
+        892,
+        -210,
+        1403
+      ],
+      "practice": [
+        263,
+        262,
+        253
+      ],
+      "success": [
+        260,
+        252,
+        264
+      ],
+      "info": [
+        865,
+        -116,
+        1320
+      ],
+      "note": [
+        732,
+        700,
+        253
+      ],
+      "quote": [
+        952,
+        252,
+        707
+      ],
+      "abstract": [
+        747,
+        206,
+        997
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        31
+      ],
+      "example": [
+        22,
+        60,
+        34
+      ],
+      "important": [
+        23,
+        58,
+        63
+      ],
+      "tip": [
+        33,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        31,
+        21
+      ],
+      "question": [
+        22,
+        60,
+        59
+      ],
+      "practice": [
+        63,
+        52,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        48,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        48
+      ],
+      "quote": [
+        35,
+        23,
+        63
+      ],
+      "abstract": [
+        25,
+        29,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        225
+      ],
+      "example": [
+        219,
+        240,
+        226
+      ],
+      "important": [
+        219,
+        237,
+        240
+      ],
+      "tip": [
+        223,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        225,
+        219
+      ],
+      "question": [
+        219,
+        240,
+        239
+      ],
+      "practice": [
+        240,
+        234,
+        219
+      ],
+      "success": [
+        220,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        235,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        233
+      ],
+      "quote": [
+        225,
+        219,
+        240
+      ],
+      "abstract": [
+        219,
+        221,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        139
+      ],
+      "example": [
+        101,
+        236,
+        144
+      ],
+      "important": [
+        101,
+        218,
+        236
+      ],
+      "tip": [
+        125,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        141,
+        101
+      ],
+      "question": [
+        101,
+        236,
+        234
+      ],
+      "practice": [
+        236,
+        198,
+        101
+      ],
+      "success": [
+        103,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        207,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        193
+      ],
+      "quote": [
+        141,
+        101,
+        236
+      ],
+      "abstract": [
+        101,
+        114,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-30-marble-terminal",
+    "name": "Marble Terminal — Мраморный терминал — фон",
+    "label": "Marble Terminal — Мраморный терминал — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(ellipse at 80% 80%, #743965 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #4B3040 0%, transparent 60%), linear-gradient(307deg, #362626 0%, #231519 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #743965 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #4B3040 0%, transparent 60%), linear-gradient(307deg, #362626 0%, #231519 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-30-marble-terminal",
+    "name": "Marble Terminal — Мраморный терминал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Marble Terminal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

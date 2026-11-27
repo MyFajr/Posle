@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-26-steel-terminal",
+    "name": "Steel Terminal — Стальной терминал",
+    "mood": "Архитектурные и индустриальные: Стальной терминал. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#D3ADD7",
+      "#E2D5D9",
+      "#F4ECF1",
+      "#23262F",
+      "#7A511F"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-26-steel-terminal",
+    "defaultBlocks": "user-blocks-architecture-industrial-26-steel-terminal",
+    "roles": {
+      "en": "#69213C",
+      "letter": "#6D1D63",
+      "ipa": "#662724",
+      "translation": "#601E6B",
+      "term": "#674822",
+      "definition": "#5C5B2D",
+      "focus": "#3B1A70",
+      "secondary": "#476029",
+      "soft": "#296327",
+      "heading": "#571939",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        320,
+        298,
+        297
+      ],
+      "example": [
+        158,
+        39,
+        -46
+      ],
+      "important": [
+        150,
+        444,
+        615
+      ],
+      "tip": [
+        5,
+        158,
+        -46
+      ],
+      "warning": [
+        56,
+        86,
+        87
+      ],
+      "question": [
+        201,
+        353,
+        442
+      ],
+      "practice": [
+        10,
+        100,
+        103
+      ],
+      "success": [
+        97,
+        158,
+        -46
+      ],
+      "info": [
+        123,
+        494,
+        708
+      ],
+      "note": [
+        510,
+        418,
+        420
+      ],
+      "quote": [
+        406,
+        480,
+        523
+      ],
+      "abstract": [
+        274,
+        515,
+        654
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        219,
+        235
+      ],
+      "example": [
+        215,
+        244,
+        215
+      ],
+      "important": [
+        211,
+        243,
+        237
+      ],
+      "tip": [
+        232,
+        245,
+        219
+      ],
+      "warning": [
+        244,
+        215,
+        216
+      ],
+      "question": [
+        211,
+        243,
+        232
+      ],
+      "practice": [
+        245,
+        229,
+        219
+      ],
+      "success": [
+        225,
+        244,
+        215
+      ],
+      "info": [
+        211,
+        243,
+        239
+      ],
+      "note": [
+        245,
+        219,
+        245
+      ],
+      "quote": [
+        215,
+        216,
+        244
+      ],
+      "abstract": [
+        211,
+        225,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        26,
+        69
+      ],
+      "example": [
+        27,
+        97,
+        26
+      ],
+      "important": [
+        26,
+        97,
+        82
+      ],
+      "tip": [
+        62,
+        97,
+        26
+      ],
+      "warning": [
+        97,
+        26,
+        28
+      ],
+      "question": [
+        26,
+        97,
+        72
+      ],
+      "practice": [
+        97,
+        53,
+        26
+      ],
+      "success": [
+        51,
+        97,
+        26
+      ],
+      "info": [
+        26,
+        97,
+        88
+      ],
+      "note": [
+        96,
+        26,
+        97
+      ],
+      "quote": [
+        26,
+        28,
+        97
+      ],
+      "abstract": [
+        26,
+        56,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        22,
+        121
+      ],
+      "example": [
+        25,
+        182,
+        22
+      ],
+      "important": [
+        22,
+        182,
+        150
+      ],
+      "tip": [
+        105,
+        182,
+        22
+      ],
+      "warning": [
+        182,
+        22,
+        28
+      ],
+      "question": [
+        22,
+        182,
+        126
+      ],
+      "practice": [
+        182,
+        83,
+        22
+      ],
+      "success": [
+        78,
+        182,
+        22
+      ],
+      "info": [
+        22,
+        182,
+        163
+      ],
+      "note": [
+        179,
+        22,
+        182
+      ],
+      "quote": [
+        22,
+        28,
+        182
+      ],
+      "abstract": [
+        22,
+        91,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-26-steel-terminal",
+    "name": "Steel Terminal — Стальной терминал — фон",
+    "label": "Steel Terminal — Стальной терминал — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(circle at 20% 30%, #D7C1D6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #D3ADD7 0%, transparent 45%), linear-gradient(215deg, #F4ECF1 0%, #E2D5D9 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #D7C1D6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #D3ADD7 0%, transparent 45%), linear-gradient(215deg, #F4ECF1 0%, #E2D5D9 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-26-steel-terminal",
+    "name": "Steel Terminal — Стальной терминал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Steel Terminal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

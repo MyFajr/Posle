@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-31-steel-foundry",
+    "name": "Steel Foundry — Стальной цех",
+    "mood": "Архитектурные и индустриальные: Стальной цех. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#D7ADC9",
+      "#E2D6D5",
+      "#F4ECED",
+      "#23262F",
+      "#7A771F"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-31-steel-foundry",
+    "defaultBlocks": "user-blocks-architecture-industrial-31-steel-foundry",
+    "roles": {
+      "en": "#692321",
+      "letter": "#6D1D42",
+      "ipa": "#664324",
+      "translation": "#6B1E57",
+      "term": "#676522",
+      "definition": "#4A5C2D",
+      "focus": "#5E1A70",
+      "secondary": "#306029",
+      "soft": "#27633E",
+      "heading": "#57191F",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        112,
+        162,
+        164
+      ],
+      "example": [
+        284,
+        202,
+        154
+      ],
+      "important": [
+        157,
+        546,
+        771
+      ],
+      "tip": [
+        158,
+        83,
+        -46
+      ],
+      "warning": [
+        10,
+        100,
+        103
+      ],
+      "question": [
+        107,
+        559,
+        822
+      ],
+      "practice": [
+        -28,
+        135,
+        140
+      ],
+      "success": [
+        237,
+        43,
+        -69
+      ],
+      "info": [
+        184,
+        539,
+        744
+      ],
+      "note": [
+        311,
+        291,
+        291
+      ],
+      "quote": [
+        453,
+        418,
+        510
+      ],
+      "abstract": [
+        412,
+        478,
+        516
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        219,
+        224
+      ],
+      "example": [
+        215,
+        244,
+        227
+      ],
+      "important": [
+        211,
+        236,
+        243
+      ],
+      "tip": [
+        221,
+        245,
+        219
+      ],
+      "warning": [
+        244,
+        226,
+        215
+      ],
+      "question": [
+        211,
+        241,
+        243
+      ],
+      "practice": [
+        245,
+        240,
+        219
+      ],
+      "success": [
+        215,
+        244,
+        217
+      ],
+      "info": [
+        211,
+        233,
+        243
+      ],
+      "note": [
+        245,
+        219,
+        235
+      ],
+      "quote": [
+        226,
+        215,
+        244
+      ],
+      "abstract": [
+        211,
+        211,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        26,
+        40
+      ],
+      "example": [
+        26,
+        97,
+        54
+      ],
+      "important": [
+        26,
+        81,
+        97
+      ],
+      "tip": [
+        33,
+        97,
+        26
+      ],
+      "warning": [
+        97,
+        53,
+        26
+      ],
+      "question": [
+        26,
+        92,
+        97
+      ],
+      "practice": [
+        97,
+        82,
+        26
+      ],
+      "success": [
+        26,
+        97,
+        30
+      ],
+      "info": [
+        26,
+        75,
+        97
+      ],
+      "note": [
+        97,
+        26,
+        68
+      ],
+      "quote": [
+        53,
+        26,
+        97
+      ],
+      "abstract": [
+        26,
+        27,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        22,
+        54
+      ],
+      "example": [
+        22,
+        182,
+        86
+      ],
+      "important": [
+        22,
+        147,
+        182
+      ],
+      "tip": [
+        38,
+        182,
+        22
+      ],
+      "warning": [
+        182,
+        83,
+        22
+      ],
+      "question": [
+        22,
+        171,
+        182
+      ],
+      "practice": [
+        182,
+        150,
+        22
+      ],
+      "success": [
+        22,
+        182,
+        33
+      ],
+      "info": [
+        22,
+        134,
+        182
+      ],
+      "note": [
+        182,
+        22,
+        118
+      ],
+      "quote": [
+        83,
+        22,
+        182
+      ],
+      "abstract": [
+        22,
+        25,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-31-steel-foundry",
+    "name": "Steel Foundry — Стальной цех — фон",
+    "label": "Steel Foundry — Стальной цех — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "conic-gradient(from 330deg at 30% 25%, #F4ECED 0%, #E2D6D5 30%, #F4ECED 60%, #E2D6D5 100%)",
+    "dark": "conic-gradient(from 330deg at 30% 25%, #F4ECED 0%, #E2D6D5 30%, #F4ECED 60%, #E2D6D5 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-31-steel-foundry",
+    "name": "Steel Foundry — Стальной цех — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Steel Foundry»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

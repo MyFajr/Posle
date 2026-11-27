@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-28-graphite-terminal",
+    "name": "Graphite Terminal — Графитовый терминал",
+    "mood": "Архитектурные и индустриальные: Графитовый терминал. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#74396F",
+      "#362629",
+      "#23151B",
+      "#F7F8FC",
+      "#EBD9AD"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-28-graphite-terminal",
+    "defaultBlocks": "user-blocks-architecture-industrial-28-graphite-terminal",
+    "roles": {
+      "en": "#EBC1CA",
+      "letter": "#EEBFE0",
+      "ipa": "#EACBC3",
+      "translation": "#EDBFEC",
+      "term": "#EBDFC2",
+      "definition": "#E0E4C8",
+      "focus": "#D9BDEF",
+      "secondary": "#D2E7C6",
+      "soft": "#C4E8C9",
+      "heading": "#F4D7E1",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        573,
+        551,
+        253
+      ],
+      "example": [
+        355,
+        182,
+        435
+      ],
+      "important": [
+        878,
+        -199,
+        1377
+      ],
+      "tip": [
+        264,
+        252,
+        258
+      ],
+      "warning": [
+        261,
+        260,
+        255
+      ],
+      "question": [
+        783,
+        -130,
+        1206
+      ],
+      "practice": [
+        262,
+        261,
+        253
+      ],
+      "success": [
+        264,
+        252,
+        263
+      ],
+      "info": [
+        893,
+        -192,
+        1396
+      ],
+      "note": [
+        850,
+        810,
+        252
+      ],
+      "quote": [
+        940,
+        252,
+        952
+      ],
+      "abstract": [
+        776,
+        127,
+        1077
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        36
+      ],
+      "example": [
+        22,
+        60,
+        28
+      ],
+      "important": [
+        23,
+        63,
+        62
+      ],
+      "tip": [
+        40,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        25,
+        21
+      ],
+      "question": [
+        22,
+        60,
+        53
+      ],
+      "practice": [
+        63,
+        45,
+        23
+      ],
+      "success": [
+        33,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        54,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        54
+      ],
+      "quote": [
+        29,
+        23,
+        63
+      ],
+      "abstract": [
+        25,
+        36,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        228
+      ],
+      "example": [
+        219,
+        240,
+        222
+      ],
+      "important": [
+        219,
+        240,
+        239
+      ],
+      "tip": [
+        226,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        222,
+        219
+      ],
+      "question": [
+        219,
+        240,
+        236
+      ],
+      "practice": [
+        240,
+        231,
+        219
+      ],
+      "success": [
+        223,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        239,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        237
+      ],
+      "quote": [
+        222,
+        219,
+        240
+      ],
+      "abstract": [
+        219,
+        225,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        162
+      ],
+      "example": [
+        101,
+        236,
+        121
+      ],
+      "important": [
+        101,
+        236,
+        231
+      ],
+      "tip": [
+        148,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        119,
+        101
+      ],
+      "question": [
+        101,
+        236,
+        211
+      ],
+      "practice": [
+        236,
+        175,
+        101
+      ],
+      "success": [
+        125,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        229,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        216
+      ],
+      "quote": [
+        119,
+        101,
+        236
+      ],
+      "abstract": [
+        101,
+        137,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-28-graphite-terminal",
+    "name": "Graphite Terminal — Графитовый терминал — фон",
+    "label": "Graphite Terminal — Графитовый терминал — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "conic-gradient(from 351deg at 70% 70%, #23151B 0%, #362629 25%, #74396F 50%, #362629 75%, #23151B 100%)",
+    "dark": "conic-gradient(from 351deg at 70% 70%, #23151B 0%, #362629 25%, #74396F 50%, #362629 75%, #23151B 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-28-graphite-terminal",
+    "name": "Graphite Terminal — Графитовый терминал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Graphite Terminal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

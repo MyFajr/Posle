@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-25-marble-skylight",
+    "name": "Marble Skylight — Мраморный навес",
+    "mood": "Архитектурные и индустриальные: Мраморный навес. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#6A3974",
+      "#36262D",
+      "#23151F",
+      "#F7F8FC",
+      "#EBCAAD"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-25-marble-skylight",
+    "defaultBlocks": "user-blocks-architecture-industrial-25-marble-skylight",
+    "roles": {
+      "en": "#EBC1D5",
+      "letter": "#EEBFEC",
+      "ipa": "#EAC3C4",
+      "translation": "#E2BFED",
+      "term": "#EBD5C2",
+      "definition": "#E4E1C8",
+      "focus": "#CCBDEF",
+      "secondary": "#DAE7C6",
+      "soft": "#C8E8C4",
+      "heading": "#F4D7E8",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        742,
+        709,
+        253
+      ],
+      "example": [
+        262,
+        252,
+        264
+      ],
+      "important": [
+        721,
+        -85,
+        1095
+      ],
+      "tip": [
+        264,
+        252,
+        252
+      ],
+      "warning": [
+        337,
+        332,
+        255
+      ],
+      "question": [
+        621,
+        -12,
+        915
+      ],
+      "practice": [
+        261,
+        261,
+        254
+      ],
+      "success": [
+        264,
+        252,
+        256
+      ],
+      "info": [
+        773,
+        -123,
+        1189
+      ],
+      "note": [
+        952,
+        742,
+        252
+      ],
+      "quote": [
+        749,
+        200,
+        1004
+      ],
+      "abstract": [
+        819,
+        9,
+        1195
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        45
+      ],
+      "example": [
+        26,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        52
+      ],
+      "tip": [
+        50,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        25
+      ],
+      "question": [
+        22,
+        60,
+        43
+      ],
+      "practice": [
+        63,
+        35,
+        23
+      ],
+      "success": [
+        43,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        49
+      ],
+      "note": [
+        56,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        28,
+        63
+      ],
+      "abstract": [
+        25,
+        47,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        234
+      ],
+      "example": [
+        221,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        234
+      ],
+      "tip": [
+        232,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        222
+      ],
+      "question": [
+        219,
+        240,
+        231
+      ],
+      "practice": [
+        240,
+        225,
+        219
+      ],
+      "success": [
+        228,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        236
+      ],
+      "note": [
+        238,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        222,
+        240
+      ],
+      "abstract": [
+        219,
+        230,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        195
+      ],
+      "example": [
+        114,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        198
+      ],
+      "tip": [
+        182,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        116
+      ],
+      "question": [
+        101,
+        236,
+        177
+      ],
+      "practice": [
+        236,
+        141,
+        101
+      ],
+      "success": [
+        159,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        209
+      ],
+      "note": [
+        222,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        116,
+        236
+      ],
+      "abstract": [
+        101,
+        171,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-25-marble-skylight",
+    "name": "Marble Skylight — Мраморный навес — фон",
+    "label": "Marble Skylight — Мраморный навес — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #23151F 41%, #36262D 100%), radial-gradient(ellipse at 50% 45%, #6A3974 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #23151F 41%, #36262D 100%), radial-gradient(ellipse at 50% 45%, #6A3974 0%, transparent 38%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-25-marble-skylight",
+    "name": "Marble Skylight — Мраморный навес — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Marble Skylight»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

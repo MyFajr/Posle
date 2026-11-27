@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-20-marble-frame",
+    "name": "Marble Frame — Мраморный каркас",
+    "mood": "Архитектурные и индустриальные: Мраморный каркас. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#523974",
+      "#362634",
+      "#221523",
+      "#F7F8FC",
+      "#EBB0AD"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-20-marble-frame",
+    "defaultBlocks": "user-blocks-architecture-industrial-20-marble-frame",
+    "roles": {
+      "en": "#EBC1E6",
+      "letter": "#DCBFEE",
+      "ipa": "#EAC3D4",
+      "translation": "#CFBFED",
+      "term": "#EBC4C2",
+      "definition": "#E4D5C8",
+      "focus": "#BDC3EF",
+      "secondary": "#E7E5C6",
+      "soft": "#D7E8C4",
+      "heading": "#F3D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        719,
+        252
+      ],
+      "example": [
+        264,
+        252,
+        253
+      ],
+      "important": [
+        450,
+        113,
+        606
+      ],
+      "tip": [
+        264,
+        263,
+        252
+      ],
+      "warning": [
+        629,
+        604,
+        253
+      ],
+      "question": [
+        355,
+        182,
+        435
+      ],
+      "practice": [
+        337,
+        332,
+        255
+      ],
+      "success": [
+        264,
+        259,
+        252
+      ],
+      "info": [
+        507,
+        71,
+        709
+      ],
+      "note": [
+        952,
+        252,
+        415
+      ],
+      "quote": [
+        822,
+        2,
+        1202
+      ],
+      "abstract": [
+        890,
+        -185,
+        1389
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        52,
+        21,
+        56
+      ],
+      "example": [
+        41,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        35
+      ],
+      "tip": [
+        67,
+        66,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        39
+      ],
+      "question": [
+        22,
+        60,
+        28
+      ],
+      "practice": [
+        63,
+        23,
+        28
+      ],
+      "success": [
+        61,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        34
+      ],
+      "note": [
+        40,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        45,
+        63
+      ],
+      "abstract": [
+        25,
+        64,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        237,
+        219,
+        240
+      ],
+      "example": [
+        230,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        225
+      ],
+      "tip": [
+        240,
+        239,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        230
+      ],
+      "question": [
+        219,
+        240,
+        222
+      ],
+      "practice": [
+        240,
+        219,
+        222
+      ],
+      "success": [
+        237,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        227
+      ],
+      "note": [
+        229,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        230,
+        240
+      ],
+      "abstract": [
+        219,
+        238,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        220,
+        101,
+        236
+      ],
+      "example": [
+        171,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        141
+      ],
+      "tip": [
+        236,
+        234,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        173
+      ],
+      "question": [
+        101,
+        236,
+        121
+      ],
+      "practice": [
+        236,
+        101,
+        116
+      ],
+      "success": [
+        216,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        153
+      ],
+      "note": [
+        166,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        173,
+        236
+      ],
+      "abstract": [
+        101,
+        227,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-20-marble-frame",
+    "name": "Marble Frame — Мраморный каркас — фон",
+    "label": "Marble Frame — Мраморный каркас — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(ellipse at 50% 50%, #362634 0%, #221523 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #362634 0%, #221523 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-20-marble-frame",
+    "name": "Marble Frame — Мраморный каркас — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Marble Frame»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
