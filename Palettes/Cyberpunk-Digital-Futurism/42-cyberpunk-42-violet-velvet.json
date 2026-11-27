@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-42-violet-velvet",
     "defaultBlocks": "blocks-cyberpunk-42-violet-velvet",
     "roles": {
-      "en": "#EBB9E2",
-      "letter": "#EAB4E0",
-      "ipa": "#6D4472",
-      "translation": "#ECC0E5",
-      "term": "#E9ADDD",
-      "definition": "#826087",
-      "focus": "#E9ADDD",
-      "secondary": "#8C6D92",
-      "soft": "#EDC5E8",
-      "heading": "#E8A9DB",
-      "ink": "#F5F7FF"
+      "en": "#FBF1F9",
+      "letter": "#FBF0F9",
+      "ipa": "#E2DAE3",
+      "translation": "#FBF2FA",
+      "term": "#FBEFF8",
+      "definition": "#E6DFE7",
+      "focus": "#FBEFF8",
+      "secondary": "#E8E2E9",
+      "soft": "#FBF3FA",
+      "heading": "#FAEEF8",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
