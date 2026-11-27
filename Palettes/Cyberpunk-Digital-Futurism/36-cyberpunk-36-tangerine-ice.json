@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-36-tangerine-ice",
     "defaultBlocks": "blocks-cyberpunk-36-tangerine-ice",
     "roles": {
-      "en": "#FDECC8",
-      "letter": "#FDEBC3",
-      "ipa": "#F6C3A5",
-      "translation": "#FCEDCE",
-      "term": "#FEE9BD",
-      "definition": "#F6CBB3",
-      "focus": "#FEE9BD",
-      "secondary": "#F6CFBA",
-      "soft": "#FCEFD2",
-      "heading": "#FEE9BA",
-      "ink": "#F5F7FF"
+      "en": "#FFFBF4",
+      "letter": "#FFFBF3",
+      "ipa": "#FDF3ED",
+      "translation": "#FEFBF5",
+      "term": "#FFFBF2",
+      "definition": "#FDF5F0",
+      "focus": "#FFFBF2",
+      "secondary": "#FDF5F1",
+      "soft": "#FEFCF6",
+      "heading": "#FFFBF1",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
