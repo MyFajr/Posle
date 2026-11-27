@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-08-molten-gold",
     "defaultBlocks": "blocks-cyberpunk-08-molten-gold",
     "roles": {
-      "en": "#FDF4B9",
-      "letter": "#FDF4B3",
-      "ipa": "#CCA05B",
-      "translation": "#FCF5C0",
-      "term": "#FEF3AB",
-      "definition": "#D2AE74",
-      "focus": "#FEF3AB",
-      "secondary": "#D6B580",
-      "soft": "#FCF5C6",
-      "heading": "#FEF3A8",
-      "ink": "#F5F7FF"
+      "en": "#FFFDF1",
+      "letter": "#FFFDF0",
+      "ipa": "#F5ECDE",
+      "translation": "#FEFDF2",
+      "term": "#FFFDEE",
+      "definition": "#F6EFE3",
+      "focus": "#FFFDEE",
+      "secondary": "#F7F0E6",
+      "soft": "#FEFDF4",
+      "heading": "#FFFDEE",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
