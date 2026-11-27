@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-29-gentle-dream",
+    "name": "Gentle Dream — Мягкий сон",
+    "mood": "Романтические и нежные: Мягкий сон. Градиентный фон с эффектом «halo».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «halo» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#298726",
+      "#1C4035",
+      "#0F2A1A",
+      "#F7F8FC",
+      "#ADC6EB"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-29-gentle-dream",
+    "defaultBlocks": "user-blocks-romantic-gentle-29-gentle-dream",
+    "roles": {
+      "en": "#C1EBDD",
+      "letter": "#BFEEC6",
+      "ipa": "#C3E6EA",
+      "translation": "#C4EDBF",
+      "term": "#C2D2EB",
+      "definition": "#C9C8E4",
+      "focus": "#DAEFBD",
+      "secondary": "#D7C6E7",
+      "soft": "#E8C4E8",
+      "heading": "#D7F4E6",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        536,
+        50,
+        761
+      ],
+      "example": [
+        926,
+        881,
+        252
+      ],
+      "important": [
+        363,
+        355,
+        254
+      ],
+      "tip": [
+        952,
+        252,
+        333
+      ],
+      "warning": [
+        899,
+        -210,
+        1413
+      ],
+      "question": [
+        465,
+        451,
+        254
+      ],
+      "practice": [
+        827,
+        -12,
+        1216
+      ],
+      "success": [
+        952,
+        427,
+        252
+      ],
+      "info": [
+        306,
+        303,
+        255
+      ],
+      "note": [
+        279,
+        238,
+        298
+      ],
+      "quote": [
+        264,
+        262,
+        252
+      ],
+      "abstract": [
+        262,
+        262,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        36
+      ],
+      "example": [
+        60,
+        22,
+        58
+      ],
+      "important": [
+        63,
+        23,
+        29
+      ],
+      "tip": [
+        47,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        55,
+        56
+      ],
+      "question": [
+        60,
+        22,
+        33
+      ],
+      "practice": [
+        23,
+        46,
+        63
+      ],
+      "success": [
+        54,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        23
+      ],
+      "note": [
+        22,
+        60,
+        23
+      ],
+      "quote": [
+        63,
+        63,
+        23
+      ],
+      "abstract": [
+        67,
+        51,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        228
+      ],
+      "example": [
+        240,
+        219,
+        239
+      ],
+      "important": [
+        240,
+        219,
+        222
+      ],
+      "tip": [
+        230,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        239,
+        240
+      ],
+      "question": [
+        240,
+        219,
+        225
+      ],
+      "practice": [
+        219,
+        231,
+        240
+      ],
+      "success": [
+        234,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        221
+      ],
+      "note": [
+        219,
+        240,
+        220
+      ],
+      "quote": [
+        239,
+        240,
+        219
+      ],
+      "abstract": [
+        240,
+        232,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        159
+      ],
+      "example": [
+        236,
+        101,
+        231
+      ],
+      "important": [
+        236,
+        101,
+        121
+      ],
+      "tip": [
+        173,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        234,
+        236
+      ],
+      "question": [
+        236,
+        101,
+        141
+      ],
+      "practice": [
+        101,
+        177,
+        236
+      ],
+      "success": [
+        195,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        110
+      ],
+      "note": [
+        101,
+        236,
+        105
+      ],
+      "quote": [
+        234,
+        236,
+        101
+      ],
+      "abstract": [
+        236,
+        184,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-29-gentle-dream",
+    "name": "Gentle Dream — Мягкий сон — фон",
+    "label": "Gentle Dream — Мягкий сон — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 22% 18%, #298726 0%, transparent 55%), linear-gradient(284deg, #1C4035 0%, #0F2A1A 100%)",
+    "dark": "radial-gradient(ellipse at 22% 18%, #298726 0%, transparent 55%), linear-gradient(284deg, #1C4035 0%, #0F2A1A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-29-gentle-dream",
+    "name": "Gentle Dream — Мягкий сон — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Gentle Dream»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

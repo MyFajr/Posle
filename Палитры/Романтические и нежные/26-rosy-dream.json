@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-26-rosy-dream",
+    "name": "Rosy Dream — Розовый сон",
+    "mood": "Романтические и нежные: Розовый сон. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#B6E4A0",
+      "#CDEAD8",
+      "#E8F7EA",
+      "#23262F",
+      "#1F5F7A"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-26-rosy-dream",
+    "defaultBlocks": "user-blocks-romantic-gentle-26-rosy-dream",
+    "roles": {
+      "en": "#21693B",
+      "letter": "#286D1D",
+      "ipa": "#246659",
+      "translation": "#3D6B1E",
+      "term": "#225367",
+      "definition": "#2D3B5C",
+      "focus": "#5E6A14",
+      "secondary": "#352960",
+      "soft": "#522763",
+      "heading": "#195728",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        316,
+        58,
+        -92
+      ],
+      "example": [
+        510,
+        418,
+        481
+      ],
+      "important": [
+        236,
+        243,
+        243
+      ],
+      "tip": [
+        418,
+        418,
+        510
+      ],
+      "warning": [
+        180,
+        391,
+        514
+      ],
+      "question": [
+        311,
+        291,
+        291
+      ],
+      "practice": [
+        130,
+        553,
+        799
+      ],
+      "success": [
+        458,
+        418,
+        510
+      ],
+      "info": [
+        196,
+        216,
+        217
+      ],
+      "note": [
+        141,
+        158,
+        -46
+      ],
+      "quote": [
+        -20,
+        127,
+        132
+      ],
+      "abstract": [
+        15,
+        94,
+        97
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        245,
+        222
+      ],
+      "example": [
+        236,
+        215,
+        244
+      ],
+      "important": [
+        243,
+        211,
+        225
+      ],
+      "tip": [
+        225,
+        219,
+        245
+      ],
+      "warning": [
+        215,
+        244,
+        236
+      ],
+      "question": [
+        243,
+        211,
+        230
+      ],
+      "practice": [
+        219,
+        242,
+        245
+      ],
+      "success": [
+        227,
+        215,
+        244
+      ],
+      "info": [
+        243,
+        211,
+        223
+      ],
+      "note": [
+        226,
+        245,
+        219
+      ],
+      "quote": [
+        244,
+        236,
+        215
+      ],
+      "abstract": [
+        243,
+        221,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        97,
+        35
+      ],
+      "example": [
+        78,
+        26,
+        97
+      ],
+      "important": [
+        97,
+        26,
+        58
+      ],
+      "tip": [
+        42,
+        26,
+        97
+      ],
+      "warning": [
+        26,
+        97,
+        77
+      ],
+      "question": [
+        97,
+        26,
+        68
+      ],
+      "practice": [
+        26,
+        87,
+        97
+      ],
+      "success": [
+        54,
+        26,
+        97
+      ],
+      "info": [
+        97,
+        26,
+        52
+      ],
+      "note": [
+        45,
+        97,
+        26
+      ],
+      "quote": [
+        97,
+        77,
+        26
+      ],
+      "abstract": [
+        97,
+        48,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        182,
+        44
+      ],
+      "example": [
+        139,
+        22,
+        182
+      ],
+      "important": [
+        182,
+        22,
+        94
+      ],
+      "tip": [
+        60,
+        22,
+        182
+      ],
+      "warning": [
+        22,
+        182,
+        136
+      ],
+      "question": [
+        182,
+        22,
+        118
+      ],
+      "practice": [
+        22,
+        160,
+        182
+      ],
+      "success": [
+        86,
+        22,
+        182
+      ],
+      "info": [
+        182,
+        22,
+        81
+      ],
+      "note": [
+        65,
+        182,
+        22
+      ],
+      "quote": [
+        182,
+        136,
+        22
+      ],
+      "abstract": [
+        182,
+        73,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-26-rosy-dream",
+    "name": "Rosy Dream — Розовый сон — фон",
+    "label": "Rosy Dream — Розовый сон — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(circle at 20% 30%, #BFE2B6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #B6E4A0 0%, transparent 45%), linear-gradient(215deg, #E8F7EA 0%, #CDEAD8 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #BFE2B6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #B6E4A0 0%, transparent 45%), linear-gradient(215deg, #E8F7EA 0%, #CDEAD8 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-26-rosy-dream",
+    "name": "Rosy Dream — Розовый сон — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rosy Dream»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

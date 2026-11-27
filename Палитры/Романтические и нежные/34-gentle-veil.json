@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-34-gentle-veil",
+    "name": "Gentle Veil — Мягкий вуаль",
+    "mood": "Романтические и нежные: Мягкий вуаль. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#268753",
+      "#1C3940",
+      "#0F2A28",
+      "#F7F8FC",
+      "#B4ADEB"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-34-gentle-veil",
+    "defaultBlocks": "user-blocks-romantic-gentle-34-gentle-veil",
+    "roles": {
+      "en": "#C1E4EB",
+      "letter": "#BFEEDE",
+      "ipa": "#C3D2EA",
+      "translation": "#BFEDD2",
+      "term": "#C6C2EB",
+      "definition": "#D7C8E4",
+      "focus": "#C0EFBD",
+      "secondary": "#E7C6E6",
+      "soft": "#E8C4D6",
+      "heading": "#D7F3F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        859,
+        -185,
+        1343
+      ],
+      "example": [
+        583,
+        561,
+        253
+      ],
+      "important": [
+        261,
+        261,
+        254
+      ],
+      "tip": [
+        926,
+        881,
+        252
+      ],
+      "warning": [
+        813,
+        26,
+        1177
+      ],
+      "question": [
+        261,
+        260,
+        254
+      ],
+      "practice": [
+        742,
+        220,
+        983
+      ],
+      "success": [
+        814,
+        776,
+        252
+      ],
+      "info": [
+        262,
+        261,
+        253
+      ],
+      "note": [
+        602,
+        2,
+        880
+      ],
+      "quote": [
+        264,
+        252,
+        254
+      ],
+      "abstract": [
+        264,
+        260,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        53
+      ],
+      "example": [
+        60,
+        22,
+        40
+      ],
+      "important": [
+        63,
+        37,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        66
+      ],
+      "warning": [
+        21,
+        38,
+        56
+      ],
+      "question": [
+        60,
+        30,
+        22
+      ],
+      "practice": [
+        23,
+        26,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        59
+      ],
+      "info": [
+        56,
+        36,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        42
+      ],
+      "quote": [
+        43,
+        63,
+        23
+      ],
+      "abstract": [
+        62,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        238
+      ],
+      "example": [
+        240,
+        219,
+        229
+      ],
+      "important": [
+        240,
+        226,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        239
+      ],
+      "warning": [
+        219,
+        229,
+        240
+      ],
+      "question": [
+        240,
+        223,
+        219
+      ],
+      "practice": [
+        219,
+        221,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        236
+      ],
+      "info": [
+        240,
+        228,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        230
+      ],
+      "quote": [
+        229,
+        240,
+        219
+      ],
+      "abstract": [
+        237,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        227
+      ],
+      "example": [
+        236,
+        101,
+        164
+      ],
+      "important": [
+        236,
+        148,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        231
+      ],
+      "warning": [
+        101,
+        166,
+        236
+      ],
+      "question": [
+        236,
+        128,
+        101
+      ],
+      "practice": [
+        101,
+        110,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        209
+      ],
+      "info": [
+        236,
+        159,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        173
+      ],
+      "quote": [
+        166,
+        236,
+        101
+      ],
+      "abstract": [
+        220,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-34-gentle-veil",
+    "name": "Gentle Veil — Мягкий вуаль — фон",
+    "label": "Gentle Veil — Мягкий вуаль — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 50% 50%, #1C3940 0%, #0F2A28 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #1C3940 0%, #0F2A28 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-34-gentle-veil",
+    "name": "Gentle Veil — Мягкий вуаль — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Gentle Veil»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-30-petal-dream",
+    "name": "Petal Dream — Лепестковый сон",
+    "mood": "Романтические и нежные: Лепестковый сон. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#26872D",
+      "#1C4039",
+      "#0F2A1D",
+      "#F7F8FC",
+      "#ADC0EB"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-30-petal-dream",
+    "defaultBlocks": "user-blocks-romantic-gentle-30-petal-dream",
+    "roles": {
+      "en": "#C1EBE2",
+      "letter": "#BFEECB",
+      "ipa": "#C3E2EA",
+      "translation": "#BFEDBF",
+      "term": "#C2CEEB",
+      "definition": "#CCC8E4",
+      "focus": "#D5EFBD",
+      "secondary": "#DAC6E7",
+      "soft": "#E8C4E4",
+      "heading": "#D7F4E9",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        602,
+        2,
+        880
+      ],
+      "example": [
+        860,
+        819,
+        252
+      ],
+      "important": [
+        291,
+        288,
+        255
+      ],
+      "tip": [
+        952,
+        322,
+        252
+      ],
+      "warning": [
+        882,
+        -161,
+        1365
+      ],
+      "question": [
+        399,
+        389,
+        254
+      ],
+      "practice": [
+        810,
+        33,
+        1171
+      ],
+      "success": [
+        952,
+        590,
+        252
+      ],
+      "info": [
+        260,
+        260,
+        255
+      ],
+      "note": [
+        345,
+        189,
+        418
+      ],
+      "quote": [
+        264,
+        260,
+        252
+      ],
+      "abstract": [
+        263,
+        262,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        39
+      ],
+      "example": [
+        60,
+        22,
+        55
+      ],
+      "important": [
+        63,
+        23,
+        25
+      ],
+      "tip": [
+        52,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        52,
+        56
+      ],
+      "question": [
+        60,
+        22,
+        30
+      ],
+      "practice": [
+        23,
+        42,
+        63
+      ],
+      "success": [
+        59,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        22,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        27
+      ],
+      "quote": [
+        59,
+        63,
+        23
+      ],
+      "abstract": [
+        67,
+        55,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        230
+      ],
+      "example": [
+        240,
+        219,
+        237
+      ],
+      "important": [
+        240,
+        219,
+        220
+      ],
+      "tip": [
+        232,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        237,
+        240
+      ],
+      "question": [
+        240,
+        219,
+        223
+      ],
+      "practice": [
+        219,
+        229,
+        240
+      ],
+      "success": [
+        236,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        220,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        222
+      ],
+      "quote": [
+        237,
+        240,
+        219
+      ],
+      "abstract": [
+        240,
+        234,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        173
+      ],
+      "example": [
+        236,
+        101,
+        218
+      ],
+      "important": [
+        236,
+        101,
+        107
+      ],
+      "tip": [
+        186,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        220,
+        236
+      ],
+      "question": [
+        236,
+        101,
+        128
+      ],
+      "practice": [
+        101,
+        164,
+        236
+      ],
+      "success": [
+        209,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        105,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        119
+      ],
+      "quote": [
+        220,
+        236,
+        101
+      ],
+      "abstract": [
+        236,
+        198,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-30-petal-dream",
+    "name": "Petal Dream — Лепестковый сон — фон",
+    "label": "Petal Dream — Лепестковый сон — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 80% 80%, #26872D 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #22582D 0%, transparent 60%), linear-gradient(307deg, #1C4039 0%, #0F2A1D 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #26872D 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #22582D 0%, transparent 60%), linear-gradient(307deg, #1C4039 0%, #0F2A1D 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-30-petal-dream",
+    "name": "Petal Dream — Лепестковый сон — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Petal Dream»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

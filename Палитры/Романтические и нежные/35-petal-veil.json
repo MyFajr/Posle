@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-35-petal-veil",
+    "name": "Petal Veil — Лепестковый вуаль",
+    "mood": "Романтические и нежные: Лепестковый вуаль. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#26875D",
+      "#1C3540",
+      "#0F292A",
+      "#F7F8FC",
+      "#BAADEB"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-35-petal-veil",
+    "defaultBlocks": "user-blocks-romantic-gentle-35-petal-veil",
+    "roles": {
+      "en": "#C1E0EB",
+      "letter": "#BFEEE3",
+      "ipa": "#C3CEEA",
+      "translation": "#BFEDD6",
+      "term": "#CAC2EB",
+      "definition": "#D9C8E4",
+      "focus": "#BDEFBF",
+      "secondary": "#E7C6E3",
+      "soft": "#E8C4D2",
+      "heading": "#D7F0F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        896,
+        -199,
+        1403
+      ],
+      "example": [
+        511,
+        494,
+        254
+      ],
+      "important": [
+        262,
+        261,
+        253
+      ],
+      "tip": [
+        860,
+        819,
+        252
+      ],
+      "warning": [
+        796,
+        71,
+        1132
+      ],
+      "question": [
+        261,
+        261,
+        254
+      ],
+      "practice": [
+        777,
+        252,
+        952
+      ],
+      "success": [
+        742,
+        709,
+        253
+      ],
+      "info": [
+        262,
+        261,
+        253
+      ],
+      "note": [
+        664,
+        -43,
+        992
+      ],
+      "quote": [
+        264,
+        252,
+        257
+      ],
+      "abstract": [
+        264,
+        257,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        55,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        36
+      ],
+      "important": [
+        63,
+        41,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        61
+      ],
+      "warning": [
+        21,
+        34,
+        56
+      ],
+      "question": [
+        60,
+        33,
+        22
+      ],
+      "practice": [
+        25,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        54
+      ],
+      "info": [
+        56,
+        39,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        46
+      ],
+      "quote": [
+        39,
+        63,
+        23
+      ],
+      "abstract": [
+        58,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        239,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        227
+      ],
+      "important": [
+        240,
+        228,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        237
+      ],
+      "warning": [
+        219,
+        227,
+        240
+      ],
+      "question": [
+        240,
+        225,
+        219
+      ],
+      "practice": [
+        220,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        234
+      ],
+      "info": [
+        240,
+        230,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        232
+      ],
+      "quote": [
+        227,
+        240,
+        219
+      ],
+      "abstract": [
+        235,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        231,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        150
+      ],
+      "important": [
+        236,
+        162,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        218
+      ],
+      "warning": [
+        101,
+        153,
+        236
+      ],
+      "question": [
+        236,
+        141,
+        101
+      ],
+      "practice": [
+        105,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        195
+      ],
+      "info": [
+        236,
+        173,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        186
+      ],
+      "quote": [
+        153,
+        236,
+        101
+      ],
+      "abstract": [
+        207,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-35-petal-veil",
+    "name": "Petal Veil — Лепестковый вуаль — фон",
+    "label": "Petal Veil — Лепестковый вуаль — фон",
+    "group": "Романтические и нежные",
+    "light": "repeating-linear-gradient(107deg, #0F292A 0px, #0F292A 26px, #1C3540 26px, #1C3540 52px), linear-gradient(62deg, #26875D 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(107deg, #0F292A 0px, #0F292A 26px, #1C3540 26px, #1C3540 52px), linear-gradient(62deg, #26875D 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-35-petal-veil",
+    "name": "Petal Veil — Лепестковый вуаль — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Petal Veil»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
