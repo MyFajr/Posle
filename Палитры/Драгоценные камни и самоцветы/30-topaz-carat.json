@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-30-topaz-carat",
+    "name": "Topaz Carat — Топазовый карат",
+    "mood": "Драгоценные камни и самоцветы: Топазовый карат. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#2A139A",
+      "#45114A",
+      "#210830",
+      "#F7F8FC",
+      "#EBADBA"
+    ],
+    "defaultBackground": "bg-custom-gems-30-topaz-carat",
+    "defaultBlocks": "user-blocks-gems-30-topaz-carat",
+    "roles": {
+      "en": "#E6C1EB",
+      "letter": "#D0BFEE",
+      "ipa": "#EAC3DE",
+      "translation": "#C4BFED",
+      "term": "#EBC2CA",
+      "definition": "#E4CEC8",
+      "focus": "#BDCFEF",
+      "secondary": "#E7DDC6",
+      "soft": "#E0E8C4",
+      "heading": "#ECD7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        322,
+        252
+      ],
+      "example": [
+        264,
+        256,
+        252
+      ],
+      "important": [
+        288,
+        231,
+        315
+      ],
+      "tip": [
+        263,
+        262,
+        252
+      ],
+      "warning": [
+        803,
+        767,
+        252
+      ],
+      "question": [
+        262,
+        252,
+        264
+      ],
+      "practice": [
+        511,
+        494,
+        254
+      ],
+      "success": [
+        263,
+        262,
+        252
+      ],
+      "info": [
+        345,
+        189,
+        418
+      ],
+      "note": [
+        952,
+        252,
+        812
+      ],
+      "quote": [
+        865,
+        -116,
+        1320
+      ],
+      "abstract": [
+        783,
+        -130,
+        1206
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        43,
+        21,
+        56
+      ],
+      "example": [
+        51,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        25
+      ],
+      "tip": [
+        67,
+        56,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        48
+      ],
+      "question": [
+        26,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        38
+      ],
+      "success": [
+        67,
+        63,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        25
+      ],
+      "note": [
+        31,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        55,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        59
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        232,
+        219,
+        240
+      ],
+      "example": [
+        235,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        220
+      ],
+      "tip": [
+        240,
+        234,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        235
+      ],
+      "question": [
+        221,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        227
+      ],
+      "success": [
+        240,
+        238,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        222
+      ],
+      "note": [
+        224,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        235,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        236
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        186,
+        101,
+        236
+      ],
+      "example": [
+        204,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        107
+      ],
+      "tip": [
+        236,
+        200,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        207
+      ],
+      "question": [
+        114,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        150
+      ],
+      "success": [
+        236,
+        222,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        119
+      ],
+      "note": [
+        132,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        207,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        211
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-30-topaz-carat",
+    "name": "Topaz Carat — Топазовый карат — фон",
+    "label": "Topaz Carat — Топазовый карат — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(ellipse at 80% 80%, #2A139A 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #2D1566 0%, transparent 60%), linear-gradient(307deg, #45114A 0%, #210830 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #2A139A 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #2D1566 0%, transparent 60%), linear-gradient(307deg, #45114A 0%, #210830 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-30-topaz-carat",
+    "name": "Topaz Carat — Топазовый карат — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Topaz Carat»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

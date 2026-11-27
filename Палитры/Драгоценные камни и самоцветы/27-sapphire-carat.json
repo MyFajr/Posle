@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-27-sapphire-carat",
+    "name": "Sapphire Carat — Сапфировый карат",
+    "mood": "Драгоценные камни и самоцветы: Сапфировый карат. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#13409A",
+      "#28114A",
+      "#0E0830",
+      "#F7F8FC",
+      "#EBADD8"
+    ],
+    "defaultBackground": "bg-custom-gems-27-sapphire-carat",
+    "defaultBlocks": "user-blocks-gems-27-sapphire-carat",
+    "roles": {
+      "en": "#D1C1EB",
+      "letter": "#BFC5EE",
+      "ipa": "#E2C3EA",
+      "translation": "#BFD2ED",
+      "term": "#EBC2DE",
+      "definition": "#E4C8D0",
+      "focus": "#BDE9EF",
+      "secondary": "#E7CDC6",
+      "soft": "#E8DEC4",
+      "heading": "#DED7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        940,
+        252,
+        952
+      ],
+      "example": [
+        263,
+        262,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        255
+      ],
+      "tip": [
+        261,
+        260,
+        254
+      ],
+      "warning": [
+        952,
+        462,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        252
+      ],
+      "practice": [
+        860,
+        819,
+        252
+      ],
+      "success": [
+        262,
+        261,
+        254
+      ],
+      "info": [
+        264,
+        252,
+        258
+      ],
+      "note": [
+        776,
+        127,
+        1077
+      ],
+      "quote": [
+        721,
+        -85,
+        1095
+      ],
+      "abstract": [
+        464,
+        102,
+        632
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        25,
+        21,
+        56
+      ],
+      "example": [
+        60,
+        50,
+        22
+      ],
+      "important": [
+        41,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        35,
+        25
+      ],
+      "warning": [
+        46,
+        21,
+        56
+      ],
+      "question": [
+        45,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        58
+      ],
+      "success": [
+        67,
+        42,
+        25
+      ],
+      "info": [
+        34,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        32,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        52
+      ],
+      "abstract": [
+        25,
+        67,
+        38
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        222,
+        219,
+        240
+      ],
+      "example": [
+        240,
+        234,
+        219
+      ],
+      "important": [
+        228,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        224,
+        219
+      ],
+      "warning": [
+        234,
+        219,
+        240
+      ],
+      "question": [
+        232,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        237
+      ],
+      "success": [
+        240,
+        227,
+        219
+      ],
+      "info": [
+        227,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        225,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        234
+      ],
+      "abstract": [
+        219,
+        240,
+        226
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        119,
+        101,
+        236
+      ],
+      "example": [
+        236,
+        200,
+        101
+      ],
+      "important": [
+        162,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        132,
+        101
+      ],
+      "warning": [
+        198,
+        101,
+        236
+      ],
+      "question": [
+        182,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        218
+      ],
+      "success": [
+        236,
+        155,
+        101
+      ],
+      "info": [
+        150,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        137,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        198
+      ],
+      "abstract": [
+        101,
+        236,
+        144
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-27-sapphire-carat",
+    "name": "Sapphire Carat — Сапфировый карат — фон",
+    "label": "Sapphire Carat — Сапфировый карат — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "linear-gradient(0deg, #28114A 0%, #28114A 55%, #0E0830 55%, #0E0830 100%), radial-gradient(ellipse at 50% 55%, #13409A 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #28114A 0%, #28114A 55%, #0E0830 55%, #0E0830 100%), radial-gradient(ellipse at 50% 55%, #13409A 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-27-sapphire-carat",
+    "name": "Sapphire Carat — Сапфировый карат — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sapphire Carat»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
