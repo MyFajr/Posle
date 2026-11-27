@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-39-holographic-champagne",
     "defaultBlocks": "blocks-cyberpunk-39-holographic-champagne",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#DED2C1",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#E2D8CB",
-      "focus": "#FEFEFF",
-      "secondary": "#E4DBCF",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#F8F6F3",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#F9F7F5",
+      "focus": "#FFFFFF",
+      "secondary": "#FAF8F5",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
