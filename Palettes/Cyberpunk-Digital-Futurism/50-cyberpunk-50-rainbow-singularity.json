@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        107,
-        94,
-        138
+        218,
+        215,
+        226
       ],
       "example": [
-        253,
-        148,
-        202
+        255,
+        228,
+        242
       ],
       "important": [
-        118,
-        106,
-        148
+        221,
+        218,
+        228
       ],
       "tip": [
-        252,
-        156,
-        207
+        254,
+        230,
+        243
       ],
       "warning": [
-        107,
-        94,
-        138
+        218,
+        215,
+        226
       ],
       "question": [
-        253,
-        148,
-        202
+        255,
+        228,
+        242
       ],
       "practice": [
-        123,
-        112,
-        152
+        222,
+        219,
+        229
       ],
       "success": [
-        252,
-        161,
-        209
+        254,
+        232,
+        244
       ],
       "info": [
-        107,
-        94,
-        138
+        218,
+        215,
+        226
       ],
       "note": [
-        253,
-        148,
-        202
+        255,
+        228,
+        242
       ],
       "quote": [
-        114,
-        102,
-        144
+        220,
+        217,
+        227
       ],
       "abstract": [
-        253,
-        154,
-        205
+        255,
+        230,
+        243
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Rainbow Singularity — Радужная сингулярность — фон",
     "label": "Rainbow Singularity — Радужная сингулярность — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(52,33,93,0.24) 0%, rgba(52,33,93,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(88,231,245,0.2) 0%, rgba(88,231,245,0.08) 26%, transparent 62%), linear-gradient(137deg, #0D0E1D 0%, #121024 48%, #0B0C18 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(52,33,93,0.24) 0%, rgba(52,33,93,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(88,231,245,0.2) 0%, rgba(88,231,245,0.08) 26%, transparent 62%), linear-gradient(137deg, #0D0E1D 0%, #121024 48%, #0B0C18 100%)",
+    "light": "radial-gradient(ellipse at 41% 19%, rgba(52,33,93,0.24) 0%, rgba(52,33,93,0.1) 28%, transparent 65%), linear-gradient(54deg, transparent 34%, rgba(255,109,182,0.06) 45%, rgba(255,109,182,0.22) 50%, rgba(255,109,182,0.06) 55%, transparent 66%), linear-gradient(127deg, #0c0d1b 0%, #0A0D17 52%, #17111e 100%)",
+    "dark": "radial-gradient(ellipse at 41% 19%, rgba(52,33,93,0.24) 0%, rgba(52,33,93,0.1) 28%, transparent 65%), linear-gradient(54deg, transparent 34%, rgba(255,109,182,0.06) 45%, rgba(255,109,182,0.22) 50%, rgba(255,109,182,0.06) 55%, transparent 66%), linear-gradient(127deg, #0c0d1b 0%, #0A0D17 52%, #17111e 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
