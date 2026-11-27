@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-34-coral-reef",
     "defaultBlocks": "blocks-cyberpunk-34-coral-reef",
     "roles": {
-      "en": "#FDDCBF",
-      "letter": "#FDDAB9",
-      "ipa": "#DB7B87",
-      "translation": "#FCE0C6",
-      "term": "#FED7B2",
-      "definition": "#DF8E99",
-      "focus": "#FED7B2",
-      "secondary": "#E197A2",
-      "soft": "#FCE2CB",
-      "heading": "#FED5AF",
-      "ink": "#F5F7FF"
+      "en": "#FFF8F2",
+      "letter": "#FFF8F1",
+      "ipa": "#F8E5E7",
+      "translation": "#FEF9F4",
+      "term": "#FFF7F0",
+      "definition": "#F9E8EB",
+      "focus": "#FFF7F0",
+      "secondary": "#F9EAEC",
+      "soft": "#FEF9F5",
+      "heading": "#FFF7EF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
