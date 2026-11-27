@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-18-graphite-frame",
+    "name": "Graphite Frame — Графитовый каркас",
+    "mood": "Архитектурные и индустриальные: Графитовый каркас. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#483974",
+      "#362636",
+      "#1F1523",
+      "#F7F8FC",
+      "#EBADB5"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-18-graphite-frame",
+    "defaultBlocks": "user-blocks-architecture-industrial-18-graphite-frame",
+    "roles": {
+      "en": "#E9C1EB",
+      "letter": "#D4BFEE",
+      "ipa": "#EAC3DB",
+      "translation": "#C8BFED",
+      "term": "#EBC2C7",
+      "definition": "#E4D1C8",
+      "focus": "#BDCBEF",
+      "secondary": "#E7E0C6",
+      "soft": "#DDE8C4",
+      "heading": "#EED7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        462,
+        252
+      ],
+      "example": [
+        264,
+        254,
+        252
+      ],
+      "important": [
+        345,
+        189,
+        418
+      ],
+      "tip": [
+        263,
+        262,
+        252
+      ],
+      "warning": [
+        742,
+        709,
+        253
+      ],
+      "question": [
+        260,
+        252,
+        264
+      ],
+      "practice": [
+        455,
+        442,
+        254
+      ],
+      "success": [
+        264,
+        263,
+        252
+      ],
+      "info": [
+        398,
+        151,
+        512
+      ],
+      "note": [
+        952,
+        252,
+        672
+      ],
+      "quote": [
+        850,
+        -74,
+        1278
+      ],
+      "abstract": [
+        835,
+        -168,
+        1300
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        46,
+        21,
+        56
+      ],
+      "example": [
+        48,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        29
+      ],
+      "tip": [
+        67,
+        59,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        45
+      ],
+      "question": [
+        23,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        35
+      ],
+      "success": [
+        67,
+        66,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        28
+      ],
+      "note": [
+        34,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        51,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        63
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        234,
+        219,
+        240
+      ],
+      "example": [
+        233,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        222
+      ],
+      "tip": [
+        240,
+        236,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        234
+      ],
+      "question": [
+        220,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        225
+      ],
+      "success": [
+        240,
+        239,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        224
+      ],
+      "note": [
+        226,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        234,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        238
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        198,
+        101,
+        236
+      ],
+      "example": [
+        193,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        119
+      ],
+      "tip": [
+        236,
+        211,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        195
+      ],
+      "question": [
+        103,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        139
+      ],
+      "success": [
+        236,
+        234,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        130
+      ],
+      "note": [
+        144,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        195,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        222
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-18-graphite-frame",
+    "name": "Graphite Frame — Графитовый каркас — фон",
+    "label": "Graphite Frame — Графитовый каркас — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "linear-gradient(31deg, #1F1523 0%, #362636 45%, #483974 100%)",
+    "dark": "linear-gradient(31deg, #1F1523 0%, #362636 45%, #483974 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-18-graphite-frame",
+    "name": "Graphite Frame — Графитовый каркас — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Graphite Frame»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

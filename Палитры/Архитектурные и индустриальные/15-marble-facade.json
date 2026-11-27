@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-15-marble-facade",
+    "name": "Marble Facade — Мраморный фасад",
+    "mood": "Архитектурные и индустриальные: Мраморный фасад. Градиентный фон с эффектом «halo».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «halo» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#393974",
+      "#322636",
+      "#1C1523",
+      "#F7F8FC",
+      "#EBADC4"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-15-marble-facade",
+    "defaultBlocks": "user-blocks-architecture-industrial-15-marble-facade",
+    "roles": {
+      "en": "#DFC1EB",
+      "letter": "#C8BFEE",
+      "ipa": "#EAC3E5",
+      "translation": "#BFC2ED",
+      "term": "#EBC2D1",
+      "definition": "#E4CAC8",
+      "focus": "#BDD8EF",
+      "secondary": "#E7D8C6",
+      "soft": "#E6E8C4",
+      "heading": "#E7D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        438
+      ],
+      "example": [
+        264,
+        261,
+        252
+      ],
+      "important": [
+        263,
+        252,
+        264
+      ],
+      "tip": [
+        262,
+        261,
+        253
+      ],
+      "warning": [
+        916,
+        872,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        260
+      ],
+      "practice": [
+        629,
+        604,
+        253
+      ],
+      "success": [
+        263,
+        262,
+        252
+      ],
+      "info": [
+        261,
+        252,
+        264
+      ],
+      "note": [
+        835,
+        252,
+        952
+      ],
+      "quote": [
+        893,
+        -192,
+        1396
+      ],
+      "abstract": [
+        678,
+        -54,
+        1018
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        37,
+        21,
+        56
+      ],
+      "example": [
+        57,
+        60,
+        22
+      ],
+      "important": [
+        28,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        49,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        54
+      ],
+      "question": [
+        32,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        45
+      ],
+      "success": [
+        67,
+        56,
+        25
+      ],
+      "info": [
+        22,
+        56,
+        21
+      ],
+      "note": [
+        25,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        61,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        52
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        229,
+        219,
+        240
+      ],
+      "example": [
+        238,
+        240,
+        219
+      ],
+      "important": [
+        222,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        231,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        239
+      ],
+      "question": [
+        225,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        230
+      ],
+      "success": [
+        240,
+        234,
+        219
+      ],
+      "info": [
+        220,
+        240,
+        219
+      ],
+      "note": [
+        221,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        239,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        233
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        164,
+        101,
+        236
+      ],
+      "example": [
+        227,
+        236,
+        101
+      ],
+      "important": [
+        116,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        177,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        229
+      ],
+      "question": [
+        137,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        173
+      ],
+      "success": [
+        236,
+        200,
+        101
+      ],
+      "info": [
+        105,
+        236,
+        101
+      ],
+      "note": [
+        110,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        229,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        189
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-15-marble-facade",
+    "name": "Marble Facade — Мраморный фасад — фон",
+    "label": "Marble Facade — Мраморный фасад — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(ellipse at 22% 18%, #393974 0%, transparent 55%), linear-gradient(322deg, #322636 0%, #1C1523 100%)",
+    "dark": "radial-gradient(ellipse at 22% 18%, #393974 0%, transparent 55%), linear-gradient(322deg, #322636 0%, #1C1523 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-15-marble-facade",
+    "name": "Marble Facade — Мраморный фасад — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Marble Facade»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

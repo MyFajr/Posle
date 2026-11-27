@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "architecture-industrial-14-iron-facade",
+    "name": "Iron Facade — Железный фасад",
+    "mood": "Архитектурные и индустриальные: Железный фасад. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#393E74",
+      "#302636",
+      "#1A1523",
+      "#F7F8FC",
+      "#EBADC9"
+    ],
+    "defaultBackground": "bg-custom-architecture-industrial-14-iron-facade",
+    "defaultBlocks": "user-blocks-architecture-industrial-14-iron-facade",
+    "roles": {
+      "en": "#DBC1EB",
+      "letter": "#C4BFEE",
+      "ipa": "#EAC3E8",
+      "translation": "#BFC6ED",
+      "term": "#EBC2D4",
+      "definition": "#E4C8C9",
+      "focus": "#BDDCEF",
+      "secondary": "#E7D5C6",
+      "soft": "#E8E7C4",
+      "heading": "#E5D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        567
+      ],
+      "example": [
+        264,
+        263,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        262
+      ],
+      "tip": [
+        262,
+        261,
+        253
+      ],
+      "warning": [
+        952,
+        847,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        258
+      ],
+      "practice": [
+        686,
+        657,
+        253
+      ],
+      "success": [
+        262,
+        262,
+        253
+      ],
+      "info": [
+        263,
+        252,
+        264
+      ],
+      "note": [
+        733,
+        245,
+        959
+      ],
+      "quote": [
+        878,
+        -199,
+        1377
+      ],
+      "abstract": [
+        621,
+        -12,
+        915
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        34,
+        21,
+        56
+      ],
+      "example": [
+        60,
+        59,
+        22
+      ],
+      "important": [
+        31,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        45,
+        25
+      ],
+      "warning": [
+        55,
+        21,
+        56
+      ],
+      "question": [
+        35,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        48
+      ],
+      "success": [
+        67,
+        52,
+        25
+      ],
+      "info": [
+        25,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        23,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        62
+      ],
+      "abstract": [
+        25,
+        67,
+        49
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        227,
+        219,
+        240
+      ],
+      "example": [
+        240,
+        239,
+        219
+      ],
+      "important": [
+        223,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        229,
+        219
+      ],
+      "warning": [
+        239,
+        219,
+        240
+      ],
+      "question": [
+        226,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        232
+      ],
+      "success": [
+        240,
+        233,
+        219
+      ],
+      "info": [
+        222,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        220,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        239
+      ],
+      "abstract": [
+        219,
+        240,
+        231
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        153,
+        101,
+        236
+      ],
+      "example": [
+        236,
+        234,
+        101
+      ],
+      "important": [
+        128,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        166,
+        101
+      ],
+      "warning": [
+        231,
+        101,
+        236
+      ],
+      "question": [
+        148,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        184
+      ],
+      "success": [
+        236,
+        189,
+        101
+      ],
+      "info": [
+        116,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        103,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        231
+      ],
+      "abstract": [
+        101,
+        236,
+        177
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-architecture-industrial-14-iron-facade",
+    "name": "Iron Facade — Железный фасад — фон",
+    "label": "Iron Facade — Железный фасад — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "conic-gradient(from 29deg at 70% 70%, #1A1523 0%, #302636 25%, #393E74 50%, #302636 75%, #1A1523 100%)",
+    "dark": "conic-gradient(from 29deg at 70% 70%, #1A1523 0%, #302636 25%, #393E74 50%, #302636 75%, #1A1523 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-architecture-industrial-14-iron-facade",
+    "name": "Iron Facade — Железный фасад — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Iron Facade»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
