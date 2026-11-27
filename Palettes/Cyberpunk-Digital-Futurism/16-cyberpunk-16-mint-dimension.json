@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-16-mint-dimension",
     "defaultBlocks": "blocks-cyberpunk-16-mint-dimension",
     "roles": {
-      "en": "#E7FEF5",
-      "letter": "#E5FEF4",
-      "ipa": "#ADE2D5",
-      "translation": "#E8FDF6",
-      "term": "#E4FEF3",
-      "definition": "#B8E6DC",
-      "focus": "#E4FEF3",
-      "secondary": "#BEE7DF",
-      "soft": "#EAFDF7",
-      "heading": "#E3FFF2",
-      "ink": "#F5F7FF"
+      "en": "#FAFFFD",
+      "letter": "#FAFFFD",
+      "ipa": "#EFF9F7",
+      "translation": "#FAFFFD",
+      "term": "#FAFFFD",
+      "definition": "#F1FAF8",
+      "focus": "#FAFFFD",
+      "secondary": "#F2FAF9",
+      "soft": "#FBFFFD",
+      "heading": "#F9FFFC",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
