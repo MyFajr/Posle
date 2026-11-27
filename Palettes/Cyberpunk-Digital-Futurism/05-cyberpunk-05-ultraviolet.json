@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-05-ultraviolet",
+    "name": "Ultraviolet — Ультрафиолет",
+    "mood": "Киберпанк и цифровой футуризм: ультрафиолет, неоновое свечение и многослойная цифровая глубина.",
+    "description": "Полноценная авторская палитра ESDS категории «Киберпанк и цифровой футуризм». Фон — главный визуальный слой: тёмная хроматическая основа, два цветовых световых поля и направленный цифровой градиент. Текстовые роли рассчитаны на чтение поверх тёмного фона; оформление фиксировано и не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#7137A0",
+      "#DDA1FF",
+      "#151025",
+      "#1F1533",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-05-ultraviolet",
+    "defaultBlocks": "blocks-cyberpunk-05-ultraviolet",
+    "roles": {
+      "en": "#E4B8FF",
+      "letter": "#E2B3FF",
+      "ipa": "#8C5EB3",
+      "translation": "#E6BFFF",
+      "term": "#E0ACFF",
+      "definition": "#9C75BE",
+      "focus": "#E0ACFF",
+      "secondary": "#A481C4",
+      "soft": "#E7C5FF",
+      "heading": "#DFA8FF",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        113,
+        55,
+        160
+      ],
+      "example": [
+        221,
+        161,
+        255
+      ],
+      "important": [
+        124,
+        71,
+        168
+      ],
+      "tip": [
+        223,
+        168,
+        255
+      ],
+      "warning": [
+        113,
+        55,
+        160
+      ],
+      "question": [
+        221,
+        161,
+        255
+      ],
+      "practice": [
+        129,
+        78,
+        171
+      ],
+      "success": [
+        224,
+        172,
+        255
+      ],
+      "info": [
+        113,
+        55,
+        160
+      ],
+      "note": [
+        221,
+        161,
+        255
+      ],
+      "quote": [
+        120,
+        65,
+        165
+      ],
+      "abstract": [
+        222,
+        165,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        49,
+        28,
+        75
+      ],
+      "example": [
+        73,
+        52,
+        96
+      ],
+      "important": [
+        51,
+        32,
+        77
+      ],
+      "tip": [
+        73,
+        53,
+        96
+      ],
+      "warning": [
+        49,
+        28,
+        75
+      ],
+      "question": [
+        73,
+        52,
+        96
+      ],
+      "practice": [
+        53,
+        34,
+        77
+      ],
+      "success": [
+        73,
+        54,
+        96
+      ],
+      "info": [
+        49,
+        28,
+        75
+      ],
+      "note": [
+        73,
+        52,
+        96
+      ],
+      "quote": [
+        51,
+        31,
+        76
+      ],
+      "abstract": [
+        73,
+        53,
+        96
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        151,
+        110,
+        187
+      ],
+      "example": [
+        228,
+        186,
+        255
+      ],
+      "important": [
+        158,
+        121,
+        192
+      ],
+      "tip": [
+        230,
+        191,
+        255
+      ],
+      "warning": [
+        151,
+        110,
+        187
+      ],
+      "question": [
+        228,
+        186,
+        255
+      ],
+      "practice": [
+        162,
+        126,
+        195
+      ],
+      "success": [
+        230,
+        194,
+        255
+      ],
+      "info": [
+        151,
+        110,
+        187
+      ],
+      "note": [
+        228,
+        186,
+        255
+      ],
+      "quote": [
+        156,
+        117,
+        190
+      ],
+      "abstract": [
+        229,
+        189,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        124,
+        71,
+        168
+      ],
+      "example": [
+        224,
+        169,
+        255
+      ],
+      "important": [
+        134,
+        86,
+        175
+      ],
+      "tip": [
+        226,
+        175,
+        255
+      ],
+      "warning": [
+        124,
+        71,
+        168
+      ],
+      "question": [
+        224,
+        169,
+        255
+      ],
+      "practice": [
+        139,
+        92,
+        178
+      ],
+      "success": [
+        226,
+        179,
+        255
+      ],
+      "info": [
+        124,
+        71,
+        168
+      ],
+      "note": [
+        224,
+        169,
+        255
+      ],
+      "quote": [
+        131,
+        80,
+        172
+      ],
+      "abstract": [
+        225,
+        172,
+        255
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-05-ultraviolet",
+    "name": "Ultraviolet — Ультрафиолет — фон",
+    "label": "Ultraviolet — Ультрафиолет — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(113,55,160,0.24) 0%, rgba(113,55,160,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(221,161,255,0.2) 0%, rgba(221,161,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #151025 0%, #1F1533 48%, #0E0E1C 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(113,55,160,0.24) 0%, rgba(113,55,160,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(221,161,255,0.2) 0%, rgba(221,161,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #151025 0%, #1F1533 48%, #0E0E1C 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-05-ultraviolet",
+    "name": "Ultraviolet — Ультрафиолет — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом, выразительными рамками и читаемой типографикой.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
