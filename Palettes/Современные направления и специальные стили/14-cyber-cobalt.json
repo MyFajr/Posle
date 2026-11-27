@@ -1,440 +1,445 @@
 {
-  "schemaVersion": 5,
-  "type": "esds-palette",
-  "palette": {
-    "id": "modern-special-14-cyber-cobalt",
-    "name": "Cyber Cobalt — Кибер-кобальт",
-    "mood": "Современные направления и специальные стили: Кибер-кобальт",
-    "description": "Авторская дизайн-система ESDS «Кибер-кобальт»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
-    "category": "Современные направления и специальные стили",
-    "source": "user",
-    "swatches": [
-      "#07152E",
-      "#102A55",
-      "#173C73",
-      "#56A5FF",
-      "#53E0E2",
-      "#F27BC1"
-    ],
-    "defaultBackground": "bg-modern-special-14-cyber-cobalt",
-    "defaultBlocks": "blocks-modern-special-14-cyber-cobalt",
-    "roles": {
-      "en": "#F2FAFF",
-      "letter": "#FFF3C9",
-      "ipa": "#F2E9FF",
-      "translation": "#D8FFE8",
-      "term": "#FFE5F0",
-      "definition": "#F0F5FB",
-      "focus": "#C6E0FF",
-      "secondary": "#C5F4F5",
-      "soft": "#FBD2EA",
-      "heading": "#FFFFFF",
-      "ink": "#F7F8FF"
-    },
-    "callouts": {
-      "rule": [
-        86,
-        165,
-        255
+  "schemaVersion": 1,
+  "type": "esds-theme-pack",
+  "plugin": "english-study-design-studio",
+  "name": "Cyber Cobalt — Кибер-кобальт — дизайнерский набор",
+  "description": "Совместимый с ESDS 0.9.22 набор: палитра, фон и стиль учебных блоков.",
+  "items": {
+    "palette": {
+      "id": "modern-special-14-cyber-cobalt",
+      "name": "Cyber Cobalt — Кибер-кобальт",
+      "mood": "Современные направления и специальные стили: Кибер-кобальт",
+      "description": "Авторская дизайн-система ESDS «Кибер-кобальт»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+      "category": "Современные направления и специальные стили",
+      "source": "user",
+      "swatches": [
+        "#07152E",
+        "#102A55",
+        "#173C73",
+        "#56A5FF",
+        "#53E0E2",
+        "#F27BC1"
       ],
-      "example": [
-        83,
-        224,
-        226
-      ],
-      "important": [
-        242,
-        123,
-        193
-      ],
-      "tip": [
-        86,
-        165,
-        255
-      ],
-      "warning": [
-        83,
-        224,
-        226
-      ],
-      "question": [
-        242,
-        123,
-        193
-      ],
-      "practice": [
-        86,
-        165,
-        255
-      ],
-      "success": [
-        83,
-        224,
-        226
-      ],
-      "info": [
-        242,
-        123,
-        193
-      ],
-      "note": [
-        86,
-        165,
-        255
-      ],
-      "quote": [
-        83,
-        224,
-        226
-      ],
-      "abstract": [
-        242,
-        123,
-        193
-      ]
-    },
-    "calloutFills": {
-      "rule": [
-        21,
-        47,
-        84
-      ],
-      "example": [
-        21,
-        58,
-        78
-      ],
-      "important": [
-        49,
-        39,
-        72
-      ],
-      "tip": [
-        21,
-        47,
-        84
-      ],
-      "warning": [
-        21,
-        58,
-        78
-      ],
-      "question": [
-        49,
-        39,
-        72
-      ],
-      "practice": [
-        21,
-        47,
-        84
-      ],
-      "success": [
-        21,
-        58,
-        78
-      ],
-      "info": [
-        49,
-        39,
-        72
-      ],
-      "note": [
-        21,
-        47,
-        84
-      ],
-      "quote": [
-        21,
-        58,
-        78
-      ],
-      "abstract": [
-        49,
-        39,
-        72
-      ]
-    },
-    "calloutTexts": {
-      "rule": [
-        255,
-        255,
-        255
-      ],
-      "example": [
-        255,
-        255,
-        255
-      ],
-      "important": [
-        255,
-        255,
-        255
-      ],
-      "tip": [
-        255,
-        255,
-        255
-      ],
-      "warning": [
-        255,
-        255,
-        255
-      ],
-      "question": [
-        255,
-        255,
-        255
-      ],
-      "practice": [
-        255,
-        255,
-        255
-      ],
-      "success": [
-        255,
-        255,
-        255
-      ],
-      "info": [
-        255,
-        255,
-        255
-      ],
-      "note": [
-        255,
-        255,
-        255
-      ],
-      "quote": [
-        255,
-        255,
-        255
-      ],
-      "abstract": [
-        255,
-        255,
-        255
-      ]
-    },
-    "calloutBorders": {
-      "rule": [
-        86,
-        165,
-        255
-      ],
-      "example": [
-        83,
-        224,
-        226
-      ],
-      "important": [
-        242,
-        123,
-        193
-      ],
-      "tip": [
-        86,
-        165,
-        255
-      ],
-      "warning": [
-        83,
-        224,
-        226
-      ],
-      "question": [
-        242,
-        123,
-        193
-      ],
-      "practice": [
-        86,
-        165,
-        255
-      ],
-      "success": [
-        83,
-        224,
-        226
-      ],
-      "info": [
-        242,
-        123,
-        193
-      ],
-      "note": [
-        86,
-        165,
-        255
-      ],
-      "quote": [
-        83,
-        224,
-        226
-      ],
-      "abstract": [
-        242,
-        123,
-        193
-      ]
-    },
-    "calloutFrames": {
-      "rule": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
+      "defaultBackground": "bg-modern-special-14-cyber-cobalt",
+      "defaultBlocks": "blocks-modern-special-14-cyber-cobalt",
+      "roles": {
+        "en": "#F2FAFF",
+        "letter": "#FFF3C9",
+        "ipa": "#F2E9FF",
+        "translation": "#D8FFE8",
+        "term": "#FFE5F0",
+        "definition": "#F0F5FB",
+        "focus": "#C6E0FF",
+        "secondary": "#C5F4F5",
+        "soft": "#FBD2EA",
+        "heading": "#FFFFFF",
+        "ink": "#F7F8FF"
       },
-      "example": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
+      "callouts": {
+        "rule": [
+          86,
+          165,
+          255
+        ],
+        "example": [
+          83,
+          224,
+          226
+        ],
+        "important": [
+          242,
+          123,
+          193
+        ],
+        "tip": [
+          86,
+          165,
+          255
+        ],
+        "warning": [
+          83,
+          224,
+          226
+        ],
+        "question": [
+          242,
+          123,
+          193
+        ],
+        "practice": [
+          86,
+          165,
+          255
+        ],
+        "success": [
+          83,
+          224,
+          226
+        ],
+        "info": [
+          242,
+          123,
+          193
+        ],
+        "note": [
+          86,
+          165,
+          255
+        ],
+        "quote": [
+          83,
+          224,
+          226
+        ],
+        "abstract": [
+          242,
+          123,
+          193
+        ]
       },
-      "important": {
-        "preset": "double",
-        "width": 2.2,
-        "radius": 13
+      "calloutFills": {
+        "rule": [
+          21,
+          47,
+          84
+        ],
+        "example": [
+          21,
+          58,
+          78
+        ],
+        "important": [
+          49,
+          39,
+          72
+        ],
+        "tip": [
+          21,
+          47,
+          84
+        ],
+        "warning": [
+          21,
+          58,
+          78
+        ],
+        "question": [
+          49,
+          39,
+          72
+        ],
+        "practice": [
+          21,
+          47,
+          84
+        ],
+        "success": [
+          21,
+          58,
+          78
+        ],
+        "info": [
+          49,
+          39,
+          72
+        ],
+        "note": [
+          21,
+          47,
+          84
+        ],
+        "quote": [
+          21,
+          58,
+          78
+        ],
+        "abstract": [
+          49,
+          39,
+          72
+        ]
       },
-      "tip": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 10
+      "calloutTexts": {
+        "rule": [
+          255,
+          255,
+          255
+        ],
+        "example": [
+          255,
+          255,
+          255
+        ],
+        "important": [
+          255,
+          255,
+          255
+        ],
+        "tip": [
+          255,
+          255,
+          255
+        ],
+        "warning": [
+          255,
+          255,
+          255
+        ],
+        "question": [
+          255,
+          255,
+          255
+        ],
+        "practice": [
+          255,
+          255,
+          255
+        ],
+        "success": [
+          255,
+          255,
+          255
+        ],
+        "info": [
+          255,
+          255,
+          255
+        ],
+        "note": [
+          255,
+          255,
+          255
+        ],
+        "quote": [
+          255,
+          255,
+          255
+        ],
+        "abstract": [
+          255,
+          255,
+          255
+        ]
       },
-      "warning": {
-        "preset": "top",
-        "width": 2.2,
-        "radius": 13
+      "calloutBorders": {
+        "rule": [
+          86,
+          165,
+          255
+        ],
+        "example": [
+          83,
+          224,
+          226
+        ],
+        "important": [
+          242,
+          123,
+          193
+        ],
+        "tip": [
+          86,
+          165,
+          255
+        ],
+        "warning": [
+          83,
+          224,
+          226
+        ],
+        "question": [
+          242,
+          123,
+          193
+        ],
+        "practice": [
+          86,
+          165,
+          255
+        ],
+        "success": [
+          83,
+          224,
+          226
+        ],
+        "info": [
+          242,
+          123,
+          193
+        ],
+        "note": [
+          86,
+          165,
+          255
+        ],
+        "quote": [
+          83,
+          224,
+          226
+        ],
+        "abstract": [
+          242,
+          123,
+          193
+        ]
       },
-      "question": {
-        "preset": "dotted",
-        "width": 1.6,
-        "radius": 13
-      },
-      "practice": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "success": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
-      },
-      "info": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 13
-      },
-      "note": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "quote": {
-        "preset": "double",
-        "width": 1.6,
-        "radius": 13
-      },
-      "abstract": {
-        "preset": "top",
-        "width": 1.6,
-        "radius": 13
+      "calloutFrames": {
+        "rule": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "example": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "important": {
+          "preset": "double",
+          "width": 2.2,
+          "radius": 13
+        },
+        "tip": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 10
+        },
+        "warning": {
+          "preset": "top",
+          "width": 2.2,
+          "radius": 13
+        },
+        "question": {
+          "preset": "dotted",
+          "width": 1.6,
+          "radius": 13
+        },
+        "practice": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "success": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "info": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 13
+        },
+        "note": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "quote": {
+          "preset": "double",
+          "width": 1.6,
+          "radius": 13
+        },
+        "abstract": {
+          "preset": "top",
+          "width": 1.6,
+          "radius": 13
+        }
       }
+    },
+    "background": {
+      "id": "bg-modern-special-14-cyber-cobalt",
+      "name": "Cyber Cobalt — фон",
+      "label": "Cyber Cobalt — фон",
+      "group": "Современные направления и специальные стили",
+      "light": "linear-gradient(135deg,#07152E,#102A55 52%,#173C73)",
+      "dark": "linear-gradient(135deg,#07152E,#102A55 52%,#173C73)",
+      "textColor": "#F7F8FF",
+      "darkTextColor": "#F7F8FF",
+      "source": "user"
+    },
+    "blockStyle": {
+      "id": "blocks-modern-special-14-cyber-cobalt",
+      "name": "Cyber Cobalt — учебные блоки",
+      "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+      "category": "Современные направления и специальные стили",
+      "base": "rich",
+      "framePreset": "classic",
+      "frameOverrides": {
+        "important": "double",
+        "warning": "left",
+        "question": "top",
+        "example": "dashed"
+      },
+      "style": {
+        "light": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        },
+        "dark": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        }
+      },
+      "calloutOverrides": {
+        "important": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        },
+        "warning": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        }
+      },
+      "colors": {
+        "light": {},
+        "dark": {}
+      },
+      "previewCallouts": [
+        "rule",
+        "example",
+        "important",
+        "tip",
+        "warning",
+        "question",
+        "practice",
+        "success",
+        "info",
+        "note",
+        "quote",
+        "abstract"
+      ]
     }
-  },
-  "background": {
-    "id": "bg-modern-special-14-cyber-cobalt",
-    "name": "Cyber Cobalt — фон",
-    "label": "Cyber Cobalt — фон",
-    "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#56A5FF33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E22E 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC10D 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#56A5FF33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E22E 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC10D 40px 41px)",
-    "textColor": "#F7F8FF",
-    "darkTextColor": "#F7F8FF",
-    "source": "user"
-  },
-  "blockStyle": {
-    "id": "blocks-modern-special-14-cyber-cobalt",
-    "name": "Cyber Cobalt — учебные блоки",
-    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
-    "category": "Современные направления и специальные стили",
-    "base": "rich",
-    "framePreset": "classic",
-    "frameOverrides": {
-      "important": "double",
-      "warning": "left",
-      "question": "top",
-      "example": "dashed"
-    },
-    "style": {
-      "light": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      },
-      "dark": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      }
-    },
-    "calloutOverrides": {
-      "important": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      },
-      "warning": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      }
-    },
-    "colors": {
-      "light": {},
-      "dark": {}
-    },
-    "previewCallouts": [
-      "rule",
-      "example",
-      "important",
-      "tip",
-      "warning",
-      "question",
-      "practice",
-      "success",
-      "info",
-      "note",
-      "quote",
-      "abstract"
-    ]
   }
 }
