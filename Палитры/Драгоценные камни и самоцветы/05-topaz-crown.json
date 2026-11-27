@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-05-topaz-crown",
+    "name": "Topaz Crown — Топазовый корона",
+    "mood": "Драгоценные камни и самоцветы: Топазовый корона. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#9A1313",
+      "#4A3B11",
+      "#301B08",
+      "#F7F8FC",
+      "#C4EBAD"
+    ],
+    "defaultBackground": "bg-custom-gems-05-topaz-crown",
+    "defaultBlocks": "user-blocks-gems-05-topaz-crown",
+    "roles": {
+      "en": "#EBDFC1",
+      "letter": "#EEC8BF",
+      "ipa": "#E5EAC3",
+      "translation": "#EDBFC2",
+      "term": "#D1EBC2",
+      "definition": "#C8E4CA",
+      "focus": "#EFBDD8",
+      "secondary": "#C6E7D8",
+      "soft": "#C4E6E8",
+      "heading": "#F4E7D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        262,
+        261,
+        253
+      ],
+      "example": [
+        890,
+        -185,
+        1389
+      ],
+      "important": [
+        749,
+        200,
+        1004
+      ],
+      "tip": [
+        621,
+        -12,
+        915
+      ],
+      "warning": [
+        264,
+        261,
+        252
+      ],
+      "question": [
+        776,
+        127,
+        1077
+      ],
+      "practice": [
+        264,
+        252,
+        253
+      ],
+      "success": [
+        731,
+        -92,
+        1112
+      ],
+      "info": [
+        735,
+        238,
+        966
+      ],
+      "note": [
+        260,
+        260,
+        255
+      ],
+      "quote": [
+        916,
+        872,
+        252
+      ],
+      "abstract": [
+        952,
+        357,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        37,
+        21
+      ],
+      "example": [
+        22,
+        57,
+        60
+      ],
+      "important": [
+        23,
+        28,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        49
+      ],
+      "warning": [
+        54,
+        56,
+        21
+      ],
+      "question": [
+        22,
+        32,
+        60
+      ],
+      "practice": [
+        45,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        56
+      ],
+      "info": [
+        21,
+        22,
+        56
+      ],
+      "note": [
+        60,
+        25,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        61
+      ],
+      "abstract": [
+        52,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        229,
+        219
+      ],
+      "example": [
+        219,
+        238,
+        240
+      ],
+      "important": [
+        219,
+        222,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        231
+      ],
+      "warning": [
+        239,
+        240,
+        219
+      ],
+      "question": [
+        219,
+        225,
+        240
+      ],
+      "practice": [
+        230,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        234
+      ],
+      "info": [
+        219,
+        220,
+        240
+      ],
+      "note": [
+        240,
+        221,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        239
+      ],
+      "abstract": [
+        233,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        164,
+        101
+      ],
+      "example": [
+        101,
+        227,
+        236
+      ],
+      "important": [
+        101,
+        116,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        177
+      ],
+      "warning": [
+        229,
+        236,
+        101
+      ],
+      "question": [
+        101,
+        137,
+        236
+      ],
+      "practice": [
+        173,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        200
+      ],
+      "info": [
+        101,
+        105,
+        236
+      ],
+      "note": [
+        236,
+        110,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        229
+      ],
+      "abstract": [
+        189,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-05-topaz-crown",
+    "name": "Topaz Crown — Топазовый корона — фон",
+    "label": "Topaz Crown — Топазовый корона — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(ellipse at 50% 0%, #9A1313 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #662015 0%, transparent 55%), linear-gradient(180deg, #4A3B11 0%, #301B08 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #9A1313 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #662015 0%, transparent 55%), linear-gradient(180deg, #4A3B11 0%, #301B08 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-05-topaz-crown",
+    "name": "Topaz Crown — Топазовый корона — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Topaz Crown»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

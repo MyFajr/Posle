@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-11-ruby-prism",
+    "name": "Ruby Prism — Рубиновый призма",
+    "mood": "Драгоценные камни и самоцветы: Рубиновый призма. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#F2F292",
+      "#D1F1C5",
+      "#F0FAE5",
+      "#23262F",
+      "#1F7A59"
+    ],
+    "defaultBackground": "bg-custom-gems-11-ruby-prism",
+    "defaultBlocks": "user-blocks-gems-11-ruby-prism",
+    "roles": {
+      "en": "#376921",
+      "letter": "#576717",
+      "ipa": "#24662D",
+      "translation": "#6B661E",
+      "term": "#22674E",
+      "definition": "#2D5A5C",
+      "focus": "#70421A",
+      "secondary": "#294260",
+      "soft": "#2A2763",
+      "heading": "#345719",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        -2,
+        158,
+        -46
+      ],
+      "example": [
+        418,
+        459,
+        510
+      ],
+      "important": [
+        510,
+        418,
+        444
+      ],
+      "tip": [
+        274,
+        515,
+        654
+      ],
+      "warning": [
+        216,
+        39,
+        -63
+      ],
+      "question": [
+        510,
+        418,
+        481
+      ],
+      "practice": [
+        261,
+        244,
+        233
+      ],
+      "success": [
+        328,
+        500,
+        600
+      ],
+      "info": [
+        510,
+        418,
+        424
+      ],
+      "note": [
+        -46,
+        158,
+        128
+      ],
+      "quote": [
+        39,
+        72,
+        73
+      ],
+      "abstract": [
+        187,
+        210,
+        211
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        233,
+        245,
+        219
+      ],
+      "example": [
+        217,
+        215,
+        244
+      ],
+      "important": [
+        239,
+        211,
+        243
+      ],
+      "tip": [
+        219,
+        230,
+        245
+      ],
+      "warning": [
+        215,
+        244,
+        216
+      ],
+      "question": [
+        235,
+        211,
+        243
+      ],
+      "practice": [
+        219,
+        245,
+        231
+      ],
+      "success": [
+        215,
+        223,
+        244
+      ],
+      "info": [
+        242,
+        211,
+        243
+      ],
+      "note": [
+        244,
+        245,
+        219
+      ],
+      "quote": [
+        244,
+        216,
+        215
+      ],
+      "abstract": [
+        243,
+        211,
+        222
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        64,
+        97,
+        26
+      ],
+      "example": [
+        30,
+        26,
+        97
+      ],
+      "important": [
+        88,
+        26,
+        97
+      ],
+      "tip": [
+        26,
+        56,
+        97
+      ],
+      "warning": [
+        26,
+        97,
+        29
+      ],
+      "question": [
+        78,
+        26,
+        97
+      ],
+      "practice": [
+        26,
+        97,
+        59
+      ],
+      "success": [
+        26,
+        45,
+        97
+      ],
+      "info": [
+        94,
+        26,
+        97
+      ],
+      "note": [
+        92,
+        97,
+        26
+      ],
+      "quote": [
+        97,
+        29,
+        26
+      ],
+      "abstract": [
+        97,
+        26,
+        51
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        107,
+        182,
+        22
+      ],
+      "example": [
+        33,
+        22,
+        182
+      ],
+      "important": [
+        163,
+        22,
+        182
+      ],
+      "tip": [
+        22,
+        91,
+        182
+      ],
+      "warning": [
+        22,
+        182,
+        30
+      ],
+      "question": [
+        139,
+        22,
+        182
+      ],
+      "practice": [
+        22,
+        182,
+        97
+      ],
+      "success": [
+        22,
+        65,
+        182
+      ],
+      "info": [
+        176,
+        22,
+        182
+      ],
+      "note": [
+        171,
+        182,
+        22
+      ],
+      "quote": [
+        182,
+        30,
+        22
+      ],
+      "abstract": [
+        182,
+        22,
+        78
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-11-ruby-prism",
+    "name": "Ruby Prism — Рубиновый призма — фон",
+    "label": "Ruby Prism — Рубиновый призма — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #F0FAE5 41%, #D1F1C5 100%), radial-gradient(ellipse at 50% 45%, #F2F292 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #F0FAE5 41%, #D1F1C5 100%), radial-gradient(ellipse at 50% 45%, #F2F292 0%, transparent 38%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-11-ruby-prism",
+    "name": "Ruby Prism — Рубиновый призма — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Ruby Prism»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

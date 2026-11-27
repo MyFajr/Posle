@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-14-amethyst-prism",
+    "name": "Amethyst Prism — Аметистовый призма",
+    "mood": "Драгоценные камни и самоцветы: Аметистовый призма. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#579A13",
+      "#114A1F",
+      "#0A3008",
+      "#F7F8FC",
+      "#ADE2EB"
+    ],
+    "defaultBackground": "bg-custom-gems-14-amethyst-prism",
+    "defaultBlocks": "user-blocks-gems-14-amethyst-prism",
+    "roles": {
+      "en": "#C1EBC9",
+      "letter": "#CDEEBF",
+      "ipa": "#C3EADB",
+      "translation": "#D9EDBF",
+      "term": "#C2E5EB",
+      "definition": "#C8D5E4",
+      "focus": "#EFEEBD",
+      "secondary": "#C8C6E7",
+      "soft": "#D8C4E8",
+      "heading": "#D7F4D9",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        261,
+        252,
+        264
+      ],
+      "example": [
+        952,
+        252,
+        287
+      ],
+      "important": [
+        686,
+        657,
+        253
+      ],
+      "tip": [
+        835,
+        252,
+        952
+      ],
+      "warning": [
+        612,
+        -5,
+        898
+      ],
+      "question": [
+        788,
+        752,
+        252
+      ],
+      "practice": [
+        878,
+        -199,
+        1377
+      ],
+      "success": [
+        952,
+        252,
+        812
+      ],
+      "info": [
+        629,
+        604,
+        253
+      ],
+      "note": [
+        264,
+        252,
+        256
+      ],
+      "quote": [
+        262,
+        261,
+        253
+      ],
+      "abstract": [
+        261,
+        260,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        22,
+        56,
+        21
+      ],
+      "example": [
+        43,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        48
+      ],
+      "tip": [
+        28,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        40
+      ],
+      "question": [
+        60,
+        22,
+        51
+      ],
+      "practice": [
+        23,
+        63,
+        62
+      ],
+      "success": [
+        35,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        39
+      ],
+      "note": [
+        38,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        45,
+        23
+      ],
+      "abstract": [
+        67,
+        31,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        220,
+        240,
+        219
+      ],
+      "example": [
+        231,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        232
+      ],
+      "tip": [
+        221,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        231
+      ],
+      "question": [
+        240,
+        219,
+        235
+      ],
+      "practice": [
+        219,
+        240,
+        239
+      ],
+      "success": [
+        224,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        230
+      ],
+      "note": [
+        228,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        231,
+        219
+      ],
+      "abstract": [
+        240,
+        222,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        105,
+        236,
+        101
+      ],
+      "example": [
+        177,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        184
+      ],
+      "tip": [
+        110,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        175
+      ],
+      "question": [
+        236,
+        101,
+        204
+      ],
+      "practice": [
+        101,
+        236,
+        231
+      ],
+      "success": [
+        132,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        173
+      ],
+      "note": [
+        159,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        175,
+        101
+      ],
+      "abstract": [
+        236,
+        121,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-14-amethyst-prism",
+    "name": "Amethyst Prism — Аметистовый призма — фон",
+    "label": "Amethyst Prism — Аметистовый призма — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "conic-gradient(from 29deg at 70% 70%, #0A3008 0%, #114A1F 25%, #579A13 50%, #114A1F 75%, #0A3008 100%)",
+    "dark": "conic-gradient(from 29deg at 70% 70%, #0A3008 0%, #114A1F 25%, #579A13 50%, #114A1F 75%, #0A3008 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-14-amethyst-prism",
+    "name": "Amethyst Prism — Аметистовый призма — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Amethyst Prism»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

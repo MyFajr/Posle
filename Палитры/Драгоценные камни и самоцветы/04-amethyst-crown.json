@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-04-amethyst-crown",
+    "name": "Amethyst Crown — Аметистовый корона",
+    "mood": "Драгоценные камни и самоцветы: Аметистовый корона. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#9A132A",
+      "#4A3211",
+      "#301408",
+      "#F7F8FC",
+      "#CEEBAD"
+    ],
+    "defaultBackground": "bg-custom-gems-04-amethyst-crown",
+    "defaultBlocks": "user-blocks-gems-04-amethyst-crown",
+    "roles": {
+      "en": "#EBD8C1",
+      "letter": "#EEC0BF",
+      "ipa": "#EAE8C3",
+      "translation": "#EDBFCA",
+      "term": "#D8EBC2",
+      "definition": "#CCE4C8",
+      "focus": "#EFBDE0",
+      "secondary": "#C6E7D2",
+      "soft": "#C4E8E4",
+      "heading": "#F4E3D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        261,
+        261,
+        254
+      ],
+      "example": [
+        835,
+        -168,
+        1300
+      ],
+      "important": [
+        779,
+        120,
+        1084
+      ],
+      "tip": [
+        517,
+        64,
+        726
+      ],
+      "warning": [
+        263,
+        262,
+        252
+      ],
+      "question": [
+        804,
+        50,
+        1153
+      ],
+      "practice": [
+        264,
+        255,
+        252
+      ],
+      "success": [
+        621,
+        -12,
+        915
+      ],
+      "info": [
+        765,
+        158,
+        1046
+      ],
+      "note": [
+        327,
+        322,
+        255
+      ],
+      "quote": [
+        952,
+        719,
+        252
+      ],
+      "abstract": [
+        952,
+        252,
+        415
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        31,
+        21
+      ],
+      "example": [
+        22,
+        60,
+        56
+      ],
+      "important": [
+        23,
+        35,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        42
+      ],
+      "warning": [
+        56,
+        52,
+        21
+      ],
+      "question": [
+        22,
+        38,
+        60
+      ],
+      "practice": [
+        51,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        49
+      ],
+      "info": [
+        21,
+        28,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        26
+      ],
+      "quote": [
+        59,
+        23,
+        63
+      ],
+      "abstract": [
+        45,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        225,
+        219
+      ],
+      "example": [
+        219,
+        240,
+        238
+      ],
+      "important": [
+        219,
+        225,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        227
+      ],
+      "warning": [
+        240,
+        237,
+        219
+      ],
+      "question": [
+        219,
+        228,
+        240
+      ],
+      "practice": [
+        234,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        231
+      ],
+      "info": [
+        219,
+        223,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        221
+      ],
+      "quote": [
+        237,
+        219,
+        240
+      ],
+      "abstract": [
+        229,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        141,
+        101
+      ],
+      "example": [
+        101,
+        236,
+        222
+      ],
+      "important": [
+        101,
+        139,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        155
+      ],
+      "warning": [
+        236,
+        220,
+        101
+      ],
+      "question": [
+        101,
+        159,
+        236
+      ],
+      "practice": [
+        195,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        177
+      ],
+      "info": [
+        101,
+        128,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        114
+      ],
+      "quote": [
+        220,
+        101,
+        236
+      ],
+      "abstract": [
+        166,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-04-amethyst-crown",
+    "name": "Amethyst Crown — Аметистовый корона — фон",
+    "label": "Amethyst Crown — Аметистовый корона — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "linear-gradient(69deg, #301408 0%, #4A3211 45%, #9A132A 100%)",
+    "dark": "linear-gradient(69deg, #301408 0%, #4A3211 45%, #9A132A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-04-amethyst-crown",
+    "name": "Amethyst Crown — Аметистовый корона — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Amethyst Crown»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

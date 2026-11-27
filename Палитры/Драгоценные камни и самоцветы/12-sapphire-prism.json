@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-12-sapphire-prism",
+    "name": "Sapphire Prism — Сапфировый призма",
+    "mood": "Драгоценные камни и самоцветы: Сапфировый призма. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#849A13",
+      "#174A11",
+      "#173008",
+      "#F7F8FC",
+      "#ADEBDE"
+    ],
+    "defaultBackground": "bg-custom-gems-12-sapphire-prism",
+    "defaultBlocks": "user-blocks-gems-12-sapphire-prism",
+    "roles": {
+      "en": "#C7EBC1",
+      "letter": "#DDEEBF",
+      "ipa": "#C3EACE",
+      "translation": "#E8EDBF",
+      "term": "#C2EBE2",
+      "definition": "#C8DEE4",
+      "focus": "#EFDDBD",
+      "secondary": "#C6CFE7",
+      "soft": "#CCC4E8",
+      "heading": "#DFF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        258
+      ],
+      "example": [
+        952,
+        252,
+        812
+      ],
+      "important": [
+        916,
+        872,
+        252
+      ],
+      "tip": [
+        776,
+        127,
+        1077
+      ],
+      "warning": [
+        398,
+        151,
+        512
+      ],
+      "question": [
+        952,
+        742,
+        252
+      ],
+      "practice": [
+        664,
+        -43,
+        992
+      ],
+      "success": [
+        747,
+        206,
+        997
+      ],
+      "info": [
+        860,
+        819,
+        252
+      ],
+      "note": [
+        264,
+        256,
+        252
+      ],
+      "quote": [
+        261,
+        260,
+        254
+      ],
+      "abstract": [
+        383,
+        375,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        34,
+        56,
+        21
+      ],
+      "example": [
+        31,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        61
+      ],
+      "tip": [
+        25,
+        36,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        28
+      ],
+      "question": [
+        56,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        49
+      ],
+      "success": [
+        25,
+        29,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        51
+      ],
+      "note": [
+        51,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        32,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        33
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        227,
+        240,
+        219
+      ],
+      "example": [
+        224,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        239
+      ],
+      "tip": [
+        219,
+        225,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        224
+      ],
+      "question": [
+        238,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        232
+      ],
+      "success": [
+        219,
+        221,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        237
+      ],
+      "note": [
+        235,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        224,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        223
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        150,
+        236,
+        101
+      ],
+      "example": [
+        132,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        229
+      ],
+      "tip": [
+        101,
+        137,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        130
+      ],
+      "question": [
+        222,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        186
+      ],
+      "success": [
+        101,
+        114,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        218
+      ],
+      "note": [
+        204,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        130,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        125
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-12-sapphire-prism",
+    "name": "Sapphire Prism — Сапфировый призма — фон",
+    "label": "Sapphire Prism — Сапфировый призма — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(circle at 20% 30%, #4D6615 0%, transparent 40%), radial-gradient(circle at 75% 70%, #849A13 0%, transparent 45%), linear-gradient(253deg, #174A11 0%, #173008 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #4D6615 0%, transparent 40%), radial-gradient(circle at 75% 70%, #849A13 0%, transparent 45%), linear-gradient(253deg, #174A11 0%, #173008 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-12-sapphire-prism",
+    "name": "Sapphire Prism — Сапфировый призма — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sapphire Prism»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

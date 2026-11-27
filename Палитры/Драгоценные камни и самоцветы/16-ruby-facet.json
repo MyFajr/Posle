@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "gems-16-ruby-facet",
+    "name": "Ruby Facet — Рубиновый грань",
+    "mood": "Драгоценные камни и самоцветы: Рубиновый грань. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#A2F292",
+      "#C5F1DE",
+      "#E5FAEB",
+      "#23262F",
+      "#1F507A"
+    ],
+    "defaultBackground": "bg-custom-gems-16-ruby-facet",
+    "defaultBlocks": "user-blocks-gems-16-ruby-facet",
+    "roles": {
+      "en": "#216947",
+      "letter": "#1D6D20",
+      "ipa": "#246664",
+      "translation": "#306B1E",
+      "term": "#224767",
+      "definition": "#2D335C",
+      "focus": "#506A14",
+      "secondary": "#3E2960",
+      "soft": "#5C2763",
+      "heading": "#195732",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        318,
+        141,
+        39
+      ],
+      "example": [
+        510,
+        418,
+        440
+      ],
+      "important": [
+        155,
+        190,
+        191
+      ],
+      "tip": [
+        458,
+        418,
+        510
+      ],
+      "warning": [
+        123,
+        494,
+        708
+      ],
+      "question": [
+        227,
+        237,
+        237
+      ],
+      "practice": [
+        184,
+        539,
+        744
+      ],
+      "success": [
+        499,
+        418,
+        510
+      ],
+      "info": [
+        112,
+        162,
+        164
+      ],
+      "note": [
+        158,
+        83,
+        -46
+      ],
+      "quote": [
+        -35,
+        141,
+        148
+      ],
+      "abstract": [
+        1,
+        108,
+        112
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        245,
+        227
+      ],
+      "example": [
+        241,
+        215,
+        244
+      ],
+      "important": [
+        243,
+        211,
+        220
+      ],
+      "tip": [
+        229,
+        219,
+        245
+      ],
+      "warning": [
+        215,
+        244,
+        241
+      ],
+      "question": [
+        243,
+        211,
+        225
+      ],
+      "practice": [
+        219,
+        237,
+        245
+      ],
+      "success": [
+        231,
+        215,
+        244
+      ],
+      "info": [
+        243,
+        211,
+        217
+      ],
+      "note": [
+        221,
+        245,
+        219
+      ],
+      "quote": [
+        244,
+        241,
+        215
+      ],
+      "abstract": [
+        243,
+        226,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        97,
+        47
+      ],
+      "example": [
+        90,
+        26,
+        97
+      ],
+      "important": [
+        97,
+        26,
+        46
+      ],
+      "tip": [
+        54,
+        26,
+        97
+      ],
+      "warning": [
+        26,
+        97,
+        88
+      ],
+      "question": [
+        97,
+        26,
+        56
+      ],
+      "practice": [
+        26,
+        75,
+        97
+      ],
+      "success": [
+        66,
+        26,
+        97
+      ],
+      "info": [
+        97,
+        26,
+        40
+      ],
+      "note": [
+        33,
+        97,
+        26
+      ],
+      "quote": [
+        97,
+        88,
+        26
+      ],
+      "abstract": [
+        97,
+        60,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        182,
+        70
+      ],
+      "example": [
+        166,
+        22,
+        182
+      ],
+      "important": [
+        182,
+        22,
+        68
+      ],
+      "tip": [
+        86,
+        22,
+        182
+      ],
+      "warning": [
+        22,
+        182,
+        163
+      ],
+      "question": [
+        182,
+        22,
+        91
+      ],
+      "practice": [
+        22,
+        134,
+        182
+      ],
+      "success": [
+        113,
+        22,
+        182
+      ],
+      "info": [
+        182,
+        22,
+        54
+      ],
+      "note": [
+        38,
+        182,
+        22
+      ],
+      "quote": [
+        182,
+        163,
+        22
+      ],
+      "abstract": [
+        182,
+        99,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-gems-16-ruby-facet",
+    "name": "Ruby Facet — Рубиновый грань — фон",
+    "label": "Ruby Facet — Рубиновый грань — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(ellipse at 80% 80%, #A2F292 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #ADEEAA 0%, transparent 60%), linear-gradient(345deg, #E5FAEB 0%, #C5F1DE 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #A2F292 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #ADEEAA 0%, transparent 60%), linear-gradient(345deg, #E5FAEB 0%, #C5F1DE 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-gems-16-ruby-facet",
+    "name": "Ruby Facet — Рубиновый грань — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Ruby Facet»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
