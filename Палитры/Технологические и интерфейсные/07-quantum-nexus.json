@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-07-quantum-nexus",
+    "name": "Quantum Nexus — Квантовый связка",
+    "mood": "Технологические и интерфейсные: Квантовый связка. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#118A9C",
+      "#11184B",
+      "#081830",
+      "#F7F8FC",
+      "#DCADEB"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-07-quantum-nexus",
+    "defaultBlocks": "user-blocks-tech-interface-07-quantum-nexus",
+    "roles": {
+      "en": "#C1C8EB",
+      "letter": "#BFDEEE",
+      "ipa": "#CDC3EA",
+      "translation": "#BFEAED",
+      "term": "#E1C2EB",
+      "definition": "#E4C8DF",
+      "focus": "#BDEFDB",
+      "secondary": "#E7C6D0",
+      "soft": "#E8CBC4",
+      "heading": "#D7E0F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        799,
+        64,
+        1139
+      ],
+      "example": [
+        261,
+        260,
+        254
+      ],
+      "important": [
+        264,
+        262,
+        252
+      ],
+      "tip": [
+        465,
+        451,
+        254
+      ],
+      "warning": [
+        952,
+        252,
+        894
+      ],
+      "question": [
+        263,
+        262,
+        252
+      ],
+      "practice": [
+        952,
+        275,
+        252
+      ],
+      "success": [
+        352,
+        346,
+        255
+      ],
+      "info": [
+        264,
+        260,
+        252
+      ],
+      "note": [
+        868,
+        -123,
+        1327
+      ],
+      "quote": [
+        374,
+        168,
+        469
+      ],
+      "abstract": [
+        264,
+        252,
+        262
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        35,
+        56
+      ],
+      "example": [
+        60,
+        30,
+        22
+      ],
+      "important": [
+        63,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        37
+      ],
+      "warning": [
+        27,
+        21,
+        56
+      ],
+      "question": [
+        60,
+        55,
+        22
+      ],
+      "practice": [
+        47,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        30
+      ],
+      "info": [
+        52,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        52,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        31
+      ],
+      "abstract": [
+        34,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        227,
+        240
+      ],
+      "example": [
+        240,
+        223,
+        219
+      ],
+      "important": [
+        239,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        225
+      ],
+      "warning": [
+        223,
+        219,
+        240
+      ],
+      "question": [
+        240,
+        237,
+        219
+      ],
+      "practice": [
+        232,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        222
+      ],
+      "info": [
+        238,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        236,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        223
+      ],
+      "abstract": [
+        224,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        155,
+        236
+      ],
+      "example": [
+        236,
+        128,
+        101
+      ],
+      "important": [
+        234,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        141
+      ],
+      "warning": [
+        125,
+        101,
+        236
+      ],
+      "question": [
+        236,
+        218,
+        101
+      ],
+      "practice": [
+        182,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        119
+      ],
+      "info": [
+        222,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        209,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        125
+      ],
+      "abstract": [
+        130,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-07-quantum-nexus",
+    "name": "Quantum Nexus — Квантовый связка — фон",
+    "label": "Quantum Nexus — Квантовый связка — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "repeating-linear-gradient(183deg, #081830 0px, #081830 26px, #11184B 26px, #11184B 52px), linear-gradient(138deg, #118A9C 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(183deg, #081830 0px, #081830 26px, #11184B 26px, #11184B 52px), linear-gradient(138deg, #118A9C 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-07-quantum-nexus",
+    "name": "Quantum Nexus — Квантовый связка — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Quantum Nexus»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-17-quantum-signal",
+    "name": "Quantum Signal — Квантовый сигнал",
+    "mood": "Технологические и интерфейсные: Квантовый сигнал. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#11169C",
+      "#3A114B",
+      "#190830",
+      "#F7F8FC",
+      "#EBADC6"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-17-quantum-signal",
+    "defaultBlocks": "user-blocks-tech-interface-17-quantum-signal",
+    "roles": {
+      "en": "#DDC1EB",
+      "letter": "#C6BFEE",
+      "ipa": "#EAC3E6",
+      "translation": "#BFC4ED",
+      "term": "#EBC2D2",
+      "definition": "#E4C9C8",
+      "focus": "#BDDAEF",
+      "secondary": "#E7D7C6",
+      "soft": "#E8E8C4",
+      "heading": "#E6D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        497
+      ],
+      "example": [
+        264,
+        262,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        263
+      ],
+      "tip": [
+        262,
+        261,
+        253
+      ],
+      "warning": [
+        942,
+        896,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        259
+      ],
+      "practice": [
+        650,
+        623,
+        253
+      ],
+      "success": [
+        263,
+        262,
+        253
+      ],
+      "info": [
+        262,
+        252,
+        264
+      ],
+      "note": [
+        777,
+        252,
+        952
+      ],
+      "quote": [
+        899,
+        -210,
+        1413
+      ],
+      "abstract": [
+        655,
+        -36,
+        975
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        36,
+        21,
+        56
+      ],
+      "example": [
+        58,
+        60,
+        22
+      ],
+      "important": [
+        29,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        47,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        55
+      ],
+      "question": [
+        33,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        46
+      ],
+      "success": [
+        67,
+        54,
+        25
+      ],
+      "info": [
+        23,
+        56,
+        21
+      ],
+      "note": [
+        23,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        51
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        228,
+        219,
+        240
+      ],
+      "example": [
+        239,
+        240,
+        219
+      ],
+      "important": [
+        222,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        230,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        239
+      ],
+      "question": [
+        225,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        231
+      ],
+      "success": [
+        240,
+        234,
+        219
+      ],
+      "info": [
+        221,
+        240,
+        219
+      ],
+      "note": [
+        220,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        239,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        232
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        159,
+        101,
+        236
+      ],
+      "example": [
+        231,
+        236,
+        101
+      ],
+      "important": [
+        121,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        173,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        234
+      ],
+      "question": [
+        141,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        177
+      ],
+      "success": [
+        236,
+        195,
+        101
+      ],
+      "info": [
+        110,
+        236,
+        101
+      ],
+      "note": [
+        105,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        234,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        184
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-17-quantum-signal",
+    "name": "Quantum Signal — Квантовый сигнал — фон",
+    "label": "Quantum Signal — Квантовый сигнал — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "conic-gradient(from 8deg at 30% 25%, #190830 0%, #3A114B 30%, #190830 60%, #3A114B 100%)",
+    "dark": "conic-gradient(from 8deg at 30% 25%, #190830 0%, #3A114B 30%, #190830 60%, #3A114B 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-17-quantum-signal",
+    "name": "Quantum Signal — Квантовый сигнал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Quantum Signal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

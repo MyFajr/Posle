@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-18-cyber-signal",
+    "name": "Cyber Signal — Кибер сигнал",
+    "mood": "Технологические и интерфейсные: Кибер сигнал. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#18119C",
+      "#3F114B",
+      "#1D0830",
+      "#F7F8FC",
+      "#EBADC1"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-18-cyber-signal",
+    "defaultBlocks": "user-blocks-tech-interface-18-cyber-signal",
+    "roles": {
+      "en": "#E1C1EB",
+      "letter": "#CABFEE",
+      "ipa": "#EAC3E3",
+      "translation": "#BFC0ED",
+      "term": "#EBC2CF",
+      "definition": "#E4CBC8",
+      "focus": "#BDD5EF",
+      "secondary": "#E7D9C6",
+      "soft": "#E5E8C4",
+      "heading": "#E9D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        357
+      ],
+      "example": [
+        264,
+        260,
+        252
+      ],
+      "important": [
+        262,
+        252,
+        264
+      ],
+      "tip": [
+        262,
+        262,
+        253
+      ],
+      "warning": [
+        880,
+        838,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        262
+      ],
+      "practice": [
+        593,
+        571,
+        253
+      ],
+      "success": [
+        263,
+        262,
+        252
+      ],
+      "info": [
+        269,
+        245,
+        281
+      ],
+      "note": [
+        905,
+        252,
+        952
+      ],
+      "quote": [
+        884,
+        -168,
+        1372
+      ],
+      "abstract": [
+        707,
+        -74,
+        1069
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        39,
+        21,
+        56
+      ],
+      "example": [
+        55,
+        60,
+        22
+      ],
+      "important": [
+        26,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        51,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        52
+      ],
+      "question": [
+        30,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        43
+      ],
+      "success": [
+        67,
+        58,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        21
+      ],
+      "note": [
+        26,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        59,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        54
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        230,
+        219,
+        240
+      ],
+      "example": [
+        237,
+        240,
+        219
+      ],
+      "important": [
+        221,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        232,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        238
+      ],
+      "question": [
+        224,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        229
+      ],
+      "success": [
+        240,
+        235,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        220
+      ],
+      "note": [
+        222,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        238,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        234
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        171,
+        101,
+        236
+      ],
+      "example": [
+        220,
+        236,
+        101
+      ],
+      "important": [
+        110,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        184,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        222
+      ],
+      "question": [
+        130,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        166
+      ],
+      "success": [
+        236,
+        207,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        103
+      ],
+      "note": [
+        116,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        222,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        195
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-18-cyber-signal",
+    "name": "Cyber Signal — Кибер сигнал — фон",
+    "label": "Cyber Signal — Кибер сигнал — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "linear-gradient(31deg, #1D0830 0%, #3F114B 45%, #18119C 100%)",
+    "dark": "linear-gradient(31deg, #1D0830 0%, #3F114B 45%, #18119C 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-18-cyber-signal",
+    "name": "Cyber Signal — Кибер сигнал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Cyber Signal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

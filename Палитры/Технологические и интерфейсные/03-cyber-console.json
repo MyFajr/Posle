@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-03-cyber-console",
+    "name": "Cyber Console — Кибер консоль",
+    "mood": "Технологические и интерфейсные: Кибер консоль. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#119C80",
+      "#112C4B",
+      "#082530",
+      "#F7F8FC",
+      "#C8ADEB"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-03-cyber-console",
+    "defaultBlocks": "user-blocks-tech-interface-03-cyber-console",
+    "roles": {
+      "en": "#C1D6EB",
+      "letter": "#BFEEEE",
+      "ipa": "#C3C5EA",
+      "translation": "#BFEDE1",
+      "term": "#D3C2EB",
+      "definition": "#E0C8E4",
+      "focus": "#BDEFCA",
+      "secondary": "#E7C6DB",
+      "soft": "#E8C4CA",
+      "heading": "#D7E9F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        856,
+        -92,
+        1295
+      ],
+      "example": [
+        352,
+        346,
+        255
+      ],
+      "important": [
+        262,
+        262,
+        253
+      ],
+      "tip": [
+        696,
+        666,
+        253
+      ],
+      "warning": [
+        756,
+        182,
+        1021
+      ],
+      "question": [
+        262,
+        261,
+        253
+      ],
+      "practice": [
+        952,
+        252,
+        754
+      ],
+      "success": [
+        583,
+        561,
+        253
+      ],
+      "info": [
+        263,
+        262,
+        252
+      ],
+      "note": [
+        816,
+        -154,
+        1266
+      ],
+      "quote": [
+        264,
+        252,
+        263
+      ],
+      "abstract": [
+        264,
+        252,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        46,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        27
+      ],
+      "important": [
+        63,
+        51,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        52
+      ],
+      "warning": [
+        21,
+        26,
+        56
+      ],
+      "question": [
+        60,
+        42,
+        22
+      ],
+      "practice": [
+        34,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        44
+      ],
+      "info": [
+        56,
+        48,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        55
+      ],
+      "quote": [
+        29,
+        63,
+        23
+      ],
+      "abstract": [
+        48,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        234,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        222
+      ],
+      "important": [
+        240,
+        233,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        232
+      ],
+      "warning": [
+        219,
+        222,
+        240
+      ],
+      "question": [
+        240,
+        230,
+        219
+      ],
+      "practice": [
+        225,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        229
+      ],
+      "info": [
+        240,
+        235,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        237
+      ],
+      "quote": [
+        222,
+        240,
+        219
+      ],
+      "abstract": [
+        231,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        200,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        119
+      ],
+      "important": [
+        236,
+        193,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        186
+      ],
+      "warning": [
+        101,
+        121,
+        236
+      ],
+      "question": [
+        236,
+        173,
+        101
+      ],
+      "practice": [
+        137,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        164
+      ],
+      "info": [
+        236,
+        204,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        218
+      ],
+      "quote": [
+        121,
+        236,
+        101
+      ],
+      "abstract": [
+        175,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-03-cyber-console",
+    "name": "Cyber Console — Кибер консоль — фон",
+    "label": "Cyber Console — Кибер консоль — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "conic-gradient(from 46deg at 30% 25%, #082530 0%, #112C4B 30%, #082530 60%, #112C4B 100%)",
+    "dark": "conic-gradient(from 46deg at 30% 25%, #082530 0%, #112C4B 30%, #082530 60%, #112C4B 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-03-cyber-console",
+    "name": "Cyber Console — Кибер консоль — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Cyber Console»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

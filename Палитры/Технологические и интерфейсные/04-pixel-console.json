@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-04-pixel-console",
+    "name": "Pixel Console — Пиксельный консоль",
+    "mood": "Технологические и интерфейсные: Пиксельный консоль. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#119C8C",
+      "#11274B",
+      "#082230",
+      "#F7F8FC",
+      "#CDADEB"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-04-pixel-console",
+    "defaultBlocks": "user-blocks-tech-interface-04-pixel-console",
+    "roles": {
+      "en": "#C1D3EB",
+      "letter": "#BFEAEE",
+      "ipa": "#C3C3EA",
+      "translation": "#BFEDE5",
+      "term": "#D7C2EB",
+      "definition": "#E2C8E4",
+      "focus": "#BDEFCF",
+      "secondary": "#E7C6D8",
+      "soft": "#E8C4C7",
+      "heading": "#D7E7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        842,
+        -54,
+        1257
+      ],
+      "example": [
+        291,
+        288,
+        255
+      ],
+      "important": [
+        263,
+        262,
+        252
+      ],
+      "tip": [
+        639,
+        614,
+        253
+      ],
+      "warning": [
+        742,
+        220,
+        983
+      ],
+      "question": [
+        262,
+        262,
+        253
+      ],
+      "practice": [
+        952,
+        252,
+        625
+      ],
+      "success": [
+        527,
+        508,
+        254
+      ],
+      "info": [
+        263,
+        262,
+        252
+      ],
+      "note": [
+        869,
+        -192,
+        1360
+      ],
+      "quote": [
+        262,
+        252,
+        264
+      ],
+      "abstract": [
+        264,
+        252,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        44,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        24
+      ],
+      "important": [
+        63,
+        54,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        48
+      ],
+      "warning": [
+        21,
+        23,
+        56
+      ],
+      "question": [
+        60,
+        45,
+        22
+      ],
+      "practice": [
+        37,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        41
+      ],
+      "info": [
+        56,
+        51,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        58
+      ],
+      "quote": [
+        26,
+        63,
+        23
+      ],
+      "abstract": [
+        44,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        233,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        220
+      ],
+      "important": [
+        240,
+        235,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        231
+      ],
+      "warning": [
+        219,
+        221,
+        240
+      ],
+      "question": [
+        240,
+        232,
+        219
+      ],
+      "practice": [
+        226,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        227
+      ],
+      "info": [
+        240,
+        237,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        239
+      ],
+      "quote": [
+        221,
+        240,
+        219
+      ],
+      "abstract": [
+        229,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        189,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        107
+      ],
+      "important": [
+        236,
+        204,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        175
+      ],
+      "warning": [
+        101,
+        110,
+        236
+      ],
+      "question": [
+        236,
+        184,
+        101
+      ],
+      "practice": [
+        148,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        153
+      ],
+      "info": [
+        236,
+        216,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        229
+      ],
+      "quote": [
+        110,
+        236,
+        101
+      ],
+      "abstract": [
+        164,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-04-pixel-console",
+    "name": "Pixel Console — Пиксельный консоль — фон",
+    "label": "Pixel Console — Пиксельный консоль — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "linear-gradient(69deg, #082230 0%, #11274B 45%, #119C8C 100%)",
+    "dark": "linear-gradient(69deg, #082230 0%, #11274B 45%, #119C8C 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-04-pixel-console",
+    "name": "Pixel Console — Пиксельный консоль — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pixel Console»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

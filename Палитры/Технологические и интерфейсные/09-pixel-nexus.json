@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-09-pixel-nexus",
+    "name": "Pixel Nexus — Пиксельный связка",
+    "mood": "Технологические и интерфейсные: Пиксельный связка. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#11729C",
+      "#12114B",
+      "#081130",
+      "#F7F8FC",
+      "#E7ADEB"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-09-pixel-nexus",
+    "defaultBlocks": "user-blocks-tech-interface-09-pixel-nexus",
+    "roles": {
+      "en": "#C1C1EB",
+      "letter": "#BFD6EE",
+      "ipa": "#D4C3EA",
+      "translation": "#BFE2ED",
+      "term": "#E8C2EB",
+      "definition": "#E4C8DA",
+      "focus": "#BDEFE4",
+      "secondary": "#E7C6CB",
+      "soft": "#E8D1C4",
+      "heading": "#D7DBF4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        770,
+        144,
+        1060
+      ],
+      "example": [
+        261,
+        261,
+        254
+      ],
+      "important": [
+        264,
+        258,
+        252
+      ],
+      "tip": [
+        352,
+        346,
+        255
+      ],
+      "warning": [
+        952,
+        252,
+        625
+      ],
+      "question": [
+        264,
+        262,
+        252
+      ],
+      "practice": [
+        952,
+        532,
+        252
+      ],
+      "success": [
+        260,
+        260,
+        255
+      ],
+      "info": [
+        264,
+        256,
+        252
+      ],
+      "note": [
+        838,
+        -43,
+        1247
+      ],
+      "quote": [
+        483,
+        89,
+        666
+      ],
+      "abstract": [
+        261,
+        252,
+        264
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        29,
+        56
+      ],
+      "example": [
+        60,
+        36,
+        22
+      ],
+      "important": [
+        56,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        30
+      ],
+      "warning": [
+        33,
+        21,
+        56
+      ],
+      "question": [
+        58,
+        60,
+        22
+      ],
+      "practice": [
+        54,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        26,
+        25
+      ],
+      "info": [
+        46,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        46,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        37
+      ],
+      "abstract": [
+        27,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        224,
+        240
+      ],
+      "example": [
+        240,
+        227,
+        219
+      ],
+      "important": [
+        236,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        222
+      ],
+      "warning": [
+        226,
+        219,
+        240
+      ],
+      "question": [
+        239,
+        240,
+        219
+      ],
+      "practice": [
+        235,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        220,
+        219
+      ],
+      "info": [
+        234,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        232,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        226
+      ],
+      "abstract": [
+        220,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        132,
+        236
+      ],
+      "example": [
+        236,
+        150,
+        101
+      ],
+      "important": [
+        211,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        119
+      ],
+      "warning": [
+        148,
+        101,
+        236
+      ],
+      "question": [
+        231,
+        236,
+        101
+      ],
+      "practice": [
+        204,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        105,
+        101
+      ],
+      "info": [
+        200,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        186,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        148
+      ],
+      "abstract": [
+        107,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-09-pixel-nexus",
+    "name": "Pixel Nexus — Пиксельный связка — фон",
+    "label": "Pixel Nexus — Пиксельный связка — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 85% 15%, #11729C 0%, transparent 45%), linear-gradient(184deg, #12114B 0%, #081130 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #11729C 0%, transparent 45%), linear-gradient(184deg, #12114B 0%, #081130 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-09-pixel-nexus",
+    "name": "Pixel Nexus — Пиксельный связка — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pixel Nexus»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
