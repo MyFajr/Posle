@@ -25,9 +25,9 @@
       "translation": "#D8FFE8",
       "term": "#FFE5F0",
       "definition": "#F0F5FB",
-      "focus": "#FFF5FA",
-      "secondary": "#F2F4FF",
-      "soft": "#E8FFE8",
+      "focus": "#FFFFFF",
+      "secondary": "#F8FBFF",
+      "soft": "#F2FFF4",
       "heading": "#FFFFFF",
       "ink": "#F7F8FF"
     },
