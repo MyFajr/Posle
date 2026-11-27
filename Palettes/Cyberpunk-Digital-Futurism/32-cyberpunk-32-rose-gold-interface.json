@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-32-rose-gold-interface",
     "defaultBlocks": "blocks-cyberpunk-32-rose-gold-interface",
     "roles": {
-      "en": "#FDE7DE",
-      "letter": "#FDE5DB",
-      "ipa": "#C49495",
-      "translation": "#FCE9E1",
-      "term": "#FEE3D7",
-      "definition": "#CBA3A5",
-      "focus": "#FEE3D7",
-      "secondary": "#CFABAD",
-      "soft": "#FCEAE4",
-      "heading": "#FEE2D6",
-      "ink": "#F5F7FF"
+      "en": "#FFFAF8",
+      "letter": "#FFFAF8",
+      "ipa": "#F3EAEA",
+      "translation": "#FEFBF9",
+      "term": "#FFF9F7",
+      "definition": "#F5EDED",
+      "focus": "#FFF9F7",
+      "secondary": "#F5EEEF",
+      "soft": "#FEFBFA",
+      "heading": "#FFF9F7",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
