@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-14-graphite-hologram",
     "defaultBlocks": "blocks-cyberpunk-14-graphite-hologram",
     "roles": {
-      "en": "#D5E1F7",
-      "letter": "#D2DFF6",
-      "ipa": "#5B6373",
-      "translation": "#D9E4F8",
-      "term": "#CFDCF5",
-      "definition": "#727988",
-      "focus": "#CFDCF5",
-      "secondary": "#7E8593",
-      "soft": "#DBE6F8",
-      "heading": "#CDDBF5",
-      "ink": "#F5F7FF"
+      "en": "#F7F9FD",
+      "letter": "#F6F9FD",
+      "ipa": "#DEE0E3",
+      "translation": "#F7FAFE",
+      "term": "#F5F8FD",
+      "definition": "#E3E4E7",
+      "focus": "#F5F8FD",
+      "secondary": "#E5E7E9",
+      "soft": "#F8FAFE",
+      "heading": "#F5F8FD",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
