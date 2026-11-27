@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        74,
-        173,
-        171
+        210,
+        235,
+        234
       ],
       "example": [
-        200,
-        254,
-        238
+        241,
+        255,
+        251
       ],
       "important": [
-        88,
-        179,
-        178
+        213,
+        236,
+        236
       ],
       "tip": [
-        204,
-        254,
-        240
+        242,
+        255,
+        251
       ],
       "warning": [
-        74,
-        173,
-        171
+        210,
+        235,
+        234
       ],
       "question": [
-        200,
-        254,
-        238
+        241,
+        255,
+        251
       ],
       "practice": [
-        95,
-        182,
-        182
+        215,
+        237,
+        237
       ],
       "success": [
-        206,
-        253,
-        241
+        243,
+        255,
+        252
       ],
       "info": [
-        74,
-        173,
-        171
+        210,
+        235,
+        234
       ],
       "note": [
-        200,
-        254,
-        238
+        241,
+        255,
+        251
       ],
       "quote": [
-        83,
-        177,
-        176
+        212,
+        236,
+        235
       ],
       "abstract": [
-        202,
-        254,
-        239
+        242,
+        255,
+        251
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Tropical Lagoon — Тропическая лагуна — фон",
     "label": "Tropical Lagoon — Тропическая лагуна — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(7,143,139,0.24) 0%, rgba(7,143,139,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(182,255,232,0.2) 0%, rgba(182,255,232,0.08) 26%, transparent 62%), linear-gradient(137deg, #081B22 0%, #08282E 48%, #08131B 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(7,143,139,0.24) 0%, rgba(7,143,139,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(182,255,232,0.2) 0%, rgba(182,255,232,0.08) 26%, transparent 62%), linear-gradient(137deg, #081B22 0%, #08282E 48%, #08131B 100%)",
+    "light": "radial-gradient(ellipse at 72% 41%, rgba(7,143,139,0.24) 0%, rgba(7,143,139,0.1) 28%, transparent 65%), linear-gradient(155deg, transparent 34%, rgba(182,255,232,0.06) 45%, rgba(182,255,232,0.22) 50%, rgba(182,255,232,0.06) 55%, transparent 66%), linear-gradient(228deg, #081820 0%, #0A0D17 52%, #121a21 100%)",
+    "dark": "radial-gradient(ellipse at 72% 41%, rgba(7,143,139,0.24) 0%, rgba(7,143,139,0.1) 28%, transparent 65%), linear-gradient(155deg, transparent 34%, rgba(182,255,232,0.06) 45%, rgba(182,255,232,0.22) 50%, rgba(182,255,232,0.06) 55%, transparent 66%), linear-gradient(228deg, #081820 0%, #0A0D17 52%, #121a21 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
