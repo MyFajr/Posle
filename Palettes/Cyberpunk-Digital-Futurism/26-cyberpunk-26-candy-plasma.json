@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-26-candy-plasma",
+    "name": "Candy Plasma — Конфетная плазма",
+    "mood": "Киберпанк и цифровой футуризм: конфетная плазма, неоновое свечение и цифровая глубина.",
+    "description": "Авторская палитра ESDS. Фон — главный слой: тёмная хроматическая основа, цветовые световые поля и направленный цифровой градиент. Текстовые роли и блоки контрастны; оформление не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#C64FAD",
+      "#70D8FF",
+      "#1F1326",
+      "#321A36",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-26-candy-plasma",
+    "defaultBlocks": "blocks-cyberpunk-26-candy-plasma",
+    "roles": {
+      "en": "#93E1FF",
+      "letter": "#8BDFFF",
+      "ipa": "#D071BD",
+      "translation": "#9EE4FF",
+      "term": "#80DCFF",
+      "definition": "#D686C7",
+      "focus": "#80DCFF",
+      "secondary": "#D990CC",
+      "soft": "#A6E6FF",
+      "heading": "#7BDBFF",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        198,
+        79,
+        173
+      ],
+      "example": [
+        112,
+        216,
+        255
+      ],
+      "important": [
+        202,
+        93,
+        180
+      ],
+      "tip": [
+        123,
+        219,
+        255
+      ],
+      "warning": [
+        198,
+        79,
+        173
+      ],
+      "question": [
+        112,
+        216,
+        255
+      ],
+      "practice": [
+        204,
+        100,
+        183
+      ],
+      "success": [
+        128,
+        220,
+        255
+      ],
+      "info": [
+        198,
+        79,
+        173
+      ],
+      "note": [
+        112,
+        216,
+        255
+      ],
+      "quote": [
+        200,
+        88,
+        177
+      ],
+      "abstract": [
+        119,
+        218,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        83,
+        38,
+        80
+      ],
+      "example": [
+        64,
+        68,
+        98
+      ],
+      "important": [
+        83,
+        41,
+        82
+      ],
+      "tip": [
+        66,
+        68,
+        98
+      ],
+      "warning": [
+        83,
+        38,
+        80
+      ],
+      "question": [
+        64,
+        68,
+        98
+      ],
+      "practice": [
+        84,
+        42,
+        82
+      ],
+      "success": [
+        67,
+        69,
+        98
+      ],
+      "info": [
+        83,
+        38,
+        80
+      ],
+      "note": [
+        64,
+        68,
+        98
+      ],
+      "quote": [
+        83,
+        40,
+        81
+      ],
+      "abstract": [
+        65,
+        68,
+        98
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        212,
+        127,
+        196
+      ],
+      "example": [
+        150,
+        226,
+        255
+      ],
+      "important": [
+        215,
+        137,
+        201
+      ],
+      "tip": [
+        158,
+        228,
+        255
+      ],
+      "warning": [
+        212,
+        127,
+        196
+      ],
+      "question": [
+        150,
+        226,
+        255
+      ],
+      "practice": [
+        216,
+        142,
+        203
+      ],
+      "success": [
+        161,
+        228,
+        255
+      ],
+      "info": [
+        212,
+        127,
+        196
+      ],
+      "note": [
+        150,
+        226,
+        255
+      ],
+      "quote": [
+        213,
+        133,
+        199
+      ],
+      "abstract": [
+        155,
+        227,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        203,
+        93,
+        180
+      ],
+      "example": [
+        123,
+        219,
+        255
+      ],
+      "important": [
+        206,
+        106,
+        186
+      ],
+      "tip": [
+        134,
+        222,
+        255
+      ],
+      "warning": [
+        203,
+        93,
+        180
+      ],
+      "question": [
+        123,
+        219,
+        255
+      ],
+      "practice": [
+        208,
+        112,
+        189
+      ],
+      "success": [
+        138,
+        223,
+        255
+      ],
+      "info": [
+        203,
+        93,
+        180
+      ],
+      "note": [
+        123,
+        219,
+        255
+      ],
+      "quote": [
+        204,
+        101,
+        183
+      ],
+      "abstract": [
+        130,
+        221,
+        255
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-26-candy-plasma",
+    "name": "Candy Plasma — Конфетная плазма — фон",
+    "label": "Candy Plasma — Конфетная плазма — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(198,79,173,0.24) 0%, rgba(198,79,173,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(112,216,255,0.2) 0%, rgba(112,216,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #1F1326 0%, #321A36 48%, #130F1D 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(198,79,173,0.24) 0%, rgba(198,79,173,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(112,216,255,0.2) 0%, rgba(112,216,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #1F1326 0%, #321A36 48%, #130F1D 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-26-candy-plasma",
+    "name": "Candy Plasma — Конфетная плазма — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом и выразительными рамками.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
