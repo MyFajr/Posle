@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-24-copper-timber",
+    "name": "Copper Timber — Медный лес",
+    "mood": "Материалы и фактуры: Медный лес. Градиентный фон с эффектом «light-shaft».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#2F7F63",
+      "#20313C",
+      "#112427",
+      "#F7F8FC",
+      "#BFADEB"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-24-copper-timber",
+    "defaultBlocks": "user-blocks-materials-textures-24-copper-timber",
+    "roles": {
+      "en": "#C1DDEB",
+      "letter": "#BFEEE7",
+      "ipa": "#C3CBEA",
+      "translation": "#BFEDDA",
+      "term": "#CDC2EB",
+      "definition": "#DCC8E4",
+      "focus": "#BDEFC3",
+      "secondary": "#E7C6E0",
+      "soft": "#E8C4CF",
+      "heading": "#D7EDF4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        882,
+        -161,
+        1365
+      ],
+      "example": [
+        455,
+        442,
+        254
+      ],
+      "important": [
+        262,
+        261,
+        253
+      ],
+      "tip": [
+        803,
+        767,
+        252
+      ],
+      "warning": [
+        781,
+        113,
+        1091
+      ],
+      "question": [
+        261,
+        261,
+        254
+      ],
+      "practice": [
+        905,
+        252,
+        952
+      ],
+      "success": [
+        686,
+        657,
+        253
+      ],
+      "info": [
+        262,
+        262,
+        253
+      ],
+      "note": [
+        721,
+        -85,
+        1095
+      ],
+      "quote": [
+        264,
+        252,
+        259
+      ],
+      "abstract": [
+        264,
+        255,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        52,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        33
+      ],
+      "important": [
+        63,
+        45,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        58
+      ],
+      "warning": [
+        21,
+        31,
+        56
+      ],
+      "question": [
+        60,
+        36,
+        22
+      ],
+      "practice": [
+        28,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        51
+      ],
+      "info": [
+        56,
+        42,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        49
+      ],
+      "quote": [
+        35,
+        63,
+        23
+      ],
+      "abstract": [
+        54,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        237,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        225
+      ],
+      "important": [
+        240,
+        230,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        235
+      ],
+      "warning": [
+        219,
+        225,
+        240
+      ],
+      "question": [
+        240,
+        227,
+        219
+      ],
+      "practice": [
+        222,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        232
+      ],
+      "info": [
+        240,
+        232,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        234
+      ],
+      "quote": [
+        225,
+        240,
+        219
+      ],
+      "abstract": [
+        234,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        220,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        139
+      ],
+      "important": [
+        236,
+        173,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        207
+      ],
+      "warning": [
+        101,
+        141,
+        236
+      ],
+      "question": [
+        236,
+        153,
+        101
+      ],
+      "practice": [
+        116,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        184
+      ],
+      "info": [
+        236,
+        184,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        198
+      ],
+      "quote": [
+        141,
+        236,
+        101
+      ],
+      "abstract": [
+        195,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-24-copper-timber",
+    "name": "Copper Timber — Медный лес — фон",
+    "label": "Copper Timber — Медный лес — фон",
+    "group": "Материалы и фактуры",
+    "light": "linear-gradient(160deg, transparent 0%, #2F7F63 30%, transparent 42%), linear-gradient(169deg, #20313C 0%, #112427 100%)",
+    "dark": "linear-gradient(160deg, transparent 0%, #2F7F63 30%, transparent 42%), linear-gradient(169deg, #20313C 0%, #112427 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-24-copper-timber",
+    "name": "Copper Timber — Медный лес — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Copper Timber»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

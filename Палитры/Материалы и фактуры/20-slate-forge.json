@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-20-slate-forge",
+    "name": "Slate Forge — Сланцевый горн",
+    "mood": "Материалы и фактуры: Сланцевый горн. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#2F7F3D",
+      "#203C39",
+      "#11271F",
+      "#F7F8FC",
+      "#ADB9EB"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-20-slate-forge",
+    "defaultBlocks": "user-blocks-materials-textures-20-slate-forge",
+    "roles": {
+      "en": "#C1EBE6",
+      "letter": "#BFEED1",
+      "ipa": "#C3DDEA",
+      "translation": "#BFEDC5",
+      "term": "#C2C9EB",
+      "definition": "#CFC8E4",
+      "focus": "#CFEFBD",
+      "secondary": "#DEC6E7",
+      "soft": "#E8C4E0",
+      "heading": "#D7F4ED",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        678,
+        -54,
+        1018
+      ],
+      "example": [
+        778,
+        743,
+        252
+      ],
+      "important": [
+        260,
+        260,
+        255
+      ],
+      "tip": [
+        952,
+        508,
+        252
+      ],
+      "warning": [
+        861,
+        -106,
+        1309
+      ],
+      "question": [
+        317,
+        312,
+        255
+      ],
+      "practice": [
+        790,
+        89,
+        1115
+      ],
+      "success": [
+        952,
+        777,
+        252
+      ],
+      "info": [
+        261,
+        260,
+        254
+      ],
+      "note": [
+        417,
+        137,
+        546
+      ],
+      "quote": [
+        264,
+        256,
+        252
+      ],
+      "abstract": [
+        263,
+        262,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        44
+      ],
+      "example": [
+        60,
+        22,
+        50
+      ],
+      "important": [
+        63,
+        26,
+        23
+      ],
+      "tip": [
+        56,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        48,
+        56
+      ],
+      "question": [
+        60,
+        22,
+        25
+      ],
+      "practice": [
+        23,
+        37,
+        63
+      ],
+      "success": [
+        63,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        26,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        31
+      ],
+      "quote": [
+        54,
+        63,
+        23
+      ],
+      "abstract": [
+        67,
+        60,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        233
+      ],
+      "example": [
+        240,
+        219,
+        235
+      ],
+      "important": [
+        240,
+        221,
+        219
+      ],
+      "tip": [
+        235,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        235,
+        240
+      ],
+      "question": [
+        240,
+        219,
+        221
+      ],
+      "practice": [
+        219,
+        226,
+        240
+      ],
+      "success": [
+        238,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        222,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        224
+      ],
+      "quote": [
+        235,
+        240,
+        219
+      ],
+      "abstract": [
+        240,
+        236,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        189
+      ],
+      "example": [
+        236,
+        101,
+        202
+      ],
+      "important": [
+        236,
+        110,
+        101
+      ],
+      "tip": [
+        202,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        204,
+        236
+      ],
+      "question": [
+        236,
+        101,
+        112
+      ],
+      "practice": [
+        101,
+        148,
+        236
+      ],
+      "success": [
+        225,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        121,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        134
+      ],
+      "quote": [
+        204,
+        236,
+        101
+      ],
+      "abstract": [
+        236,
+        213,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-20-slate-forge",
+    "name": "Slate Forge — Сланцевый горн — фон",
+    "label": "Slate Forge — Сланцевый горн — фон",
+    "group": "Материалы и фактуры",
+    "light": "radial-gradient(ellipse at 50% 50%, #203C39 0%, #11271F 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #203C39 0%, #11271F 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-20-slate-forge",
+    "name": "Slate Forge — Сланцевый горн — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Slate Forge»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

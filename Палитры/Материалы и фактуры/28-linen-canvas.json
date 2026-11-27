@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-28-linen-canvas",
+    "name": "Linen Canvas — Льняной холст",
+    "mood": "Материалы и фактуры: Льняной холст. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#2F757F",
+      "#20243C",
+      "#111A27",
+      "#F7F8FC",
+      "#DBADEB"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-28-linen-canvas",
+    "defaultBlocks": "user-blocks-materials-textures-28-linen-canvas",
+    "roles": {
+      "en": "#C1C9EB",
+      "letter": "#BFDFEE",
+      "ipa": "#CCC3EA",
+      "translation": "#BFEBED",
+      "term": "#E0C2EB",
+      "definition": "#E4C8DF",
+      "focus": "#BDEFDA",
+      "secondary": "#E7C6D1",
+      "soft": "#E8CAC4",
+      "heading": "#D7E0F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        801,
+        57,
+        1146
+      ],
+      "example": [
+        261,
+        260,
+        254
+      ],
+      "important": [
+        264,
+        263,
+        252
+      ],
+      "tip": [
+        481,
+        465,
+        254
+      ],
+      "warning": [
+        952,
+        252,
+        917
+      ],
+      "question": [
+        263,
+        262,
+        252
+      ],
+      "practice": [
+        952,
+        252,
+        252
+      ],
+      "success": [
+        363,
+        355,
+        254
+      ],
+      "info": [
+        264,
+        261,
+        252
+      ],
+      "note": [
+        870,
+        -130,
+        1334
+      ],
+      "quote": [
+        364,
+        175,
+        452
+      ],
+      "abstract": [
+        264,
+        252,
+        261
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        35,
+        56
+      ],
+      "example": [
+        60,
+        29,
+        22
+      ],
+      "important": [
+        63,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        38
+      ],
+      "warning": [
+        27,
+        21,
+        56
+      ],
+      "question": [
+        60,
+        54,
+        22
+      ],
+      "practice": [
+        47,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        31
+      ],
+      "info": [
+        53,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        53,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        30
+      ],
+      "abstract": [
+        35,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        228,
+        240
+      ],
+      "example": [
+        240,
+        223,
+        219
+      ],
+      "important": [
+        240,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        226
+      ],
+      "warning": [
+        223,
+        219,
+        240
+      ],
+      "question": [
+        240,
+        237,
+        219
+      ],
+      "practice": [
+        231,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        222
+      ],
+      "info": [
+        238,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        236,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        223
+      ],
+      "abstract": [
+        224,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        157,
+        236
+      ],
+      "example": [
+        236,
+        125,
+        101
+      ],
+      "important": [
+        236,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        144
+      ],
+      "warning": [
+        123,
+        101,
+        236
+      ],
+      "question": [
+        236,
+        216,
+        101
+      ],
+      "practice": [
+        180,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        121
+      ],
+      "info": [
+        225,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        211,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        123
+      ],
+      "abstract": [
+        132,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-28-linen-canvas",
+    "name": "Linen Canvas — Льняной холст — фон",
+    "label": "Linen Canvas — Льняной холст — фон",
+    "group": "Материалы и фактуры",
+    "light": "conic-gradient(from 351deg at 70% 70%, #111A27 0%, #20243C 25%, #2F757F 50%, #20243C 75%, #111A27 100%)",
+    "dark": "conic-gradient(from 351deg at 70% 70%, #111A27 0%, #20243C 25%, #2F757F 50%, #20243C 75%, #111A27 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-28-linen-canvas",
+    "name": "Linen Canvas — Льняной холст — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Linen Canvas»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
