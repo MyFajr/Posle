@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-19-frozen-lavender",
     "defaultBlocks": "blocks-cyberpunk-19-frozen-lavender",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#D1C9F6",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#D6D1F8",
-      "focus": "#FEFEFF",
-      "secondary": "#D9D4F8",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#F6F4FD",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#F7F6FE",
+      "focus": "#FFFFFF",
+      "secondary": "#F7F6FE",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
