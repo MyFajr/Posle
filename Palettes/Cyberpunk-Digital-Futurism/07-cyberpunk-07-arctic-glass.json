@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-07-arctic-glass",
     "defaultBlocks": "blocks-cyberpunk-07-arctic-glass",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#B6DFF0",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#C0E3F2",
-      "focus": "#FEFEFF",
-      "secondary": "#C5E5F3",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#F0F9FC",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#F2F9FC",
+      "focus": "#FFFFFF",
+      "secondary": "#F3FAFD",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
