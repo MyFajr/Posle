@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-33-neon-lime-black",
     "defaultBlocks": "blocks-cyberpunk-33-neon-lime-black",
     "roles": {
-      "en": "#DAFE42",
-      "letter": "#D8FE33",
-      "ipa": "#3F4B3B",
-      "translation": "#DDFD57",
-      "term": "#D5FE1F",
-      "definition": "#5B6558",
-      "focus": "#D5FE1F",
-      "secondary": "#687267",
-      "soft": "#E0FD66",
-      "heading": "#D3FF14",
-      "ink": "#F5F7FF"
+      "en": "#F8FFD9",
+      "letter": "#F7FFD6",
+      "ipa": "#D9DBD8",
+      "translation": "#F8FFDD",
+      "term": "#F7FFD2",
+      "definition": "#DEE0DE",
+      "focus": "#F7FFD2",
+      "secondary": "#E1E3E1",
+      "soft": "#F9FFE0",
+      "heading": "#F6FFD0",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
