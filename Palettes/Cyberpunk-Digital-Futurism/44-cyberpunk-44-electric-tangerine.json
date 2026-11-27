@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-44-electric-tangerine",
     "defaultBlocks": "blocks-cyberpunk-44-electric-tangerine",
     "roles": {
-      "en": "#FDC764",
-      "letter": "#FDC358",
-      "ipa": "#B6623B",
-      "translation": "#FCCC75",
-      "term": "#FEBD47",
-      "definition": "#C07958",
-      "focus": "#FEBD47",
-      "secondary": "#C58467",
-      "soft": "#FCD182",
-      "heading": "#FEBB3F",
-      "ink": "#F5F7FF"
+      "en": "#FFF4E0",
+      "letter": "#FFF3DE",
+      "ipa": "#F0E0D8",
+      "translation": "#FEF5E3",
+      "term": "#FFF2DA",
+      "definition": "#F2E4DE",
+      "focus": "#FFF2DA",
+      "secondary": "#F3E6E1",
+      "soft": "#FEF6E6",
+      "heading": "#FFF1D9",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
