@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-21-ruby-glass",
     "defaultBlocks": "blocks-cyberpunk-21-ruby-glass",
     "roles": {
-      "en": "#FDC3CB",
-      "letter": "#FDBFC7",
-      "ipa": "#C46182",
-      "translation": "#FCC9D1",
-      "term": "#FEB9C1",
-      "definition": "#CB7895",
-      "focus": "#FEB9C1",
-      "secondary": "#CF849E",
-      "soft": "#FCCED5",
-      "heading": "#FEB6BF",
-      "ink": "#F5F7FF"
+      "en": "#FFF3F5",
+      "letter": "#FFF2F4",
+      "ipa": "#F3DFE6",
+      "translation": "#FEF4F6",
+      "term": "#FFF1F3",
+      "definition": "#F5E4EA",
+      "focus": "#FFF1F3",
+      "secondary": "#F5E6EC",
+      "soft": "#FEF5F7",
+      "heading": "#FFF0F2",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
