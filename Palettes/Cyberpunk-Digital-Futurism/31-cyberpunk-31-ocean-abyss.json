@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-31-ocean-abyss",
     "defaultBlocks": "blocks-cyberpunk-31-ocean-abyss",
     "roles": {
-      "en": "#5CA3CA",
-      "letter": "#4F9CC6",
-      "ipa": "#3E6F86",
-      "translation": "#6CACD0",
-      "term": "#3E92C1",
-      "definition": "#5A8498",
-      "focus": "#3E92C1",
-      "secondary": "#688EA1",
-      "soft": "#79B3D4",
-      "heading": "#368DBE",
-      "ink": "#F5F7FF"
+      "en": "#DEEDF4",
+      "letter": "#DCEBF4",
+      "ipa": "#D8E2E7",
+      "translation": "#E2EEF6",
+      "term": "#D8E9F3",
+      "definition": "#DEE6EA",
+      "focus": "#D8E9F3",
+      "secondary": "#E1E8EC",
+      "soft": "#E4F0F6",
+      "heading": "#D7E8F2",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
