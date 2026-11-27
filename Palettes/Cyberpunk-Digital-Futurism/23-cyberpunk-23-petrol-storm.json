@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        97,
-        151,
-        148
+        216,
+        229,
+        228
       ],
       "example": [
-        129,
         224,
-        215
+        247,
+        245
       ],
       "important": [
-        109,
-        159,
-        157
+        219,
+        231,
+        231
       ],
       "tip": [
-        138,
         226,
-        218
+        248,
+        246
       ],
       "warning": [
-        97,
-        151,
-        148
+        216,
+        229,
+        228
       ],
       "question": [
-        129,
         224,
-        215
+        247,
+        245
       ],
       "practice": [
-        115,
-        163,
-        161
+        220,
+        232,
+        232
       ],
       "success": [
-        143,
         227,
-        220
+        248,
+        246
       ],
       "info": [
-        97,
-        151,
-        148
+        216,
+        229,
+        228
       ],
       "note": [
-        129,
         224,
-        215
+        247,
+        245
       ],
       "quote": [
-        104,
-        156,
-        153
+        217,
+        230,
+        230
       ],
       "abstract": [
-        135,
-        226,
-        217
+        225,
+        248,
+        246
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Petrol Storm — Нефтяной шторм — фон",
     "label": "Petrol Storm — Нефтяной шторм — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(38,112,107,0.24) 0%, rgba(38,112,107,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(83,214,199,0.2) 0%, rgba(83,214,199,0.08) 26%, transparent 62%), linear-gradient(137deg, #0C171E 0%, #0F2127 48%, #0A1119 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(38,112,107,0.24) 0%, rgba(38,112,107,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(83,214,199,0.2) 0%, rgba(83,214,199,0.08) 26%, transparent 62%), linear-gradient(137deg, #0C171E 0%, #0F2127 48%, #0A1119 100%)",
+    "light": "radial-gradient(ellipse at 32% 61%, rgba(38,112,107,0.24) 0%, rgba(38,112,107,0.1) 28%, transparent 65%), linear-gradient(135deg, transparent 34%, rgba(83,214,199,0.06) 45%, rgba(83,214,199,0.22) 50%, rgba(83,214,199,0.06) 55%, transparent 66%), linear-gradient(208deg, #0b151d 0%, #0A0D17 52%, #0d171f 100%)",
+    "dark": "radial-gradient(ellipse at 32% 61%, rgba(38,112,107,0.24) 0%, rgba(38,112,107,0.1) 28%, transparent 65%), linear-gradient(135deg, transparent 34%, rgba(83,214,199,0.06) 45%, rgba(83,214,199,0.22) 50%, rgba(83,214,199,0.06) 55%, transparent 66%), linear-gradient(208deg, #0b151d 0%, #0A0D17 52%, #0d171f 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
