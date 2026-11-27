@@ -1,10 +1,11 @@
 {
-  "type": "esds-palette-collection",
-  "kind": "palette",
-  "name": "Современные направления и специальные стили — 30 палитр",
+  "type": "esds-theme-pack-collection",
+  "kind": "theme-pack",
+  "name": "Современные направления и специальные стили — 30 дизайнерских наборов",
   "categories": [
     "Современные направления и специальные стили"
   ],
   "itemCount": 30,
-  "note": "30 individual ESDS schemaVersion 5 palette files. Fixed colors across Obsidian light/dark modes; each includes 11 color roles, 12 callout styles, block styling and the 30 universal ESDS semantic classes."
+  "compatibility": "ESDS 0.9.22",
+  "note": "Справочный файл коллекции. Не импортировать как палитру или дизайнерский набор. Каждый из 30 отдельных JSON-файлов — самостоятельный esds-theme-pack (schemaVersion 1) с палитрой, совместимым CSS-фоном и стилем учебных блоков."
 }
