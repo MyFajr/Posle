@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-13-peach-nebula",
     "defaultBlocks": "blocks-cyberpunk-13-peach-nebula",
     "roles": {
-      "en": "#FDE8D4",
-      "letter": "#FDE6D1",
-      "ipa": "#E1B4A2",
-      "translation": "#FCE9D9",
-      "term": "#FEE4CC",
-      "definition": "#E5BEB0",
-      "focus": "#FEE4CC",
-      "secondary": "#E6C3B7",
-      "soft": "#FCEBDC",
-      "heading": "#FEE3CA",
-      "ink": "#F5F7FF"
+      "en": "#FFFAF6",
+      "letter": "#FFFAF6",
+      "ipa": "#F9F0EC",
+      "translation": "#FEFBF7",
+      "term": "#FFFAF5",
+      "definition": "#FAF2EF",
+      "focus": "#FFFAF5",
+      "secondary": "#FAF3F1",
+      "soft": "#FEFBF8",
+      "heading": "#FFF9F4",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
