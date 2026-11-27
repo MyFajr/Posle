@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        123,
-        87,
-        128
+        222,
+        213,
+        223
       ],
       "example": [
-        235,
-        187,
-        227
+        250,
+        238,
+        248
       ],
       "important": [
-        133,
-        100,
-        138
+        225,
+        216,
+        226
       ],
       "tip": [
-        236,
-        192,
-        229
+        250,
+        239,
+        249
       ],
       "warning": [
-        123,
-        87,
-        128
+        222,
+        213,
+        223
       ],
       "question": [
-        235,
-        187,
-        227
+        250,
+        238,
+        248
       ],
       "practice": [
-        138,
-        106,
-        143
-      ],
-      "success": [
-        237,
-        195,
-        231
-      ],
-      "info": [
-        123,
-        87,
-        128
-      ],
-      "note": [
-        235,
-        187,
+        226,
+        218,
         227
       ],
+      "success": [
+        251,
+        240,
+        249
+      ],
+      "info": [
+        222,
+        213,
+        223
+      ],
+      "note": [
+        250,
+        238,
+        248
+      ],
       "quote": [
-        130,
-        94,
-        135
+        224,
+        215,
+        225
       ],
       "abstract": [
-        236,
-        190,
-        228
+        250,
+        239,
+        248
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Violet Velvet — Фиолетовый бархат — фон",
     "label": "Violet Velvet — Фиолетовый бархат — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(231,162,216,0.2) 0%, rgba(231,162,216,0.08) 26%, transparent 62%), linear-gradient(137deg, #100C1B 0%, #170E21 48%, #0C0C18 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(231,162,216,0.2) 0%, rgba(231,162,216,0.08) 26%, transparent 62%), linear-gradient(137deg, #100C1B 0%, #170E21 48%, #0C0C18 100%)",
+    "light": "radial-gradient(ellipse at 55% 12%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.1) 28%, transparent 65%), linear-gradient(118deg, transparent 34%, rgba(231,162,216,0.06) 45%, rgba(231,162,216,0.22) 50%, rgba(231,162,216,0.06) 55%, transparent 66%), linear-gradient(191deg, #0f0c1a 0%, #0A0D17 52%, #151420 100%)",
+    "dark": "radial-gradient(ellipse at 55% 12%, rgba(75,23,79,0.24) 0%, rgba(75,23,79,0.1) 28%, transparent 65%), linear-gradient(118deg, transparent 34%, rgba(231,162,216,0.06) 45%, rgba(231,162,216,0.22) 50%, rgba(231,162,216,0.06) 55%, transparent 66%), linear-gradient(191deg, #0f0c1a 0%, #0A0D17 52%, #151420 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
