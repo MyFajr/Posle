@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#31D6C7",
-      "secondary": "#8B72F5",
-      "soft": "#E56BAE",
+      "focus": "#B9F1EC",
+      "secondary": "#D8CFFC",
+      "soft": "#F6CDE3",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Aurora Velvet — фон",
     "label": "Aurora Velvet — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#31D6C766 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#8B72F555 0%,transparent 42%),linear-gradient(135deg,#071B2A,#102E42 52%,#164A55),repeating-linear-gradient(35deg,transparent 0 39px,#E56BAE12 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#31D6C766 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#8B72F555 0%,transparent 42%),linear-gradient(135deg,#071B2A,#102E42 52%,#164A55),repeating-linear-gradient(35deg,transparent 0 39px,#E56BAE12 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#31D6C733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#8B72F52E 0%,transparent 42%),linear-gradient(135deg,#071B2A,#102E42 52%,#164A55),repeating-linear-gradient(35deg,transparent 0 39px,#E56BAE0D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#31D6C733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#8B72F52E 0%,transparent 42%),linear-gradient(135deg,#071B2A,#102E42 52%,#164A55),repeating-linear-gradient(35deg,transparent 0 39px,#E56BAE0D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

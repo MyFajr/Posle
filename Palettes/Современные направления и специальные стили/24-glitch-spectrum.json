@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#FF4F78",
-      "secondary": "#52E8F0",
-      "soft": "#B18AFF",
+      "focus": "#FFC3D1",
+      "secondary": "#C4F7FA",
+      "soft": "#E4D7FF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Glitch Spectrum — фон",
     "label": "Glitch Spectrum — фон",
     "group": "Современные направления и специальные стили",
-    "light": "linear-gradient(90deg,transparent 0 18%,#FF4F7844 18% 21%,transparent 21% 76%,#52E8F044 76% 79%,transparent 79%),radial-gradient(ellipse at 25% 20%,#B18AFF66 0%,transparent 45%),linear-gradient(135deg,#0B1020,#19152E,#25203B)",
-    "dark": "linear-gradient(90deg,transparent 0 18%,#FF4F7844 18% 21%,transparent 21% 76%,#52E8F044 76% 79%,transparent 79%),radial-gradient(ellipse at 25% 20%,#B18AFF66 0%,transparent 45%),linear-gradient(135deg,#0B1020,#19152E,#25203B)",
+    "light": "linear-gradient(90deg,transparent 0 18%,#FF4F7833 18% 21%,transparent 21% 76%,#52E8F033 76% 79%,transparent 79%),radial-gradient(ellipse at 25% 20%,#B18AFF33 0%,transparent 45%),linear-gradient(135deg,#0B1020,#19152E,#25203B)",
+    "dark": "linear-gradient(90deg,transparent 0 18%,#FF4F7833 18% 21%,transparent 21% 76%,#52E8F033 76% 79%,transparent 79%),radial-gradient(ellipse at 25% 20%,#B18AFF33 0%,transparent 45%),linear-gradient(135deg,#0B1020,#19152E,#25203B)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

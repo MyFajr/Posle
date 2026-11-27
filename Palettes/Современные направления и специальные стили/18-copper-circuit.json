@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#F0A05C",
-      "secondary": "#E6C16D",
-      "soft": "#F27652",
+      "focus": "#FADFC8",
+      "secondary": "#F7EACD",
+      "soft": "#FBD0C4",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Copper Circuit — фон",
     "label": "Copper Circuit — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#F0A05C66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#E6C16D55 0%,transparent 42%),linear-gradient(135deg,#21150F,#3A2117 52%,#56301D),repeating-linear-gradient(35deg,transparent 0 39px,#F2765212 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#F0A05C66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#E6C16D55 0%,transparent 42%),linear-gradient(135deg,#21150F,#3A2117 52%,#56301D),repeating-linear-gradient(35deg,transparent 0 39px,#F2765212 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#F0A05C33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#E6C16D2E 0%,transparent 42%),linear-gradient(135deg,#21150F,#3A2117 52%,#56301D),repeating-linear-gradient(35deg,transparent 0 39px,#F276520D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#F0A05C33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#E6C16D2E 0%,transparent 42%),linear-gradient(135deg,#21150F,#3A2117 52%,#56301D),repeating-linear-gradient(35deg,transparent 0 39px,#F276520D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

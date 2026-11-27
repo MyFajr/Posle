@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#E7BF75",
-      "secondary": "#D68E78",
-      "soft": "#A9A1D8",
+      "focus": "#F7E9D0",
+      "secondary": "#F1D9D1",
+      "soft": "#E2DFF2",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Art Deco Nocturne — фон",
     "label": "Art Deco Nocturne — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 50% 0%,#E7BF7566 0%,transparent 45%),repeating-linear-gradient(90deg,transparent 0 34px,#E7BF7512 35px 36px),linear-gradient(145deg,#17131F,#2A2030,#403044)",
-    "dark": "radial-gradient(ellipse at 50% 0%,#E7BF7566 0%,transparent 45%),repeating-linear-gradient(90deg,transparent 0 34px,#E7BF7512 35px 36px),linear-gradient(145deg,#17131F,#2A2030,#403044)",
+    "light": "radial-gradient(ellipse at 50% 0%,#E7BF7544 0%,transparent 45%),repeating-linear-gradient(90deg,transparent 0 34px,#E7BF7512 35px 36px),linear-gradient(145deg,#17131F,#2A2030,#403044)",
+    "dark": "radial-gradient(ellipse at 50% 0%,#E7BF7544 0%,transparent 45%),repeating-linear-gradient(90deg,transparent 0 34px,#E7BF7512 35px 36px),linear-gradient(145deg,#17131F,#2A2030,#403044)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

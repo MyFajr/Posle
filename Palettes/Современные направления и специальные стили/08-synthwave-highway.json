@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#FF4E9B",
-      "secondary": "#FF9C5C",
-      "soft": "#5BD7FF",
+      "focus": "#FFC3DD",
+      "secondary": "#FFDDC8",
+      "soft": "#C7F1FF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Synthwave Highway — фон",
     "label": "Synthwave Highway — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 20%,#FF4E9B88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF9C5C66 0%,transparent 43%),linear-gradient(145deg,#160D28,#2B1745 52%,#481C51)",
-    "dark": "radial-gradient(ellipse at 20% 20%,#FF4E9B88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF9C5C66 0%,transparent 43%),linear-gradient(145deg,#160D28,#2B1745 52%,#481C51)",
+    "light": "radial-gradient(ellipse at 20% 20%,#FF4E9B44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF9C5C44 0%,transparent 43%),linear-gradient(145deg,#160D28,#2B1745 52%,#481C51)",
+    "dark": "radial-gradient(ellipse at 20% 20%,#FF4E9B44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF9C5C44 0%,transparent 43%),linear-gradient(145deg,#160D28,#2B1745 52%,#481C51)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

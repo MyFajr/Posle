@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#5FFFC1",
-      "secondary": "#B1F36B",
-      "soft": "#42D9D0",
+      "focus": "#C9FFEA",
+      "secondary": "#E4FBCD",
+      "soft": "#BFF2EF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Bio Luminescence — фон",
     "label": "Bio Luminescence — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#5FFFC166 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#B1F36B55 0%,transparent 42%),linear-gradient(135deg,#061F1C,#0A3B34 52%,#125A4A),repeating-linear-gradient(35deg,transparent 0 39px,#42D9D012 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#5FFFC166 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#B1F36B55 0%,transparent 42%),linear-gradient(135deg,#061F1C,#0A3B34 52%,#125A4A),repeating-linear-gradient(35deg,transparent 0 39px,#42D9D012 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#5FFFC133 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#B1F36B2E 0%,transparent 42%),linear-gradient(135deg,#061F1C,#0A3B34 52%,#125A4A),repeating-linear-gradient(35deg,transparent 0 39px,#42D9D00D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#5FFFC133 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#B1F36B2E 0%,transparent 42%),linear-gradient(135deg,#061F1C,#0A3B34 52%,#125A4A),repeating-linear-gradient(35deg,transparent 0 39px,#42D9D00D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

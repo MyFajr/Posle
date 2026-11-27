@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#53D99B",
-      "secondary": "#C6E86B",
-      "soft": "#5EB9A0",
+      "focus": "#C5F2DD",
+      "secondary": "#ECF7CD",
+      "soft": "#C8E7DF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Neo Noir Emerald — фон",
     "label": "Neo Noir Emerald — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#53D99B66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B55 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A012 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#53D99B66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B55 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A012 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#53D99B33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B2E 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A00D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#53D99B33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B2E 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A00D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

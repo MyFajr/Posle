@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#3EF0E0",
-      "secondary": "#77D9FF",
-      "soft": "#FF72C8",
+      "focus": "#BDFAF4",
+      "secondary": "#D1F2FF",
+      "soft": "#FFCFEC",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Y2K Aquatica — фон",
     "label": "Y2K Aquatica — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#3EF0E066 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF55 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C812 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#3EF0E066 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF55 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C812 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#3EF0E033 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF2E 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C80D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#3EF0E033 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF2E 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C80D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

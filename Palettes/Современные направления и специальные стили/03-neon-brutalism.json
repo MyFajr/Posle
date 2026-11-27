@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#F2F542",
-      "secondary": "#FF4E8A",
-      "soft": "#50E3C2",
+      "focus": "#FBFCBF",
+      "secondary": "#FFC3D7",
+      "soft": "#C4F5EA",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Neon Brutalism — фон",
     "label": "Neon Brutalism — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(circle at 16% 20%,#F2F54288 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A77 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C216 25px 27px)",
-    "dark": "radial-gradient(circle at 16% 20%,#F2F54288 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A77 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C216 25px 27px)",
+    "light": "radial-gradient(circle at 16% 20%,#F2F54244 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A44 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C212 25px 27px)",
+    "dark": "radial-gradient(circle at 16% 20%,#F2F54244 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A44 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C212 25px 27px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

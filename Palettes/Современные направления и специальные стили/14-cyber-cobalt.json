@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#56A5FF",
-      "secondary": "#53E0E2",
-      "soft": "#F27BC1",
+      "focus": "#C6E0FF",
+      "secondary": "#C5F4F5",
+      "soft": "#FBD2EA",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Cyber Cobalt — фон",
     "label": "Cyber Cobalt — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#56A5FF66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E255 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC112 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#56A5FF66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E255 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC112 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#56A5FF33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E22E 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC10D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#56A5FF33 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#53E0E22E 0%,transparent 42%),linear-gradient(135deg,#07152E,#102A55 52%,#173C73),repeating-linear-gradient(35deg,transparent 0 39px,#F27BC10D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

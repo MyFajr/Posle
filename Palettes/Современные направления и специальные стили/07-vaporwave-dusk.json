@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#F28ACB",
-      "secondary": "#8D8BFF",
-      "soft": "#F8B77A",
+      "focus": "#FBD7ED",
+      "secondary": "#D8D8FF",
+      "soft": "#FDE7D2",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Vaporwave Dusk — фон",
     "label": "Vaporwave Dusk — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 20%,#F28ACB88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#8D8BFF66 0%,transparent 43%),linear-gradient(145deg,#211338,#38204D 52%,#592B68)",
-    "dark": "radial-gradient(ellipse at 20% 20%,#F28ACB88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#8D8BFF66 0%,transparent 43%),linear-gradient(145deg,#211338,#38204D 52%,#592B68)",
+    "light": "radial-gradient(ellipse at 20% 20%,#F28ACB44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#8D8BFF44 0%,transparent 43%),linear-gradient(145deg,#211338,#38204D 52%,#592B68)",
+    "dark": "radial-gradient(ellipse at 20% 20%,#F28ACB44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#8D8BFF44 0%,transparent 43%),linear-gradient(145deg,#211338,#38204D 52%,#592B68)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

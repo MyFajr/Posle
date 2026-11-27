@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#FF5B87",
-      "secondary": "#FFB05E",
-      "soft": "#B18BFF",
+      "focus": "#FFC7D6",
+      "secondary": "#FFE4C8",
+      "soft": "#E4D8FF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Quantum Ruby — фон",
     "label": "Quantum Ruby — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#FF5B8766 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E55 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF12 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#FF5B8766 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E55 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF12 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#FF5B8733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E2E 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF0D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#FF5B8733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E2E 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF0D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

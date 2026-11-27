@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#D6FF35",
-      "secondary": "#A4F05A",
-      "soft": "#FF6B4A",
+      "focus": "#F1FFBA",
+      "secondary": "#E0FAC7",
+      "soft": "#FFCDC1",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Acid Graphite — фон",
     "label": "Acid Graphite — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#D6FF3566 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#A4F05A55 0%,transparent 42%),linear-gradient(135deg,#14191B,#222A2A 52%,#313B36),repeating-linear-gradient(35deg,transparent 0 39px,#FF6B4A12 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#D6FF3566 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#A4F05A55 0%,transparent 42%),linear-gradient(135deg,#14191B,#222A2A 52%,#313B36),repeating-linear-gradient(35deg,transparent 0 39px,#FF6B4A12 40px 41px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#D6FF3533 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#A4F05A2E 0%,transparent 42%),linear-gradient(135deg,#14191B,#222A2A 52%,#313B36),repeating-linear-gradient(35deg,transparent 0 39px,#FF6B4A0D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#D6FF3533 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#A4F05A2E 0%,transparent 42%),linear-gradient(135deg,#14191B,#222A2A 52%,#313B36),repeating-linear-gradient(35deg,transparent 0 39px,#FF6B4A0D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

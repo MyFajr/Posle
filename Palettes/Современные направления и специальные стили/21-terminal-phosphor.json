@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#75FF9B",
-      "secondary": "#C6FF75",
-      "soft": "#56D6A0",
+      "focus": "#D0FFDD",
+      "secondary": "#ECFFD0",
+      "soft": "#C6F1DF",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Terminal Phosphor — фон",
     "label": "Terminal Phosphor — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 50% 0%,#75FF9B44 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B18 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
-    "dark": "radial-gradient(ellipse at 50% 0%,#75FF9B44 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B18 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
+    "light": "radial-gradient(ellipse at 50% 0%,#75FF9B33 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B12 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
+    "dark": "radial-gradient(ellipse at 50% 0%,#75FF9B33 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B12 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

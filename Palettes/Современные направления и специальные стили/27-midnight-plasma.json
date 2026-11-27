@@ -25,9 +25,9 @@
       "translation": "#BFF5D8",
       "term": "#FFD1EA",
       "definition": "#E1E9F2",
-      "focus": "#8D72FF",
-      "secondary": "#FF5DAD",
-      "soft": "#5BD7F2",
+      "focus": "#D8CFFF",
+      "secondary": "#FFC8E3",
+      "soft": "#C7F1FB",
       "heading": "#F7F8FF",
       "ink": "#F7F8FF"
     },
@@ -347,8 +347,8 @@
     "name": "Midnight Plasma — фон",
     "label": "Midnight Plasma — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 20%,#8D72FF88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF5DAD66 0%,transparent 43%),linear-gradient(145deg,#0C1027,#191B46 52%,#28205C)",
-    "dark": "radial-gradient(ellipse at 20% 20%,#8D72FF88 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF5DAD66 0%,transparent 43%),linear-gradient(145deg,#0C1027,#191B46 52%,#28205C)",
+    "light": "radial-gradient(ellipse at 20% 20%,#8D72FF44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF5DAD44 0%,transparent 43%),linear-gradient(145deg,#0C1027,#191B46 52%,#28205C)",
+    "dark": "radial-gradient(ellipse at 20% 20%,#8D72FF44 0%,transparent 46%),radial-gradient(ellipse at 82% 78%,#FF5DAD44 0%,transparent 43%),linear-gradient(145deg,#0C1027,#191B46 52%,#28205C)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"
