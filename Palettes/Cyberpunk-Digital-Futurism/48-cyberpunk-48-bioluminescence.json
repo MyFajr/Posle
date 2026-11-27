@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-48-bioluminescence",
     "defaultBlocks": "blocks-cyberpunk-48-bioluminescence",
     "roles": {
-      "en": "#80F6E0",
-      "letter": "#76F6DD",
-      "ipa": "#36636D",
-      "translation": "#8DF7E3",
-      "term": "#69F6DA",
-      "definition": "#537983",
-      "focus": "#69F6DA",
-      "secondary": "#62858E",
-      "soft": "#96F7E6",
-      "heading": "#63F5D8",
-      "ink": "#F5F7FF"
+      "en": "#E6FDF9",
+      "letter": "#E4FDF8",
+      "ipa": "#D7E0E2",
+      "translation": "#E8FDF9",
+      "term": "#E1FDF8",
+      "definition": "#DDE4E6",
+      "focus": "#E1FDF8",
+      "secondary": "#E0E7E8",
+      "soft": "#EAFDFA",
+      "heading": "#E0FDF7",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
