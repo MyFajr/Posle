@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-26-retro-motel",
+    "name": "Retro Motel — Ретро мотель",
+    "mood": "Ретро, винтаж и поп-арт: Ретро мотель. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#95EFD5",
+      "#C7DDF0",
+      "#E6F6FA",
+      "#23262F",
+      "#3F1F7A"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-26-retro-motel",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-26-retro-motel",
+    "roles": {
+      "en": "#214B69",
+      "letter": "#1D6D66",
+      "ipa": "#242E66",
+      "translation": "#1E6B50",
+      "term": "#3B2267",
+      "definition": "#512D5C",
+      "focus": "#1A702A",
+      "secondary": "#602952",
+      "soft": "#632735",
+      "heading": "#194557",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        146,
+        549,
+        782
+      ],
+      "example": [
+        121,
+        168,
+        169
+      ],
+      "important": [
+        -10,
+        118,
+        122
+      ],
+      "tip": [
+        367,
+        328,
+        327
+      ],
+      "warning": [
+        339,
+        498,
+        590
+      ],
+      "question": [
+        3,
+        105,
+        109
+      ],
+      "practice": [
+        418,
+        430,
+        510
+      ],
+      "success": [
+        286,
+        275,
+        275
+      ],
+      "info": [
+        -17,
+        125,
+        130
+      ],
+      "note": [
+        157,
+        433,
+        593
+      ],
+      "quote": [
+        158,
+        158,
+        -46
+      ],
+      "abstract": [
+        -46,
+        158,
+        -36
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        240,
+        245
+      ],
+      "example": [
+        244,
+        215,
+        221
+      ],
+      "important": [
+        243,
+        230,
+        211
+      ],
+      "tip": [
+        245,
+        219,
+        238
+      ],
+      "warning": [
+        215,
+        222,
+        244
+      ],
+      "question": [
+        243,
+        225,
+        211
+      ],
+      "practice": [
+        224,
+        219,
+        245
+      ],
+      "success": [
+        244,
+        215,
+        231
+      ],
+      "info": [
+        243,
+        233,
+        211
+      ],
+      "note": [
+        219,
+        245,
+        240
+      ],
+      "quote": [
+        222,
+        244,
+        215
+      ],
+      "abstract": [
+        231,
+        243,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        84,
+        97
+      ],
+      "example": [
+        97,
+        26,
+        41
+      ],
+      "important": [
+        97,
+        68,
+        26
+      ],
+      "tip": [
+        97,
+        26,
+        77
+      ],
+      "warning": [
+        26,
+        42,
+        97
+      ],
+      "question": [
+        97,
+        58,
+        26
+      ],
+      "practice": [
+        39,
+        26,
+        97
+      ],
+      "success": [
+        97,
+        26,
+        65
+      ],
+      "info": [
+        97,
+        74,
+        26
+      ],
+      "note": [
+        26,
+        97,
+        81
+      ],
+      "quote": [
+        42,
+        97,
+        26
+      ],
+      "abstract": [
+        71,
+        97,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        152,
+        182
+      ],
+      "example": [
+        182,
+        22,
+        57
+      ],
+      "important": [
+        182,
+        118,
+        22
+      ],
+      "tip": [
+        182,
+        22,
+        136
+      ],
+      "warning": [
+        22,
+        60,
+        182
+      ],
+      "question": [
+        182,
+        94,
+        22
+      ],
+      "practice": [
+        52,
+        22,
+        182
+      ],
+      "success": [
+        182,
+        22,
+        110
+      ],
+      "info": [
+        182,
+        131,
+        22
+      ],
+      "note": [
+        22,
+        182,
+        147
+      ],
+      "quote": [
+        60,
+        182,
+        22
+      ],
+      "abstract": [
+        123,
+        182,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-26-retro-motel",
+    "name": "Retro Motel — Ретро мотель — фон",
+    "label": "Retro Motel — Ретро мотель — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 20% 30%, #ACECE2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #95EFD5 0%, transparent 45%), linear-gradient(215deg, #E6F6FA 0%, #C7DDF0 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #ACECE2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #95EFD5 0%, transparent 45%), linear-gradient(215deg, #E6F6FA 0%, #C7DDF0 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-26-retro-motel",
+    "name": "Retro Motel — Ретро мотель — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Retro Motel»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

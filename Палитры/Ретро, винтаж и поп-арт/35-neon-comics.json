@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-35-neon-comics",
+    "name": "Neon Comics — Неон комикс",
+    "mood": "Ретро, винтаж и поп-арт: Неон комикс. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#173497",
+      "#2E1349",
+      "#120A2F",
+      "#F7F8FC",
+      "#EBADD2"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-35-neon-comics",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-35-neon-comics",
+    "roles": {
+      "en": "#D5C1EB",
+      "letter": "#BFC0EE",
+      "ipa": "#E6C3EA",
+      "translation": "#BFCDED",
+      "term": "#EBC2DA",
+      "definition": "#E4C8CD",
+      "focus": "#BDE4EF",
+      "secondary": "#E7D0C6",
+      "soft": "#E8E2C4",
+      "heading": "#E1D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        812
+      ],
+      "example": [
+        263,
+        262,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        258
+      ],
+      "tip": [
+        261,
+        261,
+        254
+      ],
+      "warning": [
+        952,
+        613,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        254
+      ],
+      "practice": [
+        788,
+        752,
+        252
+      ],
+      "success": [
+        262,
+        261,
+        253
+      ],
+      "info": [
+        264,
+        252,
+        260
+      ],
+      "note": [
+        758,
+        175,
+        1028
+      ],
+      "quote": [
+        783,
+        -130,
+        1206
+      ],
+      "abstract": [
+        526,
+        57,
+        743
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        29,
+        21,
+        56
+      ],
+      "example": [
+        60,
+        53,
+        22
+      ],
+      "important": [
+        37,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        39,
+        25
+      ],
+      "warning": [
+        49,
+        21,
+        56
+      ],
+      "question": [
+        41,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        54
+      ],
+      "success": [
+        67,
+        46,
+        25
+      ],
+      "info": [
+        30,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        28,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        56
+      ],
+      "abstract": [
+        25,
+        67,
+        42
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        224,
+        219,
+        240
+      ],
+      "example": [
+        240,
+        236,
+        219
+      ],
+      "important": [
+        226,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        226,
+        219
+      ],
+      "warning": [
+        236,
+        219,
+        240
+      ],
+      "question": [
+        230,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        235
+      ],
+      "success": [
+        240,
+        230,
+        219
+      ],
+      "info": [
+        225,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        223,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        236
+      ],
+      "abstract": [
+        219,
+        240,
+        228
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        132,
+        101,
+        236
+      ],
+      "example": [
+        236,
+        213,
+        101
+      ],
+      "important": [
+        148,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        146,
+        101
+      ],
+      "warning": [
+        211,
+        101,
+        236
+      ],
+      "question": [
+        168,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        204
+      ],
+      "success": [
+        236,
+        168,
+        101
+      ],
+      "info": [
+        137,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        123,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        211
+      ],
+      "abstract": [
+        101,
+        236,
+        157
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-35-neon-comics",
+    "name": "Neon Comics — Неон комикс — фон",
+    "label": "Neon Comics — Неон комикс — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "repeating-linear-gradient(107deg, #120A2F 0px, #120A2F 26px, #2E1349 26px, #2E1349 52px), linear-gradient(62deg, #173497 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(107deg, #120A2F 0px, #120A2F 26px, #2E1349 26px, #2E1349 52px), linear-gradient(62deg, #173497 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-35-neon-comics",
+    "name": "Neon Comics — Неон комикс — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Neon Comics»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

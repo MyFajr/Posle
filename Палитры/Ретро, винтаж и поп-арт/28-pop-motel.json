@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-28-pop-motel",
+    "name": "Pop Motel — Поп-арт мотель",
+    "mood": "Ретро, винтаж и поп-арт: Поп-арт мотель. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#179790",
+      "#132449",
+      "#0A1F2F",
+      "#F7F8FC",
+      "#D1ADEB"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-28-pop-motel",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-28-pop-motel",
+    "roles": {
+      "en": "#C1D0EB",
+      "letter": "#BFE7EE",
+      "ipa": "#C6C3EA",
+      "translation": "#BFEDE8",
+      "term": "#DAC2EB",
+      "definition": "#E4C8E4",
+      "focus": "#BDEFD2",
+      "secondary": "#E7C6D6",
+      "soft": "#E8C4C4",
+      "heading": "#D7E5F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        831,
+        -22,
+        1226
+      ],
+      "example": [
+        260,
+        260,
+        255
+      ],
+      "important": [
+        263,
+        262,
+        252
+      ],
+      "tip": [
+        593,
+        571,
+        253
+      ],
+      "warning": [
+        730,
+        252,
+        952
+      ],
+      "question": [
+        262,
+        262,
+        253
+      ],
+      "practice": [
+        952,
+        252,
+        520
+      ],
+      "success": [
+        481,
+        465,
+        254
+      ],
+      "info": [
+        263,
+        263,
+        252
+      ],
+      "note": [
+        899,
+        -210,
+        1413
+      ],
+      "quote": [
+        260,
+        252,
+        264
+      ],
+      "abstract": [
+        264,
+        252,
+        257
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        41,
+        56
+      ],
+      "example": [
+        60,
+        23,
+        22
+      ],
+      "important": [
+        63,
+        57,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        45
+      ],
+      "warning": [
+        21,
+        21,
+        56
+      ],
+      "question": [
+        60,
+        48,
+        22
+      ],
+      "practice": [
+        40,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        38
+      ],
+      "info": [
+        56,
+        53,
+        21
+      ],
+      "note": [
+        22,
+        59,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        23
+      ],
+      "abstract": [
+        42,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        231,
+        240
+      ],
+      "example": [
+        240,
+        220,
+        219
+      ],
+      "important": [
+        240,
+        236,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        229
+      ],
+      "warning": [
+        219,
+        219,
+        240
+      ],
+      "question": [
+        240,
+        233,
+        219
+      ],
+      "practice": [
+        228,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        226
+      ],
+      "info": [
+        240,
+        238,
+        219
+      ],
+      "note": [
+        219,
+        239,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        219
+      ],
+      "abstract": [
+        227,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        180,
+        236
+      ],
+      "example": [
+        236,
+        103,
+        101
+      ],
+      "important": [
+        236,
+        213,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        166
+      ],
+      "warning": [
+        101,
+        101,
+        236
+      ],
+      "question": [
+        236,
+        193,
+        101
+      ],
+      "practice": [
+        157,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        144
+      ],
+      "info": [
+        236,
+        225,
+        101
+      ],
+      "note": [
+        101,
+        234,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        101
+      ],
+      "abstract": [
+        155,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-28-pop-motel",
+    "name": "Pop Motel — Поп-арт мотель — фон",
+    "label": "Pop Motel — Поп-арт мотель — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "conic-gradient(from 351deg at 70% 70%, #0A1F2F 0%, #132449 25%, #179790 50%, #132449 75%, #0A1F2F 100%)",
+    "dark": "conic-gradient(from 351deg at 70% 70%, #0A1F2F 0%, #132449 25%, #179790 50%, #132449 75%, #0A1F2F 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-28-pop-motel",
+    "name": "Pop Motel — Поп-арт мотель — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pop Motel»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

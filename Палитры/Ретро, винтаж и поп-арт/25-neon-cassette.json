@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-25-neon-cassette",
+    "name": "Neon Cassette — Неон кассета",
+    "mood": "Ретро, винтаж и поп-арт: Неон кассета. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#179764",
+      "#133749",
+      "#0A2C2F",
+      "#F7F8FC",
+      "#BCADEB"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-25-neon-cassette",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-25-neon-cassette",
+    "roles": {
+      "en": "#C1DFEB",
+      "letter": "#BFEEE4",
+      "ipa": "#C3CDEA",
+      "translation": "#BFEDD8",
+      "term": "#CBC2EB",
+      "definition": "#DAC8E4",
+      "focus": "#BDEFC0",
+      "secondary": "#E7C6E2",
+      "soft": "#E8C4D1",
+      "heading": "#D7EFF4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        890,
+        -185,
+        1389
+      ],
+      "example": [
+        491,
+        475,
+        254
+      ],
+      "important": [
+        262,
+        261,
+        253
+      ],
+      "tip": [
+        834,
+        795,
+        252
+      ],
+      "warning": [
+        790,
+        89,
+        1115
+      ],
+      "question": [
+        261,
+        261,
+        254
+      ],
+      "practice": [
+        835,
+        252,
+        952
+      ],
+      "success": [
+        721,
+        690,
+        253
+      ],
+      "info": [
+        262,
+        261,
+        253
+      ],
+      "note": [
+        688,
+        -61,
+        1035
+      ],
+      "quote": [
+        264,
+        252,
+        258
+      ],
+      "abstract": [
+        264,
+        256,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        53,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        35
+      ],
+      "important": [
+        63,
+        43,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        60
+      ],
+      "warning": [
+        21,
+        33,
+        56
+      ],
+      "question": [
+        60,
+        35,
+        22
+      ],
+      "practice": [
+        26,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        53
+      ],
+      "info": [
+        56,
+        41,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        47
+      ],
+      "quote": [
+        37,
+        63,
+        23
+      ],
+      "abstract": [
+        56,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        238,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        226
+      ],
+      "important": [
+        240,
+        229,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        236
+      ],
+      "warning": [
+        219,
+        226,
+        240
+      ],
+      "question": [
+        240,
+        226,
+        219
+      ],
+      "practice": [
+        221,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        233
+      ],
+      "info": [
+        240,
+        231,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        233
+      ],
+      "quote": [
+        226,
+        240,
+        219
+      ],
+      "abstract": [
+        235,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        227,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        146
+      ],
+      "important": [
+        236,
+        166,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        213
+      ],
+      "warning": [
+        101,
+        148,
+        236
+      ],
+      "question": [
+        236,
+        146,
+        101
+      ],
+      "practice": [
+        110,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        191
+      ],
+      "info": [
+        236,
+        177,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        191
+      ],
+      "quote": [
+        148,
+        236,
+        101
+      ],
+      "abstract": [
+        202,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-25-neon-cassette",
+    "name": "Neon Cassette — Неон кассета — фон",
+    "label": "Neon Cassette — Неон кассета — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #0A2C2F 41%, #133749 100%), radial-gradient(ellipse at 50% 45%, #179764 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #0A2C2F 41%, #133749 100%), radial-gradient(ellipse at 50% 45%, #179764 0%, transparent 38%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-25-neon-cassette",
+    "name": "Neon Cassette — Неон кассета — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Neon Cassette»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

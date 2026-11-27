@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-31-retro-comics",
+    "name": "Retro Comics — Ретро комикс",
+    "mood": "Ретро, винтаж и поп-арт: Ретро комикс. Градиентный фон с эффектом «conic».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#95D4EF",
+      "#C8C7F0",
+      "#E6EAFA",
+      "#23262F",
+      "#741F7A"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-31-retro-comics",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-31-retro-comics",
+    "roles": {
+      "en": "#212169",
+      "letter": "#1D456D",
+      "ipa": "#402466",
+      "translation": "#1E596B",
+      "term": "#632267",
+      "definition": "#5C2D4C",
+      "focus": "#1A705C",
+      "secondary": "#602932",
+      "soft": "#633C27",
+      "heading": "#192157",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        339,
+        498,
+        590
+      ],
+      "example": [
+        11,
+        99,
+        102
+      ],
+      "important": [
+        -46,
+        158,
+        63
+      ],
+      "tip": [
+        88,
+        135,
+        137
+      ],
+      "warning": [
+        446,
+        418,
+        510
+      ],
+      "question": [
+        -46,
+        158,
+        145
+      ],
+      "practice": [
+        510,
+        418,
+        473
+      ],
+      "success": [
+        40,
+        71,
+        72
+      ],
+      "info": [
+        -46,
+        158,
+        19
+      ],
+      "note": [
+        207,
+        533,
+        721
+      ],
+      "quote": [
+        301,
+        172,
+        97
+      ],
+      "abstract": [
+        158,
+        56,
+        -46
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        225,
+        245
+      ],
+      "example": [
+        244,
+        226,
+        215
+      ],
+      "important": [
+        237,
+        243,
+        211
+      ],
+      "tip": [
+        245,
+        219,
+        222
+      ],
+      "warning": [
+        225,
+        215,
+        244
+      ],
+      "question": [
+        242,
+        243,
+        211
+      ],
+      "practice": [
+        239,
+        219,
+        245
+      ],
+      "success": [
+        244,
+        216,
+        215
+      ],
+      "info": [
+        235,
+        243,
+        211
+      ],
+      "note": [
+        219,
+        236,
+        245
+      ],
+      "quote": [
+        215,
+        244,
+        225
+      ],
+      "abstract": [
+        212,
+        243,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        42,
+        97
+      ],
+      "example": [
+        97,
+        52,
+        26
+      ],
+      "important": [
+        84,
+        97,
+        26
+      ],
+      "tip": [
+        97,
+        26,
+        35
+      ],
+      "warning": [
+        51,
+        26,
+        97
+      ],
+      "question": [
+        94,
+        97,
+        26
+      ],
+      "practice": [
+        80,
+        26,
+        97
+      ],
+      "success": [
+        97,
+        28,
+        26
+      ],
+      "info": [
+        78,
+        97,
+        26
+      ],
+      "note": [
+        26,
+        71,
+        97
+      ],
+      "quote": [
+        26,
+        97,
+        51
+      ],
+      "abstract": [
+        29,
+        97,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        60,
+        182
+      ],
+      "example": [
+        182,
+        81,
+        22
+      ],
+      "important": [
+        152,
+        182,
+        22
+      ],
+      "tip": [
+        182,
+        22,
+        44
+      ],
+      "warning": [
+        78,
+        22,
+        182
+      ],
+      "question": [
+        176,
+        182,
+        22
+      ],
+      "practice": [
+        144,
+        22,
+        182
+      ],
+      "success": [
+        182,
+        28,
+        22
+      ],
+      "info": [
+        139,
+        182,
+        22
+      ],
+      "note": [
+        22,
+        123,
+        182
+      ],
+      "quote": [
+        22,
+        182,
+        78
+      ],
+      "abstract": [
+        30,
+        182,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-31-retro-comics",
+    "name": "Retro Comics — Ретро комикс — фон",
+    "label": "Retro Comics — Ретро комикс — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "conic-gradient(from 330deg at 30% 25%, #E6EAFA 0%, #C8C7F0 30%, #E6EAFA 60%, #C8C7F0 100%)",
+    "dark": "conic-gradient(from 330deg at 30% 25%, #E6EAFA 0%, #C8C7F0 30%, #E6EAFA 60%, #C8C7F0 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-31-retro-comics",
+    "name": "Retro Comics — Ретро комикс — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Retro Comics»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
