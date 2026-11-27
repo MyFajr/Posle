@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-27-desert-cyber",
     "defaultBlocks": "blocks-cyberpunk-27-desert-cyber",
     "roles": {
-      "en": "#F5DFB4",
-      "letter": "#F5DCAE",
-      "ipa": "#A9816F",
-      "translation": "#F5E2BC",
-      "term": "#F4D9A6",
-      "definition": "#B49385",
-      "focus": "#F4D9A6",
-      "secondary": "#BA9C8F",
-      "soft": "#F5E4C2",
-      "heading": "#F4D8A2",
-      "ink": "#F5F7FF"
+      "en": "#FDF9F0",
+      "letter": "#FDF8EF",
+      "ipa": "#EEE6E2",
+      "translation": "#FDF9F2",
+      "term": "#FDF7ED",
+      "definition": "#F0E9E7",
+      "focus": "#FDF7ED",
+      "secondary": "#F1EBE9",
+      "soft": "#FDFAF3",
+      "heading": "#FDF7EC",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
