@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-37-forest-neon",
     "defaultBlocks": "blocks-cyberpunk-37-forest-neon",
     "roles": {
-      "en": "#BBFE97",
-      "letter": "#B6FE8F",
-      "ipa": "#598C6E",
-      "translation": "#C2FDA3",
-      "term": "#B0FE84",
-      "definition": "#719C84",
-      "focus": "#B0FE84",
-      "secondary": "#7DA48F",
-      "soft": "#C6FDAB",
-      "heading": "#ACFF7E",
-      "ink": "#F5F7FF"
+      "en": "#F1FFEA",
+      "letter": "#F0FFE9",
+      "ipa": "#DEE8E2",
+      "translation": "#F3FFED",
+      "term": "#EFFFE6",
+      "definition": "#E3EBE6",
+      "focus": "#EFFFE6",
+      "secondary": "#E5EDE9",
+      "soft": "#F4FFEE",
+      "heading": "#EEFFE5",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
