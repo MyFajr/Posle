@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-41-sapphire-ice",
     "defaultBlocks": "blocks-cyberpunk-41-sapphire-ice",
     "roles": {
-      "en": "#B4EDFF",
-      "letter": "#AEECFF",
-      "ipa": "#4E73A5",
-      "translation": "#BBEEFF",
-      "term": "#A7EAFF",
-      "definition": "#6887B2",
-      "focus": "#A7EAFF",
-      "secondary": "#7491B9",
-      "soft": "#C0EFFF",
-      "heading": "#A3E9FF",
-      "ink": "#F5F7FF"
+      "en": "#F0FBFF",
+      "letter": "#EFFBFF",
+      "ipa": "#DCE3ED",
+      "translation": "#F1FCFF",
+      "term": "#EDFBFF",
+      "definition": "#E1E7F0",
+      "focus": "#EDFBFF",
+      "secondary": "#E3E9F1",
+      "soft": "#F2FCFF",
+      "heading": "#EDFBFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
