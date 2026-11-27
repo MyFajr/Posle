@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-02-solar-flare",
     "defaultBlocks": "blocks-cyberpunk-02-solar-flare",
     "roles": {
-      "en": "#FDF391",
-      "letter": "#FDF388",
-      "ipa": "#EBA150",
-      "translation": "#FCF49D",
-      "term": "#FEF27C",
-      "definition": "#EDAF6A",
-      "focus": "#FEF27C",
-      "secondary": "#EEB577",
-      "soft": "#FCF5A6",
-      "heading": "#FEF276",
-      "ink": "#F5F7FF"
+      "en": "#FFFDE9",
+      "letter": "#FFFDE7",
+      "ipa": "#FBECDC",
+      "translation": "#FEFDEB",
+      "term": "#FFFCE5",
+      "definition": "#FBEFE1",
+      "focus": "#FFFCE5",
+      "secondary": "#FCF0E4",
+      "soft": "#FEFDED",
+      "heading": "#FFFCE4",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
