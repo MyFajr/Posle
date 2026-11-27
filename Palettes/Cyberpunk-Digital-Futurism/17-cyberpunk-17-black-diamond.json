@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-17-black-diamond",
+    "name": "Black Diamond — Чёрный алмаз",
+    "mood": "Киберпанк и цифровой футуризм: чёрный алмаз, неоновое свечение и многослойная цифровая глубина.",
+    "description": "Полноценная авторская палитра ESDS категории «Киберпанк и цифровой футуризм». Фон — главный визуальный слой: тёмная хроматическая основа, два цветовых световых поля и направленный цифровой градиент. Текстовые роли рассчитаны на чтение поверх тёмного фона; оформление фиксировано и не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#111522",
+      "#737B92",
+      "#090C16",
+      "#0A0D17",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-17-black-diamond",
+    "defaultBlocks": "blocks-cyberpunk-17-black-diamond",
+    "roles": {
+      "en": "#959CAE",
+      "letter": "#8D94A8",
+      "ipa": "#3F434E",
+      "translation": "#A0A6B7",
+      "term": "#838A9F",
+      "definition": "#5B5E69",
+      "focus": "#838A9F",
+      "secondary": "#686C76",
+      "soft": "#A8AEBE",
+      "heading": "#7E859B",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        17,
+        21,
+        34
+      ],
+      "example": [
+        115,
+        123,
+        146
+      ],
+      "important": [
+        35,
+        39,
+        52
+      ],
+      "tip": [
+        126,
+        133,
+        155
+      ],
+      "warning": [
+        17,
+        21,
+        34
+      ],
+      "question": [
+        115,
+        123,
+        146
+      ],
+      "practice": [
+        45,
+        48,
+        61
+      ],
+      "success": [
+        131,
+        138,
+        159
+      ],
+      "info": [
+        17,
+        21,
+        34
+      ],
+      "note": [
+        115,
+        123,
+        146
+      ],
+      "quote": [
+        29,
+        32,
+        45
+      ],
+      "abstract": [
+        122,
+        129,
+        151
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        12,
+        15,
+        25
+      ],
+      "example": [
+        33,
+        37,
+        50
+      ],
+      "important": [
+        16,
+        19,
+        29
+      ],
+      "tip": [
+        36,
+        39,
+        52
+      ],
+      "warning": [
+        12,
+        15,
+        25
+      ],
+      "question": [
+        33,
+        37,
+        50
+      ],
+      "practice": [
+        18,
+        21,
+        31
+      ],
+      "success": [
+        37,
+        41,
+        53
+      ],
+      "info": [
+        12,
+        15,
+        25
+      ],
+      "note": [
+        33,
+        37,
+        50
+      ],
+      "quote": [
+        14,
+        17,
+        28
+      ],
+      "abstract": [
+        35,
+        39,
+        51
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        81,
+        85,
+        96
+      ],
+      "example": [
+        152,
+        159,
+        177
+      ],
+      "important": [
+        94,
+        98,
+        109
+      ],
+      "tip": [
+        160,
+        166,
+        183
+      ],
+      "warning": [
+        81,
+        85,
+        96
+      ],
+      "question": [
+        152,
+        159,
+        177
+      ],
+      "practice": [
+        102,
+        105,
+        115
+      ],
+      "success": [
+        163,
+        169,
+        186
+      ],
+      "info": [
+        81,
+        85,
+        96
+      ],
+      "note": [
+        152,
+        159,
+        177
+      ],
+      "quote": [
+        90,
+        93,
+        104
+      ],
+      "abstract": [
+        157,
+        163,
+        180
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        36,
+        40,
+        52
+      ],
+      "example": [
+        126,
+        134,
+        155
+      ],
+      "important": [
+        53,
+        56,
+        68
+      ],
+      "tip": [
+        136,
+        143,
+        163
+      ],
+      "warning": [
+        36,
+        40,
+        52
+      ],
+      "question": [
+        126,
+        134,
+        155
+      ],
+      "practice": [
+        62,
+        65,
+        77
+      ],
+      "success": [
+        141,
+        147,
+        167
+      ],
+      "info": [
+        36,
+        40,
+        52
+      ],
+      "note": [
+        126,
+        134,
+        155
+      ],
+      "quote": [
+        47,
+        50,
+        62
+      ],
+      "abstract": [
+        133,
+        139,
+        159
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-17-black-diamond",
+    "name": "Black Diamond — Чёрный алмаз — фон",
+    "label": "Black Diamond — Чёрный алмаз — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(17,21,34,0.24) 0%, rgba(17,21,34,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(115,123,146,0.2) 0%, rgba(115,123,146,0.08) 26%, transparent 62%), linear-gradient(137deg, #090C16 0%, #0A0D17 48%, #090C15 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(17,21,34,0.24) 0%, rgba(17,21,34,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(115,123,146,0.2) 0%, rgba(115,123,146,0.08) 26%, transparent 62%), linear-gradient(137deg, #090C16 0%, #0A0D17 48%, #090C15 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-17-black-diamond",
+    "name": "Black Diamond — Чёрный алмаз — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом, выразительными рамками и читаемой типографикой.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
