@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-03-acid-jungle",
     "defaultBlocks": "blocks-cyberpunk-03-acid-jungle",
     "roles": {
-      "en": "#E1FE6C",
-      "letter": "#DFFE60",
-      "ipa": "#83964D",
-      "translation": "#E3FD7C",
-      "term": "#DDFE50",
-      "definition": "#94A568",
-      "focus": "#DDFE50",
-      "secondary": "#9DAD75",
-      "soft": "#E5FD88",
-      "heading": "#DBFF48",
-      "ink": "#F5F7FF"
+      "en": "#F9FFE2",
+      "letter": "#F9FFDF",
+      "ipa": "#E6EADB",
+      "translation": "#F9FFE5",
+      "term": "#F8FFDC",
+      "definition": "#EAEDE1",
+      "focus": "#F8FFDC",
+      "secondary": "#EBEFE3",
+      "soft": "#FAFFE7",
+      "heading": "#F8FFDA",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
