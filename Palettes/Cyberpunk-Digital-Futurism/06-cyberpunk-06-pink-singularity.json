@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-06-pink-singularity",
     "defaultBlocks": "blocks-cyberpunk-06-pink-singularity",
     "roles": {
-      "en": "#FDC5ED",
-      "letter": "#FDC0EC",
-      "ipa": "#BF549E",
-      "translation": "#FCCAEF",
-      "term": "#FEBBEA",
-      "definition": "#C76DAD",
-      "focus": "#FEBBEA",
-      "secondary": "#CC7AB4",
-      "soft": "#FCCFF1",
-      "heading": "#FEB8E9",
-      "ink": "#F5F7FF"
+      "en": "#FFF3FB",
+      "letter": "#FFF2FB",
+      "ipa": "#F2DDEC",
+      "translation": "#FEF4FC",
+      "term": "#FFF1FB",
+      "definition": "#F4E2EF",
+      "focus": "#FFF1FB",
+      "secondary": "#F5E4F0",
+      "soft": "#FEF5FC",
+      "heading": "#FFF1FB",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
