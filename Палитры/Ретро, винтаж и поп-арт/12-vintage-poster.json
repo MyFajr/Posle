@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-12-vintage-poster",
+    "name": "Vintage Poster — Винтажный постер",
+    "mood": "Ретро, винтаж и поп-арт: Винтажный постер. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#8C9717",
+      "#1D4913",
+      "#1A2F0A",
+      "#F7F8FC",
+      "#ADEBD9"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-12-vintage-poster",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-12-vintage-poster",
+    "roles": {
+      "en": "#CAEBC1",
+      "letter": "#E0EEBF",
+      "ipa": "#C3EACB",
+      "translation": "#ECEDBF",
+      "term": "#C2EBDF",
+      "definition": "#C8E0E4",
+      "focus": "#EFD9BD",
+      "secondary": "#C6D2E7",
+      "soft": "#C9C4E8",
+      "heading": "#E1F4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        255
+      ],
+      "example": [
+        952,
+        252,
+        940
+      ],
+      "important": [
+        952,
+        847,
+        252
+      ],
+      "tip": [
+        790,
+        89,
+        1115
+      ],
+      "warning": [
+        345,
+        189,
+        418
+      ],
+      "question": [
+        952,
+        613,
+        252
+      ],
+      "practice": [
+        612,
+        -5,
+        898
+      ],
+      "success": [
+        761,
+        168,
+        1035
+      ],
+      "info": [
+        916,
+        872,
+        252
+      ],
+      "note": [
+        264,
+        259,
+        252
+      ],
+      "quote": [
+        261,
+        260,
+        255
+      ],
+      "abstract": [
+        445,
+        432,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        36,
+        56,
+        21
+      ],
+      "example": [
+        28,
+        22,
+        60
+      ],
+      "important": [
+        62,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        40,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        25
+      ],
+      "question": [
+        53,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        45
+      ],
+      "success": [
+        25,
+        33,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        54
+      ],
+      "note": [
+        54,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        29,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        36
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        228,
+        240,
+        219
+      ],
+      "example": [
+        222,
+        219,
+        240
+      ],
+      "important": [
+        239,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        226,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        222
+      ],
+      "question": [
+        236,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        231
+      ],
+      "success": [
+        219,
+        223,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        239
+      ],
+      "note": [
+        237,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        222,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        225
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        162,
+        236,
+        101
+      ],
+      "example": [
+        121,
+        101,
+        236
+      ],
+      "important": [
+        231,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        148,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        119
+      ],
+      "question": [
+        211,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        175
+      ],
+      "success": [
+        101,
+        125,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        229
+      ],
+      "note": [
+        216,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        119,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        137
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-12-vintage-poster",
+    "name": "Vintage Poster — Винтажный постер — фон",
+    "label": "Vintage Poster — Винтажный постер — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 20% 30%, #536317 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8C9717 0%, transparent 45%), linear-gradient(253deg, #1D4913 0%, #1A2F0A 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #536317 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8C9717 0%, transparent 45%), linear-gradient(253deg, #1D4913 0%, #1A2F0A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-12-vintage-poster",
+    "name": "Vintage Poster — Винтажный постер — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Vintage Poster»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

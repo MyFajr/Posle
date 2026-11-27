@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-16-retro-arcade",
+    "name": "Retro Arcade — Ретро аркада",
+    "mood": "Ретро, винтаж и поп-арт: Ретро аркада. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#BDEF95",
+      "#C7F0D2",
+      "#E6FAE6",
+      "#23262F",
+      "#1F6A7A"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-16-retro-arcade",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-16-retro-arcade",
+    "roles": {
+      "en": "#216933",
+      "letter": "#316D1D",
+      "ipa": "#246651",
+      "translation": "#466B1E",
+      "term": "#225B67",
+      "definition": "#2D405C",
+      "focus": "#62640E",
+      "secondary": "#2F2960",
+      "soft": "#4B2763",
+      "heading": "#195720",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        180,
+        33,
+        -52
+      ],
+      "example": [
+        510,
+        418,
+        509
+      ],
+      "important": [
+        295,
+        281,
+        281
+      ],
+      "tip": [
+        418,
+        447,
+        510
+      ],
+      "warning": [
+        217,
+        323,
+        384
+      ],
+      "question": [
+        367,
+        328,
+        327
+      ],
+      "practice": [
+        90,
+        564,
+        838
+      ],
+      "success": [
+        430,
+        418,
+        510
+      ],
+      "info": [
+        252,
+        253,
+        253
+      ],
+      "note": [
+        80,
+        158,
+        -46
+      ],
+      "quote": [
+        -10,
+        118,
+        122
+      ],
+      "abstract": [
+        26,
+        84,
+        86
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        245,
+        219
+      ],
+      "example": [
+        233,
+        215,
+        244
+      ],
+      "important": [
+        243,
+        211,
+        229
+      ],
+      "tip": [
+        222,
+        219,
+        245
+      ],
+      "warning": [
+        215,
+        244,
+        232
+      ],
+      "question": [
+        243,
+        211,
+        234
+      ],
+      "practice": [
+        219,
+        245,
+        245
+      ],
+      "success": [
+        223,
+        215,
+        244
+      ],
+      "info": [
+        243,
+        211,
+        226
+      ],
+      "note": [
+        229,
+        245,
+        219
+      ],
+      "quote": [
+        244,
+        232,
+        215
+      ],
+      "abstract": [
+        243,
+        217,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        97,
+        27
+      ],
+      "example": [
+        69,
+        26,
+        97
+      ],
+      "important": [
+        97,
+        26,
+        66
+      ],
+      "tip": [
+        34,
+        26,
+        97
+      ],
+      "warning": [
+        26,
+        97,
+        68
+      ],
+      "question": [
+        97,
+        26,
+        77
+      ],
+      "practice": [
+        26,
+        96,
+        97
+      ],
+      "success": [
+        46,
+        26,
+        97
+      ],
+      "info": [
+        97,
+        26,
+        60
+      ],
+      "note": [
+        53,
+        97,
+        26
+      ],
+      "quote": [
+        97,
+        68,
+        26
+      ],
+      "abstract": [
+        97,
+        40,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        182,
+        25
+      ],
+      "example": [
+        121,
+        22,
+        182
+      ],
+      "important": [
+        182,
+        22,
+        113
+      ],
+      "tip": [
+        41,
+        22,
+        182
+      ],
+      "warning": [
+        22,
+        182,
+        118
+      ],
+      "question": [
+        182,
+        22,
+        136
+      ],
+      "practice": [
+        22,
+        179,
+        182
+      ],
+      "success": [
+        68,
+        22,
+        182
+      ],
+      "info": [
+        182,
+        22,
+        99
+      ],
+      "note": [
+        83,
+        182,
+        22
+      ],
+      "quote": [
+        182,
+        118,
+        22
+      ],
+      "abstract": [
+        182,
+        54,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-16-retro-arcade",
+    "name": "Retro Arcade — Ретро аркада — фон",
+    "label": "Retro Arcade — Ретро аркада — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(ellipse at 80% 80%, #BDEF95 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #C0ECAC 0%, transparent 60%), linear-gradient(345deg, #E6FAE6 0%, #C7F0D2 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #BDEF95 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #C0ECAC 0%, transparent 60%), linear-gradient(345deg, #E6FAE6 0%, #C7F0D2 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-16-retro-arcade",
+    "name": "Retro Arcade — Ретро аркада — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Retro Arcade»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

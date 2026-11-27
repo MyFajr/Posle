@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-14-jukebox-poster",
+    "name": "Jukebox Poster — Джукбокс постер",
+    "mood": "Ретро, винтаж и поп-арт: Джукбокс постер. Градиентный фон с эффектом «prism».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#6E9717",
+      "#134916",
+      "#122F0A",
+      "#F7F8FC",
+      "#ADEBE8"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-14-jukebox-poster",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-14-jukebox-poster",
+    "roles": {
+      "en": "#C1EBC2",
+      "letter": "#D5EEBF",
+      "ipa": "#C3EAD4",
+      "translation": "#E2EDBF",
+      "term": "#C2EBE9",
+      "definition": "#C8DAE4",
+      "focus": "#EFE5BD",
+      "secondary": "#C6CAE7",
+      "soft": "#D1C4E8",
+      "heading": "#DBF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        262
+      ],
+      "example": [
+        952,
+        252,
+        567
+      ],
+      "important": [
+        814,
+        776,
+        252
+      ],
+      "tip": [
+        749,
+        200,
+        1004
+      ],
+      "warning": [
+        493,
+        82,
+        683
+      ],
+      "question": [
+        916,
+        872,
+        252
+      ],
+      "practice": [
+        764,
+        -116,
+        1172
+      ],
+      "success": [
+        800,
+        252,
+        952
+      ],
+      "info": [
+        757,
+        724,
+        253
+      ],
+      "note": [
+        264,
+        252,
+        252
+      ],
+      "quote": [
+        261,
+        261,
+        254
+      ],
+      "abstract": [
+        281,
+        279,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        28,
+        56,
+        21
+      ],
+      "example": [
+        36,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        55
+      ],
+      "tip": [
+        25,
+        30,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        34
+      ],
+      "question": [
+        60,
+        22,
+        58
+      ],
+      "practice": [
+        23,
+        63,
+        55
+      ],
+      "success": [
+        27,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        46
+      ],
+      "note": [
+        45,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        38,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        26
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        224,
+        240,
+        219
+      ],
+      "example": [
+        227,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        236
+      ],
+      "tip": [
+        219,
+        222,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        227
+      ],
+      "question": [
+        240,
+        219,
+        239
+      ],
+      "practice": [
+        219,
+        240,
+        235
+      ],
+      "success": [
+        220,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        234
+      ],
+      "note": [
+        232,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        227,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        220
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        130,
+        236,
+        101
+      ],
+      "example": [
+        153,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        209
+      ],
+      "tip": [
+        101,
+        116,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        150
+      ],
+      "question": [
+        236,
+        101,
+        229
+      ],
+      "practice": [
+        101,
+        236,
+        207
+      ],
+      "success": [
+        107,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        198
+      ],
+      "note": [
+        184,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        150,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        105
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-14-jukebox-poster",
+    "name": "Jukebox Poster — Джукбокс постер — фон",
+    "label": "Jukebox Poster — Джукбокс постер — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "conic-gradient(from 29deg at 70% 70%, #122F0A 0%, #134916 25%, #6E9717 50%, #134916 75%, #122F0A 100%)",
+    "dark": "conic-gradient(from 29deg at 70% 70%, #122F0A 0%, #134916 25%, #6E9717 50%, #134916 75%, #122F0A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-14-jukebox-poster",
+    "name": "Jukebox Poster — Джукбокс постер — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Jukebox Poster»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

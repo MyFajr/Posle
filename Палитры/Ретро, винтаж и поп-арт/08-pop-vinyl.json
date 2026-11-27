@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-08-pop-vinyl",
+    "name": "Pop Vinyl — Поп-арт пластинка",
+    "mood": "Ретро, винтаж и поп-арт: Поп-арт пластинка. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#976617",
+      "#364913",
+      "#2B2F0A",
+      "#F7F8FC",
+      "#ADEBBD"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-08-pop-vinyl",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-08-pop-vinyl",
+    "roles": {
+      "en": "#DEEBC1",
+      "letter": "#EEE5BF",
+      "ipa": "#CCEAC3",
+      "translation": "#EDD8BF",
+      "term": "#C2EBCC",
+      "definition": "#C8E4DB",
+      "focus": "#EFC1BD",
+      "secondary": "#C6E1E7",
+      "soft": "#C4D0E8",
+      "heading": "#EEF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        261,
+        252
+      ],
+      "example": [
+        785,
+        102,
+        1101
+      ],
+      "important": [
+        952,
+        252,
+        392
+      ],
+      "tip": [
+        870,
+        -130,
+        1334
+      ],
+      "warning": [
+        264,
+        252,
+        258
+      ],
+      "question": [
+        952,
+        252,
+        625
+      ],
+      "practice": [
+        312,
+        213,
+        358
+      ],
+      "success": [
+        842,
+        -54,
+        1257
+      ],
+      "info": [
+        952,
+        252,
+        252
+      ],
+      "note": [
+        262,
+        262,
+        253
+      ],
+      "quote": [
+        491,
+        475,
+        254
+      ],
+      "abstract": [
+        768,
+        733,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        53,
+        56,
+        21
+      ],
+      "example": [
+        22,
+        34,
+        60
+      ],
+      "important": [
+        43,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        59,
+        67
+      ],
+      "warning": [
+        32,
+        56,
+        21
+      ],
+      "question": [
+        35,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        27
+      ],
+      "success": [
+        25,
+        52,
+        67
+      ],
+      "info": [
+        41,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        48,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        37
+      ],
+      "abstract": [
+        67,
+        25,
+        56
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        238,
+        240,
+        219
+      ],
+      "example": [
+        219,
+        226,
+        240
+      ],
+      "important": [
+        230,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        236,
+        240
+      ],
+      "warning": [
+        226,
+        240,
+        219
+      ],
+      "question": [
+        226,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        221
+      ],
+      "success": [
+        219,
+        233,
+        240
+      ],
+      "info": [
+        231,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        233,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        226
+      ],
+      "abstract": [
+        240,
+        219,
+        234
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        225,
+        236,
+        101
+      ],
+      "example": [
+        101,
+        144,
+        236
+      ],
+      "important": [
+        168,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        211,
+        236
+      ],
+      "warning": [
+        146,
+        236,
+        101
+      ],
+      "question": [
+        148,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        112
+      ],
+      "success": [
+        101,
+        189,
+        236
+      ],
+      "info": [
+        180,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        193,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        146
+      ],
+      "abstract": [
+        236,
+        101,
+        200
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-08-pop-vinyl",
+    "name": "Pop Vinyl — Поп-арт пластинка — фон",
+    "label": "Pop Vinyl — Поп-арт пластинка — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "linear-gradient(180deg, #364913 0%, #2B2F0A 70%, #04050A 100%)",
+    "dark": "linear-gradient(180deg, #364913 0%, #2B2F0A 70%, #04050A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-08-pop-vinyl",
+    "name": "Pop Vinyl — Поп-арт пластинка — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pop Vinyl»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

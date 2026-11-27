@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-01-retro-diner",
+    "name": "Retro Diner — Ретро закусочная",
+    "mood": "Ретро, винтаж и поп-арт: Ретро закусочная. Градиентный фон с эффектом «halo».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «halo» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#EF95A7",
+      "#F0DDC7",
+      "#FAEBE6",
+      "#23262F",
+      "#537A1F"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-01-retro-diner",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-01-retro-diner",
+    "roles": {
+      "en": "#694521",
+      "letter": "#6D1D1D",
+      "ipa": "#666124",
+      "translation": "#6B1E33",
+      "term": "#496722",
+      "definition": "#345C2D",
+      "focus": "#701A59",
+      "secondary": "#29603D",
+      "soft": "#27635A",
+      "heading": "#573019",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        20,
+        90,
+        93
+      ],
+      "example": [
+        130,
+        482,
+        686
+      ],
+      "important": [
+        311,
+        505,
+        617
+      ],
+      "tip": [
+        295,
+        183,
+        118
+      ],
+      "warning": [
+        -33,
+        139,
+        145
+      ],
+      "question": [
+        261,
+        518,
+        667
+      ],
+      "practice": [
+        -46,
+        158,
+        19
+      ],
+      "success": [
+        240,
+        282,
+        305
+      ],
+      "info": [
+        339,
+        498,
+        590
+      ],
+      "note": [
+        88,
+        135,
+        137
+      ],
+      "quote": [
+        510,
+        418,
+        452
+      ],
+      "abstract": [
+        470,
+        418,
+        510
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        226,
+        219
+      ],
+      "example": [
+        215,
+        244,
+        240
+      ],
+      "important": [
+        211,
+        221,
+        243
+      ],
+      "tip": [
+        219,
+        245,
+        229
+      ],
+      "warning": [
+        244,
+        240,
+        215
+      ],
+      "question": [
+        211,
+        226,
+        243
+      ],
+      "practice": [
+        238,
+        245,
+        219
+      ],
+      "success": [
+        215,
+        244,
+        230
+      ],
+      "info": [
+        211,
+        218,
+        243
+      ],
+      "note": [
+        245,
+        219,
+        222
+      ],
+      "quote": [
+        240,
+        215,
+        244
+      ],
+      "abstract": [
+        225,
+        211,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        45,
+        26
+      ],
+      "example": [
+        26,
+        97,
+        87
+      ],
+      "important": [
+        26,
+        48,
+        97
+      ],
+      "tip": [
+        26,
+        97,
+        52
+      ],
+      "warning": [
+        97,
+        86,
+        26
+      ],
+      "question": [
+        26,
+        59,
+        97
+      ],
+      "practice": [
+        78,
+        97,
+        26
+      ],
+      "success": [
+        26,
+        97,
+        64
+      ],
+      "info": [
+        26,
+        42,
+        97
+      ],
+      "note": [
+        97,
+        26,
+        35
+      ],
+      "quote": [
+        86,
+        26,
+        97
+      ],
+      "abstract": [
+        58,
+        26,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        65,
+        22
+      ],
+      "example": [
+        22,
+        182,
+        160
+      ],
+      "important": [
+        22,
+        73,
+        182
+      ],
+      "tip": [
+        22,
+        182,
+        81
+      ],
+      "warning": [
+        182,
+        158,
+        22
+      ],
+      "question": [
+        22,
+        97,
+        182
+      ],
+      "practice": [
+        139,
+        182,
+        22
+      ],
+      "success": [
+        22,
+        182,
+        107
+      ],
+      "info": [
+        22,
+        60,
+        182
+      ],
+      "note": [
+        182,
+        22,
+        44
+      ],
+      "quote": [
+        158,
+        22,
+        182
+      ],
+      "abstract": [
+        94,
+        22,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-01-retro-diner",
+    "name": "Retro Diner — Ретро закусочная — фон",
+    "label": "Retro Diner — Ретро закусочная — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(ellipse at 22% 18%, #EF95A7 0%, transparent 55%), linear-gradient(0deg, #FAEBE6 0%, #F0DDC7 100%)",
+    "dark": "radial-gradient(ellipse at 22% 18%, #EF95A7 0%, transparent 55%), linear-gradient(0deg, #FAEBE6 0%, #F0DDC7 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-01-retro-diner",
+    "name": "Retro Diner — Ретро закусочная — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Retro Diner»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

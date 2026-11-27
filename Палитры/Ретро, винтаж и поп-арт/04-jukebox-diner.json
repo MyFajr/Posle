@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "retro-vintage-pop-04-jukebox-diner",
+    "name": "Jukebox Diner — Джукбокс закусочная",
+    "mood": "Ретро, винтаж и поп-арт: Джукбокс закусочная. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#972A17",
+      "#494213",
+      "#2F200A",
+      "#F7F8FC",
+      "#BBEBAD"
+    ],
+    "defaultBackground": "bg-custom-retro-vintage-pop-04-jukebox-diner",
+    "defaultBlocks": "user-blocks-retro-vintage-pop-04-jukebox-diner",
+    "roles": {
+      "en": "#EBE5C1",
+      "letter": "#EECFBF",
+      "ipa": "#DFEAC3",
+      "translation": "#EDC3BF",
+      "term": "#CBEBC2",
+      "definition": "#C8E4CE",
+      "focus": "#EFBDD0",
+      "secondary": "#C6E7DD",
+      "soft": "#C4E1E8",
+      "heading": "#F4ECD7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        262,
+        262,
+        253
+      ],
+      "example": [
+        865,
+        -116,
+        1320
+      ],
+      "important": [
+        777,
+        252,
+        952
+      ],
+      "tip": [
+        721,
+        -85,
+        1095
+      ],
+      "warning": [
+        264,
+        257,
+        252
+      ],
+      "question": [
+        749,
+        200,
+        1004
+      ],
+      "practice": [
+        264,
+        252,
+        257
+      ],
+      "success": [
+        826,
+        -161,
+        1283
+      ],
+      "info": [
+        905,
+        252,
+        952
+      ],
+      "note": [
+        261,
+        260,
+        254
+      ],
+      "quote": [
+        814,
+        776,
+        252
+      ],
+      "abstract": [
+        952,
+        590,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        42,
+        21
+      ],
+      "example": [
+        22,
+        51,
+        60
+      ],
+      "important": [
+        25,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        55
+      ],
+      "warning": [
+        49,
+        56,
+        21
+      ],
+      "question": [
+        22,
+        26,
+        60
+      ],
+      "practice": [
+        39,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        62
+      ],
+      "info": [
+        25,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        30,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        55
+      ],
+      "abstract": [
+        59,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        232,
+        219
+      ],
+      "example": [
+        219,
+        235,
+        240
+      ],
+      "important": [
+        220,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        234
+      ],
+      "warning": [
+        236,
+        240,
+        219
+      ],
+      "question": [
+        219,
+        222,
+        240
+      ],
+      "practice": [
+        227,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        237
+      ],
+      "info": [
+        222,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        224,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        236
+      ],
+      "abstract": [
+        236,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        184,
+        101
+      ],
+      "example": [
+        101,
+        207,
+        236
+      ],
+      "important": [
+        105,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        198
+      ],
+      "warning": [
+        209,
+        236,
+        101
+      ],
+      "question": [
+        101,
+        116,
+        236
+      ],
+      "practice": [
+        153,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        220
+      ],
+      "info": [
+        116,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        130,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        209
+      ],
+      "abstract": [
+        209,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-retro-vintage-pop-04-jukebox-diner",
+    "name": "Jukebox Diner — Джукбокс закусочная — фон",
+    "label": "Jukebox Diner — Джукбокс закусочная — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "linear-gradient(69deg, #2F200A 0%, #494213 45%, #972A17 100%)",
+    "dark": "linear-gradient(69deg, #2F200A 0%, #494213 45%, #972A17 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-retro-vintage-pop-04-jukebox-diner",
+    "name": "Jukebox Diner — Джукбокс закусочная — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Jukebox Diner»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
