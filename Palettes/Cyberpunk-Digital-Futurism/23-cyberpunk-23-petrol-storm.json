@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-23-petrol-storm",
     "defaultBlocks": "blocks-cyberpunk-23-petrol-storm",
     "roles": {
-      "en": "#7EDFD6",
-      "letter": "#74DDD2",
-      "ipa": "#508C89",
-      "translation": "#8BE2DA",
-      "term": "#67DACE",
-      "definition": "#699C9A",
-      "focus": "#67DACE",
-      "secondary": "#75A4A3",
-      "soft": "#95E4DD",
-      "heading": "#60D9CB",
-      "ink": "#F5F7FF"
+      "en": "#E5F9F7",
+      "letter": "#E3F8F6",
+      "ipa": "#DCE8E7",
+      "translation": "#E8F9F8",
+      "term": "#E1F8F5",
+      "definition": "#E1EBEB",
+      "focus": "#E1F8F5",
+      "secondary": "#E3EDED",
+      "soft": "#EAFAF8",
+      "heading": "#DFF7F5",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
