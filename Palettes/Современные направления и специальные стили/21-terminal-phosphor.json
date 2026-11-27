@@ -1,440 +1,445 @@
 {
-  "schemaVersion": 5,
-  "type": "esds-palette",
-  "palette": {
-    "id": "modern-special-21-terminal-phosphor",
-    "name": "Terminal Phosphor — Фосфорный терминал",
-    "mood": "Современные направления и специальные стили: Фосфорный терминал",
-    "description": "Авторская дизайн-система ESDS «Фосфорный терминал»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
-    "category": "Современные направления и специальные стили",
-    "source": "user",
-    "swatches": [
-      "#07140E",
-      "#0D2619",
-      "#123B25",
-      "#75FF9B",
-      "#C6FF75",
-      "#56D6A0"
-    ],
-    "defaultBackground": "bg-modern-special-21-terminal-phosphor",
-    "defaultBlocks": "blocks-modern-special-21-terminal-phosphor",
-    "roles": {
-      "en": "#F2FAFF",
-      "letter": "#FFF3C9",
-      "ipa": "#F2E9FF",
-      "translation": "#D8FFE8",
-      "term": "#FFE5F0",
-      "definition": "#F0F5FB",
-      "focus": "#D0FFDD",
-      "secondary": "#ECFFD0",
-      "soft": "#C6F1DF",
-      "heading": "#FFFFFF",
-      "ink": "#F7F8FF"
-    },
-    "callouts": {
-      "rule": [
-        117,
-        255,
-        155
+  "schemaVersion": 1,
+  "type": "esds-theme-pack",
+  "plugin": "english-study-design-studio",
+  "name": "Terminal Phosphor — Фосфорный терминал — дизайнерский набор",
+  "description": "Совместимый с ESDS 0.9.22 набор: палитра, фон и стиль учебных блоков.",
+  "items": {
+    "palette": {
+      "id": "modern-special-21-terminal-phosphor",
+      "name": "Terminal Phosphor — Фосфорный терминал",
+      "mood": "Современные направления и специальные стили: Фосфорный терминал",
+      "description": "Авторская дизайн-система ESDS «Фосфорный терминал»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+      "category": "Современные направления и специальные стили",
+      "source": "user",
+      "swatches": [
+        "#07140E",
+        "#0D2619",
+        "#123B25",
+        "#75FF9B",
+        "#C6FF75",
+        "#56D6A0"
       ],
-      "example": [
-        198,
-        255,
-        117
-      ],
-      "important": [
-        86,
-        214,
-        160
-      ],
-      "tip": [
-        117,
-        255,
-        155
-      ],
-      "warning": [
-        198,
-        255,
-        117
-      ],
-      "question": [
-        86,
-        214,
-        160
-      ],
-      "practice": [
-        117,
-        255,
-        155
-      ],
-      "success": [
-        198,
-        255,
-        117
-      ],
-      "info": [
-        86,
-        214,
-        160
-      ],
-      "note": [
-        117,
-        255,
-        155
-      ],
-      "quote": [
-        198,
-        255,
-        117
-      ],
-      "abstract": [
-        86,
-        214,
-        160
-      ]
-    },
-    "calloutFills": {
-      "rule": [
-        27,
-        62,
-        39
-      ],
-      "example": [
-        41,
-        62,
-        33
-      ],
-      "important": [
-        21,
-        55,
-        40
-      ],
-      "tip": [
-        27,
-        62,
-        39
-      ],
-      "warning": [
-        41,
-        62,
-        33
-      ],
-      "question": [
-        21,
-        55,
-        40
-      ],
-      "practice": [
-        27,
-        62,
-        39
-      ],
-      "success": [
-        41,
-        62,
-        33
-      ],
-      "info": [
-        21,
-        55,
-        40
-      ],
-      "note": [
-        27,
-        62,
-        39
-      ],
-      "quote": [
-        41,
-        62,
-        33
-      ],
-      "abstract": [
-        21,
-        55,
-        40
-      ]
-    },
-    "calloutTexts": {
-      "rule": [
-        255,
-        255,
-        255
-      ],
-      "example": [
-        255,
-        255,
-        255
-      ],
-      "important": [
-        255,
-        255,
-        255
-      ],
-      "tip": [
-        255,
-        255,
-        255
-      ],
-      "warning": [
-        255,
-        255,
-        255
-      ],
-      "question": [
-        255,
-        255,
-        255
-      ],
-      "practice": [
-        255,
-        255,
-        255
-      ],
-      "success": [
-        255,
-        255,
-        255
-      ],
-      "info": [
-        255,
-        255,
-        255
-      ],
-      "note": [
-        255,
-        255,
-        255
-      ],
-      "quote": [
-        255,
-        255,
-        255
-      ],
-      "abstract": [
-        255,
-        255,
-        255
-      ]
-    },
-    "calloutBorders": {
-      "rule": [
-        117,
-        255,
-        155
-      ],
-      "example": [
-        198,
-        255,
-        117
-      ],
-      "important": [
-        86,
-        214,
-        160
-      ],
-      "tip": [
-        117,
-        255,
-        155
-      ],
-      "warning": [
-        198,
-        255,
-        117
-      ],
-      "question": [
-        86,
-        214,
-        160
-      ],
-      "practice": [
-        117,
-        255,
-        155
-      ],
-      "success": [
-        198,
-        255,
-        117
-      ],
-      "info": [
-        86,
-        214,
-        160
-      ],
-      "note": [
-        117,
-        255,
-        155
-      ],
-      "quote": [
-        198,
-        255,
-        117
-      ],
-      "abstract": [
-        86,
-        214,
-        160
-      ]
-    },
-    "calloutFrames": {
-      "rule": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
+      "defaultBackground": "bg-modern-special-21-terminal-phosphor",
+      "defaultBlocks": "blocks-modern-special-21-terminal-phosphor",
+      "roles": {
+        "en": "#F2FAFF",
+        "letter": "#FFF3C9",
+        "ipa": "#F2E9FF",
+        "translation": "#D8FFE8",
+        "term": "#FFE5F0",
+        "definition": "#F0F5FB",
+        "focus": "#D0FFDD",
+        "secondary": "#ECFFD0",
+        "soft": "#C6F1DF",
+        "heading": "#FFFFFF",
+        "ink": "#F7F8FF"
       },
-      "example": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
+      "callouts": {
+        "rule": [
+          117,
+          255,
+          155
+        ],
+        "example": [
+          198,
+          255,
+          117
+        ],
+        "important": [
+          86,
+          214,
+          160
+        ],
+        "tip": [
+          117,
+          255,
+          155
+        ],
+        "warning": [
+          198,
+          255,
+          117
+        ],
+        "question": [
+          86,
+          214,
+          160
+        ],
+        "practice": [
+          117,
+          255,
+          155
+        ],
+        "success": [
+          198,
+          255,
+          117
+        ],
+        "info": [
+          86,
+          214,
+          160
+        ],
+        "note": [
+          117,
+          255,
+          155
+        ],
+        "quote": [
+          198,
+          255,
+          117
+        ],
+        "abstract": [
+          86,
+          214,
+          160
+        ]
       },
-      "important": {
-        "preset": "double",
-        "width": 2.2,
-        "radius": 13
+      "calloutFills": {
+        "rule": [
+          27,
+          62,
+          39
+        ],
+        "example": [
+          41,
+          62,
+          33
+        ],
+        "important": [
+          21,
+          55,
+          40
+        ],
+        "tip": [
+          27,
+          62,
+          39
+        ],
+        "warning": [
+          41,
+          62,
+          33
+        ],
+        "question": [
+          21,
+          55,
+          40
+        ],
+        "practice": [
+          27,
+          62,
+          39
+        ],
+        "success": [
+          41,
+          62,
+          33
+        ],
+        "info": [
+          21,
+          55,
+          40
+        ],
+        "note": [
+          27,
+          62,
+          39
+        ],
+        "quote": [
+          41,
+          62,
+          33
+        ],
+        "abstract": [
+          21,
+          55,
+          40
+        ]
       },
-      "tip": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 10
+      "calloutTexts": {
+        "rule": [
+          255,
+          255,
+          255
+        ],
+        "example": [
+          255,
+          255,
+          255
+        ],
+        "important": [
+          255,
+          255,
+          255
+        ],
+        "tip": [
+          255,
+          255,
+          255
+        ],
+        "warning": [
+          255,
+          255,
+          255
+        ],
+        "question": [
+          255,
+          255,
+          255
+        ],
+        "practice": [
+          255,
+          255,
+          255
+        ],
+        "success": [
+          255,
+          255,
+          255
+        ],
+        "info": [
+          255,
+          255,
+          255
+        ],
+        "note": [
+          255,
+          255,
+          255
+        ],
+        "quote": [
+          255,
+          255,
+          255
+        ],
+        "abstract": [
+          255,
+          255,
+          255
+        ]
       },
-      "warning": {
-        "preset": "top",
-        "width": 2.2,
-        "radius": 13
+      "calloutBorders": {
+        "rule": [
+          117,
+          255,
+          155
+        ],
+        "example": [
+          198,
+          255,
+          117
+        ],
+        "important": [
+          86,
+          214,
+          160
+        ],
+        "tip": [
+          117,
+          255,
+          155
+        ],
+        "warning": [
+          198,
+          255,
+          117
+        ],
+        "question": [
+          86,
+          214,
+          160
+        ],
+        "practice": [
+          117,
+          255,
+          155
+        ],
+        "success": [
+          198,
+          255,
+          117
+        ],
+        "info": [
+          86,
+          214,
+          160
+        ],
+        "note": [
+          117,
+          255,
+          155
+        ],
+        "quote": [
+          198,
+          255,
+          117
+        ],
+        "abstract": [
+          86,
+          214,
+          160
+        ]
       },
-      "question": {
-        "preset": "dotted",
-        "width": 1.6,
-        "radius": 13
-      },
-      "practice": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "success": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
-      },
-      "info": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 13
-      },
-      "note": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "quote": {
-        "preset": "double",
-        "width": 1.6,
-        "radius": 13
-      },
-      "abstract": {
-        "preset": "top",
-        "width": 1.6,
-        "radius": 13
+      "calloutFrames": {
+        "rule": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "example": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "important": {
+          "preset": "double",
+          "width": 2.2,
+          "radius": 13
+        },
+        "tip": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 10
+        },
+        "warning": {
+          "preset": "top",
+          "width": 2.2,
+          "radius": 13
+        },
+        "question": {
+          "preset": "dotted",
+          "width": 1.6,
+          "radius": 13
+        },
+        "practice": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "success": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "info": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 13
+        },
+        "note": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "quote": {
+          "preset": "double",
+          "width": 1.6,
+          "radius": 13
+        },
+        "abstract": {
+          "preset": "top",
+          "width": 1.6,
+          "radius": 13
+        }
       }
+    },
+    "background": {
+      "id": "bg-modern-special-21-terminal-phosphor",
+      "name": "Terminal Phosphor — фон",
+      "label": "Terminal Phosphor — фон",
+      "group": "Современные направления и специальные стили",
+      "light": "linear-gradient(135deg,#07140E,#0D2619 52%,#123B25)",
+      "dark": "linear-gradient(135deg,#07140E,#0D2619 52%,#123B25)",
+      "textColor": "#F7F8FF",
+      "darkTextColor": "#F7F8FF",
+      "source": "user"
+    },
+    "blockStyle": {
+      "id": "blocks-modern-special-21-terminal-phosphor",
+      "name": "Terminal Phosphor — учебные блоки",
+      "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+      "category": "Современные направления и специальные стили",
+      "base": "rich",
+      "framePreset": "classic",
+      "frameOverrides": {
+        "important": "double",
+        "warning": "left",
+        "question": "top",
+        "example": "dashed"
+      },
+      "style": {
+        "light": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        },
+        "dark": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        }
+      },
+      "calloutOverrides": {
+        "important": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        },
+        "warning": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        }
+      },
+      "colors": {
+        "light": {},
+        "dark": {}
+      },
+      "previewCallouts": [
+        "rule",
+        "example",
+        "important",
+        "tip",
+        "warning",
+        "question",
+        "practice",
+        "success",
+        "info",
+        "note",
+        "quote",
+        "abstract"
+      ]
     }
-  },
-  "background": {
-    "id": "bg-modern-special-21-terminal-phosphor",
-    "name": "Terminal Phosphor — фон",
-    "label": "Terminal Phosphor — фон",
-    "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 50% 0%,#75FF9B33 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B12 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
-    "dark": "radial-gradient(ellipse at 50% 0%,#75FF9B33 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 27px,#75FF9B12 28px 29px),linear-gradient(145deg,#07140E,#0D2619 50%,#123B25)",
-    "textColor": "#F7F8FF",
-    "darkTextColor": "#F7F8FF",
-    "source": "user"
-  },
-  "blockStyle": {
-    "id": "blocks-modern-special-21-terminal-phosphor",
-    "name": "Terminal Phosphor — учебные блоки",
-    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
-    "category": "Современные направления и специальные стили",
-    "base": "rich",
-    "framePreset": "classic",
-    "frameOverrides": {
-      "important": "double",
-      "warning": "left",
-      "question": "top",
-      "example": "dashed"
-    },
-    "style": {
-      "light": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      },
-      "dark": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      }
-    },
-    "calloutOverrides": {
-      "important": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      },
-      "warning": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      }
-    },
-    "colors": {
-      "light": {},
-      "dark": {}
-    },
-    "previewCallouts": [
-      "rule",
-      "example",
-      "important",
-      "tip",
-      "warning",
-      "question",
-      "practice",
-      "success",
-      "info",
-      "note",
-      "quote",
-      "abstract"
-    ]
   }
 }
