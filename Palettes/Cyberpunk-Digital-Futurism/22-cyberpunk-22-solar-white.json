@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-22-solar-white",
     "defaultBlocks": "blocks-cyberpunk-22-solar-white",
     "roles": {
-      "en": "#FDF9EF",
-      "letter": "#FDF9ED",
-      "ipa": "#F2E9D5",
-      "translation": "#FCF9F0",
-      "term": "#FEF9EC",
-      "definition": "#F3ECDC",
-      "focus": "#FEF9EC",
-      "secondary": "#F3EDDF",
-      "soft": "#FCF9F2",
-      "heading": "#FEF9EB",
-      "ink": "#F5F7FF"
+      "en": "#FFFEFC",
+      "letter": "#FFFEFB",
+      "ipa": "#FCFBF7",
+      "translation": "#FEFEFC",
+      "term": "#FFFEFB",
+      "definition": "#FDFBF8",
+      "focus": "#FFFEFB",
+      "secondary": "#FDFBF9",
+      "soft": "#FEFEFC",
+      "heading": "#FFFEFB",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
