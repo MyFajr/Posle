@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "modern-special-12-neo-noir-emerald",
+    "name": "Neo Noir Emerald — Изумрудный неонуар",
+    "mood": "Современные направления и специальные стили: Изумрудный неонуар",
+    "description": "Авторская дизайн-система ESDS «Изумрудный неонуар»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+    "category": "Современные направления и специальные стили",
+    "source": "user",
+    "swatches": [
+      "#071713",
+      "#102A24",
+      "#1B3B30",
+      "#53D99B",
+      "#C6E86B",
+      "#5EB9A0"
+    ],
+    "defaultBackground": "bg-modern-special-12-neo-noir-emerald",
+    "defaultBlocks": "blocks-modern-special-12-neo-noir-emerald",
+    "roles": {
+      "en": "#E8F4FF",
+      "letter": "#FFF0B8",
+      "ipa": "#D8C8FF",
+      "translation": "#BFF5D8",
+      "term": "#FFD1EA",
+      "definition": "#E1E9F2",
+      "focus": "#53D99B",
+      "secondary": "#C6E86B",
+      "soft": "#5EB9A0",
+      "heading": "#F7F8FF",
+      "ink": "#F7F8FF"
+    },
+    "callouts": {
+      "rule": [
+        83,
+        217,
+        155
+      ],
+      "example": [
+        198,
+        232,
+        107
+      ],
+      "important": [
+        94,
+        185,
+        160
+      ],
+      "tip": [
+        83,
+        217,
+        155
+      ],
+      "warning": [
+        198,
+        232,
+        107
+      ],
+      "question": [
+        94,
+        185,
+        160
+      ],
+      "practice": [
+        83,
+        217,
+        155
+      ],
+      "success": [
+        198,
+        232,
+        107
+      ],
+      "info": [
+        94,
+        185,
+        160
+      ],
+      "note": [
+        83,
+        217,
+        155
+      ],
+      "quote": [
+        198,
+        232,
+        107
+      ],
+      "abstract": [
+        94,
+        185,
+        160
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        58,
+        43
+      ],
+      "example": [
+        41,
+        61,
+        35
+      ],
+      "important": [
+        23,
+        52,
+        44
+      ],
+      "tip": [
+        21,
+        58,
+        43
+      ],
+      "warning": [
+        41,
+        61,
+        35
+      ],
+      "question": [
+        23,
+        52,
+        44
+      ],
+      "practice": [
+        21,
+        58,
+        43
+      ],
+      "success": [
+        41,
+        61,
+        35
+      ],
+      "info": [
+        23,
+        52,
+        44
+      ],
+      "note": [
+        21,
+        58,
+        43
+      ],
+      "quote": [
+        41,
+        61,
+        35
+      ],
+      "abstract": [
+        23,
+        52,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        247,
+        248,
+        255
+      ],
+      "example": [
+        247,
+        248,
+        255
+      ],
+      "important": [
+        247,
+        248,
+        255
+      ],
+      "tip": [
+        247,
+        248,
+        255
+      ],
+      "warning": [
+        247,
+        248,
+        255
+      ],
+      "question": [
+        247,
+        248,
+        255
+      ],
+      "practice": [
+        247,
+        248,
+        255
+      ],
+      "success": [
+        247,
+        248,
+        255
+      ],
+      "info": [
+        247,
+        248,
+        255
+      ],
+      "note": [
+        247,
+        248,
+        255
+      ],
+      "quote": [
+        247,
+        248,
+        255
+      ],
+      "abstract": [
+        247,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        83,
+        217,
+        155
+      ],
+      "example": [
+        198,
+        232,
+        107
+      ],
+      "important": [
+        94,
+        185,
+        160
+      ],
+      "tip": [
+        83,
+        217,
+        155
+      ],
+      "warning": [
+        198,
+        232,
+        107
+      ],
+      "question": [
+        94,
+        185,
+        160
+      ],
+      "practice": [
+        83,
+        217,
+        155
+      ],
+      "success": [
+        198,
+        232,
+        107
+      ],
+      "info": [
+        94,
+        185,
+        160
+      ],
+      "note": [
+        83,
+        217,
+        155
+      ],
+      "quote": [
+        198,
+        232,
+        107
+      ],
+      "abstract": [
+        94,
+        185,
+        160
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 13
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.6,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-modern-special-12-neo-noir-emerald",
+    "name": "Neo Noir Emerald — фон",
+    "label": "Neo Noir Emerald — фон",
+    "group": "Современные направления и специальные стили",
+    "light": "radial-gradient(ellipse at 20% 18%,#53D99B66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B55 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A012 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#53D99B66 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#C6E86B55 0%,transparent 42%),linear-gradient(135deg,#071713,#102A24 52%,#1B3B30),repeating-linear-gradient(35deg,transparent 0 39px,#5EB9A012 40px 41px)",
+    "textColor": "#F7F8FF",
+    "darkTextColor": "#F7F8FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-modern-special-12-neo-noir-emerald",
+    "name": "Neo Noir Emerald — учебные блоки",
+    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+    "category": "Современные направления и специальные стили",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

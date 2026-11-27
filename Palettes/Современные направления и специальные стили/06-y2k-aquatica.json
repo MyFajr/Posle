@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "modern-special-06-y2k-aquatica",
+    "name": "Y2K Aquatica — Аква-футуризм",
+    "mood": "Современные направления и специальные стили: Аква-футуризм",
+    "description": "Авторская дизайн-система ESDS «Аква-футуризм»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+    "category": "Современные направления и специальные стили",
+    "source": "user",
+    "swatches": [
+      "#062A38",
+      "#075064",
+      "#087A83",
+      "#3EF0E0",
+      "#77D9FF",
+      "#FF72C8"
+    ],
+    "defaultBackground": "bg-modern-special-06-y2k-aquatica",
+    "defaultBlocks": "blocks-modern-special-06-y2k-aquatica",
+    "roles": {
+      "en": "#E8F4FF",
+      "letter": "#FFF0B8",
+      "ipa": "#D8C8FF",
+      "translation": "#BFF5D8",
+      "term": "#FFD1EA",
+      "definition": "#E1E9F2",
+      "focus": "#3EF0E0",
+      "secondary": "#77D9FF",
+      "soft": "#FF72C8",
+      "heading": "#F7F8FF",
+      "ink": "#F7F8FF"
+    },
+    "callouts": {
+      "rule": [
+        62,
+        240,
+        224
+      ],
+      "example": [
+        119,
+        217,
+        255
+      ],
+      "important": [
+        255,
+        114,
+        200
+      ],
+      "tip": [
+        62,
+        240,
+        224
+      ],
+      "warning": [
+        119,
+        217,
+        255
+      ],
+      "question": [
+        255,
+        114,
+        200
+      ],
+      "practice": [
+        62,
+        240,
+        224
+      ],
+      "success": [
+        119,
+        217,
+        255
+      ],
+      "info": [
+        255,
+        114,
+        200
+      ],
+      "note": [
+        62,
+        240,
+        224
+      ],
+      "quote": [
+        119,
+        217,
+        255
+      ],
+      "abstract": [
+        255,
+        114,
+        200
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        16,
+        78,
+        86
+      ],
+      "example": [
+        26,
+        74,
+        92
+      ],
+      "important": [
+        51,
+        55,
+        82
+      ],
+      "tip": [
+        16,
+        78,
+        86
+      ],
+      "warning": [
+        26,
+        74,
+        92
+      ],
+      "question": [
+        51,
+        55,
+        82
+      ],
+      "practice": [
+        16,
+        78,
+        86
+      ],
+      "success": [
+        26,
+        74,
+        92
+      ],
+      "info": [
+        51,
+        55,
+        82
+      ],
+      "note": [
+        16,
+        78,
+        86
+      ],
+      "quote": [
+        26,
+        74,
+        92
+      ],
+      "abstract": [
+        51,
+        55,
+        82
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        247,
+        248,
+        255
+      ],
+      "example": [
+        247,
+        248,
+        255
+      ],
+      "important": [
+        247,
+        248,
+        255
+      ],
+      "tip": [
+        247,
+        248,
+        255
+      ],
+      "warning": [
+        247,
+        248,
+        255
+      ],
+      "question": [
+        247,
+        248,
+        255
+      ],
+      "practice": [
+        247,
+        248,
+        255
+      ],
+      "success": [
+        247,
+        248,
+        255
+      ],
+      "info": [
+        247,
+        248,
+        255
+      ],
+      "note": [
+        247,
+        248,
+        255
+      ],
+      "quote": [
+        247,
+        248,
+        255
+      ],
+      "abstract": [
+        247,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        62,
+        240,
+        224
+      ],
+      "example": [
+        119,
+        217,
+        255
+      ],
+      "important": [
+        255,
+        114,
+        200
+      ],
+      "tip": [
+        62,
+        240,
+        224
+      ],
+      "warning": [
+        119,
+        217,
+        255
+      ],
+      "question": [
+        255,
+        114,
+        200
+      ],
+      "practice": [
+        62,
+        240,
+        224
+      ],
+      "success": [
+        119,
+        217,
+        255
+      ],
+      "info": [
+        255,
+        114,
+        200
+      ],
+      "note": [
+        62,
+        240,
+        224
+      ],
+      "quote": [
+        119,
+        217,
+        255
+      ],
+      "abstract": [
+        255,
+        114,
+        200
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 13
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.6,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-modern-special-06-y2k-aquatica",
+    "name": "Y2K Aquatica — фон",
+    "label": "Y2K Aquatica — фон",
+    "group": "Современные направления и специальные стили",
+    "light": "radial-gradient(ellipse at 20% 18%,#3EF0E066 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF55 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C812 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#3EF0E066 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#77D9FF55 0%,transparent 42%),linear-gradient(135deg,#062A38,#075064 52%,#087A83),repeating-linear-gradient(35deg,transparent 0 39px,#FF72C812 40px 41px)",
+    "textColor": "#F7F8FF",
+    "darkTextColor": "#F7F8FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-modern-special-06-y2k-aquatica",
+    "name": "Y2K Aquatica — учебные блоки",
+    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+    "category": "Современные направления и специальные стили",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

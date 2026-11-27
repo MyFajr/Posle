@@ -1,0 +1,10 @@
+{
+  "type": "esds-palette-collection",
+  "kind": "palette",
+  "name": "Современные направления и специальные стили — 30 палитр",
+  "categories": [
+    "Современные направления и специальные стили"
+  ],
+  "itemCount": 30,
+  "note": "30 individual ESDS schemaVersion 5 palette files. Fixed colors across Obsidian light/dark modes; each includes 11 color roles, 12 callout styles, block styling and the 30 universal ESDS semantic classes."
+}

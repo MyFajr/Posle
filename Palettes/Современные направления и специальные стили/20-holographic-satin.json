@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "modern-special-20-holographic-satin",
+    "name": "Holographic Satin — Сатиновая голография",
+    "mood": "Современные направления и специальные стили: Сатиновая голография",
+    "description": "Авторская дизайн-система ESDS «Сатиновая голография»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+    "category": "Современные направления и специальные стили",
+    "source": "user",
+    "swatches": [
+      "#F7F0F6",
+      "#EADCEB",
+      "#D8D8EA",
+      "#9366B5",
+      "#4C9DA7",
+      "#C77D9B"
+    ],
+    "defaultBackground": "bg-modern-special-20-holographic-satin",
+    "defaultBlocks": "blocks-modern-special-20-holographic-satin",
+    "roles": {
+      "en": "#123C78",
+      "letter": "#8A3D12",
+      "ipa": "#55358C",
+      "translation": "#12613F",
+      "term": "#8C245E",
+      "definition": "#39495B",
+      "focus": "#8B263F",
+      "secondary": "#365E91",
+      "soft": "#5D6A42",
+      "heading": "#17202B",
+      "ink": "#17202B"
+    },
+    "callouts": {
+      "rule": [
+        147,
+        102,
+        181
+      ],
+      "example": [
+        76,
+        157,
+        167
+      ],
+      "important": [
+        199,
+        125,
+        155
+      ],
+      "tip": [
+        147,
+        102,
+        181
+      ],
+      "warning": [
+        76,
+        157,
+        167
+      ],
+      "question": [
+        199,
+        125,
+        155
+      ],
+      "practice": [
+        147,
+        102,
+        181
+      ],
+      "success": [
+        76,
+        157,
+        167
+      ],
+      "info": [
+        199,
+        125,
+        155
+      ],
+      "note": [
+        147,
+        102,
+        181
+      ],
+      "quote": [
+        76,
+        157,
+        167
+      ],
+      "abstract": [
+        199,
+        125,
+        155
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        240,
+        234,
+        245
+      ],
+      "example": [
+        230,
+        241,
+        243
+      ],
+      "important": [
+        247,
+        237,
+        241
+      ],
+      "tip": [
+        240,
+        234,
+        245
+      ],
+      "warning": [
+        230,
+        241,
+        243
+      ],
+      "question": [
+        247,
+        237,
+        241
+      ],
+      "practice": [
+        240,
+        234,
+        245
+      ],
+      "success": [
+        230,
+        241,
+        243
+      ],
+      "info": [
+        247,
+        237,
+        241
+      ],
+      "note": [
+        240,
+        234,
+        245
+      ],
+      "quote": [
+        230,
+        241,
+        243
+      ],
+      "abstract": [
+        247,
+        237,
+        241
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        23,
+        32,
+        43
+      ],
+      "example": [
+        23,
+        32,
+        43
+      ],
+      "important": [
+        23,
+        32,
+        43
+      ],
+      "tip": [
+        23,
+        32,
+        43
+      ],
+      "warning": [
+        23,
+        32,
+        43
+      ],
+      "question": [
+        23,
+        32,
+        43
+      ],
+      "practice": [
+        23,
+        32,
+        43
+      ],
+      "success": [
+        23,
+        32,
+        43
+      ],
+      "info": [
+        23,
+        32,
+        43
+      ],
+      "note": [
+        23,
+        32,
+        43
+      ],
+      "quote": [
+        23,
+        32,
+        43
+      ],
+      "abstract": [
+        23,
+        32,
+        43
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        147,
+        102,
+        181
+      ],
+      "example": [
+        76,
+        157,
+        167
+      ],
+      "important": [
+        199,
+        125,
+        155
+      ],
+      "tip": [
+        147,
+        102,
+        181
+      ],
+      "warning": [
+        76,
+        157,
+        167
+      ],
+      "question": [
+        199,
+        125,
+        155
+      ],
+      "practice": [
+        147,
+        102,
+        181
+      ],
+      "success": [
+        76,
+        157,
+        167
+      ],
+      "info": [
+        199,
+        125,
+        155
+      ],
+      "note": [
+        147,
+        102,
+        181
+      ],
+      "quote": [
+        76,
+        157,
+        167
+      ],
+      "abstract": [
+        199,
+        125,
+        155
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 13
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 13
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.6,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-modern-special-20-holographic-satin",
+    "name": "Holographic Satin — фон",
+    "label": "Holographic Satin — фон",
+    "group": "Современные направления и специальные стили",
+    "light": "radial-gradient(ellipse at 20% 18%,#9366B566 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#4C9DA755 0%,transparent 42%),linear-gradient(135deg,#F7F0F6,#EADCEB 52%,#D8D8EA),repeating-linear-gradient(35deg,transparent 0 39px,#C77D9B12 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#9366B566 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#4C9DA755 0%,transparent 42%),linear-gradient(135deg,#F7F0F6,#EADCEB 52%,#D8D8EA),repeating-linear-gradient(35deg,transparent 0 39px,#C77D9B12 40px 41px)",
+    "textColor": "#17202B",
+    "darkTextColor": "#17202B",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-modern-special-20-holographic-satin",
+    "name": "Holographic Satin — учебные блоки",
+    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+    "category": "Современные направления и специальные стили",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.94,
+        "borderWidth": 1.7,
+        "borderOpacity": 0.96,
+        "borderRadius": 13,
+        "paddingY": 12,
+        "paddingX": 14,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 16,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        },
+        "dark": {
+          "backgroundOpacity": 0.97,
+          "borderWidth": 2.4
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
