@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-45-white-quartz",
     "defaultBlocks": "blocks-cyberpunk-45-white-quartz",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#DEDCE9",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#E2E1ED",
-      "focus": "#FEFEFF",
-      "secondary": "#E4E3EE",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#F8F8FB",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#F9F9FB",
+      "focus": "#FFFFFF",
+      "secondary": "#FAF9FC",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
