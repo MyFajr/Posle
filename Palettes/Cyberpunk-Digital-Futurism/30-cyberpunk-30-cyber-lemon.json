@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-30-cyber-lemon",
+    "name": "Cyber Lemon — Кибер-лимон",
+    "mood": "Киберпанк и цифровой футуризм: кибер-лимон, неоновое свечение и цифровая глубина.",
+    "description": "Авторская палитра ESDS. Фон — главный слой: тёмная хроматическая основа, цветовые световые поля и направленный цифровой градиент. Текстовые роли и блоки контрастны; оформление не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#B2C83B",
+      "#FFFF9C",
+      "#1C2219",
+      "#2D351D",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-30-cyber-lemon",
+    "defaultBlocks": "blocks-cyberpunk-30-cyber-lemon",
+    "roles": {
+      "en": "#FDFEB6",
+      "letter": "#FDFEB0",
+      "ipa": "#C0D262",
+      "translation": "#FCFDBE",
+      "term": "#FEFEA8",
+      "definition": "#C8D87A",
+      "focus": "#FEFEA8",
+      "secondary": "#CCDB85",
+      "soft": "#FCFDC4",
+      "heading": "#FEFFA4",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        178,
+        200,
+        59
+      ],
+      "example": [
+        255,
+        255,
+        156
+      ],
+      "important": [
+        184,
+        204,
+        75
+      ],
+      "tip": [
+        254,
+        255,
+        164
+      ],
+      "warning": [
+        178,
+        200,
+        59
+      ],
+      "question": [
+        255,
+        255,
+        156
+      ],
+      "practice": [
+        186,
+        206,
+        83
+      ],
+      "success": [
+        254,
+        254,
+        168
+      ],
+      "info": [
+        178,
+        200,
+        59
+      ],
+      "note": [
+        255,
+        255,
+        156
+      ],
+      "quote": [
+        181,
+        203,
+        69
+      ],
+      "abstract": [
+        255,
+        255,
+        161
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        74,
+        85,
+        36
+      ],
+      "example": [
+        91,
+        97,
+        57
+      ],
+      "important": [
+        76,
+        86,
+        39
+      ],
+      "tip": [
+        91,
+        97,
+        59
+      ],
+      "warning": [
+        74,
+        85,
+        36
+      ],
+      "question": [
+        91,
+        97,
+        57
+      ],
+      "practice": [
+        76,
+        87,
+        41
+      ],
+      "success": [
+        91,
+        97,
+        60
+      ],
+      "info": [
+        74,
+        85,
+        36
+      ],
+      "note": [
+        91,
+        97,
+        57
+      ],
+      "quote": [
+        75,
+        86,
+        38
+      ],
+      "abstract": [
+        91,
+        97,
+        58
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        197,
+        214,
+        114
+      ],
+      "example": [
+        253,
+        254,
+        184
+      ],
+      "important": [
+        202,
+        217,
+        125
+      ],
+      "tip": [
+        252,
+        254,
+        189
+      ],
+      "warning": [
+        197,
+        214,
+        114
+      ],
+      "question": [
+        253,
+        254,
+        184
+      ],
+      "practice": [
+        203,
+        218,
+        131
+      ],
+      "success": [
+        252,
+        253,
+        192
+      ],
+      "info": [
+        197,
+        214,
+        114
+      ],
+      "note": [
+        253,
+        254,
+        184
+      ],
+      "quote": [
+        199,
+        216,
+        121
+      ],
+      "abstract": [
+        253,
+        254,
+        187
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        184,
+        204,
+        75
+      ],
+      "example": [
+        255,
+        255,
+        164
+      ],
+      "important": [
+        190,
+        208,
+        89
+      ],
+      "tip": [
+        254,
+        255,
+        171
+      ],
+      "warning": [
+        184,
+        204,
+        75
+      ],
+      "question": [
+        255,
+        255,
+        164
+      ],
+      "practice": [
+        192,
+        210,
+        97
+      ],
+      "success": [
+        254,
+        254,
+        175
+      ],
+      "info": [
+        184,
+        204,
+        75
+      ],
+      "note": [
+        255,
+        255,
+        164
+      ],
+      "quote": [
+        187,
+        207,
+        84
+      ],
+      "abstract": [
+        255,
+        255,
+        169
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-30-cyber-lemon",
+    "name": "Cyber Lemon — Кибер-лимон — фон",
+    "label": "Cyber Lemon — Кибер-лимон — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(178,200,59,0.24) 0%, rgba(178,200,59,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,156,0.2) 0%, rgba(255,255,156,0.08) 26%, transparent 62%), linear-gradient(137deg, #1C2219 0%, #2D351D 48%, #121616 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(178,200,59,0.24) 0%, rgba(178,200,59,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,156,0.2) 0%, rgba(255,255,156,0.08) 26%, transparent 62%), linear-gradient(137deg, #1C2219 0%, #2D351D 48%, #121616 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-30-cyber-lemon",
+    "name": "Cyber Lemon — Кибер-лимон — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом и выразительными рамками.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
