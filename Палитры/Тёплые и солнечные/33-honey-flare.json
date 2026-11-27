@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-33-honey-flare",
+    "name": "Honey Flare — Медовый вспышка",
+    "mood": "Тёплые и солнечные: Медовый вспышка. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#6F1A93",
+      "#471531",
+      "#2D0B28",
+      "#F7F8FC",
+      "#EBC2AD"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-33-honey-flare",
+    "defaultBlocks": "user-blocks-warm-sunny-33-honey-flare",
+    "roles": {
+      "en": "#EBC1DA",
+      "letter": "#E9BFEE",
+      "ipa": "#EAC3C9",
+      "translation": "#DCBFED",
+      "term": "#EBCFC2",
+      "definition": "#E4DDC8",
+      "focus": "#C5BDEF",
+      "secondary": "#DEE7C6",
+      "soft": "#CDE8C4",
+      "heading": "#F4D7EC",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        834,
+        795,
+        252
+      ],
+      "example": [
+        264,
+        252,
+        261
+      ],
+      "important": [
+        636,
+        -22,
+        940
+      ],
+      "tip": [
+        264,
+        256,
+        252
+      ],
+      "warning": [
+        429,
+        418,
+        254
+      ],
+      "question": [
+        536,
+        50,
+        761
+      ],
+      "practice": [
+        261,
+        260,
+        254
+      ],
+      "success": [
+        264,
+        252,
+        252
+      ],
+      "info": [
+        688,
+        -61,
+        1035
+      ],
+      "note": [
+        952,
+        532,
+        252
+      ],
+      "quote": [
+        772,
+        137,
+        1067
+      ],
+      "abstract": [
+        842,
+        -54,
+        1257
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        50
+      ],
+      "example": [
+        31,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        47
+      ],
+      "tip": [
+        56,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        29
+      ],
+      "question": [
+        22,
+        60,
+        38
+      ],
+      "practice": [
+        63,
+        30,
+        23
+      ],
+      "success": [
+        49,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        44
+      ],
+      "note": [
+        51,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        33,
+        63
+      ],
+      "abstract": [
+        25,
+        52,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        236
+      ],
+      "example": [
+        224,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        231
+      ],
+      "tip": [
+        234,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        224
+      ],
+      "question": [
+        219,
+        240,
+        228
+      ],
+      "practice": [
+        240,
+        223,
+        219
+      ],
+      "success": [
+        231,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        233
+      ],
+      "note": [
+        235,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        224,
+        240
+      ],
+      "abstract": [
+        219,
+        233,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        213
+      ],
+      "example": [
+        132,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        180
+      ],
+      "tip": [
+        200,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        134
+      ],
+      "question": [
+        101,
+        236,
+        159
+      ],
+      "practice": [
+        236,
+        123,
+        101
+      ],
+      "success": [
+        177,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        191
+      ],
+      "note": [
+        204,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        134,
+        236
+      ],
+      "abstract": [
+        101,
+        189,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-33-honey-flare",
+    "name": "Honey Flare — Медовый вспышка — фон",
+    "label": "Honey Flare — Медовый вспышка — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(ellipse at 50% 0%, #6F1A93 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #551A61 0%, transparent 55%), linear-gradient(180deg, #471531 0%, #2D0B28 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #6F1A93 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #551A61 0%, transparent 55%), linear-gradient(180deg, #471531 0%, #2D0B28 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-33-honey-flare",
+    "name": "Honey Flare — Медовый вспышка — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Honey Flare»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

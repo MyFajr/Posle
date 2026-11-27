@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-27-sunlit-grove",
+    "name": "Sunlit Grove — Солнечный роща",
+    "mood": "Тёплые и солнечные: Солнечный роща. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#1A3293",
+      "#301547",
+      "#140B2D",
+      "#F7F8FC",
+      "#EBADD0"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-27-sunlit-grove",
+    "defaultBlocks": "user-blocks-warm-sunny-27-sunlit-grove",
+    "roles": {
+      "en": "#D6C1EB",
+      "letter": "#BFBFEE",
+      "ipa": "#E7C3EA",
+      "translation": "#BFCCED",
+      "term": "#EBC2D9",
+      "definition": "#E4C8CC",
+      "focus": "#BDE2EF",
+      "secondary": "#E7D1C6",
+      "soft": "#E8E3C4",
+      "heading": "#E2D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        754
+      ],
+      "example": [
+        263,
+        262,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        259
+      ],
+      "tip": [
+        261,
+        261,
+        254
+      ],
+      "warning": [
+        952,
+        672,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        255
+      ],
+      "practice": [
+        768,
+        733,
+        252
+      ],
+      "success": [
+        262,
+        261,
+        253
+      ],
+      "info": [
+        264,
+        252,
+        261
+      ],
+      "note": [
+        753,
+        189,
+        1014
+      ],
+      "quote": [
+        807,
+        -147,
+        1249
+      ],
+      "abstract": [
+        550,
+        40,
+        786
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        30,
+        21,
+        56
+      ],
+      "example": [
+        60,
+        55,
+        22
+      ],
+      "important": [
+        36,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        40,
+        25
+      ],
+      "warning": [
+        51,
+        21,
+        56
+      ],
+      "question": [
+        40,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        53
+      ],
+      "success": [
+        67,
+        47,
+        25
+      ],
+      "info": [
+        29,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        27,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        57
+      ],
+      "abstract": [
+        25,
+        67,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        225,
+        219,
+        240
+      ],
+      "example": [
+        240,
+        237,
+        219
+      ],
+      "important": [
+        226,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        227,
+        219
+      ],
+      "warning": [
+        237,
+        219,
+        240
+      ],
+      "question": [
+        229,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        234
+      ],
+      "success": [
+        240,
+        230,
+        219
+      ],
+      "info": [
+        224,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        222,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        237
+      ],
+      "abstract": [
+        219,
+        240,
+        228
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        137,
+        101,
+        236
+      ],
+      "example": [
+        236,
+        218,
+        101
+      ],
+      "important": [
+        144,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        150,
+        101
+      ],
+      "warning": [
+        216,
+        101,
+        236
+      ],
+      "question": [
+        164,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        200
+      ],
+      "success": [
+        236,
+        173,
+        101
+      ],
+      "info": [
+        132,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        119,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        216
+      ],
+      "abstract": [
+        101,
+        236,
+        162
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-27-sunlit-grove",
+    "name": "Sunlit Grove — Солнечный роща — фон",
+    "label": "Sunlit Grove — Солнечный роща — фон",
+    "group": "Тёплые и солнечные",
+    "light": "linear-gradient(0deg, #301547 0%, #301547 55%, #140B2D 55%, #140B2D 100%), radial-gradient(ellipse at 50% 55%, #1A3293 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #301547 0%, #301547 55%, #140B2D 55%, #140B2D 100%), radial-gradient(ellipse at 50% 55%, #1A3293 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-27-sunlit-grove",
+    "name": "Sunlit Grove — Солнечный роща — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunlit Grove»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

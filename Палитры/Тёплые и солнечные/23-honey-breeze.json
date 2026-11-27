@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-23-honey-breeze",
+    "name": "Honey Breeze — Медовый терраса",
+    "mood": "Тёплые и солнечные: Медовый терраса. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#1A7B93",
+      "#151847",
+      "#0B162D",
+      "#F7F8FC",
+      "#E0ADEB"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-23-honey-breeze",
+    "defaultBlocks": "user-blocks-warm-sunny-23-honey-breeze",
+    "roles": {
+      "en": "#C1C5EB",
+      "letter": "#BFDBEE",
+      "ipa": "#D0C3EA",
+      "translation": "#BFE7ED",
+      "term": "#E4C2EB",
+      "definition": "#E4C8DD",
+      "focus": "#BDEFDF",
+      "secondary": "#E7C6CE",
+      "soft": "#E8CDC4",
+      "heading": "#D7DEF4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        787,
+        95,
+        1108
+      ],
+      "example": [
+        261,
+        261,
+        254
+      ],
+      "important": [
+        264,
+        261,
+        252
+      ],
+      "tip": [
+        419,
+        408,
+        254
+      ],
+      "warning": [
+        952,
+        252,
+        789
+      ],
+      "question": [
+        263,
+        263,
+        252
+      ],
+      "practice": [
+        952,
+        380,
+        252
+      ],
+      "success": [
+        306,
+        303,
+        255
+      ],
+      "info": [
+        264,
+        258,
+        252
+      ],
+      "note": [
+        856,
+        -92,
+        1295
+      ],
+      "quote": [
+        417,
+        137,
+        546
+      ],
+      "abstract": [
+        264,
+        252,
+        263
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        32,
+        56
+      ],
+      "example": [
+        60,
+        32,
+        22
+      ],
+      "important": [
+        60,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        35
+      ],
+      "warning": [
+        29,
+        21,
+        56
+      ],
+      "question": [
+        60,
+        57,
+        22
+      ],
+      "practice": [
+        50,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        28
+      ],
+      "info": [
+        50,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        50,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        33
+      ],
+      "abstract": [
+        31,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        226,
+        240
+      ],
+      "example": [
+        240,
+        225,
+        219
+      ],
+      "important": [
+        238,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        224
+      ],
+      "warning": [
+        224,
+        219,
+        240
+      ],
+      "question": [
+        240,
+        238,
+        219
+      ],
+      "practice": [
+        233,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        221
+      ],
+      "info": [
+        236,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        234,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        224
+      ],
+      "abstract": [
+        222,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        146,
+        236
+      ],
+      "example": [
+        236,
+        137,
+        101
+      ],
+      "important": [
+        225,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        132
+      ],
+      "warning": [
+        134,
+        101,
+        236
+      ],
+      "question": [
+        236,
+        227,
+        101
+      ],
+      "practice": [
+        191,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        110
+      ],
+      "info": [
+        213,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        200,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        134
+      ],
+      "abstract": [
+        121,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "success": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-23-honey-breeze",
+    "name": "Honey Breeze — Медовый терраса — фон",
+    "label": "Honey Breeze — Медовый терраса — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(circle at 85% 15%, #1A7B93 0%, transparent 45%), linear-gradient(146deg, #151847 0%, #0B162D 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #1A7B93 0%, transparent 45%), linear-gradient(146deg, #151847 0%, #0B162D 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-23-honey-breeze",
+    "name": "Honey Breeze — Медовый терраса — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Honey Breeze»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

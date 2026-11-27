@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "warm-sunny-20-citrus-terrace",
+    "name": "Citrus Terrace — Цитрусовый бриз",
+    "mood": "Тёплые и солнечные: Цитрусовый бриз. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#1A9375",
+      "#152F47",
+      "#0B262D",
+      "#F7F8FC",
+      "#C5ADEB"
+    ],
+    "defaultBackground": "bg-custom-warm-sunny-20-citrus-terrace",
+    "defaultBlocks": "user-blocks-warm-sunny-20-citrus-terrace",
+    "roles": {
+      "en": "#C1D8EB",
+      "letter": "#BFEEEB",
+      "ipa": "#C3C7EA",
+      "translation": "#BFEDDF",
+      "term": "#D1C2EB",
+      "definition": "#DFC8E4",
+      "focus": "#BDEFC8",
+      "secondary": "#E7C6DD",
+      "soft": "#E8C4CB",
+      "heading": "#D7EBF4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        865,
+        -116,
+        1320
+      ],
+      "example": [
+        383,
+        375,
+        254
+      ],
+      "important": [
+        262,
+        262,
+        253
+      ],
+      "tip": [
+        732,
+        700,
+        253
+      ],
+      "warning": [
+        765,
+        158,
+        1046
+      ],
+      "question": [
+        262,
+        261,
+        253
+      ],
+      "practice": [
+        952,
+        252,
+        835
+      ],
+      "success": [
+        619,
+        595,
+        253
+      ],
+      "info": [
+        263,
+        262,
+        253
+      ],
+      "note": [
+        783,
+        -130,
+        1206
+      ],
+      "quote": [
+        264,
+        252,
+        262
+      ],
+      "abstract": [
+        264,
+        252,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        48,
+        56
+      ],
+      "example": [
+        60,
+        22,
+        29
+      ],
+      "important": [
+        63,
+        49,
+        23
+      ],
+      "tip": [
+        67,
+        25,
+        54
+      ],
+      "warning": [
+        21,
+        28,
+        56
+      ],
+      "question": [
+        60,
+        40,
+        22
+      ],
+      "practice": [
+        32,
+        23,
+        63
+      ],
+      "success": [
+        67,
+        25,
+        47
+      ],
+      "info": [
+        56,
+        46,
+        21
+      ],
+      "note": [
+        22,
+        60,
+        53
+      ],
+      "quote": [
+        31,
+        63,
+        23
+      ],
+      "abstract": [
+        50,
+        67,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        235,
+        240
+      ],
+      "example": [
+        240,
+        219,
+        223
+      ],
+      "important": [
+        240,
+        232,
+        219
+      ],
+      "tip": [
+        240,
+        219,
+        233
+      ],
+      "warning": [
+        219,
+        223,
+        240
+      ],
+      "question": [
+        240,
+        229,
+        219
+      ],
+      "practice": [
+        224,
+        219,
+        240
+      ],
+      "success": [
+        240,
+        219,
+        230
+      ],
+      "info": [
+        240,
+        234,
+        219
+      ],
+      "note": [
+        219,
+        240,
+        236
+      ],
+      "quote": [
+        223,
+        240,
+        219
+      ],
+      "abstract": [
+        232,
+        240,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        207,
+        236
+      ],
+      "example": [
+        236,
+        101,
+        125
+      ],
+      "important": [
+        236,
+        186,
+        101
+      ],
+      "tip": [
+        236,
+        101,
+        193
+      ],
+      "warning": [
+        101,
+        128,
+        236
+      ],
+      "question": [
+        236,
+        166,
+        101
+      ],
+      "practice": [
+        130,
+        101,
+        236
+      ],
+      "success": [
+        236,
+        101,
+        171
+      ],
+      "info": [
+        236,
+        198,
+        101
+      ],
+      "note": [
+        101,
+        236,
+        211
+      ],
+      "quote": [
+        128,
+        236,
+        101
+      ],
+      "abstract": [
+        182,
+        236,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-warm-sunny-20-citrus-terrace",
+    "name": "Citrus Terrace — Цитрусовый бриз — фон",
+    "label": "Citrus Terrace — Цитрусовый бриз — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(ellipse at 50% 50%, #152F47 0%, #0B262D 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #152F47 0%, #0B262D 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-warm-sunny-20-citrus-terrace",
+    "name": "Citrus Terrace — Цитрусовый бриз — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Citrus Terrace»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
