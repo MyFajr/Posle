@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-15-lava-flow",
     "defaultBlocks": "blocks-cyberpunk-15-lava-flow",
     "roles": {
-      "en": "#FDEB86",
-      "letter": "#FDEA7D",
-      "ipa": "#C56B49",
-      "translation": "#FCED93",
-      "term": "#FEE870",
-      "definition": "#CD8064",
-      "focus": "#FEE870",
-      "secondary": "#D18B72",
-      "soft": "#FCEE9D",
-      "heading": "#FEE869",
-      "ink": "#F5F7FF"
+      "en": "#FFFBE7",
+      "letter": "#FFFBE5",
+      "ipa": "#F3E1DB",
+      "translation": "#FEFBE9",
+      "term": "#FFFAE2",
+      "definition": "#F5E6E0",
+      "focus": "#FFFAE2",
+      "secondary": "#F6E8E3",
+      "soft": "#FEFCEB",
+      "heading": "#FFFAE1",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
