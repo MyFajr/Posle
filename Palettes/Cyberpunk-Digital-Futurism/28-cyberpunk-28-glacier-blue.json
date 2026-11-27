@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-28-glacier-blue",
     "defaultBlocks": "blocks-cyberpunk-28-glacier-blue",
     "roles": {
-      "en": "#FDFEFF",
-      "letter": "#FDFEFF",
-      "ipa": "#9CCBEE",
-      "translation": "#FCFDFF",
-      "term": "#FEFEFF",
-      "definition": "#A9D2F1",
-      "focus": "#FEFEFF",
-      "secondary": "#B0D5F2",
-      "soft": "#FCFDFF",
-      "heading": "#FEFFFF",
-      "ink": "#F5F7FF"
+      "en": "#FFFFFF",
+      "letter": "#FFFFFF",
+      "ipa": "#EBF5FC",
+      "translation": "#FEFFFF",
+      "term": "#FFFFFF",
+      "definition": "#EEF6FC",
+      "focus": "#FFFFFF",
+      "secondary": "#EFF7FC",
+      "soft": "#FEFFFF",
+      "heading": "#FFFFFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
