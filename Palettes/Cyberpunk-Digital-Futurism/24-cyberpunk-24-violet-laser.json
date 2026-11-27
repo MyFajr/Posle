@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-24-violet-laser",
     "defaultBlocks": "blocks-cyberpunk-24-violet-laser",
     "roles": {
-      "en": "#FD9BF5",
-      "letter": "#FD93F5",
-      "ipa": "#875CC9",
-      "translation": "#FCA5F6",
-      "term": "#FE88F4",
-      "definition": "#9874D1",
-      "focus": "#FE88F4",
-      "secondary": "#A080D5",
-      "soft": "#FCADF7",
-      "heading": "#FE83F3",
-      "ink": "#F5F7FF"
+      "en": "#FFEBFD",
+      "letter": "#FFE9FD",
+      "ipa": "#E7DEF4",
+      "translation": "#FEEDFD",
+      "term": "#FFE7FD",
+      "definition": "#EAE3F6",
+      "focus": "#FFE7FD",
+      "secondary": "#ECE6F7",
+      "soft": "#FEEFFD",
+      "heading": "#FFE6FD",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
