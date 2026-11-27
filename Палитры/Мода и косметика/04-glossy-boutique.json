@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-04-glossy-boutique",
+    "name": "Glossy Boutique — Глянцевый бутик",
+    "mood": "Мода и косметика: Глянцевый бутик. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#8D207F",
+      "#43181E",
+      "#2B0D19",
+      "#F7F8FC",
+      "#EBDCAD"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-04-glossy-boutique",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-04-glossy-boutique",
+    "roles": {
+      "en": "#EBC1C8",
+      "letter": "#EEBFDE",
+      "ipa": "#EACDC3",
+      "translation": "#EDBFEA",
+      "term": "#EBE1C2",
+      "definition": "#DFE4C8",
+      "focus": "#DBBDEF",
+      "secondary": "#D0E7C6",
+      "soft": "#C4E8CB",
+      "heading": "#F4D7E0",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        537,
+        518,
+        254
+      ],
+      "example": [
+        388,
+        158,
+        495
+      ],
+      "important": [
+        899,
+        -210,
+        1413
+      ],
+      "tip": [
+        264,
+        252,
+        259
+      ],
+      "warning": [
+        261,
+        260,
+        254
+      ],
+      "question": [
+        816,
+        -154,
+        1266
+      ],
+      "practice": [
+        262,
+        262,
+        253
+      ],
+      "success": [
+        263,
+        252,
+        264
+      ],
+      "info": [
+        884,
+        -168,
+        1372
+      ],
+      "note": [
+        814,
+        776,
+        252
+      ],
+      "quote": [
+        952,
+        252,
+        894
+      ],
+      "abstract": [
+        767,
+        151,
+        1053
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        35
+      ],
+      "example": [
+        22,
+        60,
+        30
+      ],
+      "important": [
+        23,
+        63,
+        63
+      ],
+      "tip": [
+        37,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        27,
+        21
+      ],
+      "question": [
+        22,
+        60,
+        55
+      ],
+      "practice": [
+        63,
+        47,
+        23
+      ],
+      "success": [
+        30,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        52,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        52
+      ],
+      "quote": [
+        31,
+        23,
+        63
+      ],
+      "abstract": [
+        25,
+        34,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        227
+      ],
+      "example": [
+        219,
+        240,
+        223
+      ],
+      "important": [
+        219,
+        239,
+        240
+      ],
+      "tip": [
+        225,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        223,
+        219
+      ],
+      "question": [
+        219,
+        240,
+        237
+      ],
+      "practice": [
+        240,
+        232,
+        219
+      ],
+      "success": [
+        222,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        238,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        236
+      ],
+      "quote": [
+        223,
+        219,
+        240
+      ],
+      "abstract": [
+        219,
+        224,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        155
+      ],
+      "example": [
+        101,
+        236,
+        128
+      ],
+      "important": [
+        101,
+        234,
+        236
+      ],
+      "tip": [
+        141,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        125,
+        101
+      ],
+      "question": [
+        101,
+        236,
+        218
+      ],
+      "practice": [
+        236,
+        182,
+        101
+      ],
+      "success": [
+        119,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        222,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        209
+      ],
+      "quote": [
+        125,
+        101,
+        236
+      ],
+      "abstract": [
+        101,
+        130,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-04-glossy-boutique",
+    "name": "Glossy Boutique — Глянцевый бутик — фон",
+    "label": "Glossy Boutique — Глянцевый бутик — фон",
+    "group": "Мода и косметика",
+    "light": "linear-gradient(69deg, #2B0D19 0%, #43181E 45%, #8D207F 100%)",
+    "dark": "linear-gradient(69deg, #2B0D19 0%, #43181E 45%, #8D207F 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-04-glossy-boutique",
+    "name": "Glossy Boutique — Глянцевый бутик — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Glossy Boutique»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

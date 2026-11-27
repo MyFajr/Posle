@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-02-rouge-boutique",
+    "name": "Rouge Boutique — Розовый бутик",
+    "mood": "Мода и косметика: Розовый бутик. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#86208D",
+      "#431827",
+      "#2B0D1F",
+      "#F7F8FC",
+      "#EBD0AD"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-02-rouge-boutique",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-02-rouge-boutique",
+    "roles": {
+      "en": "#EBC1D1",
+      "letter": "#EEBFE8",
+      "ipa": "#EAC5C3",
+      "translation": "#E7BFED",
+      "term": "#EBD9C2",
+      "definition": "#E4E4C8",
+      "focus": "#D1BDEF",
+      "secondary": "#D7E7C6",
+      "soft": "#C5E8C4",
+      "heading": "#F4D7E6",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        675,
+        647,
+        253
+      ],
+      "example": [
+        260,
+        252,
+        264
+      ],
+      "important": [
+        783,
+        -130,
+        1206
+      ],
+      "tip": [
+        264,
+        252,
+        254
+      ],
+      "warning": [
+        270,
+        269,
+        255
+      ],
+      "question": [
+        688,
+        -61,
+        1035
+      ],
+      "practice": [
+        262,
+        261,
+        254
+      ],
+      "success": [
+        264,
+        252,
+        258
+      ],
+      "info": [
+        835,
+        -168,
+        1300
+      ],
+      "note": [
+        952,
+        905,
+        252
+      ],
+      "quote": [
+        733,
+        245,
+        959
+      ],
+      "abstract": [
+        801,
+        57,
+        1146
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        42
+      ],
+      "example": [
+        22,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        56
+      ],
+      "tip": [
+        46,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        21
+      ],
+      "question": [
+        22,
+        60,
+        47
+      ],
+      "practice": [
+        63,
+        39,
+        23
+      ],
+      "success": [
+        39,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        52
+      ],
+      "note": [
+        60,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        24,
+        63
+      ],
+      "abstract": [
+        25,
+        42,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        232
+      ],
+      "example": [
+        219,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        236
+      ],
+      "tip": [
+        230,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        220
+      ],
+      "question": [
+        219,
+        240,
+        233
+      ],
+      "practice": [
+        240,
+        227,
+        219
+      ],
+      "success": [
+        226,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        238
+      ],
+      "note": [
+        240,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        220,
+        240
+      ],
+      "abstract": [
+        219,
+        228,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        182
+      ],
+      "example": [
+        101,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        211
+      ],
+      "tip": [
+        168,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        103
+      ],
+      "question": [
+        101,
+        236,
+        191
+      ],
+      "practice": [
+        236,
+        155,
+        101
+      ],
+      "success": [
+        146,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        222
+      ],
+      "note": [
+        236,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        103,
+        236
+      ],
+      "abstract": [
+        101,
+        157,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-02-rouge-boutique",
+    "name": "Rouge Boutique — Розовый бутик — фон",
+    "label": "Rouge Boutique — Розовый бутик — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(ellipse at 80% 80%, #86208D 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #5C1E58 0%, transparent 60%), linear-gradient(23deg, #431827 0%, #2B0D1F 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #86208D 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #5C1E58 0%, transparent 60%), linear-gradient(23deg, #431827 0%, #2B0D1F 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-02-rouge-boutique",
+    "name": "Rouge Boutique — Розовый бутик — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rouge Boutique»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

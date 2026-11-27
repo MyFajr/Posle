@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-13-satin-runway",
+    "name": "Satin Runway — Атласный подиум",
+    "mood": "Мода и косметика: Атласный подиум. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#8D2420",
+      "#433918",
+      "#2B1C0D",
+      "#F7F8FC",
+      "#C2EBAD"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-13-satin-runway",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-13-satin-runway",
+    "roles": {
+      "en": "#EBE0C1",
+      "letter": "#EECABF",
+      "ipa": "#E3EAC3",
+      "translation": "#EDBFC1",
+      "term": "#CFEBC2",
+      "definition": "#C8E4CB",
+      "focus": "#EFBDD6",
+      "secondary": "#C6E7D9",
+      "soft": "#C4E5E8",
+      "heading": "#F4E8D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        262,
+        261,
+        253
+      ],
+      "example": [
+        884,
+        -168,
+        1372
+      ],
+      "important": [
+        744,
+        213,
+        990
+      ],
+      "tip": [
+        645,
+        -29,
+        958
+      ],
+      "warning": [
+        264,
+        261,
+        252
+      ],
+      "question": [
+        770,
+        144,
+        1060
+      ],
+      "practice": [
+        264,
+        252,
+        254
+      ],
+      "success": [
+        750,
+        -106,
+        1146
+      ],
+      "info": [
+        730,
+        252,
+        952
+      ],
+      "note": [
+        260,
+        260,
+        255
+      ],
+      "quote": [
+        896,
+        853,
+        252
+      ],
+      "abstract": [
+        952,
+        403,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        38,
+        21
+      ],
+      "example": [
+        22,
+        56,
+        60
+      ],
+      "important": [
+        23,
+        27,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        50
+      ],
+      "warning": [
+        53,
+        56,
+        21
+      ],
+      "question": [
+        22,
+        31,
+        60
+      ],
+      "practice": [
+        43,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        57
+      ],
+      "info": [
+        21,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        26,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        60
+      ],
+      "abstract": [
+        54,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        230,
+        219
+      ],
+      "example": [
+        219,
+        238,
+        240
+      ],
+      "important": [
+        219,
+        221,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        232
+      ],
+      "warning": [
+        238,
+        240,
+        219
+      ],
+      "question": [
+        219,
+        224,
+        240
+      ],
+      "practice": [
+        230,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        235
+      ],
+      "info": [
+        219,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        221,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        238
+      ],
+      "abstract": [
+        233,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        168,
+        101
+      ],
+      "example": [
+        101,
+        222,
+        236
+      ],
+      "important": [
+        101,
+        112,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        182
+      ],
+      "warning": [
+        225,
+        236,
+        101
+      ],
+      "question": [
+        101,
+        132,
+        236
+      ],
+      "practice": [
+        168,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        204
+      ],
+      "info": [
+        101,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        114,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        225
+      ],
+      "abstract": [
+        193,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-13-satin-runway",
+    "name": "Satin Runway — Атласный подиум — фон",
+    "label": "Satin Runway — Атласный подиум — фон",
+    "group": "Мода и косметика",
+    "light": "linear-gradient(0deg, #433918 0%, #433918 55%, #2B1C0D 55%, #2B1C0D 100%), radial-gradient(ellipse at 50% 55%, #8D2420 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #433918 0%, #433918 55%, #2B1C0D 55%, #2B1C0D 100%), radial-gradient(ellipse at 50% 55%, #8D2420 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-13-satin-runway",
+    "name": "Satin Runway — Атласный подиум — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Satin Runway»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

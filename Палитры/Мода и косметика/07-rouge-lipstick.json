@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-07-rouge-lipstick",
+    "name": "Rouge Lipstick — Розовый помада",
+    "mood": "Мода и косметика: Розовый помада. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#8D205E",
+      "#432018",
+      "#2B0D10",
+      "#F7F8FC",
+      "#E7EBAD"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-07-rouge-lipstick",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-07-rouge-lipstick",
+    "roles": {
+      "en": "#EBC7C1",
+      "letter": "#EEBFD0",
+      "ipa": "#EAD9C3",
+      "translation": "#EDBFDC",
+      "term": "#E8EBC2",
+      "definition": "#D7E4C8",
+      "focus": "#EABDEF",
+      "secondary": "#C6E7C6",
+      "soft": "#C4E8D6",
+      "heading": "#F4D7D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        327,
+        322,
+        255
+      ],
+      "example": [
+        578,
+        19,
+        838
+      ],
+      "important": [
+        847,
+        -68,
+        1271
+      ],
+      "tip": [
+        260,
+        252,
+        264
+      ],
+      "warning": [
+        262,
+        261,
+        253
+      ],
+      "question": [
+        873,
+        -137,
+        1340
+      ],
+      "practice": [
+        263,
+        262,
+        252
+      ],
+      "success": [
+        364,
+        175,
+        452
+      ],
+      "info": [
+        833,
+        -29,
+        1233
+      ],
+      "note": [
+        604,
+        580,
+        253
+      ],
+      "quote": [
+        952,
+        252,
+        415
+      ],
+      "abstract": [
+        859,
+        252,
+        952
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        24
+      ],
+      "example": [
+        22,
+        60,
+        41
+      ],
+      "important": [
+        23,
+        51,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        38,
+        21
+      ],
+      "question": [
+        22,
+        53,
+        60
+      ],
+      "practice": [
+        63,
+        59,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        32
+      ],
+      "info": [
+        21,
+        42,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        41
+      ],
+      "quote": [
+        43,
+        23,
+        63
+      ],
+      "abstract": [
+        28,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        221
+      ],
+      "example": [
+        219,
+        240,
+        230
+      ],
+      "important": [
+        219,
+        233,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        229,
+        219
+      ],
+      "question": [
+        219,
+        236,
+        240
+      ],
+      "practice": [
+        240,
+        238,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        223
+      ],
+      "info": [
+        219,
+        232,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        230
+      ],
+      "quote": [
+        229,
+        219,
+        240
+      ],
+      "abstract": [
+        221,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        114
+      ],
+      "example": [
+        101,
+        236,
+        168
+      ],
+      "important": [
+        101,
+        193,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        166,
+        101
+      ],
+      "question": [
+        101,
+        213,
+        236
+      ],
+      "practice": [
+        236,
+        222,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        123
+      ],
+      "info": [
+        101,
+        182,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        168
+      ],
+      "quote": [
+        166,
+        101,
+        236
+      ],
+      "abstract": [
+        112,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-07-rouge-lipstick",
+    "name": "Rouge Lipstick — Розовый помада — фон",
+    "label": "Rouge Lipstick — Розовый помада — фон",
+    "group": "Мода и косметика",
+    "light": "repeating-linear-gradient(183deg, #2B0D10 0px, #2B0D10 26px, #432018 26px, #432018 52px), linear-gradient(138deg, #8D205E 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(183deg, #2B0D10 0px, #2B0D10 26px, #432018 26px, #432018 52px), linear-gradient(138deg, #8D205E 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-07-rouge-lipstick",
+    "name": "Rouge Lipstick — Розовый помада — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rouge Lipstick»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

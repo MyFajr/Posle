@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-12-rouge-runway",
+    "name": "Rouge Runway — Розовый подиум",
+    "mood": "Мода и косметика: Розовый подиум. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#8D2027",
+      "#433518",
+      "#2B190D",
+      "#F7F8FC",
+      "#C8EBAD"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-12-rouge-runway",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-12-rouge-runway",
+    "roles": {
+      "en": "#EBDCC1",
+      "letter": "#EEC5BF",
+      "ipa": "#E7EAC3",
+      "translation": "#EDBFC5",
+      "term": "#D3EBC2",
+      "definition": "#C9E4C8",
+      "focus": "#EFBDDB",
+      "secondary": "#C6E7D6",
+      "soft": "#C4E8E8",
+      "heading": "#F4E6D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        262,
+        261,
+        254
+      ],
+      "example": [
+        902,
+        -217,
+        1420
+      ],
+      "important": [
+        761,
+        168,
+        1035
+      ],
+      "tip": [
+        578,
+        19,
+        838
+      ],
+      "warning": [
+        264,
+        263,
+        252
+      ],
+      "question": [
+        787,
+        95,
+        1108
+      ],
+      "practice": [
+        264,
+        252,
+        252
+      ],
+      "success": [
+        688,
+        -61,
+        1035
+      ],
+      "info": [
+        747,
+        206,
+        997
+      ],
+      "note": [
+        260,
+        260,
+        255
+      ],
+      "quote": [
+        952,
+        882,
+        252
+      ],
+      "abstract": [
+        952,
+        252,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        35,
+        21
+      ],
+      "example": [
+        22,
+        60,
+        60
+      ],
+      "important": [
+        23,
+        31,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        46
+      ],
+      "warning": [
+        56,
+        55,
+        21
+      ],
+      "question": [
+        22,
+        35,
+        60
+      ],
+      "practice": [
+        47,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        53
+      ],
+      "info": [
+        21,
+        24,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        63
+      ],
+      "abstract": [
+        49,
+        25,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        227,
+        219
+      ],
+      "example": [
+        219,
+        240,
+        240
+      ],
+      "important": [
+        219,
+        223,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        230
+      ],
+      "warning": [
+        240,
+        239,
+        219
+      ],
+      "question": [
+        219,
+        226,
+        240
+      ],
+      "practice": [
+        232,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        233
+      ],
+      "info": [
+        219,
+        221,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        219
+      ],
+      "quote": [
+        239,
+        219,
+        240
+      ],
+      "abstract": [
+        231,
+        219,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        155,
+        101
+      ],
+      "example": [
+        101,
+        236,
+        236
+      ],
+      "important": [
+        101,
+        125,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        168
+      ],
+      "warning": [
+        236,
+        234,
+        101
+      ],
+      "question": [
+        101,
+        146,
+        236
+      ],
+      "practice": [
+        182,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        191
+      ],
+      "info": [
+        101,
+        114,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        101
+      ],
+      "quote": [
+        234,
+        101,
+        236
+      ],
+      "abstract": [
+        180,
+        101,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-12-rouge-runway",
+    "name": "Rouge Runway — Розовый подиум — фон",
+    "label": "Rouge Runway — Розовый подиум — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(circle at 20% 30%, #5C221E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8D2027 0%, transparent 45%), linear-gradient(253deg, #433518 0%, #2B190D 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #5C221E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8D2027 0%, transparent 45%), linear-gradient(253deg, #433518 0%, #2B190D 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-12-rouge-runway",
+    "name": "Rouge Runway — Розовый подиум — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rouge Runway»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
