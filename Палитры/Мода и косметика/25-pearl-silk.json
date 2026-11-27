@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-25-pearl-silk",
+    "name": "Pearl Silk — Жемчужный шёлк",
+    "mood": "Мода и косметика: Жемчужный шёлк. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#748D20",
+      "#1A4318",
+      "#162B0D",
+      "#F7F8FC",
+      "#ADEBE2"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-25-pearl-silk",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-25-pearl-silk",
+    "roles": {
+      "en": "#C4EBC1",
+      "letter": "#D9EEBF",
+      "ipa": "#C3EAD1",
+      "translation": "#E5EDBF",
+      "term": "#C2EBE5",
+      "definition": "#C8DCE4",
+      "focus": "#EFE0BD",
+      "secondary": "#C6CDE7",
+      "soft": "#CEC4E8",
+      "heading": "#DDF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        259
+      ],
+      "example": [
+        952,
+        252,
+        707
+      ],
+      "important": [
+        870,
+        829,
+        252
+      ],
+      "tip": [
+        765,
+        158,
+        1046
+      ],
+      "warning": [
+        441,
+        120,
+        589
+      ],
+      "question": [
+        952,
+        847,
+        252
+      ],
+      "practice": [
+        707,
+        -74,
+        1069
+      ],
+      "success": [
+        735,
+        238,
+        966
+      ],
+      "info": [
+        814,
+        776,
+        252
+      ],
+      "note": [
+        264,
+        255,
+        252
+      ],
+      "quote": [
+        261,
+        261,
+        254
+      ],
+      "abstract": [
+        337,
+        332,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        31,
+        56,
+        21
+      ],
+      "example": [
+        33,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        59
+      ],
+      "tip": [
+        25,
+        33,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        31
+      ],
+      "question": [
+        58,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        51
+      ],
+      "success": [
+        25,
+        26,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        49
+      ],
+      "note": [
+        48,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        35,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        30
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        225,
+        240,
+        219
+      ],
+      "example": [
+        225,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        237
+      ],
+      "tip": [
+        219,
+        223,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        225
+      ],
+      "question": [
+        239,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        234
+      ],
+      "success": [
+        219,
+        220,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        236
+      ],
+      "note": [
+        234,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        225,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        222
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        141,
+        236,
+        101
+      ],
+      "example": [
+        141,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        220
+      ],
+      "tip": [
+        101,
+        128,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        139
+      ],
+      "question": [
+        231,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        195
+      ],
+      "success": [
+        101,
+        105,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        209
+      ],
+      "note": [
+        195,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        139,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        116
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-25-pearl-silk",
+    "name": "Pearl Silk — Жемчужный шёлк — фон",
+    "label": "Pearl Silk — Жемчужный шёлк — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #162B0D 41%, #1A4318 100%), radial-gradient(ellipse at 50% 45%, #748D20 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #162B0D 41%, #1A4318 100%), radial-gradient(ellipse at 50% 45%, #748D20 0%, transparent 38%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-25-pearl-silk",
+    "name": "Pearl Silk — Жемчужный шёлк — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pearl Silk»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

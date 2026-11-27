@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-30-pearl-vanity",
+    "name": "Pearl Vanity — Жемчужный туалетный столик",
+    "mood": "Мода и косметика: Жемчужный туалетный столик. Градиентный фон с эффектом «mesh».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#3D8D20",
+      "#18432C",
+      "#0D2B13",
+      "#F7F8FC",
+      "#ADD4EB"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-30-pearl-vanity",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-30-pearl-vanity",
+    "roles": {
+      "en": "#C1EBD3",
+      "letter": "#C2EEBF",
+      "ipa": "#C3EAE5",
+      "translation": "#CFEDBF",
+      "term": "#C2DCEB",
+      "definition": "#C8CEE4",
+      "focus": "#E5EFBD",
+      "secondary": "#CFC6E7",
+      "soft": "#E0C4E8",
+      "heading": "#D7F4E0",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        388,
+        158,
+        495
+      ],
+      "example": [
+        952,
+        590,
+        252
+      ],
+      "important": [
+        527,
+        508,
+        254
+      ],
+      "tip": [
+        952,
+        252,
+        707
+      ],
+      "warning": [
+        764,
+        -116,
+        1172
+      ],
+      "question": [
+        629,
+        604,
+        253
+      ],
+      "practice": [
+        868,
+        -123,
+        1327
+      ],
+      "success": [
+        952,
+        252,
+        438
+      ],
+      "info": [
+        465,
+        451,
+        254
+      ],
+      "note": [
+        264,
+        252,
+        262
+      ],
+      "quote": [
+        263,
+        262,
+        252
+      ],
+      "abstract": [
+        261,
+        261,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        21,
+        56,
+        28
+      ],
+      "example": [
+        52,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        39
+      ],
+      "tip": [
+        37,
+        25,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        48
+      ],
+      "question": [
+        60,
+        22,
+        42
+      ],
+      "practice": [
+        23,
+        55,
+        63
+      ],
+      "success": [
+        44,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        31
+      ],
+      "note": [
+        30,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        55,
+        23
+      ],
+      "abstract": [
+        67,
+        41,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        219,
+        240,
+        223
+      ],
+      "example": [
+        236,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        227
+      ],
+      "tip": [
+        225,
+        219,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        235
+      ],
+      "question": [
+        240,
+        219,
+        230
+      ],
+      "practice": [
+        219,
+        236,
+        240
+      ],
+      "success": [
+        229,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        225
+      ],
+      "note": [
+        223,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        235,
+        219
+      ],
+      "abstract": [
+        240,
+        227,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        101,
+        236,
+        128
+      ],
+      "example": [
+        209,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        153
+      ],
+      "tip": [
+        141,
+        101,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        207
+      ],
+      "question": [
+        236,
+        101,
+        173
+      ],
+      "practice": [
+        101,
+        209,
+        236
+      ],
+      "success": [
+        164,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        141
+      ],
+      "note": [
+        128,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        207,
+        101
+      ],
+      "abstract": [
+        236,
+        153,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-30-pearl-vanity",
+    "name": "Pearl Vanity — Жемчужный туалетный столик — фон",
+    "label": "Pearl Vanity — Жемчужный туалетный столик — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(ellipse at 80% 80%, #3D8D20 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #265C1E 0%, transparent 60%), linear-gradient(307deg, #18432C 0%, #0D2B13 100%)",
+    "dark": "radial-gradient(ellipse at 80% 80%, #3D8D20 0%, transparent 50%), radial-gradient(ellipse at 15% 20%, #265C1E 0%, transparent 60%), linear-gradient(307deg, #18432C 0%, #0D2B13 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-30-pearl-vanity",
+    "name": "Pearl Vanity — Жемчужный туалетный столик — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pearl Vanity»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

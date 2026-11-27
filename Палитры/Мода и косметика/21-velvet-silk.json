@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-21-velvet-silk",
+    "name": "Velvet Silk — Бархатный шёлк",
+    "mood": "Мода и косметика: Бархатный шёлк. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#E8DC9B",
+      "#D9ECCB",
+      "#F3F8E7",
+      "#23262F",
+      "#1F7A49"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-21-velvet-silk",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-21-velvet-silk",
+    "roles": {
+      "en": "#426921",
+      "letter": "#646717",
+      "ipa": "#266624",
+      "translation": "#6B591E",
+      "term": "#226743",
+      "definition": "#2D5C57",
+      "focus": "#70341A",
+      "secondary": "#294B60",
+      "soft": "#272E63",
+      "heading": "#3E5719",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        -46,
+        158,
+        2
+      ],
+      "example": [
+        385,
+        485,
+        544
+      ],
+      "important": [
+        510,
+        418,
+        486
+      ],
+      "tip": [
+        217,
+        530,
+        711
+      ],
+      "warning": [
+        158,
+        94,
+        -46
+      ],
+      "question": [
+        499,
+        418,
+        510
+      ],
+      "practice": [
+        318,
+        141,
+        39
+      ],
+      "success": [
+        274,
+        515,
+        654
+      ],
+      "info": [
+        510,
+        418,
+        464
+      ],
+      "note": [
+        -37,
+        143,
+        149
+      ],
+      "quote": [
+        82,
+        126,
+        128
+      ],
+      "abstract": [
+        271,
+        265,
+        265
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        237,
+        245,
+        219
+      ],
+      "example": [
+        215,
+        218,
+        244
+      ],
+      "important": [
+        234,
+        211,
+        243
+      ],
+      "tip": [
+        219,
+        235,
+        245
+      ],
+      "warning": [
+        218,
+        244,
+        215
+      ],
+      "question": [
+        229,
+        211,
+        243
+      ],
+      "practice": [
+        219,
+        245,
+        227
+      ],
+      "success": [
+        215,
+        228,
+        244
+      ],
+      "info": [
+        237,
+        211,
+        243
+      ],
+      "note": [
+        245,
+        243,
+        219
+      ],
+      "quote": [
+        244,
+        215,
+        218
+      ],
+      "abstract": [
+        243,
+        211,
+        227
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        75,
+        97,
+        26
+      ],
+      "example": [
+        26,
+        33,
+        97
+      ],
+      "important": [
+        77,
+        26,
+        97
+      ],
+      "tip": [
+        26,
+        68,
+        97
+      ],
+      "warning": [
+        34,
+        97,
+        26
+      ],
+      "question": [
+        66,
+        26,
+        97
+      ],
+      "practice": [
+        26,
+        97,
+        47
+      ],
+      "success": [
+        26,
+        56,
+        97
+      ],
+      "info": [
+        82,
+        26,
+        97
+      ],
+      "note": [
+        97,
+        90,
+        26
+      ],
+      "quote": [
+        97,
+        26,
+        34
+      ],
+      "abstract": [
+        97,
+        26,
+        62
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        134,
+        182,
+        22
+      ],
+      "example": [
+        22,
+        38,
+        182
+      ],
+      "important": [
+        136,
+        22,
+        182
+      ],
+      "tip": [
+        22,
+        118,
+        182
+      ],
+      "warning": [
+        41,
+        182,
+        22
+      ],
+      "question": [
+        113,
+        22,
+        182
+      ],
+      "practice": [
+        22,
+        182,
+        70
+      ],
+      "success": [
+        22,
+        91,
+        182
+      ],
+      "info": [
+        150,
+        22,
+        182
+      ],
+      "note": [
+        182,
+        166,
+        22
+      ],
+      "quote": [
+        182,
+        22,
+        41
+      ],
+      "abstract": [
+        182,
+        22,
+        105
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-21-velvet-silk",
+    "name": "Velvet Silk — Бархатный шёлк — фон",
+    "label": "Velvet Silk — Бархатный шёлк — фон",
+    "group": "Мода и косметика",
+    "light": "repeating-linear-gradient(145deg, #F3F8E7 0px, #F3F8E7 26px, #D9ECCB 26px, #D9ECCB 52px), linear-gradient(100deg, #E8DC9B 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(145deg, #F3F8E7 0px, #F3F8E7 26px, #D9ECCB 26px, #D9ECCB 52px), linear-gradient(100deg, #E8DC9B 0%, transparent 70%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-21-velvet-silk",
+    "name": "Velvet Silk — Бархатный шёлк — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Velvet Silk»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

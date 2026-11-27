@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics-20-pearl-perfume",
+    "name": "Pearl Perfume — Жемчужный парфюм",
+    "mood": "Мода и косметика: Жемчужный парфюм. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#8D7020",
+      "#2F4318",
+      "#252B0D",
+      "#F7F8FC",
+      "#ADEBC4"
+    ],
+    "defaultBackground": "bg-custom-fashion-cosmetics-20-pearl-perfume",
+    "defaultBlocks": "user-blocks-fashion-cosmetics-20-pearl-perfume",
+    "roles": {
+      "en": "#D9EBC1",
+      "letter": "#EEEBBF",
+      "ipa": "#C8EAC3",
+      "translation": "#EDDEBF",
+      "term": "#C2EBD1",
+      "definition": "#C8E4DE",
+      "focus": "#EFC7BD",
+      "secondary": "#C6DDE7",
+      "soft": "#C4CCE8",
+      "heading": "#EBF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        257,
+        252
+      ],
+      "example": [
+        765,
+        158,
+        1046
+      ],
+      "important": [
+        952,
+        298,
+        252
+      ],
+      "tip": [
+        850,
+        -74,
+        1278
+      ],
+      "warning": [
+        264,
+        252,
+        262
+      ],
+      "question": [
+        952,
+        252,
+        438
+      ],
+      "practice": [
+        388,
+        158,
+        495
+      ],
+      "success": [
+        822,
+        2,
+        1202
+      ],
+      "info": [
+        952,
+        427,
+        252
+      ],
+      "note": [
+        263,
+        262,
+        252
+      ],
+      "quote": [
+        409,
+        398,
+        254
+      ],
+      "abstract": [
+        686,
+        657,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        49,
+        56,
+        21
+      ],
+      "example": [
+        22,
+        30,
+        60
+      ],
+      "important": [
+        48,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        54,
+        67
+      ],
+      "warning": [
+        28,
+        56,
+        21
+      ],
+      "question": [
+        40,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        31
+      ],
+      "success": [
+        25,
+        47,
+        67
+      ],
+      "info": [
+        45,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        52,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        32
+      ],
+      "abstract": [
+        67,
+        25,
+        51
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        236,
+        240,
+        219
+      ],
+      "example": [
+        219,
+        223,
+        240
+      ],
+      "important": [
+        232,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        234,
+        240
+      ],
+      "warning": [
+        224,
+        240,
+        219
+      ],
+      "question": [
+        229,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        223
+      ],
+      "success": [
+        219,
+        230,
+        240
+      ],
+      "info": [
+        234,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        236,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        224
+      ],
+      "abstract": [
+        240,
+        219,
+        232
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        209,
+        236,
+        101
+      ],
+      "example": [
+        101,
+        128,
+        236
+      ],
+      "important": [
+        184,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        195,
+        236
+      ],
+      "warning": [
+        130,
+        236,
+        101
+      ],
+      "question": [
+        164,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        128
+      ],
+      "success": [
+        101,
+        173,
+        236
+      ],
+      "info": [
+        195,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        209,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        130
+      ],
+      "abstract": [
+        236,
+        101,
+        184
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion-cosmetics-20-pearl-perfume",
+    "name": "Pearl Perfume — Жемчужный парфюм — фон",
+    "label": "Pearl Perfume — Жемчужный парфюм — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(ellipse at 50% 50%, #2F4318 0%, #252B0D 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #2F4318 0%, #252B0D 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion-cosmetics-20-pearl-perfume",
+    "name": "Pearl Perfume — Жемчужный парфюм — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Pearl Perfume»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
