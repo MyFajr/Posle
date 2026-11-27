@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-43-tropical-lagoon",
     "defaultBlocks": "blocks-cyberpunk-43-tropical-lagoon",
     "roles": {
-      "en": "#C7FEEE",
-      "letter": "#C3FEED",
-      "ipa": "#37A4A2",
-      "translation": "#CCFDF0",
-      "term": "#BEFEEB",
-      "definition": "#54B1B0",
-      "focus": "#BEFEEB",
-      "secondary": "#62B8B7",
-      "soft": "#D0FDF1",
-      "heading": "#BBFFEA",
-      "ink": "#F5F7FF"
+      "en": "#F4FFFC",
+      "letter": "#F3FFFB",
+      "ipa": "#D7EDEC",
+      "translation": "#F5FFFC",
+      "term": "#F2FFFB",
+      "definition": "#DDEFEF",
+      "focus": "#F2FFFB",
+      "secondary": "#E0F1F1",
+      "soft": "#F6FFFC",
+      "heading": "#F1FFFB",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
