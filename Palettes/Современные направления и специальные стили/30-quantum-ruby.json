@@ -1,440 +1,445 @@
 {
-  "schemaVersion": 5,
-  "type": "esds-palette",
-  "palette": {
-    "id": "modern-special-30-quantum-ruby",
-    "name": "Quantum Ruby — Квантовый рубин",
-    "mood": "Современные направления и специальные стили: Квантовый рубин",
-    "description": "Авторская дизайн-система ESDS «Квантовый рубин»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
-    "category": "Современные направления и специальные стили",
-    "source": "user",
-    "swatches": [
-      "#220D1D",
-      "#3D1530",
-      "#5A1C3C",
-      "#FF5B87",
-      "#FFB05E",
-      "#B18BFF"
-    ],
-    "defaultBackground": "bg-modern-special-30-quantum-ruby",
-    "defaultBlocks": "blocks-modern-special-30-quantum-ruby",
-    "roles": {
-      "en": "#F2FAFF",
-      "letter": "#FFF3C9",
-      "ipa": "#F2E9FF",
-      "translation": "#D8FFE8",
-      "term": "#FFE5F0",
-      "definition": "#F0F5FB",
-      "focus": "#FFC7D6",
-      "secondary": "#FFE4C8",
-      "soft": "#E4D8FF",
-      "heading": "#FFFFFF",
-      "ink": "#F7F8FF"
-    },
-    "callouts": {
-      "rule": [
-        255,
-        91,
-        135
+  "schemaVersion": 1,
+  "type": "esds-theme-pack",
+  "plugin": "english-study-design-studio",
+  "name": "Quantum Ruby — Квантовый рубин — дизайнерский набор",
+  "description": "Совместимый с ESDS 0.9.22 набор: палитра, фон и стиль учебных блоков.",
+  "items": {
+    "palette": {
+      "id": "modern-special-30-quantum-ruby",
+      "name": "Quantum Ruby — Квантовый рубин",
+      "mood": "Современные направления и специальные стили: Квантовый рубин",
+      "description": "Авторская дизайн-система ESDS «Квантовый рубин»: индивидуальный многослойный градиент, световые поля и текстурные эффекты; 11 цветовых ролей, 12 типов Callout и оформление всех 30 семантических классов. Цвета фиксированы и не зависят от темы Obsidian.",
+      "category": "Современные направления и специальные стили",
+      "source": "user",
+      "swatches": [
+        "#220D1D",
+        "#3D1530",
+        "#5A1C3C",
+        "#FF5B87",
+        "#FFB05E",
+        "#B18BFF"
       ],
-      "example": [
-        255,
-        176,
-        94
-      ],
-      "important": [
-        177,
-        139,
-        255
-      ],
-      "tip": [
-        255,
-        91,
-        135
-      ],
-      "warning": [
-        255,
-        176,
-        94
-      ],
-      "question": [
-        177,
-        139,
-        255
-      ],
-      "practice": [
-        255,
-        91,
-        135
-      ],
-      "success": [
-        255,
-        176,
-        94
-      ],
-      "info": [
-        177,
-        139,
-        255
-      ],
-      "note": [
-        255,
-        91,
-        135
-      ],
-      "quote": [
-        255,
-        176,
-        94
-      ],
-      "abstract": [
-        177,
-        139,
-        255
-      ]
-    },
-    "calloutFills": {
-      "rule": [
-        74,
-        27,
-        48
-      ],
-      "example": [
-        74,
-        42,
-        41
-      ],
-      "important": [
-        60,
-        36,
-        70
-      ],
-      "tip": [
-        74,
-        27,
-        48
-      ],
-      "warning": [
-        74,
-        42,
-        41
-      ],
-      "question": [
-        60,
-        36,
-        70
-      ],
-      "practice": [
-        74,
-        27,
-        48
-      ],
-      "success": [
-        74,
-        42,
-        41
-      ],
-      "info": [
-        60,
-        36,
-        70
-      ],
-      "note": [
-        74,
-        27,
-        48
-      ],
-      "quote": [
-        74,
-        42,
-        41
-      ],
-      "abstract": [
-        60,
-        36,
-        70
-      ]
-    },
-    "calloutTexts": {
-      "rule": [
-        255,
-        255,
-        255
-      ],
-      "example": [
-        255,
-        255,
-        255
-      ],
-      "important": [
-        255,
-        255,
-        255
-      ],
-      "tip": [
-        255,
-        255,
-        255
-      ],
-      "warning": [
-        255,
-        255,
-        255
-      ],
-      "question": [
-        255,
-        255,
-        255
-      ],
-      "practice": [
-        255,
-        255,
-        255
-      ],
-      "success": [
-        255,
-        255,
-        255
-      ],
-      "info": [
-        255,
-        255,
-        255
-      ],
-      "note": [
-        255,
-        255,
-        255
-      ],
-      "quote": [
-        255,
-        255,
-        255
-      ],
-      "abstract": [
-        255,
-        255,
-        255
-      ]
-    },
-    "calloutBorders": {
-      "rule": [
-        255,
-        91,
-        135
-      ],
-      "example": [
-        255,
-        176,
-        94
-      ],
-      "important": [
-        177,
-        139,
-        255
-      ],
-      "tip": [
-        255,
-        91,
-        135
-      ],
-      "warning": [
-        255,
-        176,
-        94
-      ],
-      "question": [
-        177,
-        139,
-        255
-      ],
-      "practice": [
-        255,
-        91,
-        135
-      ],
-      "success": [
-        255,
-        176,
-        94
-      ],
-      "info": [
-        177,
-        139,
-        255
-      ],
-      "note": [
-        255,
-        91,
-        135
-      ],
-      "quote": [
-        255,
-        176,
-        94
-      ],
-      "abstract": [
-        177,
-        139,
-        255
-      ]
-    },
-    "calloutFrames": {
-      "rule": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
+      "defaultBackground": "bg-modern-special-30-quantum-ruby",
+      "defaultBlocks": "blocks-modern-special-30-quantum-ruby",
+      "roles": {
+        "en": "#F2FAFF",
+        "letter": "#FFF3C9",
+        "ipa": "#F2E9FF",
+        "translation": "#D8FFE8",
+        "term": "#FFE5F0",
+        "definition": "#F0F5FB",
+        "focus": "#FFC7D6",
+        "secondary": "#FFE4C8",
+        "soft": "#E4D8FF",
+        "heading": "#FFFFFF",
+        "ink": "#F7F8FF"
       },
-      "example": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
+      "callouts": {
+        "rule": [
+          255,
+          91,
+          135
+        ],
+        "example": [
+          255,
+          176,
+          94
+        ],
+        "important": [
+          177,
+          139,
+          255
+        ],
+        "tip": [
+          255,
+          91,
+          135
+        ],
+        "warning": [
+          255,
+          176,
+          94
+        ],
+        "question": [
+          177,
+          139,
+          255
+        ],
+        "practice": [
+          255,
+          91,
+          135
+        ],
+        "success": [
+          255,
+          176,
+          94
+        ],
+        "info": [
+          177,
+          139,
+          255
+        ],
+        "note": [
+          255,
+          91,
+          135
+        ],
+        "quote": [
+          255,
+          176,
+          94
+        ],
+        "abstract": [
+          177,
+          139,
+          255
+        ]
       },
-      "important": {
-        "preset": "double",
-        "width": 2.2,
-        "radius": 13
+      "calloutFills": {
+        "rule": [
+          74,
+          27,
+          48
+        ],
+        "example": [
+          74,
+          42,
+          41
+        ],
+        "important": [
+          60,
+          36,
+          70
+        ],
+        "tip": [
+          74,
+          27,
+          48
+        ],
+        "warning": [
+          74,
+          42,
+          41
+        ],
+        "question": [
+          60,
+          36,
+          70
+        ],
+        "practice": [
+          74,
+          27,
+          48
+        ],
+        "success": [
+          74,
+          42,
+          41
+        ],
+        "info": [
+          60,
+          36,
+          70
+        ],
+        "note": [
+          74,
+          27,
+          48
+        ],
+        "quote": [
+          74,
+          42,
+          41
+        ],
+        "abstract": [
+          60,
+          36,
+          70
+        ]
       },
-      "tip": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 10
+      "calloutTexts": {
+        "rule": [
+          255,
+          255,
+          255
+        ],
+        "example": [
+          255,
+          255,
+          255
+        ],
+        "important": [
+          255,
+          255,
+          255
+        ],
+        "tip": [
+          255,
+          255,
+          255
+        ],
+        "warning": [
+          255,
+          255,
+          255
+        ],
+        "question": [
+          255,
+          255,
+          255
+        ],
+        "practice": [
+          255,
+          255,
+          255
+        ],
+        "success": [
+          255,
+          255,
+          255
+        ],
+        "info": [
+          255,
+          255,
+          255
+        ],
+        "note": [
+          255,
+          255,
+          255
+        ],
+        "quote": [
+          255,
+          255,
+          255
+        ],
+        "abstract": [
+          255,
+          255,
+          255
+        ]
       },
-      "warning": {
-        "preset": "top",
-        "width": 2.2,
-        "radius": 13
+      "calloutBorders": {
+        "rule": [
+          255,
+          91,
+          135
+        ],
+        "example": [
+          255,
+          176,
+          94
+        ],
+        "important": [
+          177,
+          139,
+          255
+        ],
+        "tip": [
+          255,
+          91,
+          135
+        ],
+        "warning": [
+          255,
+          176,
+          94
+        ],
+        "question": [
+          177,
+          139,
+          255
+        ],
+        "practice": [
+          255,
+          91,
+          135
+        ],
+        "success": [
+          255,
+          176,
+          94
+        ],
+        "info": [
+          177,
+          139,
+          255
+        ],
+        "note": [
+          255,
+          91,
+          135
+        ],
+        "quote": [
+          255,
+          176,
+          94
+        ],
+        "abstract": [
+          177,
+          139,
+          255
+        ]
       },
-      "question": {
-        "preset": "dotted",
-        "width": 1.6,
-        "radius": 13
-      },
-      "practice": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "success": {
-        "preset": "dashed",
-        "width": 1.6,
-        "radius": 13
-      },
-      "info": {
-        "preset": "left",
-        "width": 1.6,
-        "radius": 13
-      },
-      "note": {
-        "preset": "classic",
-        "width": 1.6,
-        "radius": 10
-      },
-      "quote": {
-        "preset": "double",
-        "width": 1.6,
-        "radius": 13
-      },
-      "abstract": {
-        "preset": "top",
-        "width": 1.6,
-        "radius": 13
+      "calloutFrames": {
+        "rule": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "example": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "important": {
+          "preset": "double",
+          "width": 2.2,
+          "radius": 13
+        },
+        "tip": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 10
+        },
+        "warning": {
+          "preset": "top",
+          "width": 2.2,
+          "radius": 13
+        },
+        "question": {
+          "preset": "dotted",
+          "width": 1.6,
+          "radius": 13
+        },
+        "practice": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "success": {
+          "preset": "dashed",
+          "width": 1.6,
+          "radius": 13
+        },
+        "info": {
+          "preset": "left",
+          "width": 1.6,
+          "radius": 13
+        },
+        "note": {
+          "preset": "classic",
+          "width": 1.6,
+          "radius": 10
+        },
+        "quote": {
+          "preset": "double",
+          "width": 1.6,
+          "radius": 13
+        },
+        "abstract": {
+          "preset": "top",
+          "width": 1.6,
+          "radius": 13
+        }
       }
+    },
+    "background": {
+      "id": "bg-modern-special-30-quantum-ruby",
+      "name": "Quantum Ruby — фон",
+      "label": "Quantum Ruby — фон",
+      "group": "Современные направления и специальные стили",
+      "light": "linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C)",
+      "dark": "linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C)",
+      "textColor": "#F7F8FF",
+      "darkTextColor": "#F7F8FF",
+      "source": "user"
+    },
+    "blockStyle": {
+      "id": "blocks-modern-special-30-quantum-ruby",
+      "name": "Quantum Ruby — учебные блоки",
+      "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
+      "category": "Современные направления и специальные стили",
+      "base": "rich",
+      "framePreset": "classic",
+      "frameOverrides": {
+        "important": "double",
+        "warning": "left",
+        "question": "top",
+        "example": "dashed"
+      },
+      "style": {
+        "light": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        },
+        "dark": {
+          "backgroundOpacity": 0.94,
+          "borderWidth": 1.7,
+          "borderOpacity": 0.96,
+          "borderRadius": 13,
+          "paddingY": 12,
+          "paddingX": 14,
+          "gap": 8,
+          "titleWeight": 650,
+          "titleSize": 16,
+          "bodySize": 16.5,
+          "bodyWeight": 500,
+          "shadow": "none"
+        }
+      },
+      "calloutOverrides": {
+        "important": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        },
+        "warning": {
+          "light": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          },
+          "dark": {
+            "backgroundOpacity": 0.97,
+            "borderWidth": 2.4
+          }
+        }
+      },
+      "colors": {
+        "light": {},
+        "dark": {}
+      },
+      "previewCallouts": [
+        "rule",
+        "example",
+        "important",
+        "tip",
+        "warning",
+        "question",
+        "practice",
+        "success",
+        "info",
+        "note",
+        "quote",
+        "abstract"
+      ]
     }
-  },
-  "background": {
-    "id": "bg-modern-special-30-quantum-ruby",
-    "name": "Quantum Ruby — фон",
-    "label": "Quantum Ruby — фон",
-    "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(ellipse at 20% 18%,#FF5B8733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E2E 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF0D 40px 41px)",
-    "dark": "radial-gradient(ellipse at 20% 18%,#FF5B8733 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FFB05E2E 0%,transparent 42%),linear-gradient(135deg,#220D1D,#3D1530 52%,#5A1C3C),repeating-linear-gradient(35deg,transparent 0 39px,#B18BFF0D 40px 41px)",
-    "textColor": "#F7F8FF",
-    "darkTextColor": "#F7F8FF",
-    "source": "user"
-  },
-  "blockStyle": {
-    "id": "blocks-modern-special-30-quantum-ruby",
-    "name": "Quantum Ruby — учебные блоки",
-    "description": "12 контрастных учебных карточек; текст Medium 500, заголовки Semibold 650.",
-    "category": "Современные направления и специальные стили",
-    "base": "rich",
-    "framePreset": "classic",
-    "frameOverrides": {
-      "important": "double",
-      "warning": "left",
-      "question": "top",
-      "example": "dashed"
-    },
-    "style": {
-      "light": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      },
-      "dark": {
-        "backgroundOpacity": 0.94,
-        "borderWidth": 1.7,
-        "borderOpacity": 0.96,
-        "borderRadius": 13,
-        "paddingY": 12,
-        "paddingX": 14,
-        "gap": 8,
-        "titleWeight": 650,
-        "titleSize": 16,
-        "bodySize": 16.5,
-        "bodyWeight": 500,
-        "shadow": "none"
-      }
-    },
-    "calloutOverrides": {
-      "important": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      },
-      "warning": {
-        "light": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        },
-        "dark": {
-          "backgroundOpacity": 0.97,
-          "borderWidth": 2.4
-        }
-      }
-    },
-    "colors": {
-      "light": {},
-      "dark": {}
-    },
-    "previewCallouts": [
-      "rule",
-      "example",
-      "important",
-      "tip",
-      "warning",
-      "question",
-      "practice",
-      "success",
-      "info",
-      "note",
-      "quote",
-      "abstract"
-    ]
   }
 }
