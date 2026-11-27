@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-50-rainbow-singularity",
     "defaultBlocks": "blocks-cyberpunk-50-rainbow-singularity",
     "roles": {
-      "en": "#FD92C9",
-      "letter": "#FD89C5",
-      "ipa": "#5B4C7D",
-      "translation": "#FC9DCF",
-      "term": "#FE7EBF",
-      "definition": "#726691",
-      "focus": "#FE7EBF",
-      "secondary": "#7E739B",
-      "soft": "#FCA5D3",
-      "heading": "#FE78BC",
-      "ink": "#F5F7FF"
+      "en": "#FFE9F4",
+      "letter": "#FFE7F3",
+      "ipa": "#DEDBE5",
+      "translation": "#FEEBF5",
+      "term": "#FFE5F2",
+      "definition": "#E3E0E9",
+      "focus": "#FFE5F2",
+      "secondary": "#E5E3EB",
+      "soft": "#FEEDF6",
+      "heading": "#FFE4F2",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
