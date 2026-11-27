@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-26-candy-plasma",
     "defaultBlocks": "blocks-cyberpunk-26-candy-plasma",
     "roles": {
-      "en": "#93E1FF",
-      "letter": "#8BDFFF",
-      "ipa": "#D071BD",
-      "translation": "#9EE4FF",
-      "term": "#80DCFF",
-      "definition": "#D686C7",
-      "focus": "#80DCFF",
-      "secondary": "#D990CC",
-      "soft": "#A6E6FF",
-      "heading": "#7BDBFF",
-      "ink": "#F5F7FF"
+      "en": "#E9F9FF",
+      "letter": "#E8F9FF",
+      "ipa": "#F6E3F2",
+      "translation": "#ECFAFF",
+      "term": "#E6F8FF",
+      "definition": "#F7E7F4",
+      "focus": "#E6F8FF",
+      "secondary": "#F7E9F5",
+      "soft": "#EDFAFF",
+      "heading": "#E5F8FF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
