@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-47-red-planet",
     "defaultBlocks": "blocks-cyberpunk-47-red-planet",
     "roles": {
-      "en": "#F7B891",
-      "letter": "#F7B389",
-      "ipa": "#A76557",
-      "translation": "#F7BF9D",
-      "term": "#F7AC7D",
-      "definition": "#B37C70",
-      "focus": "#F7AC7D",
-      "secondary": "#B9877D",
-      "soft": "#F7C5A6",
-      "heading": "#F7A877",
-      "ink": "#F5F7FF"
+      "en": "#FDF1E9",
+      "letter": "#FDF0E7",
+      "ipa": "#EDE0DD",
+      "translation": "#FDF2EB",
+      "term": "#FDEEE5",
+      "definition": "#F0E5E2",
+      "focus": "#FDEEE5",
+      "secondary": "#F1E7E5",
+      "soft": "#FDF3ED",
+      "heading": "#FDEEE4",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
