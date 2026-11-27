@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-01-rosy-dawn",
+    "name": "Rosy Dawn — Розовый заря",
+    "mood": "Романтические и нежные: Розовый заря. Градиентный фон с эффектом «halo».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «halo» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#E4A0D9",
+      "#EACDD0",
+      "#F7E8EE",
+      "#23262F",
+      "#7A681F"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-01-rosy-dawn",
+    "defaultBlocks": "user-blocks-romantic-gentle-01-rosy-dawn",
+    "roles": {
+      "en": "#69212B",
+      "letter": "#6D1D4F",
+      "ipa": "#663824",
+      "translation": "#6B1E64",
+      "term": "#675A22",
+      "definition": "#525C2D",
+      "focus": "#501A70",
+      "secondary": "#396029",
+      "soft": "#276334",
+      "heading": "#57192A",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        196,
+        216,
+        217
+      ],
+      "example": [
+        339,
+        103,
+        -33
+      ],
+      "important": [
+        100,
+        561,
+        828
+      ],
+      "tip": [
+        141,
+        158,
+        -46
+      ],
+      "warning": [
+        24,
+        86,
+        88
+      ],
+      "question": [
+        117,
+        505,
+        730
+      ],
+      "practice": [
+        -13,
+        121,
+        125
+      ],
+      "success": [
+        158,
+        83,
+        -46
+      ],
+      "info": [
+        130,
+        553,
+        799
+      ],
+      "note": [
+        392,
+        344,
+        343
+      ],
+      "quote": [
+        418,
+        423,
+        510
+      ],
+      "abstract": [
+        355,
+        493,
+        573
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        219,
+        229
+      ],
+      "example": [
+        215,
+        244,
+        222
+      ],
+      "important": [
+        211,
+        242,
+        243
+      ],
+      "tip": [
+        226,
+        245,
+        219
+      ],
+      "warning": [
+        244,
+        221,
+        215
+      ],
+      "question": [
+        211,
+        243,
+        240
+      ],
+      "practice": [
+        245,
+        236,
+        219
+      ],
+      "success": [
+        218,
+        244,
+        215
+      ],
+      "info": [
+        211,
+        239,
+        243
+      ],
+      "note": [
+        245,
+        219,
+        239
+      ],
+      "quote": [
+        221,
+        215,
+        244
+      ],
+      "abstract": [
+        211,
+        217,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        26,
+        52
+      ],
+      "example": [
+        26,
+        97,
+        42
+      ],
+      "important": [
+        26,
+        93,
+        97
+      ],
+      "tip": [
+        45,
+        97,
+        26
+      ],
+      "warning": [
+        97,
+        41,
+        26
+      ],
+      "question": [
+        26,
+        97,
+        90
+      ],
+      "practice": [
+        97,
+        71,
+        26
+      ],
+      "success": [
+        33,
+        97,
+        26
+      ],
+      "info": [
+        26,
+        87,
+        97
+      ],
+      "note": [
+        97,
+        26,
+        80
+      ],
+      "quote": [
+        41,
+        26,
+        97
+      ],
+      "abstract": [
+        26,
+        39,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        22,
+        81
+      ],
+      "example": [
+        22,
+        182,
+        60
+      ],
+      "important": [
+        22,
+        174,
+        182
+      ],
+      "tip": [
+        65,
+        182,
+        22
+      ],
+      "warning": [
+        182,
+        57,
+        22
+      ],
+      "question": [
+        22,
+        182,
+        166
+      ],
+      "practice": [
+        182,
+        123,
+        22
+      ],
+      "success": [
+        38,
+        182,
+        22
+      ],
+      "info": [
+        22,
+        160,
+        182
+      ],
+      "note": [
+        182,
+        22,
+        144
+      ],
+      "quote": [
+        57,
+        22,
+        182
+      ],
+      "abstract": [
+        22,
+        52,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-01-rosy-dawn",
+    "name": "Rosy Dawn — Розовый заря — фон",
+    "label": "Rosy Dawn — Розовый заря — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 22% 18%, #E4A0D9 0%, transparent 55%), linear-gradient(0deg, #F7E8EE 0%, #EACDD0 100%)",
+    "dark": "radial-gradient(ellipse at 22% 18%, #E4A0D9 0%, transparent 55%), linear-gradient(0deg, #F7E8EE 0%, #EACDD0 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-01-rosy-dawn",
+    "name": "Rosy Dawn — Розовый заря — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rosy Dawn»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

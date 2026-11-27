@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-13-blush-serenade",
+    "name": "Blush Serenade — Румяный серенада",
+    "mood": "Романтические и нежные: Румяный серенада. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#874A26",
+      "#3D401C",
+      "#2A250F",
+      "#F7F8FC",
+      "#ADEBAD"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-13-blush-serenade",
+    "defaultBlocks": "user-blocks-romantic-gentle-13-blush-serenade",
+    "roles": {
+      "en": "#E9EBC1",
+      "letter": "#EED9BF",
+      "ipa": "#D6EAC3",
+      "translation": "#EDCDBF",
+      "term": "#C2EBC2",
+      "definition": "#C8E4D4",
+      "focus": "#EFBDC5",
+      "secondary": "#C6E7E4",
+      "soft": "#C4D9E8",
+      "heading": "#F4F2D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        263,
+        262,
+        252
+      ],
+      "example": [
+        827,
+        -12,
+        1216
+      ],
+      "important": [
+        952,
+        252,
+        789
+      ],
+      "tip": [
+        859,
+        -185,
+        1343
+      ],
+      "warning": [
+        264,
+        252,
+        252
+      ],
+      "question": [
+        882,
+        252,
+        952
+      ],
+      "practice": [
+        264,
+        252,
+        263
+      ],
+      "success": [
+        884,
+        -168,
+        1372
+      ],
+      "info": [
+        952,
+        252,
+        649
+      ],
+      "note": [
+        262,
+        261,
+        253
+      ],
+      "quote": [
+        665,
+        638,
+        253
+      ],
+      "abstract": [
+        942,
+        896,
+        252
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        50,
+        21
+      ],
+      "example": [
+        22,
+        43,
+        60
+      ],
+      "important": [
+        33,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        67,
+        64
+      ],
+      "warning": [
+        41,
+        56,
+        21
+      ],
+      "question": [
+        26,
+        22,
+        60
+      ],
+      "practice": [
+        30,
+        63,
+        23
+      ],
+      "success": [
+        25,
+        63,
+        67
+      ],
+      "info": [
+        32,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        38,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        47
+      ],
+      "abstract": [
+        67,
+        25,
+        66
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        236,
+        219
+      ],
+      "example": [
+        219,
+        231,
+        240
+      ],
+      "important": [
+        224,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        240,
+        238
+      ],
+      "warning": [
+        231,
+        240,
+        219
+      ],
+      "question": [
+        221,
+        219,
+        240
+      ],
+      "practice": [
+        223,
+        240,
+        219
+      ],
+      "success": [
+        219,
+        238,
+        240
+      ],
+      "info": [
+        226,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        228,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        231
+      ],
+      "abstract": [
+        240,
+        219,
+        239
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        213,
+        101
+      ],
+      "example": [
+        101,
+        177,
+        236
+      ],
+      "important": [
+        134,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        236,
+        227
+      ],
+      "warning": [
+        180,
+        236,
+        101
+      ],
+      "question": [
+        114,
+        101,
+        236
+      ],
+      "practice": [
+        123,
+        236,
+        101
+      ],
+      "success": [
+        101,
+        222,
+        236
+      ],
+      "info": [
+        146,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        159,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        180
+      ],
+      "abstract": [
+        236,
+        101,
+        234
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-13-blush-serenade",
+    "name": "Blush Serenade — Румяный серенада — фон",
+    "label": "Blush Serenade — Румяный серенада — фон",
+    "group": "Романтические и нежные",
+    "light": "linear-gradient(0deg, #3D401C 0%, #3D401C 55%, #2A250F 55%, #2A250F 100%), radial-gradient(ellipse at 50% 55%, #874A26 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #3D401C 0%, #3D401C 55%, #2A250F 55%, #2A250F 100%), radial-gradient(ellipse at 50% 55%, #874A26 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-13-blush-serenade",
+    "name": "Blush Serenade — Румяный серенада — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Blush Serenade»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

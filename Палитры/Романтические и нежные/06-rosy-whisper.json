@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "romantic-gentle-06-rosy-whisper",
+    "name": "Rosy Whisper — Розовый шёпот",
+    "mood": "Романтические и нежные: Розовый шёпот. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#E4A0B6",
+      "#EAD8CD",
+      "#F7EAE8",
+      "#23262F",
+      "#5F7A1F"
+    ],
+    "defaultBackground": "bg-custom-romantic-gentle-06-rosy-whisper",
+    "defaultBlocks": "user-blocks-romantic-gentle-06-rosy-whisper",
+    "roles": {
+      "en": "#693B21",
+      "letter": "#6D1D28",
+      "ipa": "#665924",
+      "translation": "#6B1E3D",
+      "term": "#536722",
+      "definition": "#3B5C2D",
+      "focus": "#701A64",
+      "secondary": "#296035",
+      "soft": "#276352",
+      "heading": "#572819",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        31,
+        79,
+        81
+      ],
+      "example": [
+        173,
+        403,
+        535
+      ],
+      "important": [
+        268,
+        517,
+        661
+      ],
+      "tip": [
+        339,
+        103,
+        -33
+      ],
+      "warning": [
+        -20,
+        127,
+        132
+      ],
+      "question": [
+        217,
+        530,
+        711
+      ],
+      "practice": [
+        -46,
+        158,
+        90
+      ],
+      "success": [
+        284,
+        202,
+        154
+      ],
+      "info": [
+        295,
+        509,
+        633
+      ],
+      "note": [
+        146,
+        184,
+        185
+      ],
+      "quote": [
+        510,
+        418,
+        486
+      ],
+      "abstract": [
+        438,
+        418,
+        510
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        222,
+        219
+      ],
+      "example": [
+        215,
+        244,
+        236
+      ],
+      "important": [
+        211,
+        225,
+        243
+      ],
+      "tip": [
+        219,
+        245,
+        225
+      ],
+      "warning": [
+        244,
+        236,
+        215
+      ],
+      "question": [
+        211,
+        230,
+        243
+      ],
+      "practice": [
+        242,
+        245,
+        219
+      ],
+      "success": [
+        215,
+        244,
+        227
+      ],
+      "info": [
+        211,
+        223,
+        243
+      ],
+      "note": [
+        245,
+        219,
+        226
+      ],
+      "quote": [
+        236,
+        215,
+        244
+      ],
+      "abstract": [
+        221,
+        211,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        35,
+        26
+      ],
+      "example": [
+        26,
+        97,
+        78
+      ],
+      "important": [
+        26,
+        58,
+        97
+      ],
+      "tip": [
+        26,
+        97,
+        42
+      ],
+      "warning": [
+        97,
+        77,
+        26
+      ],
+      "question": [
+        26,
+        68,
+        97
+      ],
+      "practice": [
+        87,
+        97,
+        26
+      ],
+      "success": [
+        26,
+        97,
+        54
+      ],
+      "info": [
+        26,
+        52,
+        97
+      ],
+      "note": [
+        97,
+        26,
+        45
+      ],
+      "quote": [
+        77,
+        26,
+        97
+      ],
+      "abstract": [
+        48,
+        26,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        44,
+        22
+      ],
+      "example": [
+        22,
+        182,
+        139
+      ],
+      "important": [
+        22,
+        94,
+        182
+      ],
+      "tip": [
+        22,
+        182,
+        60
+      ],
+      "warning": [
+        182,
+        136,
+        22
+      ],
+      "question": [
+        22,
+        118,
+        182
+      ],
+      "practice": [
+        160,
+        182,
+        22
+      ],
+      "success": [
+        22,
+        182,
+        86
+      ],
+      "info": [
+        22,
+        81,
+        182
+      ],
+      "note": [
+        182,
+        22,
+        65
+      ],
+      "quote": [
+        136,
+        22,
+        182
+      ],
+      "abstract": [
+        73,
+        22,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-romantic-gentle-06-rosy-whisper",
+    "name": "Rosy Whisper — Розовый шёпот — фон",
+    "label": "Rosy Whisper — Розовый шёпот — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 50% 50%, #EAD8CD 0%, #F7EAE8 60%, #F2EFE8 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #EAD8CD 0%, #F7EAE8 60%, #F2EFE8 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-romantic-gentle-06-rosy-whisper",
+    "name": "Rosy Whisper — Розовый шёпот — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Rosy Whisper»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
