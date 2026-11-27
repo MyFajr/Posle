@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-49-golden-galaxy",
     "defaultBlocks": "blocks-cyberpunk-49-golden-galaxy",
     "roles": {
-      "en": "#FDDF94",
-      "letter": "#FDDD8B",
-      "ipa": "#695849",
-      "translation": "#FCE29F",
-      "term": "#FEDA7F",
-      "definition": "#7E7165",
-      "focus": "#FEDA7F",
-      "secondary": "#897D72",
-      "soft": "#FCE4A8",
-      "heading": "#FED97A",
-      "ink": "#F5F7FF"
+      "en": "#FFF9EA",
+      "letter": "#FFF8E8",
+      "ipa": "#E1DEDB",
+      "translation": "#FEF9EC",
+      "term": "#FFF8E5",
+      "definition": "#E5E3E0",
+      "focus": "#FFF8E5",
+      "secondary": "#E7E5E3",
+      "soft": "#FEFAEE",
+      "heading": "#FFF7E4",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
