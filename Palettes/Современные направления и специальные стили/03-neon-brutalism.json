@@ -19,16 +19,16 @@
     "defaultBackground": "bg-modern-special-03-neon-brutalism",
     "defaultBlocks": "blocks-modern-special-03-neon-brutalism",
     "roles": {
-      "en": "#E8F4FF",
-      "letter": "#FFF0B8",
-      "ipa": "#D8C8FF",
-      "translation": "#BFF5D8",
-      "term": "#FFD1EA",
-      "definition": "#E1E9F2",
+      "en": "#F2FAFF",
+      "letter": "#FFF3C9",
+      "ipa": "#F2E9FF",
+      "translation": "#D8FFE8",
+      "term": "#FFE5F0",
+      "definition": "#F0F5FB",
       "focus": "#FBFCBF",
       "secondary": "#FFC3D7",
       "soft": "#C4F5EA",
-      "heading": "#F7F8FF",
+      "heading": "#FFFFFF",
       "ink": "#F7F8FF"
     },
     "callouts": {
@@ -157,63 +157,63 @@
     },
     "calloutTexts": {
       "rule": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "example": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "important": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "tip": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "warning": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "question": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "practice": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "success": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "info": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "note": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "quote": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "abstract": [
-        247,
-        248,
+        255,
+        255,
         255
       ]
     },
@@ -347,8 +347,8 @@
     "name": "Neon Brutalism — фон",
     "label": "Neon Brutalism — фон",
     "group": "Современные направления и специальные стили",
-    "light": "radial-gradient(circle at 16% 20%,#F2F54244 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A44 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C212 25px 27px)",
-    "dark": "radial-gradient(circle at 16% 20%,#F2F54244 0 12%,transparent 13%),radial-gradient(circle at 88% 18%,#FF4E8A44 0 10%,transparent 11%),linear-gradient(132deg,#111018,#24202B 54%,#39203B),repeating-linear-gradient(45deg,transparent 0 24px,#50E3C212 25px 27px)",
+    "light": "radial-gradient(ellipse at 20% 18%,#F2F54233 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FF4E8A2E 0%,transparent 42%),linear-gradient(135deg,#111018,#24202B 52%,#39203B),repeating-linear-gradient(35deg,transparent 0 39px,#50E3C20D 40px 41px)",
+    "dark": "radial-gradient(ellipse at 20% 18%,#F2F54233 0%,transparent 43%),radial-gradient(ellipse at 84% 78%,#FF4E8A2E 0%,transparent 42%),linear-gradient(135deg,#111018,#24202B 52%,#39203B),repeating-linear-gradient(35deg,transparent 0 39px,#50E3C20D 40px 41px)",
     "textColor": "#F7F8FF",
     "darkTextColor": "#F7F8FF",
     "source": "user"

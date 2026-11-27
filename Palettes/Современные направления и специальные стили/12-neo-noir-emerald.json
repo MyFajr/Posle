@@ -19,16 +19,16 @@
     "defaultBackground": "bg-modern-special-12-neo-noir-emerald",
     "defaultBlocks": "blocks-modern-special-12-neo-noir-emerald",
     "roles": {
-      "en": "#E8F4FF",
-      "letter": "#FFF0B8",
-      "ipa": "#D8C8FF",
-      "translation": "#BFF5D8",
-      "term": "#FFD1EA",
-      "definition": "#E1E9F2",
+      "en": "#F2FAFF",
+      "letter": "#FFF3C9",
+      "ipa": "#F2E9FF",
+      "translation": "#D8FFE8",
+      "term": "#FFE5F0",
+      "definition": "#F0F5FB",
       "focus": "#C5F2DD",
       "secondary": "#ECF7CD",
       "soft": "#C8E7DF",
-      "heading": "#F7F8FF",
+      "heading": "#FFFFFF",
       "ink": "#F7F8FF"
     },
     "callouts": {
@@ -157,63 +157,63 @@
     },
     "calloutTexts": {
       "rule": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "example": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "important": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "tip": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "warning": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "question": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "practice": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "success": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "info": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "note": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "quote": [
-        247,
-        248,
+        255,
+        255,
         255
       ],
       "abstract": [
-        247,
-        248,
+        255,
+        255,
         255
       ]
     },
