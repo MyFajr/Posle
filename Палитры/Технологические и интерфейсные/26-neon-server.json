@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-26-neon-server",
+    "name": "Neon Server — Неоновый сервер",
+    "mood": "Технологические и интерфейсные: Неоновый сервер. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#D791F3",
+      "#F2C4DE",
+      "#FBE5F7",
+      "#23262F",
+      "#7A3F1F"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-26-neon-server",
+    "defaultBlocks": "user-blocks-tech-interface-26-neon-server",
+    "roles": {
+      "en": "#69214B",
+      "letter": "#661D6D",
+      "ipa": "#66242E",
+      "translation": "#501E6B",
+      "term": "#673B22",
+      "definition": "#5C512D",
+      "focus": "#2A1A70",
+      "secondary": "#526029",
+      "soft": "#356327",
+      "heading": "#571945",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        417,
+        360,
+        358
+      ],
+      "example": [
+        158,
+        148,
+        -46
+      ],
+      "important": [
+        217,
+        323,
+        384
+      ],
+      "tip": [
+        -46,
+        158,
+        8
+      ],
+      "warning": [
+        131,
+        174,
+        175
+      ],
+      "question": [
+        268,
+        232,
+        212
+      ],
+      "practice": [
+        27,
+        83,
+        85
+      ],
+      "success": [
+        -12,
+        158,
+        -46
+      ],
+      "info": [
+        190,
+        372,
+        478
+      ],
+      "note": [
+        510,
+        418,
+        469
+      ],
+      "quote": [
+        339,
+        498,
+        590
+      ],
+      "abstract": [
+        207,
+        533,
+        721
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        245,
+        219,
+        240
+      ],
+      "example": [
+        221,
+        244,
+        215
+      ],
+      "important": [
+        211,
+        243,
+        230
+      ],
+      "tip": [
+        238,
+        245,
+        219
+      ],
+      "warning": [
+        244,
+        215,
+        222
+      ],
+      "question": [
+        211,
+        243,
+        225
+      ],
+      "practice": [
+        245,
+        224,
+        219
+      ],
+      "success": [
+        231,
+        244,
+        215
+      ],
+      "info": [
+        211,
+        243,
+        233
+      ],
+      "note": [
+        240,
+        219,
+        245
+      ],
+      "quote": [
+        215,
+        222,
+        244
+      ],
+      "abstract": [
+        211,
+        231,
+        243
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        97,
+        26,
+        84
+      ],
+      "example": [
+        41,
+        97,
+        26
+      ],
+      "important": [
+        26,
+        97,
+        68
+      ],
+      "tip": [
+        77,
+        97,
+        26
+      ],
+      "warning": [
+        97,
+        26,
+        42
+      ],
+      "question": [
+        26,
+        97,
+        58
+      ],
+      "practice": [
+        97,
+        39,
+        26
+      ],
+      "success": [
+        65,
+        97,
+        26
+      ],
+      "info": [
+        26,
+        97,
+        74
+      ],
+      "note": [
+        81,
+        26,
+        97
+      ],
+      "quote": [
+        26,
+        42,
+        97
+      ],
+      "abstract": [
+        26,
+        71,
+        97
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        182,
+        22,
+        152
+      ],
+      "example": [
+        57,
+        182,
+        22
+      ],
+      "important": [
+        22,
+        182,
+        118
+      ],
+      "tip": [
+        136,
+        182,
+        22
+      ],
+      "warning": [
+        182,
+        22,
+        60
+      ],
+      "question": [
+        22,
+        182,
+        94
+      ],
+      "practice": [
+        182,
+        52,
+        22
+      ],
+      "success": [
+        110,
+        182,
+        22
+      ],
+      "info": [
+        22,
+        182,
+        131
+      ],
+      "note": [
+        147,
+        22,
+        182
+      ],
+      "quote": [
+        22,
+        60,
+        182
+      ],
+      "abstract": [
+        22,
+        123,
+        182
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-26-neon-server",
+    "name": "Neon Server — Неоновый сервер — фон",
+    "label": "Neon Server — Неоновый сервер — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 20% 30%, #E4A9EF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #D791F3 0%, transparent 45%), linear-gradient(215deg, #FBE5F7 0%, #F2C4DE 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #E4A9EF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #D791F3 0%, transparent 45%), linear-gradient(215deg, #FBE5F7 0%, #F2C4DE 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-26-neon-server",
+    "name": "Neon Server — Неоновый сервер — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Neon Server»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

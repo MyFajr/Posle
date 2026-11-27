@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-27-quantum-server",
+    "name": "Quantum Server — Квантовый сервер",
+    "mood": "Технологические и интерфейсные: Квантовый сервер. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#80119C",
+      "#4B112C",
+      "#300825",
+      "#F7F8FC",
+      "#EBC8AD"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-27-quantum-server",
+    "defaultBlocks": "user-blocks-tech-interface-27-quantum-server",
+    "roles": {
+      "en": "#EBC1D6",
+      "letter": "#EEBFEE",
+      "ipa": "#EAC3C5",
+      "translation": "#E1BFED",
+      "term": "#EBD3C2",
+      "definition": "#E4E0C8",
+      "focus": "#CABDEF",
+      "secondary": "#DBE7C6",
+      "soft": "#CAE8C4",
+      "heading": "#F4D7E9",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        768,
+        733,
+        252
+      ],
+      "example": [
+        263,
+        252,
+        264
+      ],
+      "important": [
+        697,
+        -68,
+        1052
+      ],
+      "tip": [
+        264,
+        253,
+        252
+      ],
+      "warning": [
+        363,
+        355,
+        254
+      ],
+      "question": [
+        602,
+        2,
+        880
+      ],
+      "practice": [
+        261,
+        261,
+        254
+      ],
+      "success": [
+        264,
+        252,
+        255
+      ],
+      "info": [
+        750,
+        -106,
+        1146
+      ],
+      "note": [
+        952,
+        695,
+        252
+      ],
+      "quote": [
+        756,
+        182,
+        1021
+      ],
+      "abstract": [
+        824,
+        -5,
+        1209
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        46
+      ],
+      "example": [
+        27,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        51
+      ],
+      "tip": [
+        52,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        26
+      ],
+      "question": [
+        22,
+        60,
+        42
+      ],
+      "practice": [
+        63,
+        34,
+        23
+      ],
+      "success": [
+        44,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        48
+      ],
+      "note": [
+        55,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        29,
+        63
+      ],
+      "abstract": [
+        25,
+        48,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        234
+      ],
+      "example": [
+        222,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        233
+      ],
+      "tip": [
+        232,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        222
+      ],
+      "question": [
+        219,
+        240,
+        230
+      ],
+      "practice": [
+        240,
+        225,
+        219
+      ],
+      "success": [
+        229,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        235
+      ],
+      "note": [
+        237,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        222,
+        240
+      ],
+      "abstract": [
+        219,
+        231,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        200
+      ],
+      "example": [
+        119,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        193
+      ],
+      "tip": [
+        186,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        121
+      ],
+      "question": [
+        101,
+        236,
+        173
+      ],
+      "practice": [
+        236,
+        137,
+        101
+      ],
+      "success": [
+        164,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        204
+      ],
+      "note": [
+        218,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        121,
+        236
+      ],
+      "abstract": [
+        101,
+        175,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-27-quantum-server",
+    "name": "Quantum Server — Квантовый сервер — фон",
+    "label": "Quantum Server — Квантовый сервер — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "linear-gradient(0deg, #4B112C 0%, #4B112C 55%, #300825 55%, #300825 100%), radial-gradient(ellipse at 50% 55%, #80119C 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #4B112C 0%, #4B112C 55%, #300825 55%, #300825 100%), radial-gradient(ellipse at 50% 55%, #80119C 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-27-quantum-server",
+    "name": "Quantum Server — Квантовый сервер — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Quantum Server»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-33-cyber-interface",
+    "name": "Cyber Interface — Кибер интерфейс",
+    "mood": "Технологические и интерфейсные: Кибер интерфейс. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#9C1172",
+      "#4B1211",
+      "#300811",
+      "#F7F8FC",
+      "#EBE7AD"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-33-cyber-interface",
+    "defaultBlocks": "user-blocks-tech-interface-33-cyber-interface",
+    "roles": {
+      "en": "#EBC1C1",
+      "letter": "#EEBFD6",
+      "ipa": "#EAD4C3",
+      "translation": "#EDBFE2",
+      "term": "#EBE8C2",
+      "definition": "#DAE4C8",
+      "focus": "#E4BDEF",
+      "secondary": "#CBE7C6",
+      "soft": "#C4E8D1",
+      "heading": "#F4D7DB",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        419,
+        408,
+        254
+      ],
+      "example": [
+        493,
+        82,
+        683
+      ],
+      "important": [
+        870,
+        -130,
+        1334
+      ],
+      "tip": [
+        263,
+        252,
+        264
+      ],
+      "warning": [
+        261,
+        261,
+        254
+      ],
+      "question": [
+        896,
+        -199,
+        1403
+      ],
+      "practice": [
+        263,
+        262,
+        252
+      ],
+      "success": [
+        279,
+        238,
+        298
+      ],
+      "info": [
+        856,
+        -92,
+        1295
+      ],
+      "note": [
+        696,
+        666,
+        253
+      ],
+      "quote": [
+        952,
+        252,
+        625
+      ],
+      "abstract": [
+        738,
+        231,
+        973
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        29
+      ],
+      "example": [
+        22,
+        60,
+        36
+      ],
+      "important": [
+        23,
+        56,
+        63
+      ],
+      "tip": [
+        30,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        33,
+        21
+      ],
+      "question": [
+        22,
+        58,
+        60
+      ],
+      "practice": [
+        63,
+        54,
+        23
+      ],
+      "success": [
+        25,
+        67,
+        26
+      ],
+      "info": [
+        21,
+        46,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        46
+      ],
+      "quote": [
+        37,
+        23,
+        63
+      ],
+      "abstract": [
+        25,
+        27,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        224
+      ],
+      "example": [
+        219,
+        240,
+        227
+      ],
+      "important": [
+        219,
+        236,
+        240
+      ],
+      "tip": [
+        222,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        226,
+        219
+      ],
+      "question": [
+        219,
+        239,
+        240
+      ],
+      "practice": [
+        240,
+        235,
+        219
+      ],
+      "success": [
+        219,
+        240,
+        220
+      ],
+      "info": [
+        219,
+        234,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        232
+      ],
+      "quote": [
+        226,
+        219,
+        240
+      ],
+      "abstract": [
+        219,
+        220,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        132
+      ],
+      "example": [
+        101,
+        236,
+        150
+      ],
+      "important": [
+        101,
+        211,
+        236
+      ],
+      "tip": [
+        119,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        148,
+        101
+      ],
+      "question": [
+        101,
+        231,
+        236
+      ],
+      "practice": [
+        236,
+        204,
+        101
+      ],
+      "success": [
+        101,
+        236,
+        105
+      ],
+      "info": [
+        101,
+        200,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        186
+      ],
+      "quote": [
+        148,
+        101,
+        236
+      ],
+      "abstract": [
+        101,
+        107,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-33-cyber-interface",
+    "name": "Cyber Interface — Кибер интерфейс — фон",
+    "label": "Cyber Interface — Кибер интерфейс — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(ellipse at 50% 0%, #9C1172 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #671443 0%, transparent 55%), linear-gradient(180deg, #4B1211 0%, #300811 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #9C1172 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #671443 0%, transparent 55%), linear-gradient(180deg, #4B1211 0%, #300811 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-33-cyber-interface",
+    "name": "Cyber Interface — Кибер интерфейс — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Cyber Interface»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

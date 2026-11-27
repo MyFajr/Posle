@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-25-circuit-matrix",
+    "name": "Circuit Matrix — Схемный матрица",
+    "mood": "Технологические и интерфейсные: Схемный матрица. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#69119C",
+      "#4B1136",
+      "#30082C",
+      "#F7F8FC",
+      "#EBBEAD"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-25-circuit-matrix",
+    "defaultBlocks": "user-blocks-tech-interface-25-circuit-matrix",
+    "roles": {
+      "en": "#EBC1DD",
+      "letter": "#E6BFEE",
+      "ipa": "#EAC3CC",
+      "translation": "#D9BFED",
+      "term": "#EBCDC2",
+      "definition": "#E4DBC8",
+      "focus": "#C2BDEF",
+      "secondary": "#E1E7C6",
+      "soft": "#D0E8C4",
+      "heading": "#F4D7EE",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        880,
+        838,
+        252
+      ],
+      "example": [
+        264,
+        252,
+        259
+      ],
+      "important": [
+        593,
+        9,
+        863
+      ],
+      "tip": [
+        264,
+        257,
+        252
+      ],
+      "warning": [
+        481,
+        465,
+        254
+      ],
+      "question": [
+        493,
+        82,
+        683
+      ],
+      "practice": [
+        260,
+        260,
+        255
+      ],
+      "success": [
+        264,
+        253,
+        252
+      ],
+      "info": [
+        645,
+        -29,
+        958
+      ],
+      "note": [
+        952,
+        427,
+        252
+      ],
+      "quote": [
+        785,
+        102,
+        1101
+      ],
+      "abstract": [
+        854,
+        -85,
+        1288
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        52
+      ],
+      "example": [
+        33,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        44
+      ],
+      "tip": [
+        59,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        32
+      ],
+      "question": [
+        22,
+        60,
+        36
+      ],
+      "practice": [
+        63,
+        27,
+        23
+      ],
+      "success": [
+        52,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        42
+      ],
+      "note": [
+        48,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        36,
+        63
+      ],
+      "abstract": [
+        25,
+        55,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        238
+      ],
+      "example": [
+        225,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        230
+      ],
+      "tip": [
+        236,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        226
+      ],
+      "question": [
+        219,
+        240,
+        227
+      ],
+      "practice": [
+        240,
+        221,
+        219
+      ],
+      "success": [
+        232,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        232
+      ],
+      "note": [
+        234,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        226,
+        240
+      ],
+      "abstract": [
+        219,
+        234,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        222
+      ],
+      "example": [
+        141,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        171
+      ],
+      "tip": [
+        209,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        144
+      ],
+      "question": [
+        101,
+        236,
+        150
+      ],
+      "practice": [
+        236,
+        114,
+        101
+      ],
+      "success": [
+        186,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        182
+      ],
+      "note": [
+        195,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        144,
+        236
+      ],
+      "abstract": [
+        101,
+        198,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-25-circuit-matrix",
+    "name": "Circuit Matrix — Схемный матрица — фон",
+    "label": "Circuit Matrix — Схемный матрица — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #30082C 41%, #4B1136 100%), radial-gradient(ellipse at 50% 45%, #69119C 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #30082C 41%, #4B1136 100%), radial-gradient(ellipse at 50% 45%, #69119C 0%, transparent 38%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-25-circuit-matrix",
+    "name": "Circuit Matrix — Схемный матрица — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Circuit Matrix»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

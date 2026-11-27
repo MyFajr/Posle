@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "tech-interface-20-circuit-signal",
+    "name": "Circuit Signal — Схемный сигнал",
+    "mood": "Технологические и интерфейсные: Схемный сигнал. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#2F119C",
+      "#48114B",
+      "#230830",
+      "#F7F8FC",
+      "#EBADB7"
+    ],
+    "defaultBackground": "bg-custom-tech-interface-20-circuit-signal",
+    "defaultBlocks": "user-blocks-tech-interface-20-circuit-signal",
+    "roles": {
+      "en": "#E8C1EB",
+      "letter": "#D2BFEE",
+      "ipa": "#EAC3DC",
+      "translation": "#C6BFED",
+      "term": "#EBC2C8",
+      "definition": "#E4D0C8",
+      "focus": "#BDCDEF",
+      "secondary": "#E7DFC6",
+      "soft": "#DFE8C4",
+      "heading": "#EDD7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        403,
+        252
+      ],
+      "example": [
+        264,
+        255,
+        252
+      ],
+      "important": [
+        322,
+        206,
+        375
+      ],
+      "tip": [
+        263,
+        262,
+        252
+      ],
+      "warning": [
+        768,
+        733,
+        252
+      ],
+      "question": [
+        261,
+        252,
+        264
+      ],
+      "practice": [
+        481,
+        465,
+        254
+      ],
+      "success": [
+        263,
+        263,
+        252
+      ],
+      "info": [
+        374,
+        168,
+        469
+      ],
+      "note": [
+        952,
+        252,
+        730
+      ],
+      "quote": [
+        856,
+        -92,
+        1295
+      ],
+      "abstract": [
+        816,
+        -154,
+        1266
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        45,
+        21,
+        56
+      ],
+      "example": [
+        49,
+        60,
+        22
+      ],
+      "important": [
+        23,
+        63,
+        27
+      ],
+      "tip": [
+        67,
+        58,
+        25
+      ],
+      "warning": [
+        56,
+        21,
+        46
+      ],
+      "question": [
+        24,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        36
+      ],
+      "success": [
+        67,
+        65,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        27
+      ],
+      "note": [
+        33,
+        22,
+        60
+      ],
+      "quote": [
+        23,
+        53,
+        63
+      ],
+      "abstract": [
+        25,
+        67,
+        61
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        233,
+        219,
+        240
+      ],
+      "example": [
+        234,
+        240,
+        219
+      ],
+      "important": [
+        219,
+        240,
+        221
+      ],
+      "tip": [
+        240,
+        235,
+        219
+      ],
+      "warning": [
+        240,
+        219,
+        234
+      ],
+      "question": [
+        220,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        226
+      ],
+      "success": [
+        240,
+        239,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        223
+      ],
+      "note": [
+        225,
+        219,
+        240
+      ],
+      "quote": [
+        219,
+        234,
+        240
+      ],
+      "abstract": [
+        219,
+        240,
+        237
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        193,
+        101,
+        236
+      ],
+      "example": [
+        198,
+        236,
+        101
+      ],
+      "important": [
+        101,
+        236,
+        114
+      ],
+      "tip": [
+        236,
+        207,
+        101
+      ],
+      "warning": [
+        236,
+        101,
+        200
+      ],
+      "question": [
+        107,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        144
+      ],
+      "success": [
+        236,
+        229,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        125
+      ],
+      "note": [
+        139,
+        101,
+        236
+      ],
+      "quote": [
+        101,
+        200,
+        236
+      ],
+      "abstract": [
+        101,
+        236,
+        218
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 10
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-interface-20-circuit-signal",
+    "name": "Circuit Signal — Схемный сигнал — фон",
+    "label": "Circuit Signal — Схемный сигнал — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(ellipse at 50% 50%, #48114B 0%, #230830 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #48114B 0%, #230830 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-interface-20-circuit-signal",
+    "name": "Circuit Signal — Схемный сигнал — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Circuit Signal»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.79,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
