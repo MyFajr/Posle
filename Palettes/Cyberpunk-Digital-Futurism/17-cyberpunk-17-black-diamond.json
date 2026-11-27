@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-17-black-diamond",
     "defaultBlocks": "blocks-cyberpunk-17-black-diamond",
     "roles": {
-      "en": "#959CAE",
-      "letter": "#8D94A8",
-      "ipa": "#3F434E",
-      "translation": "#A0A6B7",
-      "term": "#838A9F",
-      "definition": "#5B5E69",
-      "focus": "#838A9F",
-      "secondary": "#686C76",
-      "soft": "#A8AEBE",
-      "heading": "#7E859B",
-      "ink": "#F5F7FF"
+      "en": "#EAEBEF",
+      "letter": "#E8EAEE",
+      "ipa": "#D9D9DC",
+      "translation": "#ECEDF1",
+      "term": "#E6E8EC",
+      "definition": "#DEDFE1",
+      "focus": "#E6E8EC",
+      "secondary": "#E1E2E4",
+      "soft": "#EEEFF2",
+      "heading": "#E5E7EB",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
