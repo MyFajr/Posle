@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        85,
-        159,
-        135
+        213,
+        231,
+        225
       ],
       "example": [
-        151,
-        254,
-        202
+        229,
+        255,
+        242
       ],
       "important": [
-        98,
-        166,
-        144
+        216,
+        233,
+        227
       ],
       "tip": [
-        159,
-        254,
-        206
+        231,
+        255,
+        243
       ],
       "warning": [
-        85,
-        159,
-        135
+        213,
+        231,
+        225
       ],
       "question": [
-        151,
-        254,
-        202
+        229,
+        255,
+        242
       ],
       "practice": [
-        104,
-        169,
-        149
+        217,
+        234,
+        229
       ],
       "success": [
-        163,
-        253,
-        208
+        232,
+        255,
+        243
       ],
       "info": [
-        85,
-        159,
-        135
+        213,
+        231,
+        225
       ],
       "note": [
-        151,
-        254,
-        202
+        229,
+        255,
+        242
       ],
       "quote": [
-        93,
-        163,
-        141
+        215,
+        232,
+        227
       ],
       "abstract": [
-        156,
-        254,
-        205
+        230,
+        255,
+        243
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Emerald Circuit — Изумрудная схема — фон",
     "label": "Emerald Circuit — Изумрудная схема — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(22,123,88,0.24) 0%, rgba(22,123,88,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(114,255,181,0.2) 0%, rgba(114,255,181,0.08) 26%, transparent 62%), linear-gradient(137deg, #0A181C 0%, #0B2423 48%, #091218 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(22,123,88,0.24) 0%, rgba(22,123,88,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(114,255,181,0.2) 0%, rgba(114,255,181,0.08) 26%, transparent 62%), linear-gradient(137deg, #0A181C 0%, #0B2423 48%, #091218 100%)",
+    "light": "radial-gradient(ellipse at 36% 59%, rgba(22,123,88,0.24) 0%, rgba(22,123,88,0.1) 28%, transparent 65%), linear-gradient(14deg, transparent 34%, rgba(114,255,181,0.06) 45%, rgba(114,255,181,0.22) 50%, rgba(114,255,181,0.06) 55%, transparent 66%), linear-gradient(87deg, #09161b 0%, #0A0D17 52%, #0e1a1e 100%)",
+    "dark": "radial-gradient(ellipse at 36% 59%, rgba(22,123,88,0.24) 0%, rgba(22,123,88,0.1) 28%, transparent 65%), linear-gradient(14deg, transparent 34%, rgba(114,255,181,0.06) 45%, rgba(114,255,181,0.22) 50%, rgba(114,255,181,0.06) 55%, transparent 66%), linear-gradient(87deg, #09161b 0%, #0A0D17 52%, #0e1a1e 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
