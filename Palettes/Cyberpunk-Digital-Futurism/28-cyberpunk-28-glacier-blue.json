@@ -156,63 +156,63 @@
     },
     "calloutTexts": {
       "rule": [
-        165,
-        208,
-        240
+        233,
+        243,
+        251
       ],
       "example": [
-        253,
-        254,
+        255,
+        255,
         255
       ],
       "important": [
-        171,
-        211,
-        241
+        234,
+        244,
+        252
       ],
       "tip": [
-        252,
         254,
+        255,
         255
       ],
       "warning": [
-        165,
-        208,
-        240
+        233,
+        243,
+        251
       ],
       "question": [
-        253,
-        254,
+        255,
+        255,
         255
       ],
       "practice": [
-        175,
-        213,
-        242
+        235,
+        245,
+        252
       ],
       "success": [
-        252,
-        253,
+        254,
+        255,
         255
       ],
       "info": [
-        165,
-        208,
-        240
+        233,
+        243,
+        251
       ],
       "note": [
-        253,
-        254,
+        255,
+        255,
         255
       ],
       "quote": [
-        169,
-        210,
-        241
+        234,
+        244,
+        252
       ],
       "abstract": [
-        253,
-        254,
+        255,
+        255,
         255
       ]
     },
@@ -346,8 +346,8 @@
     "name": "Glacier Blue — Ледниковый синий — фон",
     "label": "Glacier Blue — Ледниковый синий — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(133,191,234,0.24) 0%, rgba(133,191,234,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #17212E 0%, #243343 48%, #101621 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(133,191,234,0.24) 0%, rgba(133,191,234,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #17212E 0%, #243343 48%, #101621 100%)",
+    "light": "radial-gradient(ellipse at 42% 56%, rgba(133,191,234,0.24) 0%, rgba(133,191,234,0.1) 28%, transparent 65%), linear-gradient(320deg, transparent 34%, rgba(255,255,255,0.06) 45%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0.06) 55%, transparent 66%), linear-gradient(33deg, #141d29 0%, #0A0D17 52%, #171a22 100%)",
+    "dark": "radial-gradient(ellipse at 42% 56%, rgba(133,191,234,0.24) 0%, rgba(133,191,234,0.1) 28%, transparent 65%), linear-gradient(320deg, transparent 34%, rgba(255,255,255,0.06) 45%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0.06) 55%, transparent 66%), linear-gradient(33deg, #141d29 0%, #0A0D17 52%, #171a22 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
