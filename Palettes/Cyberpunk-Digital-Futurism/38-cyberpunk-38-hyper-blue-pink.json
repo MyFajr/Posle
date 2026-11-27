@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-38-hyper-blue-pink",
     "defaultBlocks": "blocks-cyberpunk-38-hyper-blue-pink",
     "roles": {
-      "en": "#FD8CD7",
-      "letter": "#FD84D4",
-      "ipa": "#5B60AE",
-      "translation": "#FC98DB",
-      "term": "#FE78CF",
-      "definition": "#7277BA",
-      "focus": "#FE78CF",
-      "secondary": "#7E83C0",
-      "soft": "#FCA1DF",
-      "heading": "#FE72CD",
-      "ink": "#F5F7FF"
+      "en": "#FFE8F7",
+      "letter": "#FFE6F6",
+      "ipa": "#DEDFEF",
+      "translation": "#FEEAF8",
+      "term": "#FFE4F5",
+      "definition": "#E3E4F1",
+      "focus": "#FFE4F5",
+      "secondary": "#E5E6F2",
+      "soft": "#FEECF9",
+      "heading": "#FFE3F5",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
