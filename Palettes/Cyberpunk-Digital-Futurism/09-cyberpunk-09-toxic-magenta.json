@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-09-toxic-magenta",
     "defaultBlocks": "blocks-cyberpunk-09-toxic-magenta",
     "roles": {
-      "en": "#FD6DD9",
-      "letter": "#FD61D5",
-      "ipa": "#A24697",
-      "translation": "#FC7CDD",
-      "term": "#FE52D1",
-      "definition": "#AF61A7",
-      "focus": "#FE52D1",
-      "secondary": "#B56FAE",
-      "soft": "#FC87E0",
-      "heading": "#FE4ACF",
-      "ink": "#F5F7FF"
+      "en": "#FFE2F7",
+      "letter": "#FFDFF7",
+      "ipa": "#ECDAEA",
+      "translation": "#FEE5F8",
+      "term": "#FFDCF6",
+      "definition": "#EFDFED",
+      "focus": "#FFDCF6",
+      "secondary": "#F0E2EF",
+      "soft": "#FEE7F9",
+      "heading": "#FFDBF5",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
