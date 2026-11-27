@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-26-bright-schoolbell",
+    "name": "Bright Schoolbell — Яркий звонок",
+    "mood": "Детские и образовательные: Яркий звонок. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#98B1EB",
+      "#D9C9EE",
+      "#EAE7F9",
+      "#23262F",
+      "#7A1F5C"
+    ],
+    "defaultBackground": "bg-custom-kids-education-26-bright-schoolbell",
+    "defaultBlocks": "user-blocks-kids-education-26-bright-schoolbell",
+    "roles": {
+      "en": "#3E2169",
+      "letter": "#1D256D",
+      "ipa": "#5B2466",
+      "translation": "#1E3B6B",
+      "term": "#672250",
+      "definition": "#5C2D39",
+      "focus": "#1A6170",
+      "secondary": "#603729",
+      "soft": "#635427",
+      "heading": "#2A1957",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        418,
+        435,
+        510
+      ],
+      "example": [
+        -25,
+        131,
+        137
+      ],
+      "important": [
+        60,
+        158,
+        -46
+      ],
+      "tip": [
+        20,
+        90,
+        93
+      ],
+      "warning": [
+        510,
+        418,
+        476
+      ],
+      "question": [
+        -22,
+        158,
+        -46
+      ],
+      "practice": [
+        426,
+        366,
+        364
+      ],
+      "success": [
+        5,
+        104,
+        107
+      ],
+      "info": [
+        107,
+        158,
+        -46
+      ],
+      "note": [
+        339,
+        498,
+        590
+      ],
+      "quote": [
+        167,
+        414,
+        557
+      ],
+      "abstract": [
+        301,
+        172,
+        97
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        223,
+        219,
+        245
+      ],
+      "example": [
+        244,
+        237,
+        215
+      ],
+      "important": [
+        224,
+        243,
+        211
+      ],
+      "tip": [
+        245,
+        226,
+        219
+      ],
+      "warning": [
+        237,
+        215,
+        244
+      ],
+      "question": [
+        229,
+        243,
+        211
+      ],
+      "practice": [
+        245,
+        219,
+        241
+      ],
+      "success": [
+        244,
+        228,
+        215
+      ],
+      "info": [
+        222,
+        243,
+        211
+      ],
+      "note": [
+        219,
+        225,
+        245
+      ],
+      "quote": [
+        215,
+        244,
+        237
+      ],
+      "abstract": [
+        211,
+        243,
+        222
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        38,
+        26,
+        97
+      ],
+      "example": [
+        97,
+        80,
+        26
+      ],
+      "important": [
+        55,
+        97,
+        26
+      ],
+      "tip": [
+        97,
+        45,
+        26
+      ],
+      "warning": [
+        79,
+        26,
+        97
+      ],
+      "question": [
+        66,
+        97,
+        26
+      ],
+      "practice": [
+        97,
+        26,
+        85
+      ],
+      "success": [
+        97,
+        56,
+        26
+      ],
+      "info": [
+        49,
+        97,
+        26
+      ],
+      "note": [
+        26,
+        42,
+        97
+      ],
+      "quote": [
+        26,
+        97,
+        79
+      ],
+      "abstract": [
+        26,
+        97,
+        51
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        49,
+        22,
+        182
+      ],
+      "example": [
+        182,
+        144,
+        22
+      ],
+      "important": [
+        89,
+        182,
+        22
+      ],
+      "tip": [
+        182,
+        65,
+        22
+      ],
+      "warning": [
+        142,
+        22,
+        182
+      ],
+      "question": [
+        113,
+        182,
+        22
+      ],
+      "practice": [
+        182,
+        22,
+        155
+      ],
+      "success": [
+        182,
+        91,
+        22
+      ],
+      "info": [
+        75,
+        182,
+        22
+      ],
+      "note": [
+        22,
+        60,
+        182
+      ],
+      "quote": [
+        22,
+        182,
+        142
+      ],
+      "abstract": [
+        22,
+        182,
+        78
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.4,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "info": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-26-bright-schoolbell",
+    "name": "Bright Schoolbell — Яркий звонок — фон",
+    "label": "Bright Schoolbell — Яркий звонок — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 20% 30%, #AFB9E9 0%, transparent 40%), radial-gradient(circle at 75% 70%, #98B1EB 0%, transparent 45%), linear-gradient(215deg, #EAE7F9 0%, #D9C9EE 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #AFB9E9 0%, transparent 40%), radial-gradient(circle at 75% 70%, #98B1EB 0%, transparent 45%), linear-gradient(215deg, #EAE7F9 0%, #D9C9EE 100%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-26-bright-schoolbell",
+    "name": "Bright Schoolbell — Яркий звонок — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Bright Schoolbell»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

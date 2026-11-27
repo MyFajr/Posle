@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-21-bright-crayon",
+    "name": "Bright Crayon — Яркий мелок",
+    "mood": "Детские и образовательные: Яркий мелок. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#98EBE0",
+      "#C9D8EE",
+      "#E7F3F9",
+      "#23262F",
+      "#4D1F7A"
+    ],
+    "defaultBackground": "bg-custom-kids-education-21-bright-crayon",
+    "defaultBlocks": "user-blocks-kids-education-21-bright-crayon",
+    "roles": {
+      "en": "#214069",
+      "letter": "#1D676D",
+      "ipa": "#242466",
+      "translation": "#1E6B5C",
+      "term": "#452267",
+      "definition": "#582D5C",
+      "focus": "#1A7037",
+      "secondary": "#602949",
+      "soft": "#63272C",
+      "heading": "#193C57",
+      "ink": "#15181F"
+    },
+    "callouts": {
+      "rule": [
+        194,
+        536,
+        734
+      ],
+      "example": [
+        66,
+        101,
+        103
+      ],
+      "important": [
+        -24,
+        130,
+        136
+      ],
+      "tip": [
+        295,
+        281,
+        281
+      ],
+      "warning": [
+        389,
+        484,
+        539
+      ],
+      "question": [
+        -10,
+        118,
+        122
+      ],
+      "practice": [
+        441,
+        418,
+        510
+      ],
+      "success": [
+        211,
+        227,
+        227
+      ],
+      "info": [
+        -31,
+        137,
+        143
+      ],
+      "note": [
+        107,
+        524,
+        766
+      ],
+      "quote": [
+        158,
+        77,
+        -46
+      ],
+      "abstract": [
+        25,
+        158,
+        -46
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        219,
+        236,
+        245
+      ],
+      "example": [
+        244,
+        215,
+        217
+      ],
+      "important": [
+        243,
+        235,
+        211
+      ],
+      "tip": [
+        245,
+        219,
+        234
+      ],
+      "warning": [
+        215,
+        217,
+        244
+      ],
+      "question": [
+        243,
+        230,
+        211
+      ],
+      "practice": [
+        228,
+        219,
+        245
+      ],
+      "success": [
+        244,
+        215,
+        227
+      ],
+      "info": [
+        243,
+        238,
+        211
+      ],
+      "note": [
+        219,
+        245,
+        244
+      ],
+      "quote": [
+        217,
+        244,
+        215
+      ],
+      "abstract": [
+        226,
+        243,
+        211
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        26,
+        73,
+        97
+      ],
+      "example": [
+        97,
+        26,
+        30
+      ],
+      "important": [
+        97,
+        79,
+        26
+      ],
+      "tip": [
+        97,
+        26,
+        66
+      ],
+      "warning": [
+        26,
+        32,
+        97
+      ],
+      "question": [
+        97,
+        68,
+        26
+      ],
+      "practice": [
+        49,
+        26,
+        97
+      ],
+      "success": [
+        97,
+        26,
+        54
+      ],
+      "info": [
+        97,
+        85,
+        26
+      ],
+      "note": [
+        26,
+        97,
+        92
+      ],
+      "quote": [
+        32,
+        97,
+        26
+      ],
+      "abstract": [
+        60,
+        97,
+        26
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        22,
+        129,
+        182
+      ],
+      "example": [
+        182,
+        22,
+        33
+      ],
+      "important": [
+        182,
+        142,
+        22
+      ],
+      "tip": [
+        182,
+        22,
+        113
+      ],
+      "warning": [
+        22,
+        36,
+        182
+      ],
+      "question": [
+        182,
+        118,
+        22
+      ],
+      "practice": [
+        75,
+        22,
+        182
+      ],
+      "success": [
+        182,
+        22,
+        86
+      ],
+      "info": [
+        182,
+        155,
+        22
+      ],
+      "note": [
+        22,
+        182,
+        171
+      ],
+      "quote": [
+        36,
+        182,
+        22
+      ],
+      "abstract": [
+        99,
+        182,
+        22
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-21-bright-crayon",
+    "name": "Bright Crayon — Яркий мелок — фон",
+    "label": "Bright Crayon — Яркий мелок — фон",
+    "group": "Детские и образовательные",
+    "light": "repeating-linear-gradient(145deg, #E7F3F9 0px, #E7F3F9 26px, #C9D8EE 26px, #C9D8EE 52px), linear-gradient(100deg, #98EBE0 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(145deg, #E7F3F9 0px, #E7F3F9 26px, #C9D8EE 26px, #C9D8EE 52px), linear-gradient(100deg, #98EBE0 0%, transparent 70%)",
+    "textColor": "#23262F",
+    "darkTextColor": "#23262F",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-21-bright-crayon",
+    "name": "Bright Crayon — Яркий мелок — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Bright Crayon»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 12,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-27-cheerful-schoolbell",
+    "name": "Cheerful Schoolbell — Весёлый звонок",
+    "mood": "Детские и образовательные: Весёлый звонок. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#1C2B92",
+      "#331646",
+      "#160B2D",
+      "#F7F8FC",
+      "#EBADCC"
+    ],
+    "defaultBackground": "bg-custom-kids-education-27-cheerful-schoolbell",
+    "defaultBlocks": "user-blocks-kids-education-27-cheerful-schoolbell",
+    "roles": {
+      "en": "#D9C1EB",
+      "letter": "#C2BFEE",
+      "ipa": "#EAC3EA",
+      "translation": "#BFC8ED",
+      "term": "#EBC2D6",
+      "definition": "#E4C8CB",
+      "focus": "#BDDFEF",
+      "secondary": "#E7D3C6",
+      "soft": "#E8E5C4",
+      "heading": "#E4D7F4",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        952,
+        252,
+        649
+      ],
+      "example": [
+        263,
+        263,
+        252
+      ],
+      "important": [
+        264,
+        252,
+        261
+      ],
+      "tip": [
+        262,
+        261,
+        253
+      ],
+      "warning": [
+        952,
+        777,
+        252
+      ],
+      "question": [
+        264,
+        252,
+        257
+      ],
+      "practice": [
+        721,
+        690,
+        253
+      ],
+      "success": [
+        262,
+        262,
+        253
+      ],
+      "info": [
+        264,
+        252,
+        263
+      ],
+      "note": [
+        742,
+        220,
+        983
+      ],
+      "quote": [
+        850,
+        -178,
+        1326
+      ],
+      "abstract": [
+        593,
+        9,
+        863
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        32,
+        21,
+        56
+      ],
+      "example": [
+        60,
+        57,
+        22
+      ],
+      "important": [
+        33,
+        63,
+        23
+      ],
+      "tip": [
+        67,
+        43,
+        25
+      ],
+      "warning": [
+        53,
+        21,
+        56
+      ],
+      "question": [
+        37,
+        60,
+        22
+      ],
+      "practice": [
+        63,
+        23,
+        50
+      ],
+      "success": [
+        67,
+        50,
+        25
+      ],
+      "info": [
+        27,
+        56,
+        21
+      ],
+      "note": [
+        22,
+        25,
+        60
+      ],
+      "quote": [
+        23,
+        63,
+        60
+      ],
+      "abstract": [
+        25,
+        67,
+        47
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        226,
+        219,
+        240
+      ],
+      "example": [
+        240,
+        238,
+        219
+      ],
+      "important": [
+        224,
+        240,
+        219
+      ],
+      "tip": [
+        240,
+        228,
+        219
+      ],
+      "warning": [
+        238,
+        219,
+        240
+      ],
+      "question": [
+        227,
+        240,
+        219
+      ],
+      "practice": [
+        240,
+        219,
+        233
+      ],
+      "success": [
+        240,
+        232,
+        219
+      ],
+      "info": [
+        223,
+        240,
+        219
+      ],
+      "note": [
+        219,
+        221,
+        240
+      ],
+      "quote": [
+        219,
+        240,
+        238
+      ],
+      "abstract": [
+        219,
+        240,
+        230
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        146,
+        101,
+        236
+      ],
+      "example": [
+        236,
+        227,
+        101
+      ],
+      "important": [
+        134,
+        236,
+        101
+      ],
+      "tip": [
+        236,
+        159,
+        101
+      ],
+      "warning": [
+        225,
+        101,
+        236
+      ],
+      "question": [
+        155,
+        236,
+        101
+      ],
+      "practice": [
+        236,
+        101,
+        191
+      ],
+      "success": [
+        236,
+        182,
+        101
+      ],
+      "info": [
+        123,
+        236,
+        101
+      ],
+      "note": [
+        101,
+        110,
+        236
+      ],
+      "quote": [
+        101,
+        236,
+        225
+      ],
+      "abstract": [
+        101,
+        236,
+        171
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.4,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "note": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-27-cheerful-schoolbell",
+    "name": "Cheerful Schoolbell — Весёлый звонок — фон",
+    "label": "Cheerful Schoolbell — Весёлый звонок — фон",
+    "group": "Детские и образовательные",
+    "light": "linear-gradient(0deg, #331646 0%, #331646 55%, #160B2D 55%, #160B2D 100%), radial-gradient(ellipse at 50% 55%, #1C2B92 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #331646 0%, #331646 55%, #160B2D 55%, #160B2D 100%), radial-gradient(ellipse at 50% 55%, #1C2B92 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-27-cheerful-schoolbell",
+    "name": "Cheerful Schoolbell — Весёлый звонок — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Cheerful Schoolbell»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.8,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

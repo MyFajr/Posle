@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-34-sunny-abc",
+    "name": "Sunny ABC — Солнечный азбука",
+    "mood": "Детские и образовательные: Солнечный азбука. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#921C8E",
+      "#461621",
+      "#2D0B1C",
+      "#F7F8FC",
+      "#EBD6AD"
+    ],
+    "defaultBackground": "bg-custom-kids-education-34-sunny-abc",
+    "defaultBlocks": "user-blocks-kids-education-34-sunny-abc",
+    "roles": {
+      "en": "#EBC1CC",
+      "letter": "#EEBFE3",
+      "ipa": "#EAC9C3",
+      "translation": "#ECBFED",
+      "term": "#EBDDC2",
+      "definition": "#E2E4C8",
+      "focus": "#D6BDEF",
+      "secondary": "#D3E7C6",
+      "soft": "#C4E8C7",
+      "heading": "#F4D7E3",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        604,
+        580,
+        253
+      ],
+      "example": [
+        322,
+        206,
+        375
+      ],
+      "important": [
+        850,
+        -178,
+        1326
+      ],
+      "tip": [
+        264,
+        252,
+        257
+      ],
+      "warning": [
+        260,
+        260,
+        255
+      ],
+      "question": [
+        750,
+        -106,
+        1146
+      ],
+      "practice": [
+        262,
+        261,
+        253
+      ],
+      "success": [
+        264,
+        252,
+        261
+      ],
+      "info": [
+        902,
+        -217,
+        1420
+      ],
+      "note": [
+        880,
+        838,
+        252
+      ],
+      "quote": [
+        859,
+        252,
+        952
+      ],
+      "abstract": [
+        785,
+        102,
+        1101
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        56,
+        21,
+        38
+      ],
+      "example": [
+        22,
+        60,
+        26
+      ],
+      "important": [
+        23,
+        63,
+        60
+      ],
+      "tip": [
+        42,
+        67,
+        25
+      ],
+      "warning": [
+        56,
+        24,
+        21
+      ],
+      "question": [
+        22,
+        60,
+        51
+      ],
+      "practice": [
+        63,
+        43,
+        23
+      ],
+      "success": [
+        35,
+        67,
+        25
+      ],
+      "info": [
+        21,
+        56,
+        56
+      ],
+      "note": [
+        60,
+        22,
+        56
+      ],
+      "quote": [
+        27,
+        23,
+        63
+      ],
+      "abstract": [
+        25,
+        38,
+        67
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        219,
+        230
+      ],
+      "example": [
+        219,
+        240,
+        221
+      ],
+      "important": [
+        219,
+        240,
+        238
+      ],
+      "tip": [
+        227,
+        240,
+        219
+      ],
+      "warning": [
+        240,
+        221,
+        219
+      ],
+      "question": [
+        219,
+        240,
+        235
+      ],
+      "practice": [
+        240,
+        230,
+        219
+      ],
+      "success": [
+        224,
+        240,
+        219
+      ],
+      "info": [
+        219,
+        240,
+        240
+      ],
+      "note": [
+        240,
+        219,
+        238
+      ],
+      "quote": [
+        221,
+        219,
+        240
+      ],
+      "abstract": [
+        219,
+        226,
+        240
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        236,
+        101,
+        168
+      ],
+      "example": [
+        101,
+        236,
+        114
+      ],
+      "important": [
+        101,
+        236,
+        225
+      ],
+      "tip": [
+        155,
+        236,
+        101
+      ],
+      "warning": [
+        236,
+        112,
+        101
+      ],
+      "question": [
+        101,
+        236,
+        204
+      ],
+      "practice": [
+        236,
+        168,
+        101
+      ],
+      "success": [
+        132,
+        236,
+        101
+      ],
+      "info": [
+        101,
+        236,
+        236
+      ],
+      "note": [
+        236,
+        101,
+        222
+      ],
+      "quote": [
+        112,
+        101,
+        236
+      ],
+      "abstract": [
+        101,
+        144,
+        236
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-education-34-sunny-abc",
+    "name": "Sunny ABC — Солнечный азбука — фон",
+    "label": "Sunny ABC — Солнечный азбука — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(ellipse at 50% 50%, #461621 0%, #2D0B1C 55%, #05060A 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #461621 0%, #2D0B1C 55%, #05060A 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-education-34-sunny-abc",
+    "name": "Sunny ABC — Солнечный азбука — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Sunny ABC»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 15,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
