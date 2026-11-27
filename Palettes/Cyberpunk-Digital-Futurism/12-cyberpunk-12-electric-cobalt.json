@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-12-electric-cobalt",
     "defaultBlocks": "blocks-cyberpunk-12-electric-cobalt",
     "roles": {
-      "en": "#81D5FF",
-      "letter": "#78D2FF",
-      "ipa": "#4D70C0",
-      "translation": "#8ED9FF",
-      "term": "#6BCEFF",
-      "definition": "#6785C9",
-      "focus": "#6BCEFF",
-      "secondary": "#748FCE",
-      "soft": "#98DCFF",
-      "heading": "#65CCFF",
-      "ink": "#F5F7FF"
+      "en": "#E6F7FF",
+      "letter": "#E4F6FF",
+      "ipa": "#DBE2F2",
+      "translation": "#E8F7FF",
+      "term": "#E1F5FF",
+      "definition": "#E1E7F4",
+      "focus": "#E1F5FF",
+      "secondary": "#E3E9F5",
+      "soft": "#EAF8FF",
+      "heading": "#E0F5FF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
