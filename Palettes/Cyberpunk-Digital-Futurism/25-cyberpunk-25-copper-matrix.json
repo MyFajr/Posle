@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-25-copper-matrix",
     "defaultBlocks": "blocks-cyberpunk-25-copper-matrix",
     "roles": {
-      "en": "#F6D1A8",
-      "letter": "#F6CDA1",
-      "ipa": "#B48868",
-      "translation": "#F6D5B2",
-      "term": "#F6C998",
-      "definition": "#BE997E",
-      "focus": "#F6C998",
-      "secondary": "#C3A18A",
-      "soft": "#F6D8B9",
-      "heading": "#F6C693",
-      "ink": "#F5F7FF"
+      "en": "#FDF6EE",
+      "letter": "#FDF5EC",
+      "ipa": "#F0E7E1",
+      "translation": "#FDF7F0",
+      "term": "#FDF4EA",
+      "definition": "#F2EBE5",
+      "focus": "#FDF4EA",
+      "secondary": "#F3ECE8",
+      "soft": "#FDF7F1",
+      "heading": "#FDF4E9",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
