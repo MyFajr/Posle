@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-20-radioactive-core",
     "defaultBlocks": "blocks-cyberpunk-20-radioactive-core",
     "roles": {
-      "en": "#F6FE7B",
-      "letter": "#F5FE71",
-      "ipa": "#8CA241",
-      "translation": "#F6FD8A",
-      "term": "#F5FE62",
-      "definition": "#9CAF5E",
-      "focus": "#F5FE62",
-      "secondary": "#A4B66C",
-      "soft": "#F6FD94",
-      "heading": "#F5FF5B",
-      "ink": "#F5F7FF"
+      "en": "#FDFFE5",
+      "letter": "#FDFFE3",
+      "ipa": "#E8ECD9",
+      "translation": "#FDFFE8",
+      "term": "#FDFFE0",
+      "definition": "#EBEFDF",
+      "focus": "#FDFFE0",
+      "secondary": "#EDF0E2",
+      "soft": "#FDFFEA",
+      "heading": "#FDFFDE",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
