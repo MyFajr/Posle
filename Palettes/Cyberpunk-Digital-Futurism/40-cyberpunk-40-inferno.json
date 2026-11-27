@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-40-inferno",
     "defaultBlocks": "blocks-cyberpunk-40-inferno",
     "roles": {
-      "en": "#FD866F",
-      "letter": "#FD7C64",
-      "ipa": "#6D446E",
-      "translation": "#FC927F",
-      "term": "#FE7054",
-      "definition": "#826084",
-      "focus": "#FE7054",
-      "secondary": "#8C6D8F",
-      "soft": "#FC9C8B",
-      "heading": "#FE6A4D",
-      "ink": "#F5F7FF"
+      "en": "#FFE7E2",
+      "letter": "#FFE5E0",
+      "ipa": "#E2DAE2",
+      "translation": "#FEE9E5",
+      "term": "#FFE2DD",
+      "definition": "#E6DFE6",
+      "focus": "#FFE2DD",
+      "secondary": "#E8E2E9",
+      "soft": "#FEEBE8",
+      "heading": "#FFE1DB",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
