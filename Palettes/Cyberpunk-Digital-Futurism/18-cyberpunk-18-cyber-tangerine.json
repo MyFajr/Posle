@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-18-cyber-tangerine",
     "defaultBlocks": "blocks-cyberpunk-18-cyber-tangerine",
     "roles": {
-      "en": "#FDDC93",
-      "letter": "#FDD98A",
-      "ipa": "#DB8756",
-      "translation": "#FCDF9F",
-      "term": "#FED67F",
-      "definition": "#DF9870",
-      "focus": "#FED67F",
-      "secondary": "#E1A17C",
-      "soft": "#FCE1A7",
-      "heading": "#FED479",
-      "ink": "#F5F7FF"
+      "en": "#FFF8E9",
+      "letter": "#FFF7E8",
+      "ipa": "#F8E7DD",
+      "translation": "#FEF9EC",
+      "term": "#FFF7E5",
+      "definition": "#F9EAE2",
+      "focus": "#FFF7E5",
+      "secondary": "#F9ECE5",
+      "soft": "#FEF9ED",
+      "heading": "#FFF6E4",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
