@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        175,
-        116,
-        104
+        235,
+        220,
+        217
       ],
       "example": [
-        247,
-        186,
-        148
+        253,
+        238,
+        228
       ],
       "important": [
-        181,
-        127,
-        116
+        237,
+        223,
+        220
       ],
       "tip": [
-        247,
-        191,
-        157
+        253,
+        239,
+        231
       ],
       "warning": [
-        175,
-        116,
-        104
+        235,
+        220,
+        217
       ],
       "question": [
-        247,
-        186,
-        148
+        253,
+        238,
+        228
       ],
       "practice": [
-        184,
-        132,
-        122
+        237,
+        224,
+        222
       ],
       "success": [
-        247,
-        194,
-        161
+        253,
+        240,
+        232
       ],
       "info": [
-        175,
-        116,
-        104
+        235,
+        220,
+        217
       ],
       "note": [
-        247,
-        186,
-        148
+        253,
+        238,
+        228
       ],
       "quote": [
-        179,
-        123,
-        112
+        236,
+        222,
+        219
       ],
       "abstract": [
-        247,
-        189,
-        153
+        253,
+        239,
+        230
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Red Planet — Красная планета — фон",
     "label": "Red Planet — Красная планета — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(147,64,45,0.24) 0%, rgba(147,64,45,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(247,161,107,0.2) 0%, rgba(247,161,107,0.08) 26%, transparent 62%), linear-gradient(137deg, #191117 0%, #27171A 48%, #100E16 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(147,64,45,0.24) 0%, rgba(147,64,45,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(247,161,107,0.2) 0%, rgba(247,161,107,0.08) 26%, transparent 62%), linear-gradient(137deg, #191117 0%, #27171A 48%, #100E16 100%)",
+    "light": "radial-gradient(ellipse at 65% 82%, rgba(147,64,45,0.24) 0%, rgba(147,64,45,0.1) 28%, transparent 65%), linear-gradient(303deg, transparent 34%, rgba(247,161,107,0.06) 45%, rgba(247,161,107,0.22) 50%, rgba(247,161,107,0.06) 55%, transparent 66%), linear-gradient(16deg, #161017 0%, #0A0D17 52%, #161419 100%)",
+    "dark": "radial-gradient(ellipse at 65% 82%, rgba(147,64,45,0.24) 0%, rgba(147,64,45,0.1) 28%, transparent 65%), linear-gradient(303deg, transparent 34%, rgba(247,161,107,0.06) 45%, rgba(247,161,107,0.22) 50%, rgba(247,161,107,0.06) 55%, transparent 66%), linear-gradient(16deg, #161017 0%, #0A0D17 52%, #161419 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
