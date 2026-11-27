@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-45-white-quartz",
+    "name": "White Quartz — Белый кварц",
+    "mood": "Киберпанк и цифровой футуризм: белый кварц, неоновое свечение и цифровая глубина.",
+    "description": "Авторская палитра ESDS. Фон — главный слой: тёмная хроматическая основа, цветовые световые поля и направленный цифровой градиент. Текстовые роли и блоки контрастны; оформление не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#D8D5E4",
+      "#FFFFFF",
+      "#21232D",
+      "#363742",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-45-white-quartz",
+    "defaultBlocks": "blocks-cyberpunk-45-white-quartz",
+    "roles": {
+      "en": "#FDFEFF",
+      "letter": "#FDFEFF",
+      "ipa": "#DEDCE9",
+      "translation": "#FCFDFF",
+      "term": "#FEFEFF",
+      "definition": "#E2E1ED",
+      "focus": "#FEFEFF",
+      "secondary": "#E4E3EE",
+      "soft": "#FCFDFF",
+      "heading": "#FEFFFF",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        216,
+        213,
+        228
+      ],
+      "example": [
+        255,
+        255,
+        255
+      ],
+      "important": [
+        218,
+        216,
+        230
+      ],
+      "tip": [
+        254,
+        255,
+        255
+      ],
+      "warning": [
+        216,
+        213,
+        228
+      ],
+      "question": [
+        255,
+        255,
+        255
+      ],
+      "practice": [
+        220,
+        217,
+        231
+      ],
+      "success": [
+        254,
+        254,
+        255
+      ],
+      "info": [
+        216,
+        213,
+        228
+      ],
+      "note": [
+        255,
+        255,
+        255
+      ],
+      "quote": [
+        218,
+        215,
+        229
+      ],
+      "abstract": [
+        255,
+        255,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        90,
+        90,
+        102
+      ],
+      "example": [
+        98,
+        99,
+        108
+      ],
+      "important": [
+        90,
+        90,
+        102
+      ],
+      "tip": [
+        98,
+        99,
+        108
+      ],
+      "warning": [
+        90,
+        90,
+        102
+      ],
+      "question": [
+        98,
+        99,
+        108
+      ],
+      "practice": [
+        91,
+        91,
+        102
+      ],
+      "success": [
+        98,
+        99,
+        108
+      ],
+      "info": [
+        90,
+        90,
+        102
+      ],
+      "note": [
+        98,
+        99,
+        108
+      ],
+      "quote": [
+        90,
+        90,
+        102
+      ],
+      "abstract": [
+        98,
+        99,
+        108
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        225,
+        223,
+        236
+      ],
+      "example": [
+        253,
+        254,
+        255
+      ],
+      "important": [
+        226,
+        226,
+        237
+      ],
+      "tip": [
+        252,
+        254,
+        255
+      ],
+      "warning": [
+        225,
+        223,
+        236
+      ],
+      "question": [
+        253,
+        254,
+        255
+      ],
+      "practice": [
+        228,
+        226,
+        238
+      ],
+      "success": [
+        252,
+        253,
+        255
+      ],
+      "info": [
+        225,
+        223,
+        236
+      ],
+      "note": [
+        253,
+        254,
+        255
+      ],
+      "quote": [
+        226,
+        225,
+        236
+      ],
+      "abstract": [
+        253,
+        254,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        219,
+        216,
+        230
+      ],
+      "example": [
+        255,
+        255,
+        255
+      ],
+      "important": [
+        221,
+        219,
+        232
+      ],
+      "tip": [
+        254,
+        255,
+        255
+      ],
+      "warning": [
+        219,
+        216,
+        230
+      ],
+      "question": [
+        255,
+        255,
+        255
+      ],
+      "practice": [
+        223,
+        220,
+        233
+      ],
+      "success": [
+        254,
+        254,
+        255
+      ],
+      "info": [
+        219,
+        216,
+        230
+      ],
+      "note": [
+        255,
+        255,
+        255
+      ],
+      "quote": [
+        221,
+        218,
+        231
+      ],
+      "abstract": [
+        255,
+        255,
+        255
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-45-white-quartz",
+    "name": "White Quartz — Белый кварц — фон",
+    "label": "White Quartz — Белый кварц — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(216,213,228,0.24) 0%, rgba(216,213,228,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #21232D 0%, #363742 48%, #141720 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(216,213,228,0.24) 0%, rgba(216,213,228,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.08) 26%, transparent 62%), linear-gradient(137deg, #21232D 0%, #363742 48%, #141720 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-45-white-quartz",
+    "name": "White Quartz — Белый кварц — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом и выразительными рамками.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
