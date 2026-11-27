@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-30-cyber-lemon",
     "defaultBlocks": "blocks-cyberpunk-30-cyber-lemon",
     "roles": {
-      "en": "#FDFEB6",
-      "letter": "#FDFEB0",
-      "ipa": "#C0D262",
-      "translation": "#FCFDBE",
-      "term": "#FEFEA8",
-      "definition": "#C8D87A",
-      "focus": "#FEFEA8",
-      "secondary": "#CCDB85",
-      "soft": "#FCFDC4",
-      "heading": "#FEFFA4",
-      "ink": "#F5F7FF"
+      "en": "#FFFFF0",
+      "letter": "#FFFFEF",
+      "ipa": "#F2F6E0",
+      "translation": "#FEFFF2",
+      "term": "#FFFFEE",
+      "definition": "#F4F7E4",
+      "focus": "#FFFFEE",
+      "secondary": "#F5F8E7",
+      "soft": "#FEFFF3",
+      "heading": "#FFFFED",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
