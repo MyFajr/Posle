@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-29-amethyst-night",
     "defaultBlocks": "blocks-cyberpunk-29-amethyst-night",
     "roles": {
-      "en": "#DFB4FF",
-      "letter": "#DDAEFF",
-      "ipa": "#9272B5",
-      "translation": "#E1BBFF",
-      "term": "#DAA6FF",
-      "definition": "#A186C0",
-      "focus": "#DAA6FF",
-      "secondary": "#A991C5",
-      "soft": "#E3C1FF",
-      "heading": "#D9A3FF",
-      "ink": "#F5F7FF"
+      "en": "#F9F0FF",
+      "letter": "#F8EFFF",
+      "ipa": "#E9E3F0",
+      "translation": "#F9F1FF",
+      "term": "#F8EDFF",
+      "definition": "#ECE7F2",
+      "focus": "#F8EDFF",
+      "secondary": "#EEE9F3",
+      "soft": "#F9F3FF",
+      "heading": "#F7EDFF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
