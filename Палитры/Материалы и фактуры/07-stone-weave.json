@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-07-stone-weave",
+    "name": "Stone Weave — Каменный плетение",
+    "mood": "Материалы и фактуры: Каменный плетение. Градиентный фон с эффектом «beams».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#7F642F",
+      "#313C20",
+      "#242711",
+      "#F7F8FC",
+      "#ADEBC0"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-07-stone-weave",
+    "defaultBlocks": "user-blocks-materials-textures-07-stone-weave",
+    "roles": {
+      "en": "#DCEBC1",
+      "letter": "#EEE8BF",
+      "ipa": "#CAEAC3",
+      "translation": "#EDDBBF",
+      "term": "#C2EBCE",
+      "definition": "#C8E4DC",
+      "focus": "#EFC4BD",
+      "secondary": "#C6DFE7",
+      "soft": "#C4CEE8",
+      "heading": "#EDF4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        259,
+        252
+      ],
+      "example": [
+        776,
+        127,
+        1077
+      ],
+      "important": [
+        952,
+        252,
+        310
+      ],
+      "tip": [
+        861,
+        -106,
+        1309
+      ],
+      "warning": [
+        264,
+        252,
+        260
+      ],
+      "question": [
+        952,
+        252,
+        543
+      ],
+      "practice": [
+        345,
+        189,
+        418
+      ],
+      "success": [
+        833,
+        -29,
+        1233
+      ],
+      "info": [
+        952,
+        322,
+        252
+      ],
+      "note": [
+        263,
+        262,
+        252
+      ],
+      "quote": [
+        455,
+        442,
+        254
+      ],
+      "abstract": [
+        732,
+        700,
+        253
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        51,
+        56,
+        21
+      ],
+      "example": [
+        22,
+        32,
+        60
+      ],
+      "important": [
+        45,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        57,
+        67
+      ],
+      "warning": [
+        31,
+        56,
+        21
+      ],
+      "question": [
+        37,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        29
+      ],
+      "success": [
+        25,
+        50,
+        67
+      ],
+      "info": [
+        43,
+        21,
+        56
+      ],
+      "note": [
+        60,
+        50,
+        22
+      ],
+      "quote": [
+        63,
+        23,
+        35
+      ],
+      "abstract": [
+        67,
+        25,
+        54
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        237,
+        240,
+        219
+      ],
+      "example": [
+        219,
+        225,
+        240
+      ],
+      "important": [
+        231,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        235,
+        240
+      ],
+      "warning": [
+        225,
+        240,
+        219
+      ],
+      "question": [
+        227,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        222
+      ],
+      "success": [
+        219,
+        232,
+        240
+      ],
+      "info": [
+        232,
+        219,
+        240
+      ],
+      "note": [
+        240,
+        234,
+        219
+      ],
+      "quote": [
+        240,
+        219,
+        225
+      ],
+      "abstract": [
+        240,
+        219,
+        233
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        218,
+        236,
+        101
+      ],
+      "example": [
+        101,
+        137,
+        236
+      ],
+      "important": [
+        175,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        204,
+        236
+      ],
+      "warning": [
+        139,
+        236,
+        101
+      ],
+      "question": [
+        155,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        119
+      ],
+      "success": [
+        101,
+        182,
+        236
+      ],
+      "info": [
+        186,
+        101,
+        236
+      ],
+      "note": [
+        236,
+        200,
+        101
+      ],
+      "quote": [
+        236,
+        101,
+        139
+      ],
+      "abstract": [
+        236,
+        101,
+        193
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-07-stone-weave",
+    "name": "Stone Weave — Каменный плетение — фон",
+    "label": "Stone Weave — Каменный плетение — фон",
+    "group": "Материалы и фактуры",
+    "light": "repeating-linear-gradient(183deg, #242711 0px, #242711 26px, #313C20 26px, #313C20 52px), linear-gradient(138deg, #7F642F 0%, transparent 70%)",
+    "dark": "repeating-linear-gradient(183deg, #242711 0px, #242711 26px, #313C20 26px, #313C20 52px), linear-gradient(138deg, #7F642F 0%, transparent 70%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-07-stone-weave",
+    "name": "Stone Weave — Каменный плетение — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Stone Weave»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.76,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 13,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.81,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

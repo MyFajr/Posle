@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-10-slate-weave",
+    "name": "Slate Weave — Сланцевый плетение",
+    "mood": "Материалы и фактуры: Сланцевый плетение. Градиентный фон с эффектом «light-shaft».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#7D7F2F",
+      "#273C20",
+      "#1C2711",
+      "#F7F8FC",
+      "#ADEBD5"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-10-slate-weave",
+    "defaultBlocks": "user-blocks-materials-textures-10-slate-weave",
+    "roles": {
+      "en": "#CDEBC1",
+      "letter": "#E4EEBF",
+      "ipa": "#C3EAC8",
+      "translation": "#EDEBBF",
+      "term": "#C2EBDC",
+      "definition": "#C8E2E4",
+      "focus": "#EFD5BD",
+      "secondary": "#C6D4E7",
+      "soft": "#C7C4E8",
+      "heading": "#E3F4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        253
+      ],
+      "example": [
+        859,
+        252,
+        952
+      ],
+      "important": [
+        952,
+        742,
+        252
+      ],
+      "tip": [
+        801,
+        57,
+        1146
+      ],
+      "warning": [
+        303,
+        220,
+        341
+      ],
+      "question": [
+        952,
+        508,
+        252
+      ],
+      "practice": [
+        569,
+        26,
+        820
+      ],
+      "success": [
+        772,
+        137,
+        1067
+      ],
+      "info": [
+        952,
+        882,
+        252
+      ],
+      "note": [
+        264,
+        261,
+        252
+      ],
+      "quote": [
+        260,
+        260,
+        255
+      ],
+      "abstract": [
+        491,
+        475,
+        254
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        39,
+        56,
+        21
+      ],
+      "example": [
+        25,
+        22,
+        60
+      ],
+      "important": [
+        59,
+        23,
+        63
+      ],
+      "tip": [
+        25,
+        42,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        23
+      ],
+      "question": [
+        50,
+        22,
+        60
+      ],
+      "practice": [
+        23,
+        63,
+        43
+      ],
+      "success": [
+        25,
+        35,
+        67
+      ],
+      "info": [
+        55,
+        21,
+        56
+      ],
+      "note": [
+        56,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        26,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        39
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        230,
+        240,
+        219
+      ],
+      "example": [
+        221,
+        219,
+        240
+      ],
+      "important": [
+        238,
+        219,
+        240
+      ],
+      "tip": [
+        219,
+        228,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        221
+      ],
+      "question": [
+        235,
+        219,
+        240
+      ],
+      "practice": [
+        219,
+        240,
+        229
+      ],
+      "success": [
+        219,
+        224,
+        240
+      ],
+      "info": [
+        239,
+        219,
+        240
+      ],
+      "note": [
+        238,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        221,
+        219
+      ],
+      "abstract": [
+        240,
+        219,
+        226
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        171,
+        236,
+        101
+      ],
+      "example": [
+        112,
+        101,
+        236
+      ],
+      "important": [
+        222,
+        101,
+        236
+      ],
+      "tip": [
+        101,
+        157,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        110
+      ],
+      "question": [
+        202,
+        101,
+        236
+      ],
+      "practice": [
+        101,
+        236,
+        166
+      ],
+      "success": [
+        101,
+        134,
+        236
+      ],
+      "info": [
+        234,
+        101,
+        236
+      ],
+      "note": [
+        225,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        110,
+        101
+      ],
+      "abstract": [
+        236,
+        101,
+        146
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 13
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 14.5
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 13
+      },
+      "practice": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "info": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "note": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "quote": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "abstract": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-10-slate-weave",
+    "name": "Slate Weave — Сланцевый плетение — фон",
+    "label": "Slate Weave — Сланцевый плетение — фон",
+    "group": "Материалы и фактуры",
+    "light": "linear-gradient(160deg, transparent 0%, #7D7F2F 30%, transparent 42%), linear-gradient(207deg, #273C20 0%, #1C2711 100%)",
+    "dark": "linear-gradient(160deg, transparent 0%, #7D7F2F 30%, transparent 42%), linear-gradient(207deg, #273C20 0%, #1C2711 100%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-10-slate-weave",
+    "name": "Slate Weave — Сланцевый плетение — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Slate Weave»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.73,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 16,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.78,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.76,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

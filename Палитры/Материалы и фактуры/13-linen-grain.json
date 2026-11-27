@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-13-linen-grain",
+    "name": "Linen Grain — Льняной зерно",
+    "mood": "Материалы и фактуры: Льняной зерно. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#617F2F",
+      "#203C23",
+      "#152711",
+      "#F7F8FC",
+      "#ADEBEB"
+    ],
+    "defaultBackground": "bg-custom-materials-textures-13-linen-grain",
+    "defaultBlocks": "user-blocks-materials-textures-13-linen-grain",
+    "roles": {
+      "en": "#C1EBC4",
+      "letter": "#D3EEBF",
+      "ipa": "#C3EAD6",
+      "translation": "#DFEDBF",
+      "term": "#C2EBEB",
+      "definition": "#C8D9E4",
+      "focus": "#EFE7BD",
+      "secondary": "#C6C9E7",
+      "soft": "#D3C4E8",
+      "heading": "#D9F4D7",
+      "ink": "#FFFFFF"
+    },
+    "callouts": {
+      "rule": [
+        264,
+        252,
+        263
+      ],
+      "example": [
+        952,
+        252,
+        497
+      ],
+      "important": [
+        778,
+        743,
+        252
+      ],
+      "tip": [
+        742,
+        220,
+        983
+      ],
+      "warning": [
+        526,
+        57,
+        743
+      ],
+      "question": [
+        880,
+        838,
+        252
+      ],
+      "practice": [
+        792,
+        -137,
+        1223
+      ],
+      "success": [
+        882,
+        252,
+        952
+      ],
+      "info": [
+        721,
+        690,
+        253
+      ],
+      "note": [
+        264,
+        252,
+        252
+      ],
+      "quote": [
+        262,
+        261,
+        254
+      ],
+      "abstract": [
+        260,
+        260,
+        255
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        27,
+        56,
+        21
+      ],
+      "example": [
+        38,
+        22,
+        60
+      ],
+      "important": [
+        63,
+        23,
+        53
+      ],
+      "tip": [
+        25,
+        28,
+        67
+      ],
+      "warning": [
+        21,
+        56,
+        35
+      ],
+      "question": [
+        60,
+        22,
+        56
+      ],
+      "practice": [
+        23,
+        63,
+        57
+      ],
+      "success": [
+        29,
+        25,
+        67
+      ],
+      "info": [
+        56,
+        21,
+        44
+      ],
+      "note": [
+        43,
+        60,
+        22
+      ],
+      "quote": [
+        63,
+        40,
+        23
+      ],
+      "abstract": [
+        67,
+        25,
+        25
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        223,
+        240,
+        219
+      ],
+      "example": [
+        228,
+        219,
+        240
+      ],
+      "important": [
+        240,
+        219,
+        235
+      ],
+      "tip": [
+        219,
+        221,
+        240
+      ],
+      "warning": [
+        219,
+        240,
+        228
+      ],
+      "question": [
+        240,
+        219,
+        238
+      ],
+      "practice": [
+        219,
+        240,
+        236
+      ],
+      "success": [
+        221,
+        219,
+        240
+      ],
+      "info": [
+        240,
+        219,
+        233
+      ],
+      "note": [
+        231,
+        240,
+        219
+      ],
+      "quote": [
+        240,
+        228,
+        219
+      ],
+      "abstract": [
+        240,
+        220,
+        219
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        123,
+        236,
+        101
+      ],
+      "example": [
+        159,
+        101,
+        236
+      ],
+      "important": [
+        236,
+        101,
+        202
+      ],
+      "tip": [
+        101,
+        110,
+        236
+      ],
+      "warning": [
+        101,
+        236,
+        157
+      ],
+      "question": [
+        236,
+        101,
+        222
+      ],
+      "practice": [
+        101,
+        236,
+        213
+      ],
+      "success": [
+        114,
+        101,
+        236
+      ],
+      "info": [
+        236,
+        101,
+        191
+      ],
+      "note": [
+        177,
+        236,
+        101
+      ],
+      "quote": [
+        236,
+        157,
+        101
+      ],
+      "abstract": [
+        236,
+        103,
+        101
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 11.5
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 13
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 14.5
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 11.5
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 13
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.8,
+        "radius": 14.5
+      },
+      "info": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.4,
+        "radius": 11.5
+      },
+      "quote": {
+        "preset": "left",
+        "width": 1.8,
+        "radius": 13
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 14.5
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-materials-textures-13-linen-grain",
+    "name": "Linen Grain — Льняной зерно — фон",
+    "label": "Linen Grain — Льняной зерно — фон",
+    "group": "Материалы и фактуры",
+    "light": "linear-gradient(0deg, #203C23 0%, #203C23 55%, #152711 55%, #152711 100%), radial-gradient(ellipse at 50% 55%, #617F2F 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #203C23 0%, #203C23 55%, #152711 55%, #152711 100%), radial-gradient(ellipse at 50% 55%, #617F2F 0%, transparent 45%)",
+    "textColor": "#F7F8FC",
+    "darkTextColor": "#F7F8FC",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-materials-textures-13-linen-grain",
+    "name": "Linen Grain — Льняной зерно — учебные блоки",
+    "description": "12 цветовых карточек, согласованных с фоном «Linen Grain»; увеличенный текст Medium и заголовки Semibold.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.7,
+        "borderWidth": 1.4,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.75,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        },
+        "dark": {
+          "backgroundOpacity": 0.73,
+          "borderWidth": 2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
