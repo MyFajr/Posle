@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-01-crimson-reactor",
     "defaultBlocks": "blocks-cyberpunk-01-crimson-reactor",
     "roles": {
-      "en": "#FD8C7D",
-      "letter": "#FD8372",
-      "ipa": "#B55465",
-      "translation": "#FC988B",
-      "term": "#FE7764",
-      "definition": "#BF6D7C",
-      "focus": "#FE7764",
-      "secondary": "#C47A87",
-      "soft": "#FCA195",
-      "heading": "#FE715D",
-      "ink": "#F5F7FF"
+      "en": "#FFE8E5",
+      "letter": "#FFE6E3",
+      "ipa": "#F0DDE0",
+      "translation": "#FEEAE8",
+      "term": "#FFE4E0",
+      "definition": "#F2E2E5",
+      "focus": "#FFE4E0",
+      "secondary": "#F3E4E7",
+      "soft": "#FEECEA",
+      "heading": "#FFE3DF",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
