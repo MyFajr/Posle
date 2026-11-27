@@ -18,17 +18,17 @@
     "defaultBackground": "bg-cyberpunk-11-blood-moon",
     "defaultBlocks": "blocks-cyberpunk-11-blood-moon",
     "roles": {
-      "en": "#FD9484",
-      "letter": "#FD8C7A",
-      "ipa": "#9C4C55",
-      "translation": "#FC9F91",
-      "term": "#FE816D",
-      "definition": "#A9666E",
-      "focus": "#FE816D",
-      "secondary": "#B0737B",
-      "soft": "#FCA79B",
-      "heading": "#FE7B66",
-      "ink": "#F5F7FF"
+      "en": "#FFEAE6",
+      "letter": "#FFE8E4",
+      "ipa": "#EBDBDD",
+      "translation": "#FEECE9",
+      "term": "#FFE6E2",
+      "definition": "#EEE0E2",
+      "focus": "#FFE6E2",
+      "secondary": "#EFE3E5",
+      "soft": "#FEEDEB",
+      "heading": "#FFE5E0",
+      "ink": "#FDFDFF"
     },
     "callouts": {
       "rule": [
