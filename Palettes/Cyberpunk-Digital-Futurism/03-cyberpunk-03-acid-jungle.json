@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "cyberpunk-03-acid-jungle",
+    "name": "Acid Jungle — Кислотные джунгли",
+    "mood": "Киберпанк и цифровой футуризм: кислотные джунгли, неоновое свечение и многослойная цифровая глубина.",
+    "description": "Полноценная авторская палитра ESDS категории «Киберпанк и цифровой футуризм». Фон — главный визуальный слой: тёмная хроматическая основа, два цветовых световых поля и направленный цифровой градиент. Текстовые роли рассчитаны на чтение поверх тёмного фона; оформление фиксировано и не зависит от темы Obsidian.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#667D21",
+      "#D9FF38",
+      "#131916",
+      "#1D2417",
+      "#F5F7FF"
+    ],
+    "defaultBackground": "bg-cyberpunk-03-acid-jungle",
+    "defaultBlocks": "blocks-cyberpunk-03-acid-jungle",
+    "roles": {
+      "en": "#E1FE6C",
+      "letter": "#DFFE60",
+      "ipa": "#83964D",
+      "translation": "#E3FD7C",
+      "term": "#DDFE50",
+      "definition": "#94A568",
+      "focus": "#DDFE50",
+      "secondary": "#9DAD75",
+      "soft": "#E5FD88",
+      "heading": "#DBFF48",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        102,
+        125,
+        33
+      ],
+      "example": [
+        217,
+        255,
+        56
+      ],
+      "important": [
+        114,
+        135,
+        51
+      ],
+      "tip": [
+        219,
+        255,
+        72
+      ],
+      "warning": [
+        102,
+        125,
+        33
+      ],
+      "question": [
+        217,
+        255,
+        56
+      ],
+      "practice": [
+        119,
+        140,
+        60
+      ],
+      "success": [
+        221,
+        254,
+        80
+      ],
+      "info": [
+        102,
+        125,
+        33
+      ],
+      "note": [
+        217,
+        255,
+        56
+      ],
+      "quote": [
+        109,
+        131,
+        44
+      ],
+      "abstract": [
+        218,
+        255,
+        66
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        45,
+        56,
+        25
+      ],
+      "example": [
+        70,
+        84,
+        30
+      ],
+      "important": [
+        48,
+        58,
+        29
+      ],
+      "tip": [
+        71,
+        84,
+        34
+      ],
+      "warning": [
+        45,
+        56,
+        25
+      ],
+      "question": [
+        70,
+        84,
+        30
+      ],
+      "practice": [
+        49,
+        59,
+        31
+      ],
+      "success": [
+        71,
+        84,
+        36
+      ],
+      "info": [
+        45,
+        56,
+        25
+      ],
+      "note": [
+        70,
+        84,
+        30
+      ],
+      "quote": [
+        47,
+        57,
+        28
+      ],
+      "abstract": [
+        71,
+        84,
+        32
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        143,
+        160,
+        95
+      ],
+      "example": [
+        225,
+        254,
+        112
+      ],
+      "important": [
+        151,
+        167,
+        108
+      ],
+      "tip": [
+        227,
+        254,
+        123
+      ],
+      "warning": [
+        143,
+        160,
+        95
+      ],
+      "question": [
+        225,
+        254,
+        112
+      ],
+      "practice": [
+        155,
+        171,
+        115
+      ],
+      "success": [
+        228,
+        253,
+        129
+      ],
+      "info": [
+        143,
+        160,
+        95
+      ],
+      "note": [
+        225,
+        254,
+        112
+      ],
+      "quote": [
+        148,
+        164,
+        103
+      ],
+      "abstract": [
+        226,
+        254,
+        119
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        114,
+        135,
+        51
+      ],
+      "example": [
+        220,
+        255,
+        72
+      ],
+      "important": [
+        125,
+        145,
+        67
+      ],
+      "tip": [
+        222,
+        255,
+        87
+      ],
+      "warning": [
+        114,
+        135,
+        51
+      ],
+      "question": [
+        220,
+        255,
+        72
+      ],
+      "practice": [
+        130,
+        149,
+        76
+      ],
+      "success": [
+        224,
+        254,
+        94
+      ],
+      "info": [
+        114,
+        135,
+        51
+      ],
+      "note": [
+        220,
+        255,
+        72
+      ],
+      "quote": [
+        121,
+        141,
+        61
+      ],
+      "abstract": [
+        221,
+        255,
+        81
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.5,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.7,
+        "radius": 10
+      },
+      "important": {
+        "preset": "double",
+        "width": 2.2,
+        "radius": 8
+      },
+      "tip": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 8
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 8
+      },
+      "practice": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "success": {
+        "preset": "dashed",
+        "width": 1.5,
+        "radius": 12
+      },
+      "info": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 8
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.8,
+        "radius": 12
+      },
+      "abstract": {
+        "preset": "top",
+        "width": 1.8,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-cyberpunk-03-acid-jungle",
+    "name": "Acid Jungle — Кислотные джунгли — фон",
+    "label": "Acid Jungle — Кислотные джунгли — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(ellipse at 18% 16%, rgba(102,125,33,0.24) 0%, rgba(102,125,33,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(217,255,56,0.2) 0%, rgba(217,255,56,0.08) 26%, transparent 62%), linear-gradient(137deg, #131916 0%, #1D2417 48%, #0E1215 100%)",
+    "dark": "radial-gradient(ellipse at 18% 16%, rgba(102,125,33,0.24) 0%, rgba(102,125,33,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(217,255,56,0.2) 0%, rgba(217,255,56,0.08) 26%, transparent 62%), linear-gradient(137deg, #131916 0%, #1D2417 48%, #0E1215 100%)",
+    "textColor": "#F5F7FF",
+    "darkTextColor": "#F5F7FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "blocks-cyberpunk-03-acid-jungle",
+    "name": "Acid Jungle — Кислотные джунгли — учебные блоки",
+    "description": "Неоновые учебные карточки с контрастным текстом, выразительными рамками и читаемой типографикой.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.84,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.94,
+        "borderRadius": 10,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.3,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.88,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.86,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
