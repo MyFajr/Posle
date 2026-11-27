@@ -156,64 +156,64 @@
     },
     "calloutTexts": {
       "rule": [
-        187,
-        147,
-        119
+        238,
+        228,
+        221
       ],
       "example": [
-        246,
-        210,
-        171
+        253,
+        244,
+        234
       ],
       "important": [
-        192,
-        155,
-        130
+        239,
+        230,
+        224
       ],
       "tip": [
-        246,
-        213,
-        177
+        253,
+        245,
+        236
       ],
       "warning": [
-        187,
-        147,
-        119
+        238,
+        228,
+        221
       ],
       "question": [
-        246,
-        210,
-        171
+        253,
+        244,
+        234
       ],
       "practice": [
-        194,
-        159,
-        135
+        240,
+        231,
+        225
       ],
       "success": [
-        246,
-        215,
-        181
+        253,
+        245,
+        237
       ],
       "info": [
-        187,
-        147,
-        119
+        238,
+        228,
+        221
       ],
       "note": [
-        246,
-        210,
-        171
+        253,
+        244,
+        234
       ],
       "quote": [
-        189,
-        152,
-        125
+        239,
+        229,
+        223
       ],
       "abstract": [
-        246,
-        212,
-        175
+        253,
+        244,
+        235
       ]
     },
     "calloutBorders": {
@@ -346,8 +346,8 @@
     "name": "Copper Matrix — Медная матрица — фон",
     "label": "Copper Matrix — Медная матрица — фон",
     "group": "Киберпанк и цифровой футуризм",
-    "light": "radial-gradient(ellipse at 18% 16%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(246,194,138,0.2) 0%, rgba(246,194,138,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B171A 0%, #2A201E 48%, #111117 100%)",
-    "dark": "radial-gradient(ellipse at 18% 16%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.12) 28%, transparent 64%), radial-gradient(ellipse at 86% 78%, rgba(246,194,138,0.2) 0%, rgba(246,194,138,0.08) 26%, transparent 62%), linear-gradient(137deg, #1B171A 0%, #2A201E 48%, #111117 100%)",
+    "light": "radial-gradient(ellipse at 66% 44%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.1) 28%, transparent 65%), linear-gradient(209deg, transparent 34%, rgba(246,194,138,0.06) 45%, rgba(246,194,138,0.22) 50%, rgba(246,194,138,0.06) 55%, transparent 66%), linear-gradient(282deg, #171519 0%, #0A0D17 52%, #16161b 100%)",
+    "dark": "radial-gradient(ellipse at 66% 44%, rgba(163,107,66,0.24) 0%, rgba(163,107,66,0.1) 28%, transparent 65%), linear-gradient(209deg, transparent 34%, rgba(246,194,138,0.06) 45%, rgba(246,194,138,0.22) 50%, rgba(246,194,138,0.06) 55%, transparent 66%), linear-gradient(282deg, #171519 0%, #0A0D17 52%, #16161b 100%)",
     "textColor": "#F5F7FF",
     "darkTextColor": "#F5F7FF",
     "source": "user"
