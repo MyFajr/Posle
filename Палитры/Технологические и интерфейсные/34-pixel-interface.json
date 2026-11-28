@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-34-pixel-interface",
     "name": "Pixel Interface — Пиксельный интерфейс",
-    "mood": "Технологические и интерфейсные: Пиксельный интерфейс. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Пиксельный интерфейс. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Pixel Interface — Пиксельный интерфейс — фон",
     "label": "Pixel Interface — Пиксельный интерфейс — фон",
     "group": "Технологические и интерфейсные",
-    "light": "radial-gradient(ellipse at 50% 50%, #4B1711 0%, #30080E 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #4B1711 0%, #30080E 55%, #05060A 100%)",
+    "light": "linear-gradient(84deg, #30080E 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #9C1167 0%, transparent 60%)",
+    "dark": "linear-gradient(84deg, #30080E 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #9C1167 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

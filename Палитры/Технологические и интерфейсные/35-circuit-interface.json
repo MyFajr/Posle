@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-35-circuit-interface",
     "name": "Circuit Interface — Схемный интерфейс",
-    "mood": "Технологические и интерфейсные: Схемный интерфейс. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Схемный интерфейс. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Circuit Interface — Схемный интерфейс — фон",
     "label": "Circuit Interface — Схемный интерфейс — фон",
     "group": "Технологические и интерфейсные",
-    "light": "repeating-linear-gradient(107deg, #30080B 0px, #30080B 26px, #4B1C11 26px, #4B1C11 52px), linear-gradient(62deg, #9C115B 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(107deg, #30080B 0px, #30080B 26px, #4B1C11 26px, #4B1C11 52px), linear-gradient(62deg, #9C115B 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #4B1C11 0%, #30080B 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #4B1C11 0%, #30080B 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

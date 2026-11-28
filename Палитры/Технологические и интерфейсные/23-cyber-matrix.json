@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-23-cyber-matrix",
     "name": "Cyber Matrix — Кибер матрица",
-    "mood": "Технологические и интерфейсные: Кибер матрица. Градиентный фон с эффектом «corner-glow».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Кибер матрица. Градиентный фон с эффектом «light-shaft».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Cyber Matrix — Кибер матрица — фон",
     "label": "Cyber Matrix — Кибер матрица — фон",
     "group": "Технологические и интерфейсные",
-    "light": "radial-gradient(circle at 85% 15%, #52119C 0%, transparent 45%), linear-gradient(146deg, #4B1140 0%, #2E0830 100%)",
-    "dark": "radial-gradient(circle at 85% 15%, #52119C 0%, transparent 45%), linear-gradient(146deg, #4B1140 0%, #2E0830 100%)",
+    "light": "linear-gradient(160deg, transparent 0%, #52119C 30%, transparent 42%), linear-gradient(146deg, #4B1140 0%, #2E0830 100%)",
+    "dark": "linear-gradient(160deg, transparent 0%, #52119C 30%, transparent 42%), linear-gradient(146deg, #4B1140 0%, #2E0830 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-20-circuit-signal",
     "name": "Circuit Signal — Схемный сигнал",
-    "mood": "Технологические и интерфейсные: Схемный сигнал. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Схемный сигнал. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Circuit Signal — Схемный сигнал — фон",
     "label": "Circuit Signal — Схемный сигнал — фон",
     "group": "Технологические и интерфейсные",
-    "light": "radial-gradient(ellipse at 50% 50%, #48114B 0%, #230830 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #48114B 0%, #230830 55%, #05060A 100%)",
+    "light": "linear-gradient(122deg, #230830 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #2F119C 0%, transparent 60%)",
+    "dark": "linear-gradient(122deg, #230830 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #2F119C 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

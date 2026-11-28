@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-27-quantum-server",
     "name": "Quantum Server — Квантовый сервер",
-    "mood": "Технологические и интерфейсные: Квантовый сервер. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Квантовый сервер. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Quantum Server — Квантовый сервер — фон",
     "label": "Quantum Server — Квантовый сервер — фон",
     "group": "Технологические и интерфейсные",
-    "light": "linear-gradient(0deg, #4B112C 0%, #4B112C 55%, #300825 55%, #300825 100%), radial-gradient(ellipse at 50% 55%, #80119C 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #4B112C 0%, #4B112C 55%, #300825 55%, #300825 100%), radial-gradient(ellipse at 50% 55%, #80119C 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #611467 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #80119C 0%, transparent 55%), linear-gradient(238deg, #4B112C 0%, #300825 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #611467 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #80119C 0%, transparent 55%), linear-gradient(238deg, #4B112C 0%, #300825 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-21-neon-matrix",
     "name": "Neon Matrix — Неоновый матрица",
-    "mood": "Технологические и интерфейсные: Неоновый матрица. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Неоновый матрица. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Neon Matrix — Неоновый матрица — фон",
     "label": "Neon Matrix — Неоновый матрица — фон",
     "group": "Технологические и интерфейсные",
-    "light": "repeating-linear-gradient(145deg, #F6E5FB 0px, #F6E5FB 26px, #F2C4F1 26px, #F2C4F1 52px), linear-gradient(100deg, #AE91F3 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #F6E5FB 0px, #F6E5FB 26px, #F2C4F1 26px, #F2C4F1 52px), linear-gradient(100deg, #AE91F3 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #F6E5FB 0%, #F2C4F1 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #F6E5FB 0%, #F2C4F1 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

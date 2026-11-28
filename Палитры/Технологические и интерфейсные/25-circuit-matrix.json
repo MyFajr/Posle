@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-25-circuit-matrix",
     "name": "Circuit Matrix — Схемный матрица",
-    "mood": "Технологические и интерфейсные: Схемный матрица. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Схемный матрица. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Circuit Matrix — Схемный матрица — фон",
     "label": "Circuit Matrix — Схемный матрица — фон",
     "group": "Технологические и интерфейсные",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #30082C 41%, #4B1136 100%), radial-gradient(ellipse at 50% 45%, #69119C 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #30082C 41%, #4B1136 100%), radial-gradient(ellipse at 50% 45%, #69119C 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #531467 0%, transparent 40%), radial-gradient(circle at 75% 70%, #69119C 0%, transparent 45%), linear-gradient(192deg, #4B1136 0%, #30082C 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #531467 0%, transparent 40%), radial-gradient(circle at 75% 70%, #69119C 0%, transparent 45%), linear-gradient(192deg, #4B1136 0%, #30082C 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
