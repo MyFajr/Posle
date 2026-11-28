@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure-------------",
+    "name": "Ветер океана",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Парусный маршрут, глубокая синь и белые пенные отблески",
+    "description": "Авторская палитра путешествий «Ветер океана». Парусный маршрут, глубокая синь и белые пенные отблески. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#D9F2FF",
+      "#C4E8FF",
+      "#C8FFE9",
+      "#D8FFF5",
+      "#80CEFF"
+    ],
+    "defaultBackground": "bg-custom-travel-------------",
+    "defaultBlocks": "user-blocks-travel-------------",
+    "roles": {
+      "en": "#D9F2FF",
+      "letter": "#D9F2FF",
+      "ipa": "#C4E8FF",
+      "translation": "#C8FFE9",
+      "term": "#D8FFF5",
+      "definition": "#D2F2FF",
+      "focus": "#E9FAFF",
+      "secondary": "#E5FFF0",
+      "soft": "#CDEFFF",
+      "heading": "#E1F8FF",
+      "ink": "#F4FCFF"
+    },
+    "callouts": {
+      "rule": [
+        108,
+        193,
+        249
+      ],
+      "example": [
+        119,
+        204,
+        255
+      ],
+      "important": [
+        130,
+        215,
+        255
+      ],
+      "tip": [
+        141,
+        226,
+        241
+      ],
+      "warning": [
+        111,
+        196,
+        252
+      ],
+      "question": [
+        122,
+        207,
+        255
+      ],
+      "practice": [
+        133,
+        218,
+        255
+      ],
+      "success": [
+        144,
+        188,
+        244
+      ],
+      "info": [
+        114,
+        199,
+        255
+      ],
+      "note": [
+        125,
+        210,
+        255
+      ],
+      "quote": [
+        136,
+        221,
+        236
+      ],
+      "abstract": [
+        147,
+        191,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        19,
+        35,
+        45
+      ],
+      "example": [
+        21,
+        37,
+        46
+      ],
+      "important": [
+        23,
+        39,
+        46
+      ],
+      "tip": [
+        25,
+        41,
+        43
+      ],
+      "warning": [
+        20,
+        35,
+        45
+      ],
+      "question": [
+        22,
+        37,
+        46
+      ],
+      "practice": [
+        24,
+        39,
+        46
+      ],
+      "success": [
+        26,
+        34,
+        44
+      ],
+      "info": [
+        21,
+        36,
+        46
+      ],
+      "note": [
+        23,
+        38,
+        46
+      ],
+      "quote": [
+        24,
+        40,
+        42
+      ],
+      "abstract": [
+        26,
+        34,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        108,
+        193,
+        249
+      ],
+      "example": [
+        119,
+        204,
+        255
+      ],
+      "important": [
+        130,
+        215,
+        255
+      ],
+      "tip": [
+        141,
+        226,
+        241
+      ],
+      "warning": [
+        111,
+        196,
+        252
+      ],
+      "question": [
+        122,
+        207,
+        255
+      ],
+      "practice": [
+        133,
+        218,
+        255
+      ],
+      "success": [
+        144,
+        188,
+        244
+      ],
+      "info": [
+        114,
+        199,
+        255
+      ],
+      "note": [
+        125,
+        210,
+        255
+      ],
+      "quote": [
+        136,
+        221,
+        236
+      ],
+      "abstract": [
+        147,
+        191,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel-------------",
+    "name": "Ветер океана — фон",
+    "label": "Ветер океана — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 72% 15%, #1D5A86 0%, transparent 44%), linear-gradient(135deg, #071522, #12344B 58%, #091A2B)",
+    "dark": "radial-gradient(circle at 72% 15%, #1D5A86 0%, transparent 44%), linear-gradient(135deg, #071522, #12344B 58%, #091A2B)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel-------------",
+    "name": "Ветер океана — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Ветер океана",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
