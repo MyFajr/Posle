@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure--------------",
+    "name": "Озерная дымка",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Рассвет над озером, туманная голубизна и серебряные блики",
+    "description": "Авторская палитра путешествий «Озерная дымка». Рассвет над озером, туманная голубизна и серебряные блики. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E6F8FF",
+      "#D1EFFF",
+      "#D8FFF0",
+      "#E2FFF7",
+      "#B0E8F0"
+    ],
+    "defaultBackground": "bg-custom-travel--------------",
+    "defaultBlocks": "user-blocks-travel--------------",
+    "roles": {
+      "en": "#E6F8FF",
+      "letter": "#E6F8FF",
+      "ipa": "#D1EFFF",
+      "translation": "#D8FFF0",
+      "term": "#E2FFF7",
+      "definition": "#D9F6FF",
+      "focus": "#F0FCFF",
+      "secondary": "#E8FFF2",
+      "soft": "#D4F2FF",
+      "heading": "#E8FAFF",
+      "ink": "#F7FDFF"
+    },
+    "callouts": {
+      "rule": [
+        156,
+        219,
+        234
+      ],
+      "example": [
+        167,
+        230,
+        245
+      ],
+      "important": [
+        178,
+        241,
+        255
+      ],
+      "tip": [
+        189,
+        252,
+        226
+      ],
+      "warning": [
+        159,
+        222,
+        237
+      ],
+      "question": [
+        170,
+        233,
+        248
+      ],
+      "practice": [
+        181,
+        244,
+        255
+      ],
+      "success": [
+        192,
+        214,
+        229
+      ],
+      "info": [
+        162,
+        225,
+        240
+      ],
+      "note": [
+        173,
+        236,
+        251
+      ],
+      "quote": [
+        184,
+        247,
+        221
+      ],
+      "abstract": [
+        195,
+        217,
+        232
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        28,
+        39,
+        42
+      ],
+      "example": [
+        30,
+        41,
+        44
+      ],
+      "important": [
+        32,
+        43,
+        46
+      ],
+      "tip": [
+        34,
+        45,
+        41
+      ],
+      "warning": [
+        29,
+        40,
+        43
+      ],
+      "question": [
+        31,
+        42,
+        45
+      ],
+      "practice": [
+        33,
+        44,
+        46
+      ],
+      "success": [
+        35,
+        39,
+        41
+      ],
+      "info": [
+        29,
+        41,
+        43
+      ],
+      "note": [
+        31,
+        42,
+        45
+      ],
+      "quote": [
+        33,
+        44,
+        40
+      ],
+      "abstract": [
+        35,
+        39,
+        42
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        156,
+        219,
+        234
+      ],
+      "example": [
+        167,
+        230,
+        245
+      ],
+      "important": [
+        178,
+        241,
+        255
+      ],
+      "tip": [
+        189,
+        252,
+        226
+      ],
+      "warning": [
+        159,
+        222,
+        237
+      ],
+      "question": [
+        170,
+        233,
+        248
+      ],
+      "practice": [
+        181,
+        244,
+        255
+      ],
+      "success": [
+        192,
+        214,
+        229
+      ],
+      "info": [
+        162,
+        225,
+        240
+      ],
+      "note": [
+        173,
+        236,
+        251
+      ],
+      "quote": [
+        184,
+        247,
+        221
+      ],
+      "abstract": [
+        195,
+        217,
+        232
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel--------------",
+    "name": "Озерная дымка — фон",
+    "label": "Озерная дымка — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 75% 12%, #3E7184 0%, transparent 44%), linear-gradient(135deg, #132734, #2A4B5A 58%, #172E3C)",
+    "dark": "radial-gradient(circle at 75% 12%, #3E7184 0%, transparent 44%), linear-gradient(135deg, #132734, #2A4B5A 58%, #172E3C)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel--------------",
+    "name": "Озерная дымка — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Озерная дымка",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
