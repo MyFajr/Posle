@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-08-emerald-vault",
     "name": "Emerald Vault — Изумрудный сейф",
-    "mood": "Драгоценные камни и самоцветы: Изумрудный сейф. Градиентный фон с эффектом «depth».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Изумрудный сейф. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Emerald Vault — Изумрудный сейф — фон",
     "label": "Emerald Vault — Изумрудный сейф — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "linear-gradient(180deg, #3D4A11 0%, #302E08 70%, #04050A 100%)",
-    "dark": "linear-gradient(180deg, #3D4A11 0%, #302E08 70%, #04050A 100%)",
+    "light": "radial-gradient(circle at 85% 15%, #9A5713 0%, transparent 45%), linear-gradient(161deg, #3D4A11 0%, #302E08 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #9A5713 0%, transparent 45%), linear-gradient(161deg, #3D4A11 0%, #302E08 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

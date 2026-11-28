@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-06-ruby-vault",
     "name": "Ruby Vault — Рубиновый сейф",
-    "mood": "Драгоценные камни и самоцветы: Рубиновый сейф. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Рубиновый сейф. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Ruby Vault — Рубиновый сейф — фон",
     "label": "Ruby Vault — Рубиновый сейф — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "radial-gradient(ellipse at 50% 50%, #F1EDC5 0%, #FAF3E5 60%, #F2EFE8 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #F1EDC5 0%, #FAF3E5 60%, #F2EFE8 100%)",
+    "light": "linear-gradient(160deg, #ffffff 0%, #edeae2 100%), radial-gradient(ellipse at 50% 45%, #F2A292 0%, transparent 60%)",
+    "dark": "linear-gradient(160deg, #ffffff 0%, #edeae2 100%), radial-gradient(ellipse at 50% 45%, #F2A292 0%, transparent 60%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

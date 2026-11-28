@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-11-ruby-prism",
     "name": "Ruby Prism — Рубиновый призма",
-    "mood": "Драгоценные камни и самоцветы: Рубиновый призма. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Рубиновый призма. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Ruby Prism — Рубиновый призма — фон",
     "label": "Ruby Prism — Рубиновый призма — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #F0FAE5 41%, #D1F1C5 100%), radial-gradient(ellipse at 50% 45%, #F2F292 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #F0FAE5 41%, #D1F1C5 100%), radial-gradient(ellipse at 50% 45%, #F2F292 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #E5EEAA 0%, transparent 40%), radial-gradient(circle at 75% 70%, #F2F292 0%, transparent 45%), linear-gradient(230deg, #F0FAE5 0%, #D1F1C5 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #E5EEAA 0%, transparent 40%), radial-gradient(circle at 75% 70%, #F2F292 0%, transparent 45%), linear-gradient(230deg, #F0FAE5 0%, #D1F1C5 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

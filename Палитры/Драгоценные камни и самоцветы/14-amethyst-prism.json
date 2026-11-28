@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-14-amethyst-prism",
     "name": "Amethyst Prism — Аметистовый призма",
-    "mood": "Драгоценные камни и самоцветы: Аметистовый призма. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Аметистовый призма. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Amethyst Prism — Аметистовый призма — фон",
     "label": "Amethyst Prism — Аметистовый призма — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "conic-gradient(from 29deg at 70% 70%, #0A3008 0%, #114A1F 25%, #579A13 50%, #114A1F 75%, #0A3008 100%)",
-    "dark": "conic-gradient(from 29deg at 70% 70%, #0A3008 0%, #114A1F 25%, #579A13 50%, #114A1F 75%, #0A3008 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #579A13 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #326615 0%, transparent 45%), linear-gradient(299deg, #114A1F 0%, #0A3008 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #579A13 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #326615 0%, transparent 45%), linear-gradient(299deg, #114A1F 0%, #0A3008 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
