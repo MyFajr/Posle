@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-14-glossy-runway",
     "name": "Glossy Runway — Глянцевый подиум",
-    "mood": "Мода и косметика: Глянцевый подиум. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Глянцевый подиум. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Glossy Runway — Глянцевый подиум — фон",
     "label": "Glossy Runway — Глянцевый подиум — фон",
     "group": "Мода и косметика",
-    "light": "conic-gradient(from 29deg at 70% 70%, #2B1F0D 0%, #433E18 25%, #8D2F20 50%, #433E18 75%, #2B1F0D 100%)",
-    "dark": "conic-gradient(from 29deg at 70% 70%, #2B1F0D 0%, #433E18 25%, #8D2F20 50%, #433E18 75%, #2B1F0D 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #8D2F20 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #5C2F1E 0%, transparent 45%), linear-gradient(299deg, #433E18 0%, #2B1F0D 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #8D2F20 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #5C2F1E 0%, transparent 45%), linear-gradient(299deg, #433E18 0%, #2B1F0D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-12-rouge-runway",
     "name": "Rouge Runway — Розовый подиум",
-    "mood": "Мода и косметика: Розовый подиум. Градиентный фон с эффектом «soft-mesh».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Розовый подиум. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rouge Runway — Розовый подиум — фон",
     "label": "Rouge Runway — Розовый подиум — фон",
     "group": "Мода и косметика",
-    "light": "radial-gradient(circle at 20% 30%, #5C221E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8D2027 0%, transparent 45%), linear-gradient(253deg, #433518 0%, #2B190D 100%)",
-    "dark": "radial-gradient(circle at 20% 30%, #5C221E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #8D2027 0%, transparent 45%), linear-gradient(253deg, #433518 0%, #2B190D 100%)",
+    "light": "linear-gradient(0deg, #433518 0%, #433518 55%, #2B190D 55%, #2B190D 100%), radial-gradient(ellipse at 50% 55%, #8D2027 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #433518 0%, #433518 55%, #2B190D 55%, #2B190D 100%), radial-gradient(ellipse at 50% 55%, #8D2027 0%, transparent 45%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

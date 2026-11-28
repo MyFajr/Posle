@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-07-rouge-lipstick",
     "name": "Rouge Lipstick — Розовый помада",
-    "mood": "Мода и косметика: Розовый помада. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Розовый помада. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rouge Lipstick — Розовый помада — фон",
     "label": "Rouge Lipstick — Розовый помада — фон",
     "group": "Мода и косметика",
-    "light": "repeating-linear-gradient(183deg, #2B0D10 0px, #2B0D10 26px, #432018 26px, #432018 52px), linear-gradient(138deg, #8D205E 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(183deg, #2B0D10 0px, #2B0D10 26px, #432018 26px, #432018 52px), linear-gradient(138deg, #8D205E 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #432018 0%, #2B0D10 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #432018 0%, #2B0D10 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

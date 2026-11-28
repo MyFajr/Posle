@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-11-velvet-runway",
     "name": "Velvet Runway — Бархатный подиум",
-    "mood": "Мода и косметика: Бархатный подиум. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Бархатный подиум. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Velvet Runway — Бархатный подиум — фон",
     "label": "Velvet Runway — Бархатный подиум — фон",
     "group": "Мода и косметика",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #F8ECE7 41%, #ECDECB 100%), radial-gradient(ellipse at 50% 45%, #E89BA8 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #F8ECE7 41%, #ECDECB 100%), radial-gradient(ellipse at 50% 45%, #E89BA8 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #E6B2B4 0%, transparent 40%), radial-gradient(circle at 75% 70%, #E89BA8 0%, transparent 45%), linear-gradient(230deg, #F8ECE7 0%, #ECDECB 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #E6B2B4 0%, transparent 40%), radial-gradient(circle at 75% 70%, #E89BA8 0%, transparent 45%), linear-gradient(230deg, #F8ECE7 0%, #ECDECB 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

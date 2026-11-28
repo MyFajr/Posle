@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-05-pearl-boutique",
     "name": "Pearl Boutique — Жемчужный бутик",
-    "mood": "Мода и косметика: Жемчужный бутик. Градиентный фон с эффектом «aurora».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Жемчужный бутик. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Pearl Boutique — Жемчужный бутик — фон",
     "label": "Pearl Boutique — Жемчужный бутик — фон",
     "group": "Мода и косметика",
-    "light": "radial-gradient(ellipse at 50% 0%, #8D2074 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #5C1E46 0%, transparent 55%), linear-gradient(180deg, #43181A 0%, #2B0D16 100%)",
-    "dark": "radial-gradient(ellipse at 50% 0%, #8D2074 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #5C1E46 0%, transparent 55%), linear-gradient(180deg, #43181A 0%, #2B0D16 100%)",
+    "light": "radial-gradient(ellipse at 50% 50%, #43181A 0%, #2B0D16 55%, #05060a 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #43181A 0%, #2B0D16 55%, #05060a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
