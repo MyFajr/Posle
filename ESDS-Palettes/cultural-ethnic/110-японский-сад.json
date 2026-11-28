@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-японский-сад",
+    "name": "Японский сад",
+    "mood": "Культурные и этнические: настроение «Японский сад»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#6386ae",
+      "#4261a1",
+      "#a52737",
+      "#d7e4f4",
+      "#dee5ed",
+      "#e0e4fa"
+    ],
+    "defaultBackground": "bg-custom-японский-сад",
+    "defaultBlocks": "user-blocks-японский-сад",
+    "roles": {
+      "en": "#f5dbde",
+      "letter": "#cdebc1",
+      "ipa": "#f6e4e6",
+      "translation": "#e9e2b4",
+      "term": "#b6ede6",
+      "definition": "#e1e5ea",
+      "focus": "#e0e4fa",
+      "secondary": "#eae6f9",
+      "soft": "#d0ecd6",
+      "heading": "#d7e4f4",
+      "ink": "#dee5ed"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        63,
+        171
+      ],
+      "example": [
+        84,
+        43,
+        171
+      ],
+      "important": [
+        147,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        134
+      ],
+      "warning": [
+        171,
+        43,
+        72
+      ],
+      "question": [
+        171,
+        76,
+        43
+      ],
+      "practice": [
+        171,
+        138,
+        43
+      ],
+      "success": [
+        143,
+        171,
+        43
+      ],
+      "info": [
+        81,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        67
+      ],
+      "quote": [
+        43,
+        171,
+        129
+      ],
+      "abstract": [
+        43,
+        151,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe3f6",
+      "example": "#e7dff6",
+      "important": "#f2dff6",
+      "tip": "#f6dfef",
+      "warning": "#f6dfe4",
+      "question": "#f6e5df",
+      "practice": "#f6f0df",
+      "success": "#f1f6df",
+      "info": "#e6f6df",
+      "note": "#dff6e4",
+      "quote": "#dff6ef",
+      "abstract": "#dff2f6"
+    },
+    "calloutTexts": {
+      "rule": "#090a0e",
+      "example": "#0b090e",
+      "important": "#0d090e",
+      "tip": "#0e090d",
+      "warning": "#0e090a",
+      "question": "#0e0a09",
+      "practice": "#0e0d09",
+      "success": "#0d0e09",
+      "info": "#0b0e09",
+      "note": "#090e0a",
+      "quote": "#090e0d",
+      "abstract": "#090e0e"
+    },
+    "calloutBorders": {
+      "rule": "#364ab5",
+      "example": "#5f36b5",
+      "important": "#9c36b5",
+      "tip": "#b53690",
+      "warning": "#b53653",
+      "question": "#b55636",
+      "practice": "#b59436",
+      "success": "#98b536",
+      "info": "#5bb536",
+      "note": "#36b54e",
+      "quote": "#36b58b",
+      "abstract": "#36a1b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-японский-сад",
+    "name": "Японский сад — фон",
+    "label": "Японский сад — фон",
+    "group": "Культурные и этнические",
+    "light": "linear-gradient(75deg, #6386ae, #4261a1 35%, #2f4086 75%, #4261a1)",
+    "dark": "linear-gradient(75deg, #6386ae, #4261a1 35%, #2f4086 75%, #4261a1)",
+    "textColor": "#dee5ed",
+    "darkTextColor": "#dee5ed",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-японский-сад",
+    "name": "Японский сад — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-килим",
+    "name": "Килим",
+    "mood": "Культурные и этнические: настроение «Килим»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#5bc3c1",
+      "#34adbc",
+      "#a5277e",
+      "#0e2f2f",
+      "#152827",
+      "#0b3142"
+    ],
+    "defaultBackground": "bg-custom-килим",
+    "defaultBlocks": "user-blocks-килим",
+    "roles": {
+      "en": "#591844",
+      "letter": "#2a2f0f",
+      "ipa": "#511a40",
+      "translation": "#472415",
+      "term": "#0d351a",
+      "definition": "#263636",
+      "focus": "#0b3142",
+      "secondary": "#142e5c",
+      "soft": "#223616",
+      "heading": "#0e2f2f",
+      "ink": "#152827"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        135,
+        171
+      ],
+      "example": [
+        43,
+        73,
+        171
+      ],
+      "important": [
+        75,
+        43,
+        171
+      ],
+      "tip": [
+        137,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        144
+      ],
+      "question": [
+        171,
+        43,
+        82
+      ],
+      "practice": [
+        171,
+        66,
+        43
+      ],
+      "success": [
+        171,
+        128,
+        43
+      ],
+      "info": [
+        153,
+        171,
+        43
+      ],
+      "note": [
+        90,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        57
+      ],
+      "abstract": [
+        43,
+        171,
+        120
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff0f6",
+      "example": "#dfe5f6",
+      "important": "#e5dff6",
+      "tip": "#f0dff6",
+      "warning": "#f6dff1",
+      "question": "#f6dfe6",
+      "practice": "#f6e3df",
+      "success": "#f6eedf",
+      "info": "#f3f6df",
+      "note": "#e8f6df",
+      "quote": "#dff6e2",
+      "abstract": "#dff6ed"
+    },
+    "calloutTexts": {
+      "rule": "#090d0e",
+      "example": "#090a0e",
+      "important": "#0a090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090b",
+      "practice": "#0e0a09",
+      "success": "#0e0d09",
+      "info": "#0e0e09",
+      "note": "#0b0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0c"
+    },
+    "calloutBorders": {
+      "rule": "#3691b5",
+      "example": "#3654b5",
+      "important": "#5536b5",
+      "tip": "#9236b5",
+      "warning": "#b5369a",
+      "question": "#b5365c",
+      "practice": "#b54d36",
+      "success": "#b58a36",
+      "info": "#a2b536",
+      "note": "#65b536",
+      "quote": "#36b544",
+      "abstract": "#36b582"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-килим",
+    "name": "Килим — фон",
+    "label": "Килим — фон",
+    "group": "Культурные и этнические",
+    "light": "radial-gradient(circle at 15% 20%, #eb8ece 0%, transparent 55%), linear-gradient(150deg, #5bc3c1, #34adbc 55%, #25809e)",
+    "dark": "radial-gradient(circle at 15% 20%, #eb8ece 0%, transparent 55%), linear-gradient(150deg, #5bc3c1, #34adbc 55%, #25809e)",
+    "textColor": "#152827",
+    "darkTextColor": "#152827",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-килим",
+    "name": "Килим — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-терминал",
+    "name": "Терминал",
+    "mood": "Киберпанк и цифровой футуризм: настроение «Терминал»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#1a3625",
+      "#091811",
+      "#c174dc",
+      "#cdead9",
+      "#eaf1ec",
+      "#87e8cf"
+    ],
+    "defaultBackground": "bg-custom-терминал",
+    "defaultBlocks": "user-blocks-терминал",
+    "roles": {
+      "en": "#c992dd",
+      "letter": "#d7b88e",
+      "ipa": "#d9b0e8",
+      "translation": "#df9aac",
+      "term": "#b7e7a6",
+      "definition": "#abc4b5",
+      "focus": "#87e8cf",
+      "secondary": "#95dfe4",
+      "soft": "#dbdeaf",
+      "heading": "#cdead9",
+      "ink": "#eaf1ec"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        212,
+        181
+      ],
+      "example": [
+        104,
+        192,
+        212
+      ],
+      "important": [
+        104,
+        139,
+        212
+      ],
+      "tip": [
+        121,
+        104,
+        212
+      ],
+      "warning": [
+        173,
+        104,
+        212
+      ],
+      "question": [
+        212,
+        104,
+        199
+      ],
+      "practice": [
+        212,
+        104,
+        147
+      ],
+      "success": [
+        212,
+        114,
+        104
+      ],
+      "info": [
+        212,
+        166,
+        104
+      ],
+      "note": [
+        206,
+        212,
+        104
+      ],
+      "quote": [
+        154,
+        212,
+        104
+      ],
+      "abstract": [
+        104,
+        212,
+        106
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f4238",
+      "example": "#1f3b42",
+      "important": "#1f2a42",
+      "tip": "#241f42",
+      "warning": "#351f42",
+      "question": "#421f3e",
+      "practice": "#421f2d",
+      "success": "#42221f",
+      "info": "#42331f",
+      "note": "#40421f",
+      "quote": "#2f421f",
+      "abstract": "#1f4220"
+    },
+    "calloutTexts": {
+      "rule": "#06120e",
+      "example": "#061012",
+      "important": "#060a12",
+      "tip": "#080612",
+      "warning": "#0d0612",
+      "question": "#120610",
+      "practice": "#12060a",
+      "success": "#120706",
+      "info": "#120d06",
+      "note": "#111206",
+      "quote": "#0b1206",
+      "abstract": "#061206"
+    },
+    "calloutBorders": {
+      "rule": "#5ec9aa",
+      "example": "#5eb5c9",
+      "important": "#5e81c9",
+      "tip": "#6f5ec9",
+      "warning": "#a35ec9",
+      "question": "#c95ebc",
+      "practice": "#c95e88",
+      "success": "#c9685e",
+      "info": "#c99c5e",
+      "note": "#c3c95e",
+      "quote": "#90c95e",
+      "abstract": "#5ec961"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-терминал",
+    "name": "Терминал — фон",
+    "label": "Терминал — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(circle at 85% 85%, #8f20b6 0%, transparent 45%), radial-gradient(circle at 10% 90%, #a97023 0%, transparent 40%), linear-gradient(100deg, #1a3625, #091811 60%, #040c09)",
+    "dark": "radial-gradient(circle at 85% 85%, #8f20b6 0%, transparent 45%), radial-gradient(circle at 10% 90%, #a97023 0%, transparent 40%), linear-gradient(100deg, #1a3625, #091811 60%, #040c09)",
+    "textColor": "#eaf1ec",
+    "darkTextColor": "#eaf1ec",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-терминал",
+    "name": "Терминал — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

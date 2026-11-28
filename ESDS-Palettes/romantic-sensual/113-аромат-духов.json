@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-аромат-духов",
+    "name": "Аромат духов",
+    "mood": "Романтические и нежные: настроение «Аромат духов»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#d7be97",
+      "#d4ba6c",
+      "#27a59f",
+      "#5f451c",
+      "#282115",
+      "#4f4c0d"
+    ],
+    "defaultBackground": "bg-custom-аромат-духов",
+    "defaultBlocks": "user-blocks-аромат-духов",
+    "roles": {
+      "en": "#144d4a",
+      "letter": "#632574",
+      "ipa": "#1a514f",
+      "translation": "#222777",
+      "term": "#8b2328",
+      "definition": "#514838",
+      "focus": "#4f4c0d",
+      "secondary": "#3e4f11",
+      "soft": "#6d2c5a",
+      "heading": "#5f451c",
+      "ink": "#282115"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        161,
+        43
+      ],
+      "example": [
+        120,
+        171,
+        43
+      ],
+      "important": [
+        58,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        90
+      ],
+      "warning": [
+        43,
+        171,
+        152
+      ],
+      "question": [
+        43,
+        129,
+        171
+      ],
+      "practice": [
+        43,
+        66,
+        171
+      ],
+      "success": [
+        81,
+        43,
+        171
+      ],
+      "info": [
+        144,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        137
+      ],
+      "quote": [
+        171,
+        43,
+        75
+      ],
+      "abstract": [
+        171,
+        73,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f4df",
+      "example": "#edf6df",
+      "important": "#e2f6df",
+      "tip": "#dff6e8",
+      "warning": "#dff6f3",
+      "question": "#dfeef6",
+      "practice": "#dfe3f6",
+      "success": "#e6dff6",
+      "info": "#f1dff6",
+      "note": "#f6dff0",
+      "quote": "#f6dfe5",
+      "abstract": "#f6e5df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0e09",
+      "example": "#0c0e09",
+      "important": "#0a0e09",
+      "tip": "#090e0b",
+      "warning": "#090e0e",
+      "question": "#090d0e",
+      "practice": "#090a0e",
+      "success": "#0b090e",
+      "info": "#0d090e",
+      "note": "#0e090d",
+      "quote": "#0e090a",
+      "abstract": "#0e0a09"
+    },
+    "calloutBorders": {
+      "rule": "#b5aa36",
+      "example": "#82b536",
+      "important": "#45b536",
+      "tip": "#36b564",
+      "warning": "#36b5a2",
+      "question": "#368ab5",
+      "practice": "#364db5",
+      "success": "#5c36b5",
+      "info": "#9936b5",
+      "note": "#b53693",
+      "quote": "#b53656",
+      "abstract": "#b55436"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-аромат-духов",
+    "name": "Аромат духов — фон",
+    "label": "Аромат духов — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 15% 85%, #d288e7 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #d4ba6c 0%, transparent 30%), linear-gradient(140deg, #d7be97, #d0c042)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #d288e7 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #d4ba6c 0%, transparent 30%), linear-gradient(140deg, #d7be97, #d0c042)",
+    "textColor": "#282115",
+    "darkTextColor": "#282115",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-аромат-духов",
+    "name": "Аромат духов — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

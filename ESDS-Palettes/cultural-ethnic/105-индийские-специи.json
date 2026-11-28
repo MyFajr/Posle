@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-индийские-специи",
+    "name": "Индийские специи",
+    "mood": "Культурные и этнические: настроение «Индийские специи»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#89c1ce",
+      "#5ea8cb",
+      "#a52763",
+      "#11333b",
+      "#152428",
+      "#0f345c"
+    ],
+    "defaultBackground": "bg-custom-индийские-специи",
+    "defaultBlocks": "user-blocks-индийские-специи",
+    "roles": {
+      "en": "#591837",
+      "letter": "#2c3a12",
+      "ipa": "#5d1d3c",
+      "translation": "#472f15",
+      "term": "#0d3522",
+      "definition": "#263336",
+      "focus": "#0f345c",
+      "secondary": "#1c2b82",
+      "soft": "#1b3616",
+      "heading": "#11333b",
+      "ink": "#152428"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        108,
+        171
+      ],
+      "example": [
+        43,
+        46,
+        171
+      ],
+      "important": [
+        102,
+        43,
+        171
+      ],
+      "tip": [
+        164,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        117
+      ],
+      "question": [
+        171,
+        43,
+        55
+      ],
+      "practice": [
+        171,
+        93,
+        43
+      ],
+      "success": [
+        171,
+        155,
+        43
+      ],
+      "info": [
+        126,
+        171,
+        43
+      ],
+      "note": [
+        63,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        84
+      ],
+      "abstract": [
+        43,
+        171,
+        147
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfebf6",
+      "example": "#dfe0f6",
+      "important": "#eadff6",
+      "tip": "#f5dff6",
+      "warning": "#f6dfec",
+      "question": "#f6dfe1",
+      "practice": "#f6e8df",
+      "success": "#f6f3df",
+      "info": "#eef6df",
+      "note": "#e3f6df",
+      "quote": "#dff6e7",
+      "abstract": "#dff6f2"
+    },
+    "calloutTexts": {
+      "rule": "#090c0e",
+      "example": "#09090e",
+      "important": "#0c090e",
+      "tip": "#0e090e",
+      "warning": "#0e090c",
+      "question": "#0e090a",
+      "practice": "#0e0b09",
+      "success": "#0e0e09",
+      "info": "#0c0e09",
+      "note": "#0a0e09",
+      "quote": "#090e0b",
+      "abstract": "#090e0d"
+    },
+    "calloutBorders": {
+      "rule": "#3677b5",
+      "example": "#3639b5",
+      "important": "#7036b5",
+      "tip": "#ad36b5",
+      "warning": "#b5367f",
+      "question": "#b53642",
+      "practice": "#b56736",
+      "success": "#b5a536",
+      "info": "#87b536",
+      "note": "#4ab536",
+      "quote": "#36b55f",
+      "abstract": "#36b59c"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-индийские-специи",
+    "name": "Индийские специи — фон",
+    "label": "Индийские специи — фон",
+    "group": "Культурные и этнические",
+    "light": "radial-gradient(circle at 85% 85%, #eb8ebb 0%, transparent 45%), radial-gradient(circle at 10% 90%, #c5e788 0%, transparent 40%), linear-gradient(100deg, #89c1ce, #5ea8cb 60%, #3684c5)",
+    "dark": "radial-gradient(circle at 85% 85%, #eb8ebb 0%, transparent 45%), radial-gradient(circle at 10% 90%, #c5e788 0%, transparent 40%), linear-gradient(100deg, #89c1ce, #5ea8cb 60%, #3684c5)",
+    "textColor": "#152428",
+    "darkTextColor": "#152428",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-индийские-специи",
+    "name": "Индийские специи — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

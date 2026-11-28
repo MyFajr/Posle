@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-византийская-мозаика",
+    "name": "Византийская мозаика",
+    "mood": "Культурные и этнические: настроение «Византийская мозаика»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#6c9ab9",
+      "#4378b3",
+      "#a52748",
+      "#03080c",
+      "#05080a",
+      "#02050d"
+    ],
+    "defaultBackground": "bg-custom-византийская-мозаика",
+    "defaultBlocks": "user-blocks-византийская-мозаика",
+    "roles": {
+      "en": "#0c0306",
+      "letter": "#070c04",
+      "ipa": "#0c0406",
+      "translation": "#0c0a03",
+      "term": "#030c0a",
+      "definition": "#060809",
+      "focus": "#02050d",
+      "secondary": "#03030d",
+      "soft": "#040b05",
+      "heading": "#03080c",
+      "ink": "#05080a"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        81,
+        171
+      ],
+      "example": [
+        66,
+        43,
+        171
+      ],
+      "important": [
+        129,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        152
+      ],
+      "warning": [
+        171,
+        43,
+        90
+      ],
+      "question": [
+        171,
+        58,
+        43
+      ],
+      "practice": [
+        171,
+        120,
+        43
+      ],
+      "success": [
+        161,
+        171,
+        43
+      ],
+      "info": [
+        99,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        49
+      ],
+      "quote": [
+        43,
+        171,
+        111
+      ],
+      "abstract": [
+        43,
+        169,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe6f6",
+      "example": "#e3dff6",
+      "important": "#eedff6",
+      "tip": "#f6dff3",
+      "warning": "#f6dfe8",
+      "question": "#f6e2df",
+      "practice": "#f6eddf",
+      "success": "#f4f6df",
+      "info": "#e9f6df",
+      "note": "#dff6e0",
+      "quote": "#dff6eb",
+      "abstract": "#dff6f6"
+    },
+    "calloutTexts": {
+      "rule": "#090b0e",
+      "example": "#0a090e",
+      "important": "#0d090e",
+      "tip": "#0e090e",
+      "warning": "#0e090b",
+      "question": "#0e0a09",
+      "practice": "#0e0c09",
+      "success": "#0e0e09",
+      "info": "#0b0e09",
+      "note": "#090e09",
+      "quote": "#090e0c",
+      "abstract": "#090e0e"
+    },
+    "calloutBorders": {
+      "rule": "#365cb5",
+      "example": "#4d36b5",
+      "important": "#8a36b5",
+      "tip": "#b536a2",
+      "warning": "#b53664",
+      "question": "#b54536",
+      "practice": "#b58236",
+      "success": "#aab536",
+      "info": "#6db536",
+      "note": "#36b53c",
+      "quote": "#36b57a",
+      "abstract": "#36b3b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-византийская-мозаика",
+    "name": "Византийская мозаика — фон",
+    "label": "Византийская мозаика — фон",
+    "group": "Культурные и этнические",
+    "light": "conic-gradient(from 45deg at 20% 80%, #4378b3 0%, #6c9ab9 25%, #4378b3 50%, #6c9ab9 75%, #4378b3 100%)",
+    "dark": "conic-gradient(from 45deg at 20% 80%, #4378b3 0%, #6c9ab9 25%, #4378b3 50%, #6c9ab9 75%, #4378b3 100%)",
+    "textColor": "#05080a",
+    "darkTextColor": "#05080a",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-византийская-мозаика",
+    "name": "Византийская мозаика — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

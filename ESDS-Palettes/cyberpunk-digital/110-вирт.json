@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-вирт",
+    "name": "Вирт",
+    "mood": "Киберпанк и цифровой футуризм: настроение «Вирт»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#101d1a",
+      "#060e0d",
+      "#dc74d3",
+      "#cdeae3",
+      "#eaf1ef",
+      "#87dfe8"
+    ],
+    "defaultBackground": "bg-custom-вирт",
+    "defaultBlocks": "user-blocks-вирт",
+    "roles": {
+      "en": "#dd92d6",
+      "letter": "#d7d28e",
+      "ipa": "#e8b0e3",
+      "translation": "#dfa09a",
+      "term": "#a6e7ac",
+      "definition": "#abc4be",
+      "focus": "#87dfe8",
+      "secondary": "#95c3e4",
+      "soft": "#cbdeaf",
+      "heading": "#cdeae3",
+      "ink": "#eaf1ef"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        206,
+        212
+      ],
+      "example": [
+        104,
+        154,
+        212
+      ],
+      "important": [
+        106,
+        104,
+        212
+      ],
+      "tip": [
+        159,
+        104,
+        212
+      ],
+      "warning": [
+        211,
+        104,
+        212
+      ],
+      "question": [
+        212,
+        104,
+        161
+      ],
+      "practice": [
+        212,
+        104,
+        109
+      ],
+      "success": [
+        212,
+        152,
+        104
+      ],
+      "info": [
+        212,
+        204,
+        104
+      ],
+      "note": [
+        168,
+        212,
+        104
+      ],
+      "quote": [
+        116,
+        212,
+        104
+      ],
+      "abstract": [
+        104,
+        212,
+        144
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f4042",
+      "example": "#1f2f42",
+      "important": "#201f42",
+      "tip": "#311f42",
+      "warning": "#421f42",
+      "question": "#421f31",
+      "practice": "#421f21",
+      "success": "#422e1f",
+      "info": "#423f1f",
+      "note": "#34421f",
+      "quote": "#23421f",
+      "abstract": "#1f422c"
+    },
+    "calloutTexts": {
+      "rule": "#061112",
+      "example": "#060b12",
+      "important": "#060612",
+      "tip": "#0c0612",
+      "warning": "#120612",
+      "question": "#12060c",
+      "practice": "#120606",
+      "success": "#120b06",
+      "info": "#121106",
+      "note": "#0d1206",
+      "quote": "#071206",
+      "abstract": "#06120a"
+    },
+    "calloutBorders": {
+      "rule": "#5ec3c9",
+      "example": "#5e90c9",
+      "important": "#615ec9",
+      "tip": "#955ec9",
+      "warning": "#c85ec9",
+      "question": "#c95e97",
+      "practice": "#c95e63",
+      "success": "#c98d5e",
+      "info": "#c9c15e",
+      "note": "#9ec95e",
+      "quote": "#6ac95e",
+      "abstract": "#5ec986"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-вирт",
+    "name": "Вирт — фон",
+    "label": "Вирт — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "linear-gradient(75deg, #101d1a, #060e0d 35%, #040b0b 75%, #060e0d)",
+    "dark": "linear-gradient(75deg, #101d1a, #060e0d 35%, #040b0b 75%, #060e0d)",
+    "textColor": "#eaf1ef",
+    "darkTextColor": "#eaf1ef",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-вирт",
+    "name": "Вирт — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

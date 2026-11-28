@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-квантовый-чип",
+    "name": "Квантовый чип",
+    "mood": "Киберпанк и цифровой футуризм: настроение «Квантовый чип»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#1e352e",
+      "#0b1a17",
+      "#dc74da",
+      "#cdeae1",
+      "#eaf1ee",
+      "#87e6e8"
+    ],
+    "defaultBackground": "bg-custom-квантовый-чип",
+    "defaultBlocks": "user-blocks-квантовый-чип",
+    "roles": {
+      "en": "#dd92db",
+      "letter": "#d7cc8e",
+      "ipa": "#e8b0e7",
+      "translation": "#df9c9a",
+      "term": "#a6e7a8",
+      "definition": "#abc4bc",
+      "focus": "#87e6e8",
+      "secondary": "#95c8e4",
+      "soft": "#cedeaf",
+      "heading": "#cdeae1",
+      "ink": "#eaf1ee"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        212,
+        211
+      ],
+      "example": [
+        104,
+        161,
+        212
+      ],
+      "important": [
+        104,
+        109,
+        212
+      ],
+      "tip": [
+        151,
+        104,
+        212
+      ],
+      "warning": [
+        204,
+        104,
+        212
+      ],
+      "question": [
+        212,
+        104,
+        169
+      ],
+      "practice": [
+        212,
+        104,
+        116
+      ],
+      "success": [
+        212,
+        144,
+        104
+      ],
+      "info": [
+        212,
+        196,
+        104
+      ],
+      "note": [
+        176,
+        212,
+        104
+      ],
+      "quote": [
+        123,
+        212,
+        104
+      ],
+      "abstract": [
+        104,
+        212,
+        137
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f4241",
+      "example": "#1f3142",
+      "important": "#1f2142",
+      "tip": "#2e1f42",
+      "warning": "#3f1f42",
+      "question": "#421f34",
+      "practice": "#421f23",
+      "success": "#422c1f",
+      "info": "#423d1f",
+      "note": "#36421f",
+      "quote": "#25421f",
+      "abstract": "#1f422a"
+    },
+    "calloutTexts": {
+      "rule": "#061212",
+      "example": "#060c12",
+      "important": "#060612",
+      "tip": "#0b0612",
+      "warning": "#110612",
+      "question": "#12060d",
+      "practice": "#120607",
+      "success": "#120a06",
+      "info": "#121006",
+      "note": "#0e1206",
+      "quote": "#081206",
+      "abstract": "#061209"
+    },
+    "calloutBorders": {
+      "rule": "#5ec9c8",
+      "example": "#5e97c9",
+      "important": "#5e63c9",
+      "tip": "#8d5ec9",
+      "warning": "#c15ec9",
+      "question": "#c95e9e",
+      "practice": "#c95e6a",
+      "success": "#c9865e",
+      "info": "#c9ba5e",
+      "note": "#a5c95e",
+      "quote": "#72c95e",
+      "abstract": "#5ec97f"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-квантовый-чип",
+    "name": "Квантовый чип — фон",
+    "label": "Квантовый чип — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "radial-gradient(circle at 30% 15%, #b620b3 0%, transparent 40%), radial-gradient(circle at 75% 70%, #a99623 0%, transparent 45%), linear-gradient(135deg, #1e352e, #040b0b)",
+    "dark": "radial-gradient(circle at 30% 15%, #b620b3 0%, transparent 40%), radial-gradient(circle at 75% 70%, #a99623 0%, transparent 45%), linear-gradient(135deg, #1e352e, #040b0b)",
+    "textColor": "#eaf1ee",
+    "darkTextColor": "#eaf1ee",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-квантовый-чип",
+    "name": "Квантовый чип — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

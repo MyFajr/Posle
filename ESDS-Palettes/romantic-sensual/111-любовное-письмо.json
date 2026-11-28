@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-любовное-письмо",
+    "name": "Любовное письмо",
+    "mood": "Романтические и нежные: настроение «Любовное письмо»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#c6ac95",
+      "#c0a06d",
+      "#27a58d",
+      "#472d15",
+      "#281e15",
+      "#42370b"
+    ],
+    "defaultBackground": "bg-custom-любовное-письмо",
+    "defaultBlocks": "user-blocks-любовное-письмо",
+    "roles": {
+      "en": "#114037",
+      "letter": "#4f2169",
+      "ipa": "#123a33",
+      "translation": "#223277",
+      "term": "#661a28",
+      "definition": "#3f352c",
+      "focus": "#42370b",
+      "secondary": "#30360c",
+      "soft": "#572350",
+      "heading": "#472d15",
+      "ink": "#281e15"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        143,
+        43
+      ],
+      "example": [
+        138,
+        171,
+        43
+      ],
+      "important": [
+        76,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        72
+      ],
+      "warning": [
+        43,
+        171,
+        134
+      ],
+      "question": [
+        43,
+        147,
+        171
+      ],
+      "practice": [
+        43,
+        84,
+        171
+      ],
+      "success": [
+        63,
+        43,
+        171
+      ],
+      "info": [
+        126,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        155
+      ],
+      "quote": [
+        171,
+        43,
+        93
+      ],
+      "abstract": [
+        171,
+        55,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f1df",
+      "example": "#f0f6df",
+      "important": "#e5f6df",
+      "tip": "#dff6e4",
+      "warning": "#dff6ef",
+      "question": "#dff2f6",
+      "practice": "#dfe7f6",
+      "success": "#e3dff6",
+      "info": "#eedff6",
+      "note": "#f6dff3",
+      "quote": "#f6dfe8",
+      "abstract": "#f6e1df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0d09",
+      "example": "#0d0e09",
+      "important": "#0a0e09",
+      "tip": "#090e0a",
+      "warning": "#090e0d",
+      "question": "#090d0e",
+      "practice": "#090b0e",
+      "success": "#0a090e",
+      "info": "#0c090e",
+      "note": "#0e090e",
+      "quote": "#0e090b",
+      "abstract": "#0e0a09"
+    },
+    "calloutBorders": {
+      "rule": "#b59836",
+      "example": "#94b536",
+      "important": "#56b536",
+      "tip": "#36b553",
+      "warning": "#36b590",
+      "question": "#369cb5",
+      "practice": "#365fb5",
+      "success": "#4a36b5",
+      "info": "#8736b5",
+      "note": "#b536a5",
+      "quote": "#b53667",
+      "abstract": "#b54236"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-любовное-письмо",
+    "name": "Любовное письмо — фон",
+    "label": "Любовное письмо — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(circle at 60% 25%, #8eebd9 0%, transparent 35%), linear-gradient(190deg, #c0a06d, #c6ac95 40%, #ba9c45)",
+    "dark": "radial-gradient(circle at 60% 25%, #8eebd9 0%, transparent 35%), linear-gradient(190deg, #c0a06d, #c6ac95 40%, #ba9c45)",
+    "textColor": "#281e15",
+    "darkTextColor": "#281e15",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-любовное-письмо",
+    "name": "Любовное письмо — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

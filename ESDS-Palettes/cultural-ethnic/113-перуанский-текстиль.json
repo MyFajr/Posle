@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-перуанский-текстиль",
+    "name": "Перуанский текстиль",
+    "mood": "Культурные и этнические: настроение «Перуанский текстиль»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#90a1d4",
+      "#6471d2",
+      "#a53127",
+      "#03060c",
+      "#05070a",
+      "#06041a"
+    ],
+    "defaultBackground": "bg-custom-перуанский-текстиль",
+    "defaultBlocks": "user-blocks-перуанский-текстиль",
+    "roles": {
+      "en": "#100504",
+      "letter": "#040c04",
+      "ipa": "#0c0404",
+      "translation": "#0b0c03",
+      "term": "#030b0c",
+      "definition": "#060709",
+      "focus": "#06041a",
+      "secondary": "#090411",
+      "soft": "#040b07",
+      "heading": "#03060c",
+      "ink": "#05070a"
+    },
+    "callouts": {
+      "rule": [
+        49,
+        43,
+        171
+      ],
+      "example": [
+        111,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        169
+      ],
+      "tip": [
+        171,
+        43,
+        107
+      ],
+      "warning": [
+        171,
+        43,
+        45
+      ],
+      "question": [
+        171,
+        103,
+        43
+      ],
+      "practice": [
+        171,
+        165,
+        43
+      ],
+      "success": [
+        116,
+        171,
+        43
+      ],
+      "info": [
+        54,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        94
+      ],
+      "quote": [
+        43,
+        171,
+        156
+      ],
+      "abstract": [
+        43,
+        124,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e0dff6",
+      "example": "#ebdff6",
+      "important": "#f6dff6",
+      "tip": "#f6dfeb",
+      "warning": "#f6dfe0",
+      "question": "#f6eadf",
+      "practice": "#f6f5df",
+      "success": "#ecf6df",
+      "info": "#e1f6df",
+      "note": "#dff6e8",
+      "quote": "#dff6f3",
+      "abstract": "#dfeef6"
+    },
+    "calloutTexts": {
+      "rule": "#09090e",
+      "example": "#0c090e",
+      "important": "#0e090e",
+      "tip": "#0e090c",
+      "warning": "#0e0909",
+      "question": "#0e0c09",
+      "practice": "#0e0e09",
+      "success": "#0c0e09",
+      "info": "#0a0e09",
+      "note": "#090e0b",
+      "quote": "#090e0e",
+      "abstract": "#090c0e"
+    },
+    "calloutBorders": {
+      "rule": "#3c36b5",
+      "example": "#7a36b5",
+      "important": "#b536b3",
+      "tip": "#b53675",
+      "warning": "#b53638",
+      "question": "#b57136",
+      "practice": "#b5ae36",
+      "success": "#7eb536",
+      "info": "#41b536",
+      "note": "#36b569",
+      "quote": "#36b5a6",
+      "abstract": "#3686b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-перуанский-текстиль",
+    "name": "Перуанский текстиль — фон",
+    "label": "Перуанский текстиль — фон",
+    "group": "Культурные и этнические",
+    "light": "radial-gradient(ellipse at 15% 85%, #90e788 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #6471d2 0%, transparent 30%), linear-gradient(140deg, #90a1d4, #3c39ce)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #90e788 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #6471d2 0%, transparent 30%), linear-gradient(140deg, #90a1d4, #3c39ce)",
+    "textColor": "#05070a",
+    "darkTextColor": "#05070a",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-перуанский-текстиль",
+    "name": "Перуанский текстиль — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

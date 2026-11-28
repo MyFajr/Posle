@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-гейзерная-кофеварка",
+    "name": "Гейзерная кофеварка",
+    "mood": "Кофейные и шоколадные: настроение «Гейзерная кофеварка»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Кофейные и шоколадные",
+    "source": "user",
+    "swatches": [
+      "#9a5b6e",
+      "#87404c",
+      "#74dc77",
+      "#eacdd6",
+      "#f1eaec",
+      "#f4c9c7"
+    ],
+    "defaultBackground": "bg-custom-гейзерная-кофеварка",
+    "defaultBlocks": "user-blocks-гейзерная-кофеварка",
+    "roles": {
+      "en": "#9ee0a0",
+      "letter": "#c6cceb",
+      "ipa": "#b0e8b1",
+      "translation": "#9adddf",
+      "term": "#eebfed",
+      "definition": "#decfd3",
+      "focus": "#f4c9c7",
+      "secondary": "#eeccba",
+      "soft": "#dad0ec",
+      "heading": "#eacdd6",
+      "ink": "#f1eaec"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        105
+      ],
+      "example": [
+        212,
+        156,
+        104
+      ],
+      "important": [
+        212,
+        208,
+        104
+      ],
+      "tip": [
+        164,
+        212,
+        104
+      ],
+      "warning": [
+        112,
+        212,
+        104
+      ],
+      "question": [
+        104,
+        212,
+        148
+      ],
+      "practice": [
+        104,
+        212,
+        201
+      ],
+      "success": [
+        104,
+        171,
+        212
+      ],
+      "info": [
+        104,
+        119,
+        212
+      ],
+      "note": [
+        141,
+        104,
+        212
+      ],
+      "quote": [
+        194,
+        104,
+        212
+      ],
+      "abstract": [
+        212,
+        104,
+        179
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f1f",
+      "example": "#42301f",
+      "important": "#42401f",
+      "tip": "#32421f",
+      "warning": "#22421f",
+      "question": "#1f422d",
+      "practice": "#1f423e",
+      "success": "#1f3542",
+      "info": "#1f2442",
+      "note": "#2b1f42",
+      "quote": "#3c1f42",
+      "abstract": "#421f37"
+    },
+    "calloutTexts": {
+      "rule": "#120606",
+      "example": "#120b06",
+      "important": "#121106",
+      "tip": "#0c1206",
+      "warning": "#071206",
+      "question": "#06120b",
+      "practice": "#061211",
+      "success": "#060d12",
+      "info": "#060712",
+      "note": "#0a0612",
+      "quote": "#100612",
+      "abstract": "#12060e"
+    },
+    "calloutBorders": {
+      "rule": "#c95e5f",
+      "example": "#c9915e",
+      "important": "#c9c55e",
+      "tip": "#9ac95e",
+      "warning": "#66c95e",
+      "question": "#5ec98a",
+      "practice": "#5ec9be",
+      "success": "#5ea1c9",
+      "info": "#5e6dc9",
+      "note": "#835ec9",
+      "quote": "#b75ec9",
+      "abstract": "#c95ea8"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-гейзерная-кофеварка",
+    "name": "Гейзерная кофеварка — фон",
+    "label": "Гейзерная кофеварка — фон",
+    "group": "Кофейные и шоколадные",
+    "light": "radial-gradient(circle at 60% 25%, #20b624 0%, transparent 35%), linear-gradient(190deg, #87404c, #9a5b6e 40%, #6c2d2f)",
+    "dark": "radial-gradient(circle at 60% 25%, #20b624 0%, transparent 35%), linear-gradient(190deg, #87404c, #9a5b6e 40%, #6c2d2f)",
+    "textColor": "#f1eaec",
+    "darkTextColor": "#f1eaec",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-гейзерная-кофеварка",
+    "name": "Гейзерная кофеварка — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Кофейные и шоколадные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
