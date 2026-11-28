@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-20-topaz-facet",
     "name": "Topaz Facet — Топазовый грань",
-    "mood": "Драгоценные камни и самоцветы: Топазовый грань. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Топазовый грань. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Topaz Facet — Топазовый грань — фон",
     "label": "Topaz Facet — Топазовый грань — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "radial-gradient(ellipse at 50% 50%, #113D4A 0%, #08302E 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #113D4A 0%, #08302E 55%, #05060A 100%)",
+    "light": "linear-gradient(122deg, #08302E 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #139A57 0%, transparent 60%)",
+    "dark": "linear-gradient(122deg, #08302E 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #139A57 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

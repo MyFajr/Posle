@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-28-emerald-carat",
     "name": "Emerald Carat — Изумрудный карат",
-    "mood": "Драгоценные камни и самоцветы: Изумрудный карат. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Изумрудный карат. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Emerald Carat — Изумрудный карат — фон",
     "label": "Emerald Carat — Изумрудный карат — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "conic-gradient(from 351deg at 70% 70%, #140830 0%, #32114A 25%, #132A9A 50%, #32114A 75%, #140830 100%)",
-    "dark": "conic-gradient(from 351deg at 70% 70%, #140830 0%, #32114A 25%, #132A9A 50%, #32114A 75%, #140830 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #132A9A 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #151866 0%, transparent 45%), linear-gradient(261deg, #32114A 0%, #140830 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #132A9A 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #151866 0%, transparent 45%), linear-gradient(261deg, #32114A 0%, #140830 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

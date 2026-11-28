@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-25-topaz-geode",
     "name": "Topaz Geode — Топазовый жеода",
-    "mood": "Драгоценные камни и самоцветы: Топазовый жеода. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Топазовый жеода. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Topaz Geode — Топазовый жеода — фон",
     "label": "Topaz Geode — Топазовый жеода — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #081030 41%, #15114A 100%), radial-gradient(ellipse at 50% 45%, #136D9A 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #081030 41%, #15114A 100%), radial-gradient(ellipse at 50% 45%, #136D9A 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #154066 0%, transparent 40%), radial-gradient(circle at 75% 70%, #136D9A 0%, transparent 45%), linear-gradient(192deg, #15114A 0%, #081030 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #154066 0%, transparent 40%), radial-gradient(circle at 75% 70%, #136D9A 0%, transparent 45%), linear-gradient(192deg, #15114A 0%, #081030 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

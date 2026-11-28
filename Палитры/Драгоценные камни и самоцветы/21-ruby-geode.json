@@ -4,8 +4,8 @@
   "palette": {
     "id": "gems-21-ruby-geode",
     "name": "Ruby Geode — Рубиновый жеода",
-    "mood": "Драгоценные камни и самоцветы: Рубиновый жеода. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Драгоценные камни и самоцветы: Рубиновый жеода. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Драгоценные камни и самоцветы». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Драгоценные камни и самоцветы",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Ruby Geode — Рубиновый жеода — фон",
     "label": "Ruby Geode — Рубиновый жеода — фон",
     "group": "Драгоценные камни и самоцветы",
-    "light": "repeating-linear-gradient(145deg, #E5F8FA 0px, #E5F8FA 26px, #C5E0F1 26px, #C5E0F1 52px), linear-gradient(100deg, #92F2D2 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #E5F8FA 0px, #E5F8FA 26px, #C5E0F1 26px, #C5E0F1 52px), linear-gradient(100deg, #92F2D2 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #E5F8FA 0%, #C5E0F1 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #E5F8FA 0%, #C5E0F1 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"
