@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-реакторный-графит",
+    "name": "Реакторный графит",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Сухой графит, тёплое красное свечение и промышленная поверхность",
+    "description": "Авторская технологическая палитра «Реакторный графит». Сухой графит, тёплое красное свечение и промышленная поверхность. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#F6E5DD",
+      "#EED5C9",
+      "#F8E1D8",
+      "#F6DCE7",
+      "#FF9C77"
+    ],
+    "defaultBackground": "bg-custom-tech-реакторный-графит",
+    "defaultBlocks": "user-blocks-tech-реакторный-графит",
+    "roles": {
+      "en": "#F6E5DD",
+      "letter": "#F6E5DD",
+      "ipa": "#EED5C9",
+      "translation": "#F8E1D8",
+      "term": "#F6DCE7",
+      "definition": "#F5E5DC",
+      "focus": "#FFF0E8",
+      "secondary": "#FFF0D4",
+      "soft": "#F2DDD8",
+      "heading": "#F8E7E0",
+      "ink": "#FFF3EC"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        143,
+        113
+      ],
+      "example": [
+        246,
+        154,
+        124
+      ],
+      "important": [
+        255,
+        165,
+        135
+      ],
+      "tip": [
+        255,
+        176,
+        105
+      ],
+      "warning": [
+        238,
+        146,
+        116
+      ],
+      "question": [
+        249,
+        157,
+        127
+      ],
+      "practice": [
+        255,
+        168,
+        138
+      ],
+      "success": [
+        255,
+        138,
+        108
+      ],
+      "info": [
+        241,
+        149,
+        119
+      ],
+      "note": [
+        252,
+        160,
+        130
+      ],
+      "quote": [
+        255,
+        171,
+        100
+      ],
+      "abstract": [
+        255,
+        141,
+        111
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        26,
+        20
+      ],
+      "example": [
+        44,
+        28,
+        22
+      ],
+      "important": [
+        46,
+        30,
+        24
+      ],
+      "tip": [
+        46,
+        32,
+        19
+      ],
+      "warning": [
+        43,
+        26,
+        21
+      ],
+      "question": [
+        45,
+        28,
+        23
+      ],
+      "practice": [
+        46,
+        30,
+        25
+      ],
+      "success": [
+        46,
+        25,
+        19
+      ],
+      "info": [
+        43,
+        27,
+        21
+      ],
+      "note": [
+        45,
+        29,
+        23
+      ],
+      "quote": [
+        46,
+        31,
+        18
+      ],
+      "abstract": [
+        46,
+        25,
+        20
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        143,
+        113
+      ],
+      "example": [
+        246,
+        154,
+        124
+      ],
+      "important": [
+        255,
+        165,
+        135
+      ],
+      "tip": [
+        255,
+        176,
+        105
+      ],
+      "warning": [
+        238,
+        146,
+        116
+      ],
+      "question": [
+        249,
+        157,
+        127
+      ],
+      "practice": [
+        255,
+        168,
+        138
+      ],
+      "success": [
+        255,
+        138,
+        108
+      ],
+      "info": [
+        241,
+        149,
+        119
+      ],
+      "note": [
+        252,
+        160,
+        130
+      ],
+      "quote": [
+        255,
+        171,
+        100
+      ],
+      "abstract": [
+        255,
+        141,
+        111
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-реакторный-графит",
+    "name": "Реакторный графит — фон",
+    "label": "Реакторный графит — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 78% 12%, #5B2B1D 0%, transparent 43%), linear-gradient(145deg, #0A0C0D, #242122 55%, #111214)",
+    "dark": "radial-gradient(circle at 78% 12%, #5B2B1D 0%, transparent 43%), linear-gradient(145deg, #0A0C0D, #242122 55%, #111214)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-реакторный-графит",
+    "name": "Реакторный графит — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Реакторный графит",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
