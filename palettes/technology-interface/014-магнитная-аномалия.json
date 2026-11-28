@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-------------------",
+    "name": "Магнитная аномалия",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Красно-оранжевый импульс в тёмном магнитном поле",
+    "description": "Авторская технологическая палитра «Магнитная аномалия». Красно-оранжевый импульс в тёмном магнитном поле. Фоновый градиент автономен от темы Obsidian; цвета семантических ролей и Callout адаптированы под контраст.",
+    "swatches": [
+      "#FFE2C9",
+      "#FFD1BC",
+      "#FFE3D8",
+      "#FFD7E8",
+      "#FF9C73"
+    ],
+    "defaultBackground": "bg-custom-tech-------------------",
+    "defaultBlocks": "user-blocks-tech-------------------",
+    "roles": {
+      "en": "#FFE2C9",
+      "letter": "#FFE2C9",
+      "ipa": "#FFD1BC",
+      "translation": "#FFE3D8",
+      "term": "#FFD7E8",
+      "definition": "#FFE2D5",
+      "focus": "#FFF0E8",
+      "secondary": "#FFF0D0",
+      "soft": "#FFD6C7",
+      "heading": "#FFE5D9",
+      "ink": "#FFF0E8"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        143,
+        109
+      ],
+      "example": [
+        246,
+        154,
+        120
+      ],
+      "important": [
+        255,
+        165,
+        131
+      ],
+      "tip": [
+        255,
+        176,
+        101
+      ],
+      "warning": [
+        238,
+        146,
+        112
+      ],
+      "question": [
+        249,
+        157,
+        123
+      ],
+      "practice": [
+        255,
+        168,
+        134
+      ],
+      "success": [
+        255,
+        138,
+        104
+      ],
+      "info": [
+        241,
+        149,
+        115
+      ],
+      "note": [
+        252,
+        160,
+        126
+      ],
+      "quote": [
+        255,
+        171,
+        96
+      ],
+      "abstract": [
+        255,
+        141,
+        107
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        26,
+        20
+      ],
+      "example": [
+        44,
+        28,
+        22
+      ],
+      "important": [
+        46,
+        30,
+        24
+      ],
+      "tip": [
+        46,
+        32,
+        18
+      ],
+      "warning": [
+        43,
+        26,
+        20
+      ],
+      "question": [
+        45,
+        28,
+        22
+      ],
+      "practice": [
+        46,
+        30,
+        24
+      ],
+      "success": [
+        46,
+        25,
+        19
+      ],
+      "info": [
+        43,
+        27,
+        21
+      ],
+      "note": [
+        45,
+        29,
+        23
+      ],
+      "quote": [
+        46,
+        31,
+        17
+      ],
+      "abstract": [
+        46,
+        25,
+        19
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        143,
+        109
+      ],
+      "example": [
+        246,
+        154,
+        120
+      ],
+      "important": [
+        255,
+        165,
+        131
+      ],
+      "tip": [
+        255,
+        176,
+        101
+      ],
+      "warning": [
+        238,
+        146,
+        112
+      ],
+      "question": [
+        249,
+        157,
+        123
+      ],
+      "practice": [
+        255,
+        168,
+        134
+      ],
+      "success": [
+        255,
+        138,
+        104
+      ],
+      "info": [
+        241,
+        149,
+        115
+      ],
+      "note": [
+        252,
+        160,
+        126
+      ],
+      "quote": [
+        255,
+        171,
+        96
+      ],
+      "abstract": [
+        255,
+        141,
+        107
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-------------------",
+    "name": "Магнитная аномалия — фон",
+    "label": "Магнитная аномалия — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 78% 24%, #5B2717 0%, transparent 45%), linear-gradient(135deg, #130A0B, #321719 55%, #1B0D12)",
+    "dark": "radial-gradient(circle at 78% 24%, #5B2717 0%, transparent 45%), linear-gradient(135deg, #130A0B, #321719 55%, #1B0D12)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-------------------",
+    "name": "Магнитная аномалия — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Магнитная аномалия",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
