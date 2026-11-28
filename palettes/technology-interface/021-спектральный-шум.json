@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-----------------",
+    "id": "technology-interface-spectral-noise",
     "name": "Спектральный шум",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#FFDDF5",
       "#D18CFF"
     ],
-    "defaultBackground": "bg-custom-tech-----------------",
-    "defaultBlocks": "user-blocks-tech-----------------",
+    "defaultBackground": "bg-custom-tech-spectral-noise",
+    "defaultBlocks": "user-blocks-tech-spectral-noise",
     "roles": {
       "en": "#F8E0FF",
       "letter": "#F8E0FF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-----------------",
+    "id": "bg-custom-tech-spectral-noise",
     "name": "Спектральный шум — фон",
     "label": "Спектральный шум — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-----------------",
+    "id": "user-blocks-tech-spectral-noise",
     "name": "Спектральный шум — блоки",
     "description": "Совместимый с ESDS стиль блоков для Спектральный шум",
     "category": "Технологические и интерфейсные",
