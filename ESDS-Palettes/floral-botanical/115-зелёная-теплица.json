@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-зелёная-теплица",
+    "name": "Зелёная теплица",
+    "mood": "Цветочные и ботанические: настроение «Зелёная теплица»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Цветочные и ботанические",
+    "source": "user",
+    "swatches": [
+      "#ededd9",
+      "#dde4b4",
+      "#277aa5",
+      "#5e5f1c",
+      "#282815",
+      "#4b6911"
+    ],
+    "defaultBackground": "bg-custom-зелёная-теплица",
+    "defaultBlocks": "user-blocks-зелёная-теплица",
+    "roles": {
+      "en": "#246789",
+      "letter": "#742566",
+      "ipa": "#286280",
+      "translation": "#3f2277",
+      "term": "#8b4623",
+      "definition": "#636345",
+      "focus": "#4b6911",
+      "secondary": "#326917",
+      "soft": "#983e5c",
+      "heading": "#5e5f1c",
+      "ink": "#282815"
+    },
+    "callouts": {
+      "rule": [
+        132,
+        171,
+        43
+      ],
+      "example": [
+        70,
+        171,
+        43
+      ],
+      "important": [
+        43,
+        171,
+        78
+      ],
+      "tip": [
+        43,
+        171,
+        140
+      ],
+      "warning": [
+        43,
+        141,
+        171
+      ],
+      "question": [
+        43,
+        78,
+        171
+      ],
+      "practice": [
+        69,
+        43,
+        171
+      ],
+      "success": [
+        132,
+        43,
+        171
+      ],
+      "info": [
+        171,
+        43,
+        149
+      ],
+      "note": [
+        171,
+        43,
+        87
+      ],
+      "quote": [
+        171,
+        61,
+        43
+      ],
+      "abstract": [
+        171,
+        123,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#eff6df",
+      "example": "#e4f6df",
+      "important": "#dff6e5",
+      "tip": "#dff6f0",
+      "warning": "#dff1f6",
+      "question": "#dfe5f6",
+      "practice": "#e4dff6",
+      "success": "#efdff6",
+      "info": "#f6dff2",
+      "note": "#f6dfe7",
+      "quote": "#f6e2df",
+      "abstract": "#f6eddf"
+    },
+    "calloutTexts": {
+      "rule": "#0d0e09",
+      "example": "#0a0e09",
+      "important": "#090e0b",
+      "tip": "#090e0d",
+      "warning": "#090d0e",
+      "question": "#090b0e",
+      "practice": "#0a090e",
+      "success": "#0d090e",
+      "info": "#0e090d",
+      "note": "#0e090b",
+      "quote": "#0e0a09",
+      "abstract": "#0e0c09"
+    },
+    "calloutBorders": {
+      "rule": "#8eb536",
+      "example": "#51b536",
+      "important": "#36b559",
+      "tip": "#36b596",
+      "warning": "#3696b5",
+      "question": "#3659b5",
+      "practice": "#5036b5",
+      "success": "#8d36b5",
+      "info": "#b5369f",
+      "note": "#b53661",
+      "quote": "#b54836",
+      "abstract": "#b58536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-зелёная-теплица",
+    "name": "Зелёная теплица — фон",
+    "label": "Зелёная теплица — фон",
+    "group": "Цветочные и ботанические",
+    "light": "radial-gradient(circle at 25% 30%, #8ecceb 0%, transparent 30%), radial-gradient(circle at 70% 60%, #e788d6 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8ecceb 0%, transparent 25%), linear-gradient(125deg, #ededd9, #dde4b4 55%, #c7dc8e)",
+    "dark": "radial-gradient(circle at 25% 30%, #8ecceb 0%, transparent 30%), radial-gradient(circle at 70% 60%, #e788d6 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8ecceb 0%, transparent 25%), linear-gradient(125deg, #ededd9, #dde4b4 55%, #c7dc8e)",
+    "textColor": "#282815",
+    "darkTextColor": "#282815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-зелёная-теплица",
+    "name": "Зелёная теплица — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Цветочные и ботанические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

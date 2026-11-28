@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-беззвёздное-небо",
+    "name": "Беззвёздное небо",
+    "mood": "Тёмные и глубокие: настроение «Беззвёздное небо»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Тёмные и глубокие",
+    "source": "user",
+    "swatches": [
+      "#261c27",
+      "#0d080d",
+      "#c2dc74",
+      "#e7cdea",
+      "#f0eaf1",
+      "#e887cf"
+    ],
+    "defaultBackground": "bg-custom-беззвёздное-небо",
+    "defaultBlocks": "user-blocks-беззвёздное-небо",
+    "roles": {
+      "en": "#cadd92",
+      "letter": "#8ed1d7",
+      "ipa": "#dae8b0",
+      "translation": "#9adfac",
+      "term": "#b7a6e7",
+      "definition": "#c2abc4",
+      "focus": "#e887cf",
+      "secondary": "#e495b6",
+      "soft": "#afc3de",
+      "heading": "#e7cdea",
+      "ink": "#f0eaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        188
+      ],
+      "example": [
+        212,
+        104,
+        136
+      ],
+      "important": [
+        212,
+        124,
+        104
+      ],
+      "tip": [
+        212,
+        177,
+        104
+      ],
+      "warning": [
+        195,
+        212,
+        104
+      ],
+      "question": [
+        143,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        117
+      ],
+      "success": [
+        104,
+        212,
+        170
+      ],
+      "info": [
+        104,
+        203,
+        212
+      ],
+      "note": [
+        104,
+        150,
+        212
+      ],
+      "quote": [
+        110,
+        104,
+        212
+      ],
+      "abstract": [
+        162,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f3a",
+      "example": "#421f29",
+      "important": "#42261f",
+      "tip": "#42361f",
+      "warning": "#3c421f",
+      "question": "#2c421f",
+      "practice": "#1f4223",
+      "success": "#1f4234",
+      "info": "#1f3f42",
+      "note": "#1f2e42",
+      "quote": "#211f42",
+      "abstract": "#321f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060f",
+      "example": "#120609",
+      "important": "#120806",
+      "tip": "#120e06",
+      "warning": "#101206",
+      "question": "#0a1206",
+      "practice": "#061207",
+      "success": "#06120d",
+      "info": "#061112",
+      "note": "#060b12",
+      "quote": "#060612",
+      "abstract": "#0c0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95eb2",
+      "example": "#c95e7e",
+      "important": "#c9735e",
+      "tip": "#c9a65e",
+      "warning": "#b9c95e",
+      "question": "#85c95e",
+      "practice": "#5ec96c",
+      "success": "#5ec99f",
+      "info": "#5ec0c9",
+      "note": "#5e8cc9",
+      "quote": "#645ec9",
+      "abstract": "#985ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-беззвёздное-небо",
+    "name": "Беззвёздное небо — фон",
+    "label": "Беззвёздное небо — фон",
+    "group": "Тёмные и глубокие",
+    "light": "radial-gradient(circle at 25% 30%, #90b620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #239da9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #90b620 0%, transparent 25%), linear-gradient(125deg, #261c27, #0d080d 55%, #0a0509)",
+    "dark": "radial-gradient(circle at 25% 30%, #90b620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #239da9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #90b620 0%, transparent 25%), linear-gradient(125deg, #261c27, #0d080d 55%, #0a0509)",
+    "textColor": "#f0eaf1",
+    "darkTextColor": "#f0eaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-беззвёздное-небо",
+    "name": "Беззвёздное небо — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Тёмные и глубокие",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

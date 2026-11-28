@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-вересковая-пустошь",
+    "name": "Вересковая пустошь",
+    "mood": "Природные и земные: настроение «Вересковая пустошь»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Природные и земные",
+    "source": "user",
+    "swatches": [
+      "#c3dbc7",
+      "#9fd1ad",
+      "#6427a5",
+      "#185321",
+      "#152818",
+      "#0f5c35"
+    ],
+    "defaultBackground": "bg-custom-вересковая-пустошь",
+    "defaultBlocks": "user-blocks-вересковая-пустошь",
+    "roles": {
+      "en": "#552489",
+      "letter": "#743e25",
+      "ipa": "#5b2c8c",
+      "translation": "#77224e",
+      "term": "#395a16",
+      "definition": "#38513c",
+      "focus": "#0f5c35",
+      "secondary": "#114f44",
+      "soft": "#574e23",
+      "heading": "#185321",
+      "ink": "#152818"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        101
+      ],
+      "example": [
+        43,
+        171,
+        163
+      ],
+      "important": [
+        43,
+        117,
+        171
+      ],
+      "tip": [
+        43,
+        55,
+        171
+      ],
+      "warning": [
+        93,
+        43,
+        171
+      ],
+      "question": [
+        155,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        126
+      ],
+      "success": [
+        171,
+        43,
+        64
+      ],
+      "info": [
+        171,
+        84,
+        43
+      ],
+      "note": [
+        171,
+        146,
+        43
+      ],
+      "quote": [
+        135,
+        171,
+        43
+      ],
+      "abstract": [
+        72,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6ea",
+      "example": "#dff6f5",
+      "important": "#dfecf6",
+      "tip": "#dfe1f6",
+      "warning": "#e8dff6",
+      "question": "#f3dff6",
+      "practice": "#f6dfee",
+      "success": "#f6dfe3",
+      "info": "#f6e6df",
+      "note": "#f6f2df",
+      "quote": "#eff6df",
+      "abstract": "#e4f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0b",
+      "example": "#090e0e",
+      "important": "#090c0e",
+      "tip": "#090a0e",
+      "warning": "#0b090e",
+      "question": "#0e090e",
+      "practice": "#0e090c",
+      "success": "#0e090a",
+      "info": "#0e0b09",
+      "note": "#0e0d09",
+      "quote": "#0d0e09",
+      "abstract": "#0a0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b56f",
+      "example": "#36b5ad",
+      "important": "#367fb5",
+      "tip": "#3642b5",
+      "warning": "#6736b5",
+      "question": "#a436b5",
+      "practice": "#b53688",
+      "success": "#b5364b",
+      "info": "#b55e36",
+      "note": "#b59c36",
+      "quote": "#90b536",
+      "abstract": "#53b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-вересковая-пустошь",
+    "name": "Вересковая пустошь — фон",
+    "label": "Вересковая пустошь — фон",
+    "group": "Природные и земные",
+    "light": "radial-gradient(circle at 30% 15%, #bb8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7a788 0%, transparent 45%), linear-gradient(135deg, #c3dbc7, #7ac89b)",
+    "dark": "radial-gradient(circle at 30% 15%, #bb8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7a788 0%, transparent 45%), linear-gradient(135deg, #c3dbc7, #7ac89b)",
+    "textColor": "#152818",
+    "darkTextColor": "#152818",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-вересковая-пустошь",
+    "name": "Вересковая пустошь — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Природные и земные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

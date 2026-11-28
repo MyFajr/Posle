@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-летняя-жара",
+    "name": "Летняя жара",
+    "mood": "Тёплые и солнечные: настроение «Летняя жара»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#d1ecea",
+      "#ace0e3",
+      "#a52783",
+      "#1c5f5b",
+      "#152827",
+      "#135c76"
+    ],
+    "defaultBackground": "bg-custom-летняя-жара",
+    "defaultBlocks": "user-blocks-летняя-жара",
+    "roles": {
+      "en": "#89246e",
+      "letter": "#565d1d",
+      "ipa": "#8c2c72",
+      "translation": "#773922",
+      "term": "#1a662e",
+      "definition": "#3f5a59",
+      "focus": "#135c76",
+      "secondary": "#1c4582",
+      "soft": "#3f6228",
+      "heading": "#1c5f5b",
+      "ink": "#152827"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        141,
+        171
+      ],
+      "example": [
+        43,
+        79,
+        171
+      ],
+      "important": [
+        69,
+        43,
+        171
+      ],
+      "tip": [
+        131,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        150
+      ],
+      "question": [
+        171,
+        43,
+        87
+      ],
+      "practice": [
+        171,
+        60,
+        43
+      ],
+      "success": [
+        171,
+        123,
+        43
+      ],
+      "info": [
+        158,
+        171,
+        43
+      ],
+      "note": [
+        96,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        52
+      ],
+      "abstract": [
+        43,
+        171,
+        114
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff1f6",
+      "example": "#dfe6f6",
+      "important": "#e4dff6",
+      "tip": "#efdff6",
+      "warning": "#f6dff2",
+      "question": "#f6dfe7",
+      "practice": "#f6e2df",
+      "success": "#f6eddf",
+      "info": "#f4f6df",
+      "note": "#e9f6df",
+      "quote": "#dff6e1",
+      "abstract": "#dff6ec"
+    },
+    "calloutTexts": {
+      "rule": "#090d0e",
+      "example": "#090b0e",
+      "important": "#0a090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090b",
+      "practice": "#0e0a09",
+      "success": "#0e0c09",
+      "info": "#0e0e09",
+      "note": "#0b0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0c"
+    },
+    "calloutBorders": {
+      "rule": "#3697b5",
+      "example": "#3659b5",
+      "important": "#5036b5",
+      "tip": "#8d36b5",
+      "warning": "#b5369f",
+      "question": "#b53662",
+      "practice": "#b54736",
+      "success": "#b58536",
+      "info": "#a8b536",
+      "note": "#6ab536",
+      "quote": "#36b53f",
+      "abstract": "#36b57c"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-летняя-жара",
+    "name": "Летняя жара — фон",
+    "label": "Летняя жара — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(circle at 30% 15%, #eb8ed2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #dde788 0%, transparent 45%), linear-gradient(135deg, #d1ecea, #84cbdd)",
+    "dark": "radial-gradient(circle at 30% 15%, #eb8ed2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #dde788 0%, transparent 45%), linear-gradient(135deg, #d1ecea, #84cbdd)",
+    "textColor": "#152827",
+    "darkTextColor": "#152827",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-летняя-жара",
+    "name": "Летняя жара — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

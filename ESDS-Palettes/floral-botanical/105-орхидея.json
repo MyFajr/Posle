@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-орхидея",
+    "name": "Орхидея",
+    "mood": "Цветочные и ботанические: настроение «Орхидея»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Цветочные и ботанические",
+    "source": "user",
+    "swatches": [
+      "#eddfd9",
+      "#e4c9b4",
+      "#27a578",
+      "#5f301c",
+      "#281b15",
+      "#694a11"
+    ],
+    "defaultBackground": "bg-custom-орхидея",
+    "defaultBlocks": "user-blocks-орхидея",
+    "roles": {
+      "en": "#185941",
+      "letter": "#4a2574",
+      "ipa": "#1d5d46",
+      "translation": "#224177",
+      "term": "#8b2348",
+      "definition": "#634e45",
+      "focus": "#694a11",
+      "secondary": "#4f4e11",
+      "soft": "#803582",
+      "heading": "#5f301c",
+      "ink": "#281b15"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        121,
+        43
+      ],
+      "example": [
+        160,
+        171,
+        43
+      ],
+      "important": [
+        98,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        50
+      ],
+      "warning": [
+        43,
+        171,
+        112
+      ],
+      "question": [
+        43,
+        168,
+        171
+      ],
+      "practice": [
+        43,
+        106,
+        171
+      ],
+      "success": [
+        43,
+        44,
+        171
+      ],
+      "info": [
+        104,
+        43,
+        171
+      ],
+      "note": [
+        166,
+        43,
+        171
+      ],
+      "quote": [
+        171,
+        43,
+        115
+      ],
+      "abstract": [
+        171,
+        43,
+        53
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6eddf",
+      "example": "#f4f6df",
+      "important": "#e9f6df",
+      "tip": "#dff6e0",
+      "warning": "#dff6ec",
+      "question": "#dff5f6",
+      "practice": "#dfeaf6",
+      "success": "#dfdff6",
+      "info": "#eadff6",
+      "note": "#f5dff6",
+      "quote": "#f6dfec",
+      "abstract": "#f6dfe1"
+    },
+    "calloutTexts": {
+      "rule": "#0e0c09",
+      "example": "#0e0e09",
+      "important": "#0b0e09",
+      "tip": "#090e09",
+      "warning": "#090e0c",
+      "question": "#090e0e",
+      "practice": "#090c0e",
+      "success": "#09090e",
+      "info": "#0c090e",
+      "note": "#0e090e",
+      "quote": "#0e090c",
+      "abstract": "#0e090a"
+    },
+    "calloutBorders": {
+      "rule": "#b58336",
+      "example": "#a9b536",
+      "important": "#6cb536",
+      "tip": "#36b53d",
+      "warning": "#36b57a",
+      "question": "#36b2b5",
+      "practice": "#3674b5",
+      "success": "#3637b5",
+      "info": "#7236b5",
+      "note": "#af36b5",
+      "quote": "#b5367d",
+      "abstract": "#b53640"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-орхидея",
+    "name": "Орхидея — фон",
+    "label": "Орхидея — фон",
+    "group": "Цветочные и ботанические",
+    "light": "radial-gradient(circle at 85% 85%, #8eebca 0%, transparent 45%), radial-gradient(circle at 10% 90%, #b588e7 0%, transparent 40%), linear-gradient(100deg, #eddfd9, #e4c9b4 60%, #dcbb8e)",
+    "dark": "radial-gradient(circle at 85% 85%, #8eebca 0%, transparent 45%), radial-gradient(circle at 10% 90%, #b588e7 0%, transparent 40%), linear-gradient(100deg, #eddfd9, #e4c9b4 60%, #dcbb8e)",
+    "textColor": "#281b15",
+    "darkTextColor": "#281b15",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-орхидея",
+    "name": "Орхидея — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Цветочные и ботанические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

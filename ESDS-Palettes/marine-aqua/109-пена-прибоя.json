@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пена-прибоя",
+    "name": "Пена прибоя",
+    "mood": "Морские и водные: настроение «Пена прибоя»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Морские и водные",
+    "source": "user",
+    "swatches": [
+      "#dde7cb",
+      "#c2dfa6",
+      "#274ca5",
+      "#465f1c",
+      "#212815",
+      "#265c0f"
+    ],
+    "defaultBackground": "bg-custom-пена-прибоя",
+    "defaultBlocks": "user-blocks-пена-прибоя",
+    "roles": {
+      "en": "#244289",
+      "letter": "#74254a",
+      "ipa": "#2c488c",
+      "translation": "#5e2277",
+      "term": "#664f1a",
+      "definition": "#505a3f",
+      "focus": "#265c0f",
+      "secondary": "#17691a",
+      "soft": "#8d3d3a",
+      "heading": "#465f1c",
+      "ink": "#212815"
+    },
+    "callouts": {
+      "rule": [
+        85,
+        171,
+        43
+      ],
+      "example": [
+        43,
+        171,
+        63
+      ],
+      "important": [
+        43,
+        171,
+        125
+      ],
+      "tip": [
+        43,
+        156,
+        171
+      ],
+      "warning": [
+        43,
+        94,
+        171
+      ],
+      "question": [
+        54,
+        43,
+        171
+      ],
+      "practice": [
+        116,
+        43,
+        171
+      ],
+      "success": [
+        171,
+        43,
+        165
+      ],
+      "info": [
+        171,
+        43,
+        102
+      ],
+      "note": [
+        171,
+        45,
+        43
+      ],
+      "quote": [
+        171,
+        108,
+        43
+      ],
+      "abstract": [
+        171,
+        170,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e7f6df",
+      "example": "#dff6e3",
+      "important": "#dff6ee",
+      "tip": "#dff3f6",
+      "warning": "#dfe8f6",
+      "question": "#e1dff6",
+      "practice": "#ecdff6",
+      "success": "#f6dff5",
+      "info": "#f6dfea",
+      "note": "#f6e0df",
+      "quote": "#f6ebdf",
+      "abstract": "#f6f6df"
+    },
+    "calloutTexts": {
+      "rule": "#0b0e09",
+      "example": "#090e0a",
+      "important": "#090e0c",
+      "tip": "#090e0e",
+      "warning": "#090b0e",
+      "question": "#0a090e",
+      "practice": "#0c090e",
+      "success": "#0e090e",
+      "info": "#0e090c",
+      "note": "#0e0909",
+      "quote": "#0e0c09",
+      "abstract": "#0e0e09"
+    },
+    "calloutBorders": {
+      "rule": "#60b536",
+      "example": "#36b549",
+      "important": "#36b587",
+      "tip": "#36a5b5",
+      "warning": "#3668b5",
+      "question": "#4136b5",
+      "practice": "#7e36b5",
+      "success": "#b536ae",
+      "info": "#b53671",
+      "note": "#b53836",
+      "quote": "#b57636",
+      "abstract": "#b5b336"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пена-прибоя",
+    "name": "Пена прибоя — фон",
+    "label": "Пена прибоя — фон",
+    "group": "Морские и водные",
+    "light": "radial-gradient(circle at 30% 15%, #8eaaeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e788b4 0%, transparent 45%), linear-gradient(135deg, #dde7cb, #9fd87f)",
+    "dark": "radial-gradient(circle at 30% 15%, #8eaaeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e788b4 0%, transparent 45%), linear-gradient(135deg, #dde7cb, #9fd87f)",
+    "textColor": "#212815",
+    "darkTextColor": "#212815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пена-прибоя",
+    "name": "Пена прибоя — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Морские и водные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

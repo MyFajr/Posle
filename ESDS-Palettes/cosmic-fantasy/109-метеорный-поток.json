@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-метеорный-поток",
+    "name": "Метеорный поток",
+    "mood": "Космические и фантазийные: настроение «Метеорный поток»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#212940",
+      "#0f1224",
+      "#dc7a74",
+      "#cdd5ea",
+      "#eaecf1",
+      "#8c87e8"
+    ],
+    "defaultBackground": "bg-custom-метеорный-поток",
+    "defaultBlocks": "user-blocks-метеорный-поток",
+    "roles": {
+      "en": "#dd9692",
+      "letter": "#96d78e",
+      "ipa": "#e8b3b0",
+      "translation": "#dbdf9a",
+      "term": "#a6e4e7",
+      "definition": "#abb2c4",
+      "focus": "#8c87e8",
+      "secondary": "#b495e4",
+      "soft": "#afdec2",
+      "heading": "#cdd5ea",
+      "ink": "#eaecf1"
+    },
+    "callouts": {
+      "rule": [
+        106,
+        104,
+        212
+      ],
+      "example": [
+        158,
+        104,
+        212
+      ],
+      "important": [
+        211,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        161
+      ],
+      "warning": [
+        212,
+        104,
+        109
+      ],
+      "question": [
+        212,
+        151,
+        104
+      ],
+      "practice": [
+        212,
+        204,
+        104
+      ],
+      "success": [
+        169,
+        212,
+        104
+      ],
+      "info": [
+        116,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        144
+      ],
+      "quote": [
+        104,
+        212,
+        196
+      ],
+      "abstract": [
+        104,
+        176,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#201f42",
+      "example": "#311f42",
+      "important": "#411f42",
+      "tip": "#421f31",
+      "warning": "#421f21",
+      "question": "#422e1f",
+      "practice": "#423f1f",
+      "success": "#34421f",
+      "info": "#23421f",
+      "note": "#1f422c",
+      "quote": "#1f423d",
+      "abstract": "#1f3642"
+    },
+    "calloutTexts": {
+      "rule": "#060612",
+      "example": "#0c0612",
+      "important": "#120612",
+      "tip": "#12060c",
+      "warning": "#120606",
+      "question": "#120b06",
+      "practice": "#121106",
+      "success": "#0d1206",
+      "info": "#071206",
+      "note": "#06120a",
+      "quote": "#061210",
+      "abstract": "#060e12"
+    },
+    "calloutBorders": {
+      "rule": "#605ec9",
+      "example": "#945ec9",
+      "important": "#c85ec9",
+      "tip": "#c95e97",
+      "warning": "#c95e63",
+      "question": "#c98d5e",
+      "practice": "#c9c15e",
+      "success": "#9ec95e",
+      "info": "#6ac95e",
+      "note": "#5ec986",
+      "quote": "#5ec9ba",
+      "abstract": "#5ea5c9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-метеорный-поток",
+    "name": "Метеорный поток — фон",
+    "label": "Метеорный поток — фон",
+    "group": "Космические и фантазийные",
+    "light": "radial-gradient(circle at 30% 15%, #b62820 0%, transparent 40%), radial-gradient(circle at 75% 70%, #32a923 0%, transparent 45%), linear-gradient(135deg, #212940, #04040b)",
+    "dark": "radial-gradient(circle at 30% 15%, #b62820 0%, transparent 40%), radial-gradient(circle at 75% 70%, #32a923 0%, transparent 45%), linear-gradient(135deg, #212940, #04040b)",
+    "textColor": "#eaecf1",
+    "darkTextColor": "#eaecf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-метеорный-поток",
+    "name": "Метеорный поток — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

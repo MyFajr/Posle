@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-эльфийский-лес",
+    "name": "Эльфийский лес",
+    "mood": "Космические и фантазийные: настроение «Эльфийский лес»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#202339",
+      "#0d0d1e",
+      "#dc8874",
+      "#cdd1ea",
+      "#eaebf1",
+      "#9a87e8"
+    ],
+    "defaultBackground": "bg-custom-эльфийский-лес",
+    "defaultBlocks": "user-blocks-эльфийский-лес",
+    "roles": {
+      "en": "#dda192",
+      "letter": "#8ed790",
+      "ipa": "#e8bbb0",
+      "translation": "#d2df9a",
+      "term": "#a6dbe7",
+      "definition": "#abaec4",
+      "focus": "#9a87e8",
+      "secondary": "#bf95e4",
+      "soft": "#afdec8",
+      "heading": "#cdd1ea",
+      "ink": "#eaebf1"
+    },
+    "callouts": {
+      "rule": [
+        121,
+        104,
+        212
+      ],
+      "example": [
+        174,
+        104,
+        212
+      ],
+      "important": [
+        212,
+        104,
+        199
+      ],
+      "tip": [
+        212,
+        104,
+        146
+      ],
+      "warning": [
+        212,
+        114,
+        104
+      ],
+      "question": [
+        212,
+        166,
+        104
+      ],
+      "practice": [
+        206,
+        212,
+        104
+      ],
+      "success": [
+        153,
+        212,
+        104
+      ],
+      "info": [
+        104,
+        212,
+        107
+      ],
+      "note": [
+        104,
+        212,
+        159
+      ],
+      "quote": [
+        104,
+        212,
+        212
+      ],
+      "abstract": [
+        104,
+        161,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#251f42",
+      "example": "#351f42",
+      "important": "#421f3d",
+      "tip": "#421f2d",
+      "warning": "#42221f",
+      "question": "#42331f",
+      "practice": "#40421f",
+      "success": "#2f421f",
+      "info": "#1f4220",
+      "note": "#1f4231",
+      "quote": "#1f4242",
+      "abstract": "#1f3142"
+    },
+    "calloutTexts": {
+      "rule": "#080612",
+      "example": "#0d0612",
+      "important": "#120610",
+      "tip": "#12060a",
+      "warning": "#120706",
+      "question": "#120d06",
+      "practice": "#111206",
+      "success": "#0b1206",
+      "info": "#061206",
+      "note": "#06120c",
+      "quote": "#061212",
+      "abstract": "#060c12"
+    },
+    "calloutBorders": {
+      "rule": "#6f5ec9",
+      "example": "#a35ec9",
+      "important": "#c95ebc",
+      "tip": "#c95e88",
+      "warning": "#c9685e",
+      "question": "#c99c5e",
+      "practice": "#c3c95e",
+      "success": "#8fc95e",
+      "info": "#5ec961",
+      "note": "#5ec995",
+      "quote": "#5ec9c9",
+      "abstract": "#5e96c9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-эльфийский-лес",
+    "name": "Эльфийский лес — фон",
+    "label": "Эльфийский лес — фон",
+    "group": "Космические и фантазийные",
+    "light": "radial-gradient(circle at 60% 25%, #b63d20 0%, transparent 35%), linear-gradient(190deg, #0d0d1e, #202339 40%, #05040b)",
+    "dark": "radial-gradient(circle at 60% 25%, #b63d20 0%, transparent 35%), linear-gradient(190deg, #0d0d1e, #202339 40%, #05040b)",
+    "textColor": "#eaebf1",
+    "darkTextColor": "#eaebf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-эльфийский-лес",
+    "name": "Эльфийский лес — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
