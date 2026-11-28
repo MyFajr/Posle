@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "music-nightlife--------------",
+    "name": "Студийный дым",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "mood": "Дымная студия, темный графит и малиновый прожектор",
+    "description": "Авторская музыкальная палитра «Студийный дым». Дымная студия, темный графит и малиновый прожектор. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFE5F0",
+      "#FFD5E5",
+      "#D9D9FF",
+      "#FFE0F0",
+      "#FF92C8"
+    ],
+    "defaultBackground": "bg-custom-music--------------",
+    "defaultBlocks": "user-blocks-music--------------",
+    "roles": {
+      "en": "#FFE5F0",
+      "letter": "#FFE5F0",
+      "ipa": "#FFD5E5",
+      "translation": "#D9D9FF",
+      "term": "#FFE0F0",
+      "definition": "#F8E4FF",
+      "focus": "#FFF0F8",
+      "secondary": "#FFE8FA",
+      "soft": "#E6DFFF",
+      "heading": "#FCE8F7",
+      "ink": "#FFF5FA"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        133,
+        194
+      ],
+      "example": [
+        246,
+        144,
+        205
+      ],
+      "important": [
+        255,
+        155,
+        216
+      ],
+      "tip": [
+        255,
+        166,
+        186
+      ],
+      "warning": [
+        238,
+        136,
+        197
+      ],
+      "question": [
+        249,
+        147,
+        208
+      ],
+      "practice": [
+        255,
+        158,
+        219
+      ],
+      "success": [
+        255,
+        128,
+        189
+      ],
+      "info": [
+        241,
+        139,
+        200
+      ],
+      "note": [
+        252,
+        150,
+        211
+      ],
+      "quote": [
+        255,
+        161,
+        181
+      ],
+      "abstract": [
+        255,
+        131,
+        192
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        24,
+        35
+      ],
+      "example": [
+        44,
+        26,
+        37
+      ],
+      "important": [
+        46,
+        28,
+        39
+      ],
+      "tip": [
+        46,
+        30,
+        33
+      ],
+      "warning": [
+        43,
+        24,
+        35
+      ],
+      "question": [
+        45,
+        26,
+        37
+      ],
+      "practice": [
+        46,
+        28,
+        39
+      ],
+      "success": [
+        46,
+        23,
+        34
+      ],
+      "info": [
+        43,
+        25,
+        36
+      ],
+      "note": [
+        45,
+        27,
+        38
+      ],
+      "quote": [
+        46,
+        29,
+        33
+      ],
+      "abstract": [
+        46,
+        24,
+        35
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        133,
+        194
+      ],
+      "example": [
+        246,
+        144,
+        205
+      ],
+      "important": [
+        255,
+        155,
+        216
+      ],
+      "tip": [
+        255,
+        166,
+        186
+      ],
+      "warning": [
+        238,
+        136,
+        197
+      ],
+      "question": [
+        249,
+        147,
+        208
+      ],
+      "practice": [
+        255,
+        158,
+        219
+      ],
+      "success": [
+        255,
+        128,
+        189
+      ],
+      "info": [
+        241,
+        139,
+        200
+      ],
+      "note": [
+        252,
+        150,
+        211
+      ],
+      "quote": [
+        255,
+        161,
+        181
+      ],
+      "abstract": [
+        255,
+        131,
+        192
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-music--------------",
+    "name": "Студийный дым — фон",
+    "label": "Студийный дым — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 75% 15%, #642544 0%, transparent 43%), linear-gradient(135deg, #0E0D12, #292029 56%, #131017)",
+    "dark": "radial-gradient(circle at 75% 15%, #642544 0%, transparent 43%), linear-gradient(135deg, #0E0D12, #292029 56%, #131017)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-music--------------",
+    "name": "Студийный дым — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Студийный дым",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
