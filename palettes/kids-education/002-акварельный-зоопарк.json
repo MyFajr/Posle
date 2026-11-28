@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education--------------------",
+    "name": "Акварельный зоопарк",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "mood": "Акварельные зеленые поля, голубые облака и мягкие пастели",
+    "description": "Авторская детская и образовательная палитра «Акварельный зоопарк». Акварельные зеленые поля, голубые облака и мягкие пастели. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E3FFFF",
+      "#CFF5FF",
+      "#D8FFF0",
+      "#E2FFF8",
+      "#A6E5D5"
+    ],
+    "defaultBackground": "bg-custom-kids--------------------",
+    "defaultBlocks": "user-blocks-kids--------------------",
+    "roles": {
+      "en": "#E3FFFF",
+      "letter": "#E3FFFF",
+      "ipa": "#CFF5FF",
+      "translation": "#D8FFF0",
+      "term": "#E2FFF8",
+      "definition": "#D9F5FF",
+      "focus": "#F0FBFF",
+      "secondary": "#E8FFF2",
+      "soft": "#D4F1FF",
+      "heading": "#E7F9FF",
+      "ink": "#F7FCFF"
+    },
+    "callouts": {
+      "rule": [
+        146,
+        216,
+        207
+      ],
+      "example": [
+        157,
+        227,
+        218
+      ],
+      "important": [
+        168,
+        238,
+        229
+      ],
+      "tip": [
+        179,
+        249,
+        199
+      ],
+      "warning": [
+        149,
+        219,
+        210
+      ],
+      "question": [
+        160,
+        230,
+        221
+      ],
+      "practice": [
+        171,
+        241,
+        232
+      ],
+      "success": [
+        182,
+        211,
+        202
+      ],
+      "info": [
+        152,
+        222,
+        213
+      ],
+      "note": [
+        163,
+        233,
+        224
+      ],
+      "quote": [
+        174,
+        244,
+        194
+      ],
+      "abstract": [
+        185,
+        214,
+        205
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        26,
+        39,
+        37
+      ],
+      "example": [
+        28,
+        41,
+        39
+      ],
+      "important": [
+        30,
+        43,
+        41
+      ],
+      "tip": [
+        32,
+        45,
+        36
+      ],
+      "warning": [
+        27,
+        39,
+        38
+      ],
+      "question": [
+        29,
+        41,
+        40
+      ],
+      "practice": [
+        31,
+        43,
+        42
+      ],
+      "success": [
+        33,
+        38,
+        36
+      ],
+      "info": [
+        27,
+        40,
+        38
+      ],
+      "note": [
+        29,
+        42,
+        40
+      ],
+      "quote": [
+        31,
+        44,
+        35
+      ],
+      "abstract": [
+        33,
+        39,
+        37
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        146,
+        216,
+        207
+      ],
+      "example": [
+        157,
+        227,
+        218
+      ],
+      "important": [
+        168,
+        238,
+        229
+      ],
+      "tip": [
+        179,
+        249,
+        199
+      ],
+      "warning": [
+        149,
+        219,
+        210
+      ],
+      "question": [
+        160,
+        230,
+        221
+      ],
+      "practice": [
+        171,
+        241,
+        232
+      ],
+      "success": [
+        182,
+        211,
+        202
+      ],
+      "info": [
+        152,
+        222,
+        213
+      ],
+      "note": [
+        163,
+        233,
+        224
+      ],
+      "quote": [
+        174,
+        244,
+        194
+      ],
+      "abstract": [
+        185,
+        214,
+        205
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids--------------------",
+    "name": "Акварельный зоопарк — фон",
+    "label": "Акварельный зоопарк — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 75% 12%, #346D6B 0%, transparent 44%), linear-gradient(135deg, #17323A, #365C5B 58%, #1B3B40)",
+    "dark": "radial-gradient(circle at 75% 12%, #346D6B 0%, transparent 44%), linear-gradient(135deg, #17323A, #365C5B 58%, #1B3B40)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids--------------------",
+    "name": "Акварельный зоопарк — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Акварельный зоопарк",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
