@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-полевые-травы",
+    "name": "Полевые травы",
+    "mood": "Бохо и Cottagecore: настроение «Полевые травы»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Бохо и Cottagecore",
+    "source": "user",
+    "swatches": [
+      "#ded2e9",
+      "#cfaedf",
+      "#a59427",
+      "#3f1c5f",
+      "#1f1528",
+      "#751584"
+    ],
+    "defaultBackground": "bg-custom-полевые-травы",
+    "defaultBlocks": "user-blocks-полевые-травы",
+    "roles": {
+      "en": "#4d4514",
+      "letter": "#1a5141",
+      "ipa": "#463f16",
+      "translation": "#205318",
+      "term": "#23318b",
+      "definition": "#4d3f5a",
+      "focus": "#751584",
+      "secondary": "#821c6d",
+      "soft": "#234d57",
+      "heading": "#3f1c5f",
+      "ink": "#1f1528"
+    },
+    "callouts": {
+      "rule": [
+        150,
+        43,
+        171
+      ],
+      "example": [
+        171,
+        43,
+        131
+      ],
+      "important": [
+        171,
+        43,
+        69
+      ],
+      "tip": [
+        171,
+        79,
+        43
+      ],
+      "warning": [
+        171,
+        141,
+        43
+      ],
+      "question": [
+        139,
+        171,
+        43
+      ],
+      "practice": [
+        77,
+        171,
+        43
+      ],
+      "success": [
+        43,
+        171,
+        71
+      ],
+      "info": [
+        43,
+        171,
+        133
+      ],
+      "note": [
+        43,
+        148,
+        171
+      ],
+      "quote": [
+        43,
+        86,
+        171
+      ],
+      "abstract": [
+        62,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f2dff6",
+      "example": "#f6dfef",
+      "important": "#f6dfe4",
+      "tip": "#f6e6df",
+      "warning": "#f6f1df",
+      "question": "#f0f6df",
+      "practice": "#e5f6df",
+      "success": "#dff6e4",
+      "info": "#dff6ef",
+      "note": "#dff2f6",
+      "quote": "#dfe7f6",
+      "abstract": "#e3dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0d090e",
+      "example": "#0e090d",
+      "important": "#0e090a",
+      "tip": "#0e0b09",
+      "warning": "#0e0d09",
+      "question": "#0d0e09",
+      "practice": "#0b0e09",
+      "success": "#090e0a",
+      "info": "#090e0d",
+      "note": "#090d0e",
+      "quote": "#090b0e",
+      "abstract": "#0a090e"
+    },
+    "calloutBorders": {
+      "rule": "#a036b5",
+      "example": "#b5368d",
+      "important": "#b5364f",
+      "tip": "#b55a36",
+      "warning": "#b59736",
+      "question": "#95b536",
+      "practice": "#58b536",
+      "success": "#36b551",
+      "info": "#36b58f",
+      "note": "#369db5",
+      "quote": "#3660b5",
+      "abstract": "#4936b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-полевые-травы",
+    "name": "Полевые травы — фон",
+    "label": "Полевые травы — фон",
+    "group": "Бохо и Cottagecore",
+    "light": "radial-gradient(ellipse at 15% 85%, #88e7ca 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #cfaedf 0%, transparent 30%), linear-gradient(140deg, #ded2e9, #c788d7)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #88e7ca 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #cfaedf 0%, transparent 30%), linear-gradient(140deg, #ded2e9, #c788d7)",
+    "textColor": "#1f1528",
+    "darkTextColor": "#1f1528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-полевые-травы",
+    "name": "Полевые травы — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Бохо и Cottagecore",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

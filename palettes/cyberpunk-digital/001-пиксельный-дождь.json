@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пиксельный-дождь",
+    "name": "Пиксельный дождь",
+    "mood": "Киберпанк и цифровой футуризм: настроение «Пиксельный дождь»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#102422",
+      "#050f0f",
+      "#dc74c4",
+      "#cdeae7",
+      "#eaf1f0",
+      "#87d2e8"
+    ],
+    "defaultBackground": "bg-custom-пиксельный-дождь",
+    "defaultBlocks": "user-blocks-пиксельный-дождь",
+    "roles": {
+      "en": "#dd92cc",
+      "letter": "#d3d78e",
+      "ipa": "#e8b0db",
+      "translation": "#dfaa9a",
+      "term": "#a6e7b5",
+      "definition": "#abc4c2",
+      "focus": "#87d2e8",
+      "secondary": "#95b8e4",
+      "soft": "#c4deaf",
+      "heading": "#cdeae7",
+      "ink": "#eaf1f0"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        191,
+        212
+      ],
+      "example": [
+        104,
+        139,
+        212
+      ],
+      "important": [
+        122,
+        104,
+        212
+      ],
+      "tip": [
+        174,
+        104,
+        212
+      ],
+      "warning": [
+        212,
+        104,
+        198
+      ],
+      "question": [
+        212,
+        104,
+        146
+      ],
+      "practice": [
+        212,
+        114,
+        104
+      ],
+      "success": [
+        212,
+        167,
+        104
+      ],
+      "info": [
+        205,
+        212,
+        104
+      ],
+      "note": [
+        153,
+        212,
+        104
+      ],
+      "quote": [
+        104,
+        212,
+        107
+      ],
+      "abstract": [
+        104,
+        212,
+        160
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f3b42",
+      "example": "#1f2a42",
+      "important": "#251f42",
+      "tip": "#361f42",
+      "warning": "#421f3d",
+      "question": "#421f2c",
+      "practice": "#42221f",
+      "success": "#42331f",
+      "info": "#40421f",
+      "note": "#2f421f",
+      "quote": "#1f4220",
+      "abstract": "#1f4231"
+    },
+    "calloutTexts": {
+      "rule": "#060f12",
+      "example": "#060a12",
+      "important": "#080612",
+      "tip": "#0e0612",
+      "warning": "#120610",
+      "question": "#12060a",
+      "practice": "#120706",
+      "success": "#120d06",
+      "info": "#111206",
+      "note": "#0b1206",
+      "quote": "#061206",
+      "abstract": "#06120c"
+    },
+    "calloutBorders": {
+      "rule": "#5eb4c9",
+      "example": "#5e81c9",
+      "important": "#705ec9",
+      "tip": "#a45ec9",
+      "warning": "#c95ebc",
+      "question": "#c95e88",
+      "practice": "#c9695e",
+      "success": "#c99c5e",
+      "info": "#c3c95e",
+      "note": "#8fc95e",
+      "quote": "#5ec962",
+      "abstract": "#5ec995"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пиксельный-дождь",
+    "name": "Пиксельный дождь — фон",
+    "label": "Пиксельный дождь — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "linear-gradient(120deg, #102422, #050f0f 30%, #030b0c 65%, #050f0f 90%)",
+    "dark": "linear-gradient(120deg, #102422, #050f0f 30%, #030b0c 65%, #050f0f 90%)",
+    "textColor": "#eaf1f0",
+    "darkTextColor": "#eaf1f0",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пиксельный-дождь",
+    "name": "Пиксельный дождь — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-домик-в-деревне",
+    "name": "Домик в деревне",
+    "mood": "Бохо и Cottagecore: настроение «Домик в деревне»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Бохо и Cottagecore",
+    "source": "user",
+    "swatches": [
+      "#d2d6e9",
+      "#aeb0df",
+      "#a53c27",
+      "#1c275f",
+      "#151828",
+      "#301a9e"
+    ],
+    "defaultBackground": "bg-custom-домик-в-деревне",
+    "defaultBlocks": "user-blocks-домик-в-деревне",
+    "roles": {
+      "en": "#712c1e",
+      "letter": "#164616",
+      "ipa": "#692d21",
+      "translation": "#3f4715",
+      "term": "#13444e",
+      "definition": "#3f435a",
+      "focus": "#301a9e",
+      "secondary": "#4f1c82",
+      "soft": "#1f4c36",
+      "heading": "#1c275f",
+      "ink": "#151828"
+    },
+    "callouts": {
+      "rule": [
+        60,
+        43,
+        171
+      ],
+      "example": [
+        122,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        159
+      ],
+      "tip": [
+        171,
+        43,
+        96
+      ],
+      "warning": [
+        171,
+        51,
+        43
+      ],
+      "question": [
+        171,
+        114,
+        43
+      ],
+      "practice": [
+        167,
+        171,
+        43
+      ],
+      "success": [
+        105,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        105
+      ],
+      "quote": [
+        43,
+        171,
+        167
+      ],
+      "abstract": [
+        43,
+        114,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e2dff6",
+      "example": "#eddff6",
+      "important": "#f6dff4",
+      "tip": "#f6dfe9",
+      "warning": "#f6e1df",
+      "question": "#f6ecdf",
+      "practice": "#f5f6df",
+      "success": "#eaf6df",
+      "info": "#dff6df",
+      "note": "#dff6ea",
+      "quote": "#dff6f5",
+      "abstract": "#dfecf6"
+    },
+    "calloutTexts": {
+      "rule": "#0a090e",
+      "example": "#0c090e",
+      "important": "#0e090e",
+      "tip": "#0e090b",
+      "warning": "#0e0909",
+      "question": "#0e0c09",
+      "practice": "#0e0e09",
+      "success": "#0c0e09",
+      "info": "#090e09",
+      "note": "#090e0c",
+      "quote": "#090e0e",
+      "abstract": "#090c0e"
+    },
+    "calloutBorders": {
+      "rule": "#4736b5",
+      "example": "#8436b5",
+      "important": "#b536a8",
+      "tip": "#b5366b",
+      "warning": "#b53e36",
+      "question": "#b57c36",
+      "practice": "#b0b536",
+      "success": "#73b536",
+      "info": "#36b536",
+      "note": "#36b573",
+      "quote": "#36b5b0",
+      "abstract": "#367cb5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-домик-в-деревне",
+    "name": "Домик в деревне — фон",
+    "label": "Домик в деревне — фон",
+    "group": "Бохо и Cottagecore",
+    "light": "radial-gradient(ellipse at 80% 10%, #eb9e8e 0%, transparent 50%), linear-gradient(115deg, #d2d6e9 20%, #aeb0df, #9088d7)",
+    "dark": "radial-gradient(ellipse at 80% 10%, #eb9e8e 0%, transparent 50%), linear-gradient(115deg, #d2d6e9 20%, #aeb0df, #9088d7)",
+    "textColor": "#151828",
+    "darkTextColor": "#151828",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-домик-в-деревне",
+    "name": "Домик в деревне — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Бохо и Cottagecore",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-скандинавский-фьорд",
+    "name": "Скандинавский фьорд",
+    "mood": "Культурные и этнические: настроение «Скандинавский фьорд»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Культурные и этнические",
+    "source": "user",
+    "swatches": [
+      "#8ea3c2",
+      "#657cbd",
+      "#a5272e",
+      "#070d18",
+      "#0b0e14",
+      "#090b35"
+    ],
+    "defaultBackground": "bg-custom-скандинавский-фьорд",
+    "defaultBlocks": "user-blocks-скандинавский-фьорд",
+    "roles": {
+      "en": "#1c0709",
+      "letter": "#050c04",
+      "ipa": "#170708",
+      "translation": "#0c0b03",
+      "term": "#041010",
+      "definition": "#0d0f12",
+      "focus": "#090b35",
+      "secondary": "#12092a",
+      "soft": "#040b06",
+      "heading": "#070d18",
+      "ink": "#0b0e14"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        54,
+        171
+      ],
+      "example": [
+        93,
+        43,
+        171
+      ],
+      "important": [
+        156,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        125
+      ],
+      "warning": [
+        171,
+        43,
+        63
+      ],
+      "question": [
+        171,
+        85,
+        43
+      ],
+      "practice": [
+        171,
+        147,
+        43
+      ],
+      "success": [
+        134,
+        171,
+        43
+      ],
+      "info": [
+        72,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        76
+      ],
+      "quote": [
+        43,
+        171,
+        138
+      ],
+      "abstract": [
+        43,
+        142,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe1f6",
+      "example": "#e8dff6",
+      "important": "#f3dff6",
+      "tip": "#f6dfee",
+      "warning": "#f6dfe3",
+      "question": "#f6e7df",
+      "practice": "#f6f2df",
+      "success": "#eff6df",
+      "info": "#e4f6df",
+      "note": "#dff6e5",
+      "quote": "#dff6f0",
+      "abstract": "#dff1f6"
+    },
+    "calloutTexts": {
+      "rule": "#090a0e",
+      "example": "#0b090e",
+      "important": "#0e090e",
+      "tip": "#0e090c",
+      "warning": "#0e090a",
+      "question": "#0e0b09",
+      "practice": "#0e0d09",
+      "success": "#0d0e09",
+      "info": "#0a0e09",
+      "note": "#090e0a",
+      "quote": "#090e0d",
+      "abstract": "#090d0e"
+    },
+    "calloutBorders": {
+      "rule": "#3641b5",
+      "example": "#6836b5",
+      "important": "#a536b5",
+      "tip": "#b53687",
+      "warning": "#b5364a",
+      "question": "#b55f36",
+      "practice": "#b59d36",
+      "success": "#8fb536",
+      "info": "#52b536",
+      "note": "#36b557",
+      "quote": "#36b594",
+      "abstract": "#3698b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-скандинавский-фьорд",
+    "name": "Скандинавский фьорд — фон",
+    "label": "Скандинавский фьорд — фон",
+    "group": "Культурные и этнические",
+    "light": "radial-gradient(circle at 60% 25%, #eb8e94 0%, transparent 35%), linear-gradient(190deg, #657cbd, #8ea3c2 40%, #4250b3)",
+    "dark": "radial-gradient(circle at 60% 25%, #eb8e94 0%, transparent 35%), linear-gradient(190deg, #657cbd, #8ea3c2 40%, #4250b3)",
+    "textColor": "#0b0e14",
+    "darkTextColor": "#0b0e14",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-скандинавский-фьорд",
+    "name": "Скандинавский фьорд — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Культурные и этнические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

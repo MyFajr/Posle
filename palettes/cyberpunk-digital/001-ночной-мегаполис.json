@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ночной-мегаполис",
+    "name": "Ночной мегаполис",
+    "mood": "Киберпанк и цифровой футуризм: настроение «Ночной мегаполис»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Киберпанк и цифровой футуризм",
+    "source": "user",
+    "swatches": [
+      "#13231d",
+      "#060e0c",
+      "#d774dc",
+      "#cdeadf",
+      "#eaf1ee",
+      "#87e8e3"
+    ],
+    "defaultBackground": "bg-custom-ночной-мегаполис",
+    "defaultBlocks": "user-blocks-ночной-мегаполис",
+    "roles": {
+      "en": "#d992dd",
+      "letter": "#d7c78e",
+      "ipa": "#e5b0e8",
+      "translation": "#df9a9e",
+      "term": "#aae7a6",
+      "definition": "#abc4bb",
+      "focus": "#87e8e3",
+      "secondary": "#95cee4",
+      "soft": "#d1deaf",
+      "heading": "#cdeadf",
+      "ink": "#eaf1ee"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        212,
+        203
+      ],
+      "example": [
+        104,
+        169,
+        212
+      ],
+      "important": [
+        104,
+        116,
+        212
+      ],
+      "tip": [
+        144,
+        104,
+        212
+      ],
+      "warning": [
+        196,
+        104,
+        212
+      ],
+      "question": [
+        212,
+        104,
+        176
+      ],
+      "practice": [
+        212,
+        104,
+        124
+      ],
+      "success": [
+        212,
+        136,
+        104
+      ],
+      "info": [
+        212,
+        189,
+        104
+      ],
+      "note": [
+        183,
+        212,
+        104
+      ],
+      "quote": [
+        131,
+        212,
+        104
+      ],
+      "abstract": [
+        104,
+        212,
+        129
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f423f",
+      "example": "#1f3442",
+      "important": "#1f2342",
+      "tip": "#2c1f42",
+      "warning": "#3d1f42",
+      "question": "#421f36",
+      "practice": "#421f25",
+      "success": "#42291f",
+      "info": "#423a1f",
+      "note": "#39421f",
+      "quote": "#28421f",
+      "abstract": "#1f4227"
+    },
+    "calloutTexts": {
+      "rule": "#061211",
+      "example": "#060d12",
+      "important": "#060712",
+      "tip": "#0a0612",
+      "warning": "#100612",
+      "question": "#12060e",
+      "practice": "#120608",
+      "success": "#120906",
+      "info": "#120f06",
+      "note": "#0f1206",
+      "quote": "#091206",
+      "abstract": "#061208"
+    },
+    "calloutBorders": {
+      "rule": "#5ec9c1",
+      "example": "#5e9fc9",
+      "important": "#5e6bc9",
+      "tip": "#865ec9",
+      "warning": "#b95ec9",
+      "question": "#c95ea6",
+      "practice": "#c95e72",
+      "success": "#c97e5e",
+      "info": "#c9b25e",
+      "note": "#adc95e",
+      "quote": "#79c95e",
+      "abstract": "#5ec977"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ночной-мегаполис",
+    "name": "Ночной мегаполис — фон",
+    "label": "Ночной мегаполис — фон",
+    "group": "Киберпанк и цифровой футуризм",
+    "light": "conic-gradient(from 45deg at 20% 80%, #060e0c 0%, #13231d 25%, #060e0c 50%, #13231d 75%, #060e0c 100%)",
+    "dark": "conic-gradient(from 45deg at 20% 80%, #060e0c 0%, #13231d 25%, #060e0c 50%, #13231d 75%, #060e0c 100%)",
+    "textColor": "#eaf1ee",
+    "darkTextColor": "#eaf1ee",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ночной-мегаполис",
+    "name": "Ночной мегаполис — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Киберпанк и цифровой футуризм",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
