@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-007-лавандовый-покой",
+    "name": "лавандовый покой",
+    "category": "Wellness и спа",
+    "source": "user",
+    "mood": "Спокойствие, восстановление и природные материалы",
+    "description": "ESDS v5 · природный минеральный градиент, спокойная глубина, контрастные семантические роли и мягко оформленные учебные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#1B1221",
+      "#472445",
+      "#53283B",
+      "#E87D8F",
+      "#C1CE7E",
+      "#3A7873"
+    ],
+    "defaultBackground": "bg-custom-007-лавандовый-покой",
+    "defaultBlocks": "user-blocks-007-лавандовый-покой",
+    "roles": {
+      "en": "#E87D8F",
+      "letter": "#E6D7B5",
+      "ipa": "#C1CE7E",
+      "translation": "#E6DCC9",
+      "term": "#E87D8F",
+      "definition": "#C1CE7E",
+      "focus": "#D48954",
+      "secondary": "#C1CE7E",
+      "soft": "#3A7873",
+      "heading": "#E6D7B5",
+      "ink": "#F4F1E7"
+    },
+    "callouts": {
+      "rule": [
+        155,
+        70,
+        216
+      ],
+      "example": [
+        216,
+        70,
+        201
+      ],
+      "important": [
+        216,
+        70,
+        126
+      ],
+      "tip": [
+        216,
+        89,
+        70
+      ],
+      "warning": [
+        216,
+        165,
+        70
+      ],
+      "question": [
+        191,
+        216,
+        70
+      ],
+      "practice": [
+        116,
+        216,
+        70
+      ],
+      "success": [
+        70,
+        216,
+        99
+      ],
+      "info": [
+        70,
+        216,
+        174
+      ],
+      "note": [
+        70,
+        182,
+        216
+      ],
+      "quote": [
+        70,
+        106,
+        216
+      ],
+      "abstract": [
+        109,
+        70,
+        216
+      ]
+    },
+    "calloutFills": {
+      "rule": "#2C183A",
+      "example": "#3A1837",
+      "important": "#3A1825",
+      "tip": "#3A1C18",
+      "warning": "#3A2E18",
+      "question": "#343A18",
+      "practice": "#233A18",
+      "success": "#183A1F",
+      "info": "#183A30",
+      "note": "#18323A",
+      "quote": "#18203A",
+      "abstract": "#21183A"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#9B46D8",
+      "example": "#D846C9",
+      "important": "#D8467E",
+      "tip": "#D85946",
+      "warning": "#D8A546",
+      "question": "#BFD846",
+      "practice": "#74D846",
+      "success": "#46D863",
+      "info": "#46D8AE",
+      "note": "#46B6D8",
+      "quote": "#466AD8",
+      "abstract": "#6D46D8"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-007-лавандовый-покой",
+    "name": "лавандовый покой — фон",
+    "label": "лавандовый покой — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(ellipse at 18% 22%, #53283B 0%, transparent 55%), linear-gradient(135deg, #1B1221, #472445 52%, #53283B)",
+    "dark": "radial-gradient(ellipse at 18% 22%, #53283B 0%, transparent 55%), linear-gradient(135deg, #1B1221, #472445 52%, #53283B)",
+    "textColor": "#F4F1E7",
+    "darkTextColor": "#F4F1E7",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-007-лавандовый-покой",
+    "name": "лавандовый покой — учебные блоки",
+    "description": "Натуральные контрастные поверхности с мягкими рамками.",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
