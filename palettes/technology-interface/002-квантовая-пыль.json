@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-002-квантовая-пыль",
+    "name": "квантовая пыль",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Цифровая глубина и спектральная энергия",
+    "description": "ESDS v5 · уникальный цифровой градиент, яркие спектральные акценты, контрастные семантические роли и карточки; фон закреплён независимо от темы устройства.",
+    "swatches": [
+      "#10172D",
+      "#241349",
+      "#7E167E",
+      "#F65ADC",
+      "#EA9253",
+      "#258D37"
+    ],
+    "defaultBackground": "bg-custom-002-квантовая-пыль",
+    "defaultBlocks": "user-blocks-002-квантовая-пыль",
+    "roles": {
+      "en": "#F65ADC",
+      "letter": "#BCBEF1",
+      "ipa": "#EA9253",
+      "translation": "#DCEBFF",
+      "term": "#F65ADC",
+      "definition": "#EA9253",
+      "focus": "#E64C8C",
+      "secondary": "#EA9253",
+      "soft": "#258D37",
+      "heading": "#BCBEF1",
+      "ink": "#F4F2FF"
+    },
+    "callouts": {
+      "rule": [
+        71,
+        109,
+        225
+      ],
+      "example": [
+        112,
+        71,
+        225
+      ],
+      "important": [
+        192,
+        71,
+        225
+      ],
+      "tip": [
+        225,
+        71,
+        179
+      ],
+      "warning": [
+        225,
+        71,
+        99
+      ],
+      "question": [
+        225,
+        122,
+        71
+      ],
+      "practice": [
+        225,
+        202,
+        71
+      ],
+      "success": [
+        168,
+        225,
+        71
+      ],
+      "info": [
+        89,
+        225,
+        71
+      ],
+      "note": [
+        71,
+        225,
+        132
+      ],
+      "quote": [
+        71,
+        225,
+        212
+      ],
+      "abstract": [
+        71,
+        158,
+        225
+      ]
+    },
+    "calloutFills": {
+      "rule": "#141F43",
+      "example": "#201443",
+      "important": "#391443",
+      "tip": "#431435",
+      "warning": "#43141C",
+      "question": "#432314",
+      "practice": "#433C14",
+      "success": "#324314",
+      "info": "#194314",
+      "note": "#144327",
+      "quote": "#14433F",
+      "abstract": "#142F43"
+    },
+    "calloutTexts": {
+      "rule": "#F7F9FF",
+      "example": "#F7F9FF",
+      "important": "#F7F9FF",
+      "tip": "#F7F9FF",
+      "warning": "#F7F9FF",
+      "question": "#F7F9FF",
+      "practice": "#F7F9FF",
+      "success": "#F7F9FF",
+      "info": "#F7F9FF",
+      "note": "#F7F9FF",
+      "quote": "#F7F9FF",
+      "abstract": "#F7F9FF"
+    },
+    "calloutBorders": {
+      "rule": "#476DE1",
+      "example": "#7047E1",
+      "important": "#C047E1",
+      "tip": "#E147B3",
+      "warning": "#E14763",
+      "question": "#E17A47",
+      "practice": "#E1CA47",
+      "success": "#A8E147",
+      "info": "#59E147",
+      "note": "#47E184",
+      "quote": "#47E1D4",
+      "abstract": "#479EE1"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-002-квантовая-пыль",
+    "name": "квантовая пыль — фон",
+    "label": "квантовая пыль — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "conic-gradient(from 30deg at 70% 40%, #7E167E, #241349, #10172D, #7E167E)",
+    "dark": "conic-gradient(from 30deg at 70% 40%, #7E167E, #241349, #10172D, #7E167E)",
+    "textColor": "#F4F2FF",
+    "darkTextColor": "#F4F2FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-002-квантовая-пыль",
+    "name": "квантовая пыль — учебные блоки",
+    "description": "Контрастные цифровые поверхности и выразительные рамки.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
