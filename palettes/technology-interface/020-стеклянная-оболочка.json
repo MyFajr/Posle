@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface--------------------",
+    "name": "Стеклянная оболочка",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Полупрозрачные ледяные слои, стеклянный блик и глубокий синий",
+    "description": "Авторская технологическая палитра «Стеклянная оболочка». Полупрозрачные ледяные слои, стеклянный блик и глубокий синий. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#D9F5FF",
+      "#C4E9FF",
+      "#C8FFF0",
+      "#D8FFF7",
+      "#7BD2FF"
+    ],
+    "defaultBackground": "bg-custom-tech--------------------",
+    "defaultBlocks": "user-blocks-tech--------------------",
+    "roles": {
+      "en": "#D9F5FF",
+      "letter": "#D9F5FF",
+      "ipa": "#C4E9FF",
+      "translation": "#C8FFF0",
+      "term": "#D8FFF7",
+      "definition": "#CFF2FF",
+      "focus": "#E8FAFF",
+      "secondary": "#E6FFF3",
+      "soft": "#CDEFFF",
+      "heading": "#E0F8FF",
+      "ink": "#F4FCFF"
+    },
+    "callouts": {
+      "rule": [
+        103,
+        197,
+        249
+      ],
+      "example": [
+        114,
+        208,
+        255
+      ],
+      "important": [
+        125,
+        219,
+        255
+      ],
+      "tip": [
+        136,
+        230,
+        241
+      ],
+      "warning": [
+        106,
+        200,
+        252
+      ],
+      "question": [
+        117,
+        211,
+        255
+      ],
+      "practice": [
+        128,
+        222,
+        255
+      ],
+      "success": [
+        139,
+        192,
+        244
+      ],
+      "info": [
+        109,
+        203,
+        255
+      ],
+      "note": [
+        120,
+        214,
+        255
+      ],
+      "quote": [
+        131,
+        225,
+        236
+      ],
+      "abstract": [
+        142,
+        195,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        19,
+        35,
+        45
+      ],
+      "example": [
+        21,
+        37,
+        46
+      ],
+      "important": [
+        23,
+        39,
+        46
+      ],
+      "tip": [
+        24,
+        41,
+        43
+      ],
+      "warning": [
+        19,
+        36,
+        45
+      ],
+      "question": [
+        21,
+        38,
+        46
+      ],
+      "practice": [
+        23,
+        40,
+        46
+      ],
+      "success": [
+        25,
+        35,
+        44
+      ],
+      "info": [
+        20,
+        37,
+        46
+      ],
+      "note": [
+        22,
+        39,
+        46
+      ],
+      "quote": [
+        24,
+        41,
+        42
+      ],
+      "abstract": [
+        26,
+        35,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        103,
+        197,
+        249
+      ],
+      "example": [
+        114,
+        208,
+        255
+      ],
+      "important": [
+        125,
+        219,
+        255
+      ],
+      "tip": [
+        136,
+        230,
+        241
+      ],
+      "warning": [
+        106,
+        200,
+        252
+      ],
+      "question": [
+        117,
+        211,
+        255
+      ],
+      "practice": [
+        128,
+        222,
+        255
+      ],
+      "success": [
+        139,
+        192,
+        244
+      ],
+      "info": [
+        109,
+        203,
+        255
+      ],
+      "note": [
+        120,
+        214,
+        255
+      ],
+      "quote": [
+        131,
+        225,
+        236
+      ],
+      "abstract": [
+        142,
+        195,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech--------------------",
+    "name": "Стеклянная оболочка — фон",
+    "label": "Стеклянная оболочка — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 70% 12%, #274F76 0%, transparent 43%), linear-gradient(135deg, #081421, #18334B 55%, #0A1B2A)",
+    "dark": "radial-gradient(circle at 70% 12%, #274F76 0%, transparent 43%), linear-gradient(135deg, #081421, #18334B 55%, #0A1B2A)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech--------------------",
+    "name": "Стеклянная оболочка — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Стеклянная оболочка",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
