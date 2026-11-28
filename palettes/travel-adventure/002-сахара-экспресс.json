@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure----------------",
+    "name": "Сахара: экспресс",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Песчаные дюны, золотой ветер и сухой закат",
+    "description": "Авторская палитра путешествий «Сахара: экспресс». Песчаные дюны, золотой ветер и сухой закат. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFF0D4",
+      "#FFE0B2",
+      "#FFE8D4",
+      "#FFF0DE",
+      "#F2B96E"
+    ],
+    "defaultBackground": "bg-custom-travel----------------",
+    "defaultBlocks": "user-blocks-travel----------------",
+    "roles": {
+      "en": "#FFF0D4",
+      "letter": "#FFF0D4",
+      "ipa": "#FFE0B2",
+      "translation": "#FFE8D4",
+      "term": "#FFF0DE",
+      "definition": "#FBE8CA",
+      "focus": "#FFF4E4",
+      "secondary": "#FFF1D4",
+      "soft": "#FFE7D0",
+      "heading": "#FFF1DF",
+      "ink": "#FFF8E9"
+    },
+    "callouts": {
+      "rule": [
+        222,
+        172,
+        104
+      ],
+      "example": [
+        233,
+        183,
+        115
+      ],
+      "important": [
+        244,
+        194,
+        126
+      ],
+      "tip": [
+        255,
+        205,
+        96
+      ],
+      "warning": [
+        225,
+        175,
+        107
+      ],
+      "question": [
+        236,
+        186,
+        118
+      ],
+      "practice": [
+        247,
+        197,
+        129
+      ],
+      "success": [
+        255,
+        167,
+        99
+      ],
+      "info": [
+        228,
+        178,
+        110
+      ],
+      "note": [
+        239,
+        189,
+        121
+      ],
+      "quote": [
+        250,
+        200,
+        91
+      ],
+      "abstract": [
+        255,
+        170,
+        102
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        40,
+        31,
+        19
+      ],
+      "example": [
+        42,
+        33,
+        21
+      ],
+      "important": [
+        44,
+        35,
+        23
+      ],
+      "tip": [
+        46,
+        37,
+        17
+      ],
+      "warning": [
+        41,
+        32,
+        19
+      ],
+      "question": [
+        42,
+        33,
+        21
+      ],
+      "practice": [
+        44,
+        35,
+        23
+      ],
+      "success": [
+        46,
+        30,
+        18
+      ],
+      "info": [
+        41,
+        32,
+        20
+      ],
+      "note": [
+        43,
+        34,
+        22
+      ],
+      "quote": [
+        45,
+        36,
+        16
+      ],
+      "abstract": [
+        46,
+        31,
+        18
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        222,
+        172,
+        104
+      ],
+      "example": [
+        233,
+        183,
+        115
+      ],
+      "important": [
+        244,
+        194,
+        126
+      ],
+      "tip": [
+        255,
+        205,
+        96
+      ],
+      "warning": [
+        225,
+        175,
+        107
+      ],
+      "question": [
+        236,
+        186,
+        118
+      ],
+      "practice": [
+        247,
+        197,
+        129
+      ],
+      "success": [
+        255,
+        167,
+        99
+      ],
+      "info": [
+        228,
+        178,
+        110
+      ],
+      "note": [
+        239,
+        189,
+        121
+      ],
+      "quote": [
+        250,
+        200,
+        91
+      ],
+      "abstract": [
+        255,
+        170,
+        102
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel----------------",
+    "name": "Сахара: экспресс — фон",
+    "label": "Сахара: экспресс — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 75% 20%, #8A4F24 0%, transparent 44%), linear-gradient(135deg, #321D12, #68401F 55%, #3A2414)",
+    "dark": "radial-gradient(circle at 75% 20%, #8A4F24 0%, transparent 44%), linear-gradient(135deg, #321D12, #68401F 55%, #3A2414)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel----------------",
+    "name": "Сахара: экспресс — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Сахара: экспресс",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
