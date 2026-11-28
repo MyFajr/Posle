@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "music-nightlife----------------",
+    "name": "Электро-розовый",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "mood": "Розовая клубная волна, яркий неон и ночная фуксия",
+    "description": "Авторская музыкальная палитра «Электро-розовый». Розовая клубная волна, яркий неон и ночная фуксия. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFE4F4",
+      "#FFD3EA",
+      "#D9D9FF",
+      "#FFE0F0",
+      "#FF98D9"
+    ],
+    "defaultBackground": "bg-custom-music----------------",
+    "defaultBlocks": "user-blocks-music----------------",
+    "roles": {
+      "en": "#FFE4F4",
+      "letter": "#FFE4F4",
+      "ipa": "#FFD3EA",
+      "translation": "#D9D9FF",
+      "term": "#FFE0F0",
+      "definition": "#F8E4FF",
+      "focus": "#FFF0F8",
+      "secondary": "#FFE8FA",
+      "soft": "#E6DFFF",
+      "heading": "#FCE8F7",
+      "ink": "#FFF5FA"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        139,
+        211
+      ],
+      "example": [
+        246,
+        150,
+        222
+      ],
+      "important": [
+        255,
+        161,
+        233
+      ],
+      "tip": [
+        255,
+        172,
+        203
+      ],
+      "warning": [
+        238,
+        142,
+        214
+      ],
+      "question": [
+        249,
+        153,
+        225
+      ],
+      "practice": [
+        255,
+        164,
+        236
+      ],
+      "success": [
+        255,
+        134,
+        206
+      ],
+      "info": [
+        241,
+        145,
+        217
+      ],
+      "note": [
+        252,
+        156,
+        228
+      ],
+      "quote": [
+        255,
+        167,
+        198
+      ],
+      "abstract": [
+        255,
+        137,
+        209
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        25,
+        38
+      ],
+      "example": [
+        44,
+        27,
+        40
+      ],
+      "important": [
+        46,
+        29,
+        42
+      ],
+      "tip": [
+        46,
+        31,
+        37
+      ],
+      "warning": [
+        43,
+        26,
+        39
+      ],
+      "question": [
+        45,
+        28,
+        41
+      ],
+      "practice": [
+        46,
+        30,
+        42
+      ],
+      "success": [
+        46,
+        24,
+        37
+      ],
+      "info": [
+        43,
+        26,
+        39
+      ],
+      "note": [
+        45,
+        28,
+        41
+      ],
+      "quote": [
+        46,
+        30,
+        36
+      ],
+      "abstract": [
+        46,
+        25,
+        38
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        139,
+        211
+      ],
+      "example": [
+        246,
+        150,
+        222
+      ],
+      "important": [
+        255,
+        161,
+        233
+      ],
+      "tip": [
+        255,
+        172,
+        203
+      ],
+      "warning": [
+        238,
+        142,
+        214
+      ],
+      "question": [
+        249,
+        153,
+        225
+      ],
+      "practice": [
+        255,
+        164,
+        236
+      ],
+      "success": [
+        255,
+        134,
+        206
+      ],
+      "info": [
+        241,
+        145,
+        217
+      ],
+      "note": [
+        252,
+        156,
+        228
+      ],
+      "quote": [
+        255,
+        167,
+        198
+      ],
+      "abstract": [
+        255,
+        137,
+        209
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-music----------------",
+    "name": "Электро-розовый — фон",
+    "label": "Электро-розовый — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 20% 20%, #742B61 0%, transparent 44%), linear-gradient(135deg, #170A18, #38172F 56%, #1D0D20)",
+    "dark": "radial-gradient(circle at 20% 20%, #742B61 0%, transparent 44%), linear-gradient(135deg, #170A18, #38172F 56%, #1D0D20)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-music----------------",
+    "name": "Электро-розовый — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Электро-розовый",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
