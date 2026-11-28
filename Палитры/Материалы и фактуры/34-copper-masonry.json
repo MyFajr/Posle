@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-34-copper-masonry",
     "name": "Copper Masonry — Медный кладка",
-    "mood": "Материалы и фактуры: Медный кладка. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Медный кладка. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Copper Masonry — Медный кладка — фон",
     "label": "Copper Masonry — Медный кладка — фон",
     "group": "Материалы и фактуры",
-    "light": "radial-gradient(ellipse at 50% 50%, #2F203C 0%, #171127 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #2F203C 0%, #171127 55%, #05060A 100%)",
+    "light": "linear-gradient(84deg, #171127 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #2F3D7F 0%, transparent 60%)",
+    "dark": "linear-gradient(84deg, #171127 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #2F3D7F 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

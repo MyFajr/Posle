@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-27-stone-canvas",
     "name": "Stone Canvas — Каменный холст",
-    "mood": "Материалы и фактуры: Каменный холст. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Каменный холст. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Stone Canvas — Каменный холст — фон",
     "label": "Stone Canvas — Каменный холст — фон",
     "group": "Материалы и фактуры",
-    "light": "linear-gradient(0deg, #20273C 0%, #20273C 55%, #111D27 55%, #111D27 100%), radial-gradient(ellipse at 50% 55%, #2F7F7F 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #20273C 0%, #20273C 55%, #111D27 55%, #111D27 100%), radial-gradient(ellipse at 50% 55%, #2F7F7F 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #284C52 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #2F7F7F 0%, transparent 55%), linear-gradient(238deg, #20273C 0%, #111D27 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #284C52 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #2F7F7F 0%, transparent 55%), linear-gradient(238deg, #20273C 0%, #111D27 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-26-oak-canvas",
     "name": "Oak Canvas — Дубовый холст",
-    "mood": "Материалы и фактуры: Дубовый холст. Градиентный фон с эффектом «soft-mesh».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Дубовый холст. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Oak Canvas — Дубовый холст — фон",
     "label": "Oak Canvas — Дубовый холст — фон",
     "group": "Материалы и фактуры",
-    "light": "radial-gradient(circle at 20% 30%, #BBDDDD 0%, transparent 40%), radial-gradient(circle at 75% 70%, #A6DED7 0%, transparent 45%), linear-gradient(215deg, #EAF1F6 0%, #D1D9E6 100%)",
-    "dark": "radial-gradient(circle at 20% 30%, #BBDDDD 0%, transparent 40%), radial-gradient(circle at 75% 70%, #A6DED7 0%, transparent 45%), linear-gradient(215deg, #EAF1F6 0%, #D1D9E6 100%)",
+    "light": "linear-gradient(0deg, #EAF1F6 0%, #EAF1F6 55%, #D1D9E6 55%, #D1D9E6 100%), radial-gradient(ellipse at 50% 55%, #A6DED7 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #EAF1F6 0%, #EAF1F6 55%, #D1D9E6 55%, #D1D9E6 100%), radial-gradient(ellipse at 50% 55%, #A6DED7 0%, transparent 45%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

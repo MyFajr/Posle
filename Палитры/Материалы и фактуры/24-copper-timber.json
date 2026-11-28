@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-24-copper-timber",
     "name": "Copper Timber — Медный лес",
-    "mood": "Материалы и фактуры: Медный лес. Градиентный фон с эффектом «light-shaft».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Медный лес. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Copper Timber — Медный лес — фон",
     "label": "Copper Timber — Медный лес — фон",
     "group": "Материалы и фактуры",
-    "light": "linear-gradient(160deg, transparent 0%, #2F7F63 30%, transparent 42%), linear-gradient(169deg, #20313C 0%, #112427 100%)",
-    "dark": "linear-gradient(160deg, transparent 0%, #2F7F63 30%, transparent 42%), linear-gradient(169deg, #20313C 0%, #112427 100%)",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #112427 41%, #20313C 100%), radial-gradient(ellipse at 50% 45%, #2F7F63 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #112427 41%, #20313C 100%), radial-gradient(ellipse at 50% 45%, #2F7F63 0%, transparent 38%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

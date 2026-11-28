@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-19-copper-forge",
     "name": "Copper Forge — Медный горн",
-    "mood": "Материалы и фактуры: Медный горн. Градиентный фон с эффектом «aurora».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Медный горн. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Copper Forge — Медный горн — фон",
     "label": "Copper Forge — Медный горн — фон",
     "group": "Материалы и фактуры",
-    "light": "radial-gradient(ellipse at 50% 0%, #2F7F34 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #285231 0%, transparent 55%), linear-gradient(180deg, #203C36 0%, #11271D 100%)",
-    "dark": "radial-gradient(ellipse at 50% 0%, #2F7F34 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #285231 0%, transparent 55%), linear-gradient(180deg, #203C36 0%, #11271D 100%)",
+    "light": "radial-gradient(ellipse at 50% 50%, #203C36 0%, #11271D 55%, #05060a 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #203C36 0%, #11271D 55%, #05060a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

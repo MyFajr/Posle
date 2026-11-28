@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-35-slate-masonry",
     "name": "Slate Masonry — Сланцевый кладка",
-    "mood": "Материалы и фактуры: Сланцевый кладка. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Сланцевый кладка. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Slate Masonry — Сланцевый кладка — фон",
     "label": "Slate Masonry — Сланцевый кладка — фон",
     "group": "Материалы и фактуры",
-    "light": "repeating-linear-gradient(107deg, #1A1127 0px, #1A1127 26px, #32203C 26px, #32203C 52px), linear-gradient(62deg, #2F347F 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(107deg, #1A1127 0px, #1A1127 26px, #32203C 26px, #32203C 52px), linear-gradient(62deg, #2F347F 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #32203C 0%, #1A1127 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #32203C 0%, #1A1127 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

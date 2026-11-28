@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-25-slate-timber",
     "name": "Slate Timber — Сланцевый лес",
-    "mood": "Материалы и фактуры: Сланцевый лес. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Сланцевый лес. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Slate Timber — Сланцевый лес — фон",
     "label": "Slate Timber — Сланцевый лес — фон",
     "group": "Материалы и фактуры",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #112227 41%, #202E3C 100%), radial-gradient(ellipse at 50% 45%, #2F7F6C 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #112227 41%, #202E3C 100%), radial-gradient(ellipse at 50% 45%, #2F7F6C 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #28524E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #2F7F6C 0%, transparent 45%), linear-gradient(192deg, #202E3C 0%, #112227 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #28524E 0%, transparent 40%), radial-gradient(circle at 75% 70%, #2F7F6C 0%, transparent 45%), linear-gradient(192deg, #202E3C 0%, #112227 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
