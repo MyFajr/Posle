@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-цифровая-лаванда",
+    "name": "Цифровая лаванда",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Лавандовый интерфейс, мягкие фиолетовые свечения и спокойная глубина",
+    "description": "Авторская технологическая палитра «Цифровая лаванда». Лавандовый интерфейс, мягкие фиолетовые свечения и спокойная глубина. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#F0E3FF",
+      "#E1D0FF",
+      "#DDD8FF",
+      "#F0DFFF",
+      "#C39AFF"
+    ],
+    "defaultBackground": "bg-custom-tech-цифровая-лаванда",
+    "defaultBlocks": "user-blocks-tech-цифровая-лаванда",
+    "roles": {
+      "en": "#F0E3FF",
+      "letter": "#F0E3FF",
+      "ipa": "#E1D0FF",
+      "translation": "#DDD8FF",
+      "term": "#F0DFFF",
+      "definition": "#E7E1FF",
+      "focus": "#F3EDFF",
+      "secondary": "#FFE7FA",
+      "soft": "#DFD9FF",
+      "heading": "#F0E7FF",
+      "ink": "#F8F3FF"
+    },
+    "callouts": {
+      "rule": [
+        175,
+        141,
+        249
+      ],
+      "example": [
+        186,
+        152,
+        255
+      ],
+      "important": [
+        197,
+        163,
+        255
+      ],
+      "tip": [
+        208,
+        174,
+        241
+      ],
+      "warning": [
+        178,
+        144,
+        252
+      ],
+      "question": [
+        189,
+        155,
+        255
+      ],
+      "practice": [
+        200,
+        166,
+        255
+      ],
+      "success": [
+        211,
+        136,
+        244
+      ],
+      "info": [
+        181,
+        147,
+        255
+      ],
+      "note": [
+        192,
+        158,
+        255
+      ],
+      "quote": [
+        203,
+        169,
+        236
+      ],
+      "abstract": [
+        214,
+        139,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        32,
+        25,
+        45
+      ],
+      "example": [
+        33,
+        27,
+        46
+      ],
+      "important": [
+        35,
+        29,
+        46
+      ],
+      "tip": [
+        37,
+        31,
+        43
+      ],
+      "warning": [
+        32,
+        26,
+        45
+      ],
+      "question": [
+        34,
+        28,
+        46
+      ],
+      "practice": [
+        36,
+        30,
+        46
+      ],
+      "success": [
+        38,
+        24,
+        44
+      ],
+      "info": [
+        33,
+        26,
+        46
+      ],
+      "note": [
+        35,
+        28,
+        46
+      ],
+      "quote": [
+        37,
+        30,
+        42
+      ],
+      "abstract": [
+        39,
+        25,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        175,
+        141,
+        249
+      ],
+      "example": [
+        186,
+        152,
+        255
+      ],
+      "important": [
+        197,
+        163,
+        255
+      ],
+      "tip": [
+        208,
+        174,
+        241
+      ],
+      "warning": [
+        178,
+        144,
+        252
+      ],
+      "question": [
+        189,
+        155,
+        255
+      ],
+      "practice": [
+        200,
+        166,
+        255
+      ],
+      "success": [
+        211,
+        136,
+        244
+      ],
+      "info": [
+        181,
+        147,
+        255
+      ],
+      "note": [
+        192,
+        158,
+        255
+      ],
+      "quote": [
+        203,
+        169,
+        236
+      ],
+      "abstract": [
+        214,
+        139,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-цифровая-лаванда",
+    "name": "Цифровая лаванда — фон",
+    "label": "Цифровая лаванда — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 18% 18%, #452B72 0%, transparent 43%), linear-gradient(135deg, #100B22, #25163D 55%, #130D28)",
+    "dark": "radial-gradient(circle at 18% 18%, #452B72 0%, transparent 43%), linear-gradient(135deg, #100B22, #25163D 55%, #130D28)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-цифровая-лаванда",
+    "name": "Цифровая лаванда — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Цифровая лаванда",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
