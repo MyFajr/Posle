@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-007-синтетический-лед",
+    "name": "синтетический лед",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Цифровая глубина и спектральная энергия",
+    "description": "ESDS v5 · уникальный цифровой градиент, яркие спектральные акценты, контрастные семантические роли и карточки; фон закреплён независимо от темы устройства.",
+    "swatches": [
+      "#0C1E22",
+      "#152551",
+      "#38136C",
+      "#B55AF6",
+      "#EA536C",
+      "#518D25"
+    ],
+    "defaultBackground": "bg-custom-007-синтетический-лед",
+    "defaultBlocks": "user-blocks-007-синтетический-лед",
+    "roles": {
+      "en": "#B55AF6",
+      "letter": "#BCDDF1",
+      "ipa": "#EA536C",
+      "translation": "#DCEBFF",
+      "term": "#B55AF6",
+      "definition": "#EA536C",
+      "focus": "#E64CE6",
+      "secondary": "#EA536C",
+      "soft": "#518D25",
+      "heading": "#BCDDF1",
+      "ink": "#F4F2FF"
+    },
+    "callouts": {
+      "rule": [
+        71,
+        199,
+        225
+      ],
+      "example": [
+        71,
+        120,
+        225
+      ],
+      "important": [
+        102,
+        71,
+        225
+      ],
+      "tip": [
+        181,
+        71,
+        225
+      ],
+      "warning": [
+        225,
+        71,
+        189
+      ],
+      "question": [
+        225,
+        71,
+        109
+      ],
+      "practice": [
+        225,
+        112,
+        71
+      ],
+      "success": [
+        225,
+        192,
+        71
+      ],
+      "info": [
+        179,
+        225,
+        71
+      ],
+      "note": [
+        99,
+        225,
+        71
+      ],
+      "quote": [
+        71,
+        225,
+        122
+      ],
+      "abstract": [
+        71,
+        225,
+        202
+      ]
+    },
+    "calloutFills": {
+      "rule": "#143B43",
+      "example": "#142343",
+      "important": "#1D1443",
+      "tip": "#361443",
+      "warning": "#431438",
+      "question": "#43141F",
+      "practice": "#432014",
+      "success": "#433914",
+      "info": "#354314",
+      "note": "#1C4314",
+      "quote": "#144323",
+      "abstract": "#14433C"
+    },
+    "calloutTexts": {
+      "rule": "#F7F9FF",
+      "example": "#F7F9FF",
+      "important": "#F7F9FF",
+      "tip": "#F7F9FF",
+      "warning": "#F7F9FF",
+      "question": "#F7F9FF",
+      "practice": "#F7F9FF",
+      "success": "#F7F9FF",
+      "info": "#F7F9FF",
+      "note": "#F7F9FF",
+      "quote": "#F7F9FF",
+      "abstract": "#F7F9FF"
+    },
+    "calloutBorders": {
+      "rule": "#47C7E1",
+      "example": "#4778E1",
+      "important": "#6647E1",
+      "tip": "#B547E1",
+      "warning": "#E147BD",
+      "question": "#E1476D",
+      "practice": "#E17047",
+      "success": "#E1C047",
+      "info": "#B3E147",
+      "note": "#63E147",
+      "quote": "#47E17A",
+      "abstract": "#47E1CA"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-007-синтетический-лед",
+    "name": "синтетический лед — фон",
+    "label": "синтетический лед — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 22% 18%, #38136C 0%, transparent 48%), linear-gradient(135deg, #0C1E22, #152551 58%, #38136C)",
+    "dark": "radial-gradient(circle at 22% 18%, #38136C 0%, transparent 48%), linear-gradient(135deg, #0C1E22, #152551 58%, #38136C)",
+    "textColor": "#F4F2FF",
+    "darkTextColor": "#F4F2FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-007-синтетический-лед",
+    "name": "синтетический лед — учебные блоки",
+    "description": "Контрастные цифровые поверхности и выразительные рамки.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
