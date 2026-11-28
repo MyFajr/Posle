@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-------------------",
+    "id": "technology-interface-magnetic-anomaly",
     "name": "Магнитная аномалия",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#FFD7E8",
       "#FF9C73"
     ],
-    "defaultBackground": "bg-custom-tech-------------------",
-    "defaultBlocks": "user-blocks-tech-------------------",
+    "defaultBackground": "bg-custom-tech-magnetic-anomaly",
+    "defaultBlocks": "user-blocks-tech-magnetic-anomaly",
     "roles": {
       "en": "#FFE2C9",
       "letter": "#FFE2C9",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-------------------",
+    "id": "bg-custom-tech-magnetic-anomaly",
     "name": "Магнитная аномалия — фон",
     "label": "Магнитная аномалия — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-------------------",
+    "id": "user-blocks-tech-magnetic-anomaly",
     "name": "Магнитная аномалия — блоки",
     "description": "Совместимый с ESDS стиль блоков для Магнитная аномалия",
     "category": "Технологические и интерфейсные",
