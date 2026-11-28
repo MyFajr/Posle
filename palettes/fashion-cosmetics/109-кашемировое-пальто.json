@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-кашемировое-пальто",
+    "name": "Кашемировое пальто",
+    "mood": "Мода и косметика: настроение «Кашемировое пальто»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Мода и косметика",
+    "source": "user",
+    "swatches": [
+      "#d1e5d4",
+      "#addbbb",
+      "#6627a5",
+      "#1c5f27",
+      "#152819",
+      "#0f5c36"
+    ],
+    "defaultBackground": "bg-custom-кашемировое-пальто",
+    "defaultBlocks": "user-blocks-кашемировое-пальто",
+    "roles": {
+      "en": "#572489",
+      "letter": "#744025",
+      "ipa": "#5c2c8c",
+      "translation": "#77224c",
+      "term": "#385a16",
+      "definition": "#3f5a43",
+      "focus": "#0f5c36",
+      "secondary": "#145c50",
+      "soft": "#625828",
+      "heading": "#1c5f27",
+      "ink": "#152819"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        103
+      ],
+      "example": [
+        43,
+        171,
+        165
+      ],
+      "important": [
+        43,
+        115,
+        171
+      ],
+      "tip": [
+        43,
+        53,
+        171
+      ],
+      "warning": [
+        95,
+        43,
+        171
+      ],
+      "question": [
+        157,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        124
+      ],
+      "success": [
+        171,
+        43,
+        62
+      ],
+      "info": [
+        171,
+        86,
+        43
+      ],
+      "note": [
+        171,
+        148,
+        43
+      ],
+      "quote": [
+        132,
+        171,
+        43
+      ],
+      "abstract": [
+        70,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6ea",
+      "example": "#dff6f5",
+      "important": "#dfecf6",
+      "tip": "#dfe1f6",
+      "warning": "#e8dff6",
+      "question": "#f3dff6",
+      "practice": "#f6dfee",
+      "success": "#f6dfe3",
+      "info": "#f6e7df",
+      "note": "#f6f2df",
+      "quote": "#eff6df",
+      "abstract": "#e4f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0c",
+      "example": "#090e0e",
+      "important": "#090c0e",
+      "tip": "#090a0e",
+      "warning": "#0b090e",
+      "question": "#0e090e",
+      "practice": "#0e090c",
+      "success": "#0e090a",
+      "info": "#0e0b09",
+      "note": "#0e0d09",
+      "quote": "#0d0e09",
+      "abstract": "#0a0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b571",
+      "example": "#36b5af",
+      "important": "#367db5",
+      "tip": "#3640b5",
+      "warning": "#6936b5",
+      "question": "#a636b5",
+      "practice": "#b53686",
+      "success": "#b53649",
+      "info": "#b56136",
+      "note": "#b59e36",
+      "quote": "#8eb536",
+      "abstract": "#51b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-кашемировое-пальто",
+    "name": "Кашемировое пальто — фон",
+    "label": "Кашемировое пальто — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(circle at 30% 15%, #bd8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7a888 0%, transparent 45%), linear-gradient(135deg, #d1e5d4, #89d2a9)",
+    "dark": "radial-gradient(circle at 30% 15%, #bd8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7a888 0%, transparent 45%), linear-gradient(135deg, #d1e5d4, #89d2a9)",
+    "textColor": "#152819",
+    "darkTextColor": "#152819",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-кашемировое-пальто",
+    "name": "Кашемировое пальто — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

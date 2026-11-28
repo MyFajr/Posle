@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-крафт-бумага",
+    "name": "Крафт-бумага",
+    "mood": "Материалы и фактуры: настроение «Крафт-бумага»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "swatches": [
+      "#a09fc2",
+      "#8379ba",
+      "#a55327",
+      "#12113b",
+      "#161528",
+      "#180935"
+    ],
+    "defaultBackground": "bg-custom-крафт-бумага",
+    "defaultBlocks": "user-blocks-крафт-бумага",
+    "roles": {
+      "en": "#1c0f07",
+      "letter": "#07170a",
+      "ipa": "#23130b",
+      "translation": "#121807",
+      "term": "#07151d",
+      "definition": "#13131b",
+      "focus": "#180935",
+      "secondary": "#1f092a",
+      "soft": "#091612",
+      "heading": "#12113b",
+      "ink": "#161528"
+    },
+    "callouts": {
+      "rule": [
+        84,
+        43,
+        171
+      ],
+      "example": [
+        146,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        135
+      ],
+      "tip": [
+        171,
+        43,
+        73
+      ],
+      "warning": [
+        171,
+        75,
+        43
+      ],
+      "question": [
+        171,
+        137,
+        43
+      ],
+      "practice": [
+        144,
+        171,
+        43
+      ],
+      "success": [
+        81,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        66
+      ],
+      "note": [
+        43,
+        171,
+        129
+      ],
+      "quote": [
+        43,
+        152,
+        171
+      ],
+      "abstract": [
+        43,
+        90,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e6dff6",
+      "example": "#f1dff6",
+      "important": "#f6dff0",
+      "tip": "#f6dfe5",
+      "warning": "#f6e5df",
+      "question": "#f6f0df",
+      "practice": "#f1f6df",
+      "success": "#e6f6df",
+      "info": "#dff6e3",
+      "note": "#dff6ee",
+      "quote": "#dff3f6",
+      "abstract": "#dfe8f6"
+    },
+    "calloutTexts": {
+      "rule": "#0b090e",
+      "example": "#0d090e",
+      "important": "#0e090d",
+      "tip": "#0e090a",
+      "warning": "#0e0a09",
+      "question": "#0e0d09",
+      "practice": "#0d0e09",
+      "success": "#0b0e09",
+      "info": "#090e0a",
+      "note": "#090e0d",
+      "quote": "#090e0e",
+      "abstract": "#090b0e"
+    },
+    "calloutBorders": {
+      "rule": "#5e36b5",
+      "example": "#9b36b5",
+      "important": "#b53691",
+      "tip": "#b53654",
+      "warning": "#b55636",
+      "question": "#b59336",
+      "practice": "#99b536",
+      "success": "#5cb536",
+      "info": "#36b54d",
+      "note": "#36b58a",
+      "quote": "#36a2b5",
+      "abstract": "#3664b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-крафт-бумага",
+    "name": "Крафт-бумага — фон",
+    "label": "Крафт-бумага — фон",
+    "group": "Материалы и фактуры",
+    "light": "radial-gradient(ellipse at 15% 85%, #88e79a 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #8379ba 0%, transparent 30%), linear-gradient(140deg, #a09fc2, #6e53b2)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #88e79a 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #8379ba 0%, transparent 30%), linear-gradient(140deg, #a09fc2, #6e53b2)",
+    "textColor": "#161528",
+    "darkTextColor": "#161528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-крафт-бумага",
+    "name": "Крафт-бумага — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-шеврон",
+    "name": "Шеврон",
+    "mood": "Автомобильные и гоночные: настроение «Шеврон»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Автомобильные и гоночные",
+    "source": "user",
+    "swatches": [
+      "#a09754",
+      "#8a8c3a",
+      "#74c6dc",
+      "#1d1b0c",
+      "#1c1a12",
+      "#151a05"
+    ],
+    "defaultBackground": "bg-custom-шеврон",
+    "defaultBlocks": "user-blocks-шеврон",
+    "roles": {
+      "en": "#0b1e23",
+      "letter": "#31112f",
+      "ipa": "#091b20",
+      "translation": "#1f1542",
+      "term": "#30150d",
+      "definition": "#1b1a13",
+      "focus": "#151a05",
+      "secondary": "#132108",
+      "soft": "#2b121d",
+      "heading": "#1d1b0c",
+      "ink": "#1c1a12"
+    },
+    "callouts": {
+      "rule": [
+        192,
+        212,
+        104
+      ],
+      "example": [
+        140,
+        212,
+        104
+      ],
+      "important": [
+        104,
+        212,
+        120
+      ],
+      "tip": [
+        104,
+        212,
+        173
+      ],
+      "warning": [
+        104,
+        200,
+        212
+      ],
+      "question": [
+        104,
+        147,
+        212
+      ],
+      "practice": [
+        113,
+        104,
+        212
+      ],
+      "success": [
+        165,
+        104,
+        212
+      ],
+      "info": [
+        212,
+        104,
+        207
+      ],
+      "note": [
+        212,
+        104,
+        154
+      ],
+      "quote": [
+        212,
+        106,
+        104
+      ],
+      "abstract": [
+        212,
+        158,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3b421f",
+      "example": "#2b421f",
+      "important": "#1f4224",
+      "tip": "#1f4235",
+      "warning": "#1f3e42",
+      "question": "#1f2d42",
+      "practice": "#221f42",
+      "success": "#331f42",
+      "info": "#421f40",
+      "note": "#421f2f",
+      "quote": "#42201f",
+      "abstract": "#42301f"
+    },
+    "calloutTexts": {
+      "rule": "#101206",
+      "example": "#0a1206",
+      "important": "#061207",
+      "tip": "#06120d",
+      "warning": "#061012",
+      "question": "#060b12",
+      "practice": "#070612",
+      "success": "#0d0612",
+      "info": "#120611",
+      "note": "#12060b",
+      "quote": "#120606",
+      "abstract": "#120c06"
+    },
+    "calloutBorders": {
+      "rule": "#b6c95e",
+      "example": "#82c95e",
+      "important": "#5ec96e",
+      "tip": "#5ec9a2",
+      "warning": "#5ebdc9",
+      "question": "#5e89c9",
+      "practice": "#675ec9",
+      "success": "#9b5ec9",
+      "info": "#c95ec4",
+      "note": "#c95e90",
+      "quote": "#c9605e",
+      "abstract": "#c9945e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-шеврон",
+    "name": "Шеврон — фон",
+    "label": "Шеврон — фон",
+    "group": "Автомобильные и гоночные",
+    "light": "radial-gradient(ellipse at 15% 85%, #a923a3 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #8a8c3a 0%, transparent 30%), linear-gradient(140deg, #a09754, #657028)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #a923a3 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #8a8c3a 0%, transparent 30%), linear-gradient(140deg, #a09754, #657028)",
+    "textColor": "#1c1a12",
+    "darkTextColor": "#1c1a12",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-шеврон",
+    "name": "Шеврон — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Автомобильные и гоночные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

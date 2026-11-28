@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-перемена",
+    "name": "Перемена",
+    "mood": "Детские и образовательные: настроение «Перемена»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#cee2ee",
+      "#a6c7e8",
+      "#a5274c",
+      "#1c465f",
+      "#152128",
+      "#1a409e"
+    ],
+    "defaultBackground": "bg-custom-перемена",
+    "defaultBlocks": "user-blocks-перемена",
+    "roles": {
+      "en": "#892442",
+      "letter": "#33511a",
+      "ipa": "#8c2c48",
+      "translation": "#5f4b1c",
+      "term": "#165a46",
+      "definition": "#3f505a",
+      "focus": "#1a409e",
+      "secondary": "#211c82",
+      "soft": "#235726",
+      "heading": "#1c465f",
+      "ink": "#152128"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        85,
+        171
+      ],
+      "example": [
+        63,
+        43,
+        171
+      ],
+      "important": [
+        125,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        156
+      ],
+      "warning": [
+        171,
+        43,
+        93
+      ],
+      "question": [
+        171,
+        54,
+        43
+      ],
+      "practice": [
+        171,
+        117,
+        43
+      ],
+      "success": [
+        164,
+        171,
+        43
+      ],
+      "info": [
+        102,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        46
+      ],
+      "quote": [
+        43,
+        171,
+        108
+      ],
+      "abstract": [
+        43,
+        171,
+        170
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe7f6",
+      "example": "#e3dff6",
+      "important": "#eedff6",
+      "tip": "#f6dff3",
+      "warning": "#f6dfe8",
+      "question": "#f6e1df",
+      "practice": "#f6ecdf",
+      "success": "#f5f6df",
+      "info": "#eaf6df",
+      "note": "#dff6e0",
+      "quote": "#dff6eb",
+      "abstract": "#dff6f6"
+    },
+    "calloutTexts": {
+      "rule": "#090b0e",
+      "example": "#0a090e",
+      "important": "#0c090e",
+      "tip": "#0e090e",
+      "warning": "#0e090b",
+      "question": "#0e0a09",
+      "practice": "#0e0c09",
+      "success": "#0e0e09",
+      "info": "#0c0e09",
+      "note": "#090e09",
+      "quote": "#090e0c",
+      "abstract": "#090e0e"
+    },
+    "calloutBorders": {
+      "rule": "#365fb5",
+      "example": "#4a36b5",
+      "important": "#8736b5",
+      "tip": "#b536a5",
+      "warning": "#b53668",
+      "question": "#b54136",
+      "practice": "#b57f36",
+      "success": "#adb536",
+      "info": "#70b536",
+      "note": "#36b539",
+      "quote": "#36b576",
+      "abstract": "#36b5b3"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-перемена",
+    "name": "Перемена — фон",
+    "label": "Перемена — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 25% 30%, #eb8eaa 0%, transparent 30%), radial-gradient(circle at 70% 60%, #b4e788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8eaa 0%, transparent 25%), linear-gradient(125deg, #cee2ee, #a6c7e8 55%, #7da2e4)",
+    "dark": "radial-gradient(circle at 25% 30%, #eb8eaa 0%, transparent 30%), radial-gradient(circle at 70% 60%, #b4e788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8eaa 0%, transparent 25%), linear-gradient(125deg, #cee2ee, #a6c7e8 55%, #7da2e4)",
+    "textColor": "#152128",
+    "darkTextColor": "#152128",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-перемена",
+    "name": "Перемена — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

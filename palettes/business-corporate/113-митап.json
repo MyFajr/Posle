@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-митап",
+    "name": "Митап",
+    "mood": "Деловые и корпоративные: настроение «Митап»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Деловые и корпоративные",
+    "source": "user",
+    "swatches": [
+      "#cfdfc7",
+      "#add4a3",
+      "#2727a5",
+      "#2c5318",
+      "#1c2815",
+      "#0f5c0f"
+    ],
+    "defaultBackground": "bg-custom-митап",
+    "defaultBlocks": "user-blocks-митап",
+    "roles": {
+      "en": "#242489",
+      "letter": "#742532",
+      "ipa": "#2c2c8c",
+      "translation": "#772277",
+      "term": "#4e4e13",
+      "definition": "#415138",
+      "focus": "#0f5c0f",
+      "secondary": "#145c2c",
+      "soft": "#774831",
+      "heading": "#2c5318",
+      "ink": "#1c2815"
+    },
+    "callouts": {
+      "rule": [
+        47,
+        171,
+        43
+      ],
+      "example": [
+        43,
+        171,
+        101
+      ],
+      "important": [
+        43,
+        171,
+        163
+      ],
+      "tip": [
+        43,
+        118,
+        171
+      ],
+      "warning": [
+        43,
+        56,
+        171
+      ],
+      "question": [
+        92,
+        43,
+        171
+      ],
+      "practice": [
+        154,
+        43,
+        171
+      ],
+      "success": [
+        171,
+        43,
+        126
+      ],
+      "info": [
+        171,
+        43,
+        64
+      ],
+      "note": [
+        171,
+        84,
+        43
+      ],
+      "quote": [
+        171,
+        146,
+        43
+      ],
+      "abstract": [
+        135,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e0f6df",
+      "example": "#dff6e9",
+      "important": "#dff6f5",
+      "tip": "#dfedf6",
+      "warning": "#dfe1f6",
+      "question": "#e8dff6",
+      "practice": "#f3dff6",
+      "success": "#f6dfee",
+      "info": "#f6dfe3",
+      "note": "#f6e6df",
+      "quote": "#f6f1df",
+      "abstract": "#f0f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e09",
+      "example": "#090e0b",
+      "important": "#090e0e",
+      "tip": "#090c0e",
+      "warning": "#090a0e",
+      "question": "#0b090e",
+      "practice": "#0e090e",
+      "success": "#0e090d",
+      "info": "#0e090a",
+      "note": "#0e0b09",
+      "quote": "#0e0d09",
+      "abstract": "#0d0e09"
+    },
+    "calloutBorders": {
+      "rule": "#3ab536",
+      "example": "#36b56f",
+      "important": "#36b5ac",
+      "tip": "#3680b5",
+      "warning": "#3643b5",
+      "question": "#6736b5",
+      "practice": "#a436b5",
+      "success": "#b53688",
+      "info": "#b5364b",
+      "note": "#b55e36",
+      "quote": "#b59b36",
+      "abstract": "#91b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-митап",
+    "name": "Митап — фон",
+    "label": "Митап — фон",
+    "group": "Деловые и корпоративные",
+    "light": "radial-gradient(ellipse at 15% 85%, #e78898 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #add4a3 0%, transparent 30%), linear-gradient(140deg, #cfdfc7, #83cb7e)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #e78898 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #add4a3 0%, transparent 30%), linear-gradient(140deg, #cfdfc7, #83cb7e)",
+    "textColor": "#1c2815",
+    "darkTextColor": "#1c2815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-митап",
+    "name": "Митап — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Деловые и корпоративные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
