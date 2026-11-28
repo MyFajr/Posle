@@ -1,2722 +1,718 @@
 {
-  "title": "100 Romantic & Sensual Color Palettes",
-  "version": 1,
+  "title": "100 Romantic & Sensual ESDS Palettes",
+  "version": 2,
   "total": 100,
-  "notice": "This collection JSON is a design catalogue. It is not 100 individual ESDS import files. It contains 100 palette designs with background gradient, swatches, semantic colors and theme-independent background definitions.",
+  "notice": "All 100 entries are separate ESDS v5 import files. Each palette includes its linked background and block style. Light/dark phone themes share the same background.",
   "groups": [
     {
       "name": "Романтические и нежные",
-      "count": 50,
-      "first": 1,
-      "last": 50
+      "count": 50
     },
     {
       "name": "Сексуальные и чувственные",
-      "count": 50,
-      "first": 51,
-      "last": 100
+      "count": 50
     }
   ],
   "palettes": [
     {
       "number": 1,
-      "name": "Жемчужное утро",
+      "name": "жемчужное-утро",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F5EAEA",
-        "#E9D8CD",
-        "#DDD3AC"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #F5EAEA 0%, transparent 58%), linear-gradient(135deg, #F5EAEA, #E9D8CD 52%, #DDD3AC)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #F5EAEA 0%, transparent 58%), linear-gradient(135deg, #F5EAEA, #E9D8CD 52%, #DDD3AC)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/001-жемчужное-утро.json",
+      "importFile": "001-жемчужное-утро.json"
     },
     {
       "number": 2,
-      "name": "Розовый кварц",
+      "name": "лавандовый-шелк",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#C1E6CC",
-        "#A2DDC9",
-        "#7ECBD3"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #C1E6CC, #7ECBD3 35%, #A2DDC9 68%, #C1E6CC)",
-        "dark": "linear-gradient(125deg, #C1E6CC, #7ECBD3 35%, #A2DDC9 68%, #C1E6CC)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/002-лавандовый-шелк.json",
+      "importFile": "002-лавандовый-шелк.json"
     },
     {
       "number": 3,
-      "name": "Молочная роза",
+      "name": "медовый-поцелуй",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#DCC6EB",
-        "#E0A5E3",
-        "#DB80B8"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #DB80B8 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #DCC6EB 0%, transparent 45%), linear-gradient(135deg, #E0A5E3, #DB80B8)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #DB80B8 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #DCC6EB 0%, transparent 45%), linear-gradient(135deg, #E0A5E3, #DB80B8)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/003-медовый-поцелуй.json",
+      "importFile": "003-медовый-поцелуй.json"
     },
     {
       "number": 4,
-      "name": "Сакура в тумане",
+      "name": "тихая-бирюза",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F0ECCB",
-        "#DAEAA9",
-        "#A2E382"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #DAEAA9, #F0ECCB 30%, #A2E382 70%, #DAEAA9)",
-        "dark": "linear-gradient(160deg, #DAEAA9, #F0ECCB 30%, #A2E382 70%, #DAEAA9)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/004-тихая-бирюза.json",
+      "importFile": "004-тихая-бирюза.json"
     },
     {
       "number": 5,
-      "name": "Персиковое облако",
+      "name": "вишневый-бархат",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#D8EAEE",
-        "#BACDE3",
-        "#9799D8"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #D8EAEE, #BACDE3 40%, #9799D8)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #D8EAEE, #BACDE3 40%, #9799D8)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/005-вишневый-бархат.json",
+      "importFile": "005-вишневый-бархат.json"
     },
     {
       "number": 6,
-      "name": "Ванильный крем",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F3DDE9",
-        "#E9BEC6",
-        "#E0AC9A"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #F3DDE9 0%, transparent 58%), linear-gradient(135deg, #F3DDE9, #E9BEC6 52%, #E0AC9A)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #F3DDE9 0%, transparent 58%), linear-gradient(135deg, #F3DDE9, #E9BEC6 52%, #E0AC9A)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "темный-сапфир",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/006-темный-сапфир.json",
+      "importFile": "006-темный-сапфир.json"
     },
     {
       "number": 7,
-      "name": "Лавандовая нежность",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#E8F7E4",
-        "#C3EFC8",
-        "#9DE7C6"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #E8F7E4, #9DE7C6 35%, #C3EFC8 68%, #E8F7E4)",
-        "dark": "linear-gradient(125deg, #E8F7E4, #9DE7C6 35%, #C3EFC8 68%, #E8F7E4)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "изумрудный-шепот",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/007-изумрудный-шепот.json",
+      "importFile": "007-изумрудный-шепот.json"
     },
     {
       "number": 8,
-      "name": "Голубой шелк",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#C2C1E2",
-        "#B8A2D7",
-        "#C07FCC"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #C07FCC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #C2C1E2 0%, transparent 45%), linear-gradient(135deg, #B8A2D7, #C07FCC)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #C07FCC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #C2C1E2 0%, transparent 45%), linear-gradient(135deg, #B8A2D7, #C07FCC)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "черная-орхидея",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/008-черная-орхидея.json",
+      "importFile": "008-черная-орхидея.json"
     },
     {
       "number": 9,
-      "name": "Мятное молоко",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#E8D0C5",
-        "#DFCDA5",
-        "#CAD581"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #DFCDA5, #E8D0C5 30%, #CAD581 70%, #DFCDA5)",
-        "dark": "linear-gradient(160deg, #DFCDA5, #E8D0C5 30%, #CAD581 70%, #DFCDA5)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "шоколадная-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/009-шоколадная-ночь.json",
+      "importFile": "009-шоколадная-ночь.json"
     },
     {
       "number": 10,
-      "name": "Лимонная пастель",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#C9EDE0",
-        "#A9E5E5",
-        "#83B7DD"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #C9EDE0, #A9E5E5 40%, #83B7DD)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #C9EDE0, #A9E5E5 40%, #83B7DD)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "рубиновая-искра",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/010-рубиновая-искра.json",
+      "importFile": "010-рубиновая-искра.json"
     },
     {
       "number": 11,
-      "name": "Розовый рассвет",
+      "name": "персиковый-нектар",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#EFCFF2",
-        "#EBADD9",
-        "#E486A0"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #EFCFF2 0%, transparent 58%), linear-gradient(135deg, #EFCFF2, #EBADD9 52%, #E486A0)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #EFCFF2 0%, transparent 58%), linear-gradient(135deg, #EFCFF2, #EBADD9 52%, #E486A0)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/011-персиковый-нектар.json",
+      "importFile": "011-персиковый-нектар.json"
     },
     {
       "number": 12,
-      "name": "Кремовая пудра",
+      "name": "сиреневое-облако",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#EBF0DB",
-        "#CEE5BD",
-        "#9ADB9A"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #EBF0DB, #9ADB9A 35%, #CEE5BD 68%, #EBF0DB)",
-        "dark": "linear-gradient(125deg, #EBF0DB, #9ADB9A 35%, #CEE5BD 68%, #EBF0DB)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/012-сиреневое-облако.json",
+      "importFile": "012-сиреневое-облако.json"
     },
     {
       "number": 13,
-      "name": "Сиреневый воздух",
+      "name": "пудровая-роза",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#E1EBF4",
-        "#C1C7EB",
-        "#B29DE2"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #B29DE2 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #E1EBF4 0%, transparent 45%), linear-gradient(135deg, #C1C7EB, #B29DE2)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #B29DE2 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #E1EBF4 0%, transparent 45%), linear-gradient(135deg, #C1C7EB, #B29DE2)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/013-пудровая-роза.json",
+      "importFile": "013-пудровая-роза.json"
     },
     {
       "number": 14,
-      "name": "Цветущая магнолия",
+      "name": "мятная-пастель",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F8E7EB",
-        "#F0CDC7",
-        "#E8CBA1"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #F0CDC7, #F8E7EB 30%, #E8CBA1 70%, #F0CDC7)",
-        "dark": "linear-gradient(160deg, #F0CDC7, #F8E7EB 30%, #E8CBA1 70%, #F0CDC7)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/014-мятная-пастель.json",
+      "importFile": "014-мятная-пастель.json"
     },
     {
       "number": 15,
-      "name": "Пастельный коралл",
+      "name": "лунный-жемчуг",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#C4E4C6",
-        "#A5D9BD",
-        "#82CEC6"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #C4E4C6, #A5D9BD 40%, #82CEC6)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #C4E4C6, #A5D9BD 40%, #82CEC6)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/015-лунный-жемчуг.json",
+      "importFile": "015-лунный-жемчуг.json"
     },
     {
       "number": 16,
-      "name": "Небесная акварель",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#D5C8EA",
-        "#D2A8E1",
-        "#D784C8"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #D5C8EA 0%, transparent 58%), linear-gradient(135deg, #D5C8EA, #D2A8E1 52%, #D784C8)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #D5C8EA 0%, transparent 58%), linear-gradient(135deg, #D5C8EA, #D2A8E1 52%, #D784C8)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "ночной-гранат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/016-ночной-гранат.json",
+      "importFile": "016-ночной-гранат.json"
     },
     {
       "number": 17,
-      "name": "Белая фрезия",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#EFE4CD",
-        "#E5E7AC",
-        "#B5DF86"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #EFE4CD, #B5DF86 35%, #E5E7AC 68%, #EFE4CD)",
-        "dark": "linear-gradient(125deg, #EFE4CD, #B5DF86 35%, #E5E7AC 68%, #EFE4CD)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "электрический-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/017-электрический-аметист.json",
+      "importFile": "017-электрический-аметист.json"
     },
     {
       "number": 18,
-      "name": "Розовая дымка",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#D3F3F2",
-        "#B1D9ED",
-        "#899FE6"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #899FE6 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #D3F3F2 0%, transparent 45%), linear-gradient(135deg, #B1D9ED, #899FE6)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #899FE6 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #D3F3F2 0%, transparent 45%), linear-gradient(135deg, #B1D9ED, #899FE6)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "темный-океан",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/018-темный-океан.json",
+      "importFile": "018-темный-океан.json"
     },
     {
       "number": 19,
-      "name": "Сливочная лаванда",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F1DFED",
-        "#E7C0CF",
-        "#DDA09D"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #E7C0CF, #F1DFED 30%, #DDA09D 70%, #E7C0CF)",
-        "dark": "linear-gradient(160deg, #E7C0CF, #F1DFED 30%, #DDA09D 70%, #E7C0CF)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "карамельная-кожа",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/019-карамельная-кожа.json",
+      "importFile": "019-карамельная-кожа.json"
     },
     {
       "number": 20,
-      "name": "Морская пена",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#ECF6E5",
-        "#C8EDC5",
-        "#A0E3B7"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #ECF6E5, #C8EDC5 40%, #A0E3B7)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #ECF6E5, #C8EDC5 40%, #A0E3B7)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "пурпурный-дым",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/020-пурпурный-дым.json",
+      "importFile": "020-пурпурный-дым.json"
     },
     {
       "number": 21,
-      "name": "Пионовый лепесток",
+      "name": "розовое-золото",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#B8C0EA",
-        "#A596E4",
-        "#B56EDD"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #B8C0EA 0%, transparent 58%), linear-gradient(135deg, #B8C0EA, #A596E4 52%, #B56EDD)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #B8C0EA 0%, transparent 58%), linear-gradient(135deg, #B8C0EA, #A596E4 52%, #B56EDD)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/021-розовое-золото.json",
+      "importFile": "021-розовое-золото.json"
     },
     {
       "number": 22,
-      "name": "Абрикосовая нежность",
+      "name": "ледяная-лаванда",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#E6CBC7",
-        "#DCC2A8",
-        "#D1CB85"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #E6CBC7, #D1CB85 35%, #DCC2A8 68%, #E6CBC7)",
-        "dark": "linear-gradient(125deg, #E6CBC7, #D1CB85 35%, #DCC2A8 68%, #E6CBC7)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/022-ледяная-лаванда.json",
+      "importFile": "022-ледяная-лаванда.json"
     },
     {
       "number": 23,
-      "name": "Розовое шампанское",
+      "name": "кремовая-роза",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#CBEBD9",
-        "#ABE2D7",
-        "#87C7D9"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #87C7D9 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #CBEBD9 0%, transparent 45%), linear-gradient(135deg, #ABE2D7, #87C7D9)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #87C7D9 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #CBEBD9 0%, transparent 45%), linear-gradient(135deg, #ABE2D7, #87C7D9)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/023-кремовая-роза.json",
+      "importFile": "023-кремовая-роза.json"
     },
     {
       "number": 24,
-      "name": "Тихий голубой",
+      "name": "морская-пена",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#E7D0F0",
-        "#E9AFE4",
-        "#E189B4"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #E9AFE4, #E7D0F0 30%, #E189B4 70%, #E9AFE4)",
-        "dark": "linear-gradient(160deg, #E9AFE4, #E7D0F0 30%, #E189B4 70%, #E9AFE4)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/024-морская-пена.json",
+      "importFile": "024-морская-пена.json"
     },
     {
       "number": 25,
-      "name": "Лиловая жемч",
+      "name": "пыльный-ирис",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#EEEEDD",
-        "#D6E3BF",
-        "#A9D79D"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #EEEEDD, #D6E3BF 40%, #A9D79D)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #EEEEDD, #D6E3BF 40%, #A9D79D)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/025-пыльный-ирис.json",
+      "importFile": "025-пыльный-ирис.json"
     },
     {
       "number": 26,
-      "name": "Миндальное молоко",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#E2EEF3",
-        "#C3D0E9",
-        "#A6A0DE"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #E2EEF3 0%, transparent 58%), linear-gradient(135deg, #E2EEF3, #C3D0E9 52%, #A6A0DE)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #E2EEF3 0%, transparent 58%), linear-gradient(135deg, #E2EEF3, #C3D0E9 52%, #A6A0DE)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "черный-нефрит",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/026-черный-нефрит.json",
+      "importFile": "026-черный-нефрит.json"
     },
     {
       "number": 27,
-      "name": "Пастельная малина",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F7E8EE",
-        "#EEC8CA",
-        "#E5BDA4"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #F7E8EE, #E5BDA4 35%, #EEC8CA 68%, #F7E8EE)",
-        "dark": "linear-gradient(125deg, #F7E8EE, #E5BDA4 35%, #EEC8CA 68%, #F7E8EE)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "индиго-вуаль",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/027-индиго-вуаль.json",
+      "importFile": "027-индиго-вуаль.json"
     },
     {
       "number": 28,
-      "name": "Кремовый сад",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#C1ECBB",
-        "#99E6AC",
-        "#72DFBC"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #72DFBC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #C1ECBB 0%, transparent 45%), linear-gradient(135deg, #99E6AC, #72DFBC)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #72DFBC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #C1ECBB 0%, transparent 45%), linear-gradient(135deg, #99E6AC, #72DFBC)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "бронзовая-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/028-бронзовая-ночь.json",
+      "importFile": "028-бронзовая-ночь.json"
     },
     {
       "number": 29,
-      "name": "Мятный зефир",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#CFCAE8",
-        "#C6ABDE",
-        "#D188D3"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #C6ABDE, #CFCAE8 30%, #D188D3 70%, #C6ABDE)",
-        "dark": "linear-gradient(160deg, #C6ABDE, #CFCAE8 30%, #D188D3 70%, #C6ABDE)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "малиновый-бар",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/029-малиновый-бар.json",
+      "importFile": "029-малиновый-бар.json"
     },
     {
       "number": 30,
-      "name": "Голубая сирень",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#EDDDCF",
-        "#E4DBAF",
-        "#C6DB8A"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #EDDDCF, #E4DBAF 40%, #C6DB8A)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #EDDDCF, #E4DBAF 40%, #C6DB8A)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "глубокая-бирюза",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/030-глубокая-бирюза.json",
+      "importFile": "030-глубокая-бирюза.json"
     },
     {
       "number": 31,
-      "name": "Персиковый мусс",
+      "name": "теплый-шелк",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#D4F2EB",
-        "#B3E4EA",
-        "#8DB3E2"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #D4F2EB 0%, transparent 58%), linear-gradient(135deg, #D4F2EB, #B3E4EA 52%, #8DB3E2)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #D4F2EB 0%, transparent 58%), linear-gradient(135deg, #D4F2EB, #B3E4EA 52%, #8DB3E2)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/031-теплый-шелк.json",
+      "importFile": "031-теплый-шелк.json"
     },
     {
       "number": 32,
-      "name": "Розовая магнолия",
+      "name": "мальва-в-росе",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F0E0F0",
-        "#E5C2D7",
-        "#D9A0A9"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #F0E0F0, #D9A0A9 35%, #E5C2D7 68%, #F0E0F0)",
-        "dark": "linear-gradient(125deg, #F0E0F0, #D9A0A9 35%, #E5C2D7 68%, #F0E0F0)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/032-мальва-в-росе.json",
+      "importFile": "032-мальва-в-росе.json"
     },
     {
       "number": 33,
-      "name": "Ледяная роза",
+      "name": "пионовый-сад",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F0F5E5",
-        "#D1EBC7",
-        "#A3E0AC"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #A3E0AC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #F0F5E5 0%, transparent 45%), linear-gradient(135deg, #D1EBC7, #A3E0AC)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #A3E0AC 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #F0F5E5 0%, transparent 45%), linear-gradient(135deg, #D1EBC7, #A3E0AC)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/033-пионовый-сад.json",
+      "importFile": "033-пионовый-сад.json"
     },
     {
       "number": 34,
-      "name": "Теплый жемчуг",
+      "name": "голубая-лагуна",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#BACBE8",
-        "#9999E1",
-        "#9F73D9"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #9999E1, #BACBE8 30%, #9F73D9 70%, #9999E1)",
-        "dark": "linear-gradient(160deg, #9999E1, #BACBE8 30%, #9F73D9 70%, #9999E1)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/034-голубая-лагуна.json",
+      "importFile": "034-голубая-лагуна.json"
     },
     {
       "number": 35,
-      "name": "Небесный хлопок",
+      "name": "солнечный-муслин",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#EDBFC3",
-        "#E7B29C",
-        "#E1C375"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #EDBFC3, #E7B29C 40%, #E1C375)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #EDBFC3, #E7B29C 40%, #E1C375)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/035-солнечный-муслин.json",
+      "importFile": "035-солнечный-муслин.json"
     },
     {
       "number": 36,
-      "name": "Пастельный аквамарин",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#CDEAD3",
-        "#AEE0CB",
-        "#8BD4D5"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #CDEAD3 0%, transparent 58%), linear-gradient(135deg, #CDEAD3, #AEE0CB 52%, #8BD4D5)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #CDEAD3 0%, transparent 58%), linear-gradient(135deg, #CDEAD3, #AEE0CB 52%, #8BD4D5)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "вулканический-шелк",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/036-вулканический-шелк.json",
+      "importFile": "036-вулканический-шелк.json"
     },
     {
       "number": 37,
-      "name": "Пудровая орхидея",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#E1D2EF",
-        "#DFB2E6",
-        "#DD8DC5"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #E1D2EF, #DD8DC5 35%, #DFB2E6 68%, #E1D2EF)",
-        "dark": "linear-gradient(125deg, #E1D2EF, #DD8DC5 35%, #DFB2E6 68%, #E1D2EF)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "кобальтовый-соблазн",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/037-кобальтовый-соблазн.json",
+      "importFile": "037-кобальтовый-соблазн.json"
     },
     {
       "number": 38,
-      "name": "Розовая карамель",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F3EED8",
-        "#E3ECB6",
-        "#B2E490"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #B2E490 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #F3EED8 0%, transparent 45%), linear-gradient(135deg, #E3ECB6, #B2E490)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #B2E490 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #F3EED8 0%, transparent 45%), linear-gradient(135deg, #E3ECB6, #B2E490)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "зеленый-бархат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/038-зеленый-бархат.json",
+      "importFile": "038-зеленый-бархат.json"
     },
     {
       "number": 39,
-      "name": "Светлый кашемир",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#E3F1F2",
-        "#C5D8E7",
-        "#A3A9DB"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #C5D8E7, #E3F1F2 30%, #A3A9DB 70%, #C5D8E7)",
-        "dark": "linear-gradient(160deg, #C5D8E7, #E3F1F2 30%, #A3A9DB 70%, #C5D8E7)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "пурпурная-бездна",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/039-пурпурная-бездна.json",
+      "importFile": "039-пурпурная-бездна.json"
     },
     {
       "number": 40,
-      "name": "Солнечный персик",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F6E9F1",
-        "#ECCAD3",
-        "#E2B1A6"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #F6E9F1, #ECCAD3 40%, #E2B1A6)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #F6E9F1, #ECCAD3 40%, #E2B1A6)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "медная-тень",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/040-медная-тень.json",
+      "importFile": "040-медная-тень.json"
     },
     {
       "number": 41,
-      "name": "Лавандовый рассвет",
+      "name": "розовая-дымка",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#CCEABE",
-        "#9CE29F",
-        "#76DBA5"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #CCEABE 0%, transparent 58%), linear-gradient(135deg, #CCEABE, #9CE29F 52%, #76DBA5)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #CCEABE 0%, transparent 58%), linear-gradient(135deg, #CCEABE, #9CE29F 52%, #76DBA5)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/041-розовая-дымка.json",
+      "importFile": "041-розовая-дымка.json"
     },
     {
       "number": 42,
-      "name": "Морозная мята",
+      "name": "сливочная-сакура",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#C3C4EF",
-        "#B8A0E9",
-        "#C978E2"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #C3C4EF, #C978E2 35%, #B8A0E9 68%, #C3C4EF)",
-        "dark": "linear-gradient(125deg, #C3C4EF, #C978E2 35%, #B8A0E9 68%, #C3C4EF)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/042-сливочная-сакура.json",
+      "importFile": "042-сливочная-сакура.json"
     },
     {
       "number": 43,
-      "name": "Цветочный иней",
+      "name": "северная-акварель",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#EBD7D0",
-        "#E2CFB1",
-        "#D3D78E"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #D3D78E 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #EBD7D0 0%, transparent 45%), linear-gradient(135deg, #E2CFB1, #D3D78E)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #D3D78E 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #EBD7D0 0%, transparent 45%), linear-gradient(135deg, #E2CFB1, #D3D78E)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/043-северная-акварель.json",
+      "importFile": "043-северная-акварель.json"
     },
     {
       "number": 44,
-      "name": "Коралловая пудра",
+      "name": "шалфейный-рассвет",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#D5F0E4",
-        "#B5E8E3",
-        "#90C4DF"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #B5E8E3, #D5F0E4 30%, #90C4DF 70%, #B5E8E3)",
-        "dark": "linear-gradient(160deg, #B5E8E3, #D5F0E4 30%, #90C4DF 70%, #B5E8E3)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/044-шалфейный-рассвет.json",
+      "importFile": "044-шалфейный-рассвет.json"
     },
     {
       "number": 45,
-      "name": "Розовая дымка облаков",
+      "name": "лиловая-дымка",
       "category": "Романтические и нежные",
-      "swatches": [
-        "#F1DBF5",
-        "#EDBAE3",
-        "#E694B1"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #F1DBF5, #EDBAE3 40%, #E694B1)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #F1DBF5, #EDBAE3 40%, #E694B1)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/045-лиловая-дымка.json",
+      "importFile": "045-лиловая-дымка.json"
     },
     {
       "number": 46,
-      "name": "Пастельный шалфей",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#F2F4E6",
-        "#D9E9C9",
-        "#AADDA6"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #F2F4E6 0%, transparent 58%), linear-gradient(135deg, #F2F4E6, #D9E9C9 52%, #AADDA6)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #F2F4E6 0%, transparent 58%), linear-gradient(135deg, #F2F4E6, #D9E9C9 52%, #AADDA6)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "темный-кашемир",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/046-темный-кашемир.json",
+      "importFile": "046-темный-кашемир.json"
     },
     {
       "number": 47,
-      "name": "Нежный василек",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#BCD4E6",
-        "#9CAADD",
-        "#8C77D4"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #BCD4E6, #8C77D4 35%, #9CAADD 68%, #BCD4E6)",
-        "dark": "linear-gradient(125deg, #BCD4E6, #8C77D4 35%, #9CAADD 68%, #BCD4E6)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "синий-шелк",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/047-синий-шелк.json",
+      "importFile": "047-синий-шелк.json"
     },
     {
       "number": 48,
-      "name": "Вишневый цвет в молоке",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#EBC1CD",
-        "#E4A5A0",
-        "#DCAC79"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #DCAC79 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #EBC1CD 0%, transparent 45%), linear-gradient(135deg, #E4A5A0, #DCAC79)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #DCAC79 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #EBC1CD 0%, transparent 45%), linear-gradient(135deg, #E4A5A0, #DCAC79)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "малахитовая-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/048-малахитовая-ночь.json",
+      "importFile": "048-малахитовая-ночь.json"
     },
     {
       "number": 49,
-      "name": "Сливочный фламинго",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#CFE8CF",
-        "#B1DDC1",
-        "#8FD1C4"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #B1DDC1, #CFE8CF 30%, #8FD1C4 70%, #B1DDC1)",
-        "dark": "linear-gradient(160deg, #B1DDC1, #CFE8CF 30%, #8FD1C4 70%, #B1DDC1)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "дымчатый-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/049-дымчатый-аметист.json",
+      "importFile": "049-дымчатый-аметист.json"
     },
     {
       "number": 50,
-      "name": "Романтическая мечта",
-      "category": "Романтические и нежные",
-      "swatches": [
-        "#DBD4ED",
-        "#D4B5E3",
-        "#D991D2"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #DBD4ED, #D4B5E3 40%, #D991D2)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #DBD4ED, #D4B5E3 40%, #D991D2)"
-      },
-      "roles": {
-        "heading": "#57365B",
-        "text": "#302630",
-        "foreignWord": "#674353",
-        "ipa": "#584A76",
-        "translation": "#286B51",
-        "term": "#963D6B",
-        "definition": "#495B67",
-        "accent": "#B43E67"
-      },
-      "calloutText": "#302630",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "теплый-обсидиан",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/050-теплый-обсидиан.json",
+      "importFile": "050-теплый-обсидиан.json"
     },
     {
       "number": 51,
-      "name": "Чёрный бархат",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#B47213",
-        "#8E880B",
-        "#406506"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #B47213 0%, transparent 58%), linear-gradient(135deg, #B47213, #8E880B 52%, #406506)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #B47213 0%, transparent 58%), linear-gradient(135deg, #B47213, #8E880B 52%, #406506)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "розовый-опал",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/051-розовый-опал.json",
+      "importFile": "051-розовый-опал.json"
     },
     {
       "number": 52,
-      "name": "Рубиновая ночь",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#047769",
-        "#01394C",
-        "#000B24"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #047769, #000B24 35%, #01394C 68%, #047769)",
-        "dark": "linear-gradient(125deg, #047769, #000B24 35%, #01394C 68%, #047769)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "молочный-перламутр",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/052-молочный-перламутр.json",
+      "importFile": "052-молочный-перламутр.json"
     },
     {
       "number": 53,
-      "name": "Бургундское вино",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#910D7A",
-        "#690734",
-        "#3F0305"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #3F0305 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #910D7A 0%, transparent 45%), linear-gradient(135deg, #690734, #3F0305)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #3F0305 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #910D7A 0%, transparent 45%), linear-gradient(135deg, #690734, #3F0305)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "коралловый-шелк",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/053-коралловый-шелк.json",
+      "importFile": "053-коралловый-шелк.json"
     },
     {
       "number": 54,
-      "name": "Тёмная вишня",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#67BF03",
-        "#1895-1",
-        "#-2681A"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #1895-1, #67BF03 30%, #-2681A 70%, #1895-1)",
-        "dark": "linear-gradient(160deg, #1895-1, #67BF03 30%, #-2681A 70%, #1895-1)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "лавандовый-туман",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/054-лавандовый-туман.json",
+      "importFile": "054-лавандовый-туман.json"
     },
     {
       "number": 55,
-      "name": "Красный соблазн",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#08206E",
-        "#0B0344",
-        "#140123"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #08206E, #0B0344 40%, #140123)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #08206E, #0B0344 40%, #140123)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "лесная-пастель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/055-лесная-пастель.json",
+      "importFile": "055-лесная-пастель.json"
     },
     {
       "number": 56,
-      "name": "Гранатовый дым",
+      "name": "темный-рубин",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#871712",
-        "#612E0A",
-        "#383105"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #871712 0%, transparent 58%), linear-gradient(135deg, #871712, #612E0A 52%, #383105)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #871712 0%, transparent 58%), linear-gradient(135deg, #871712, #612E0A 52%, #383105)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/056-темный-рубин.json",
+      "importFile": "056-темный-рубин.json"
     },
     {
       "number": 57,
-      "name": "Алый сатин",
+      "name": "нефритовый-соблазн",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#09B343",
-        "#048B63",
-        "#01525F"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #09B343, #01525F 35%, #048B63 68%, #09B343)",
-        "dark": "linear-gradient(125deg, #09B343, #01525F 35%, #048B63 68%, #09B343)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/057-нефритовый-соблазн.json",
+      "importFile": "057-нефритовый-соблазн.json"
     },
     {
       "number": 58,
-      "name": "Клюквенный ликёр",
+      "name": "галактический-индиго",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#440B65",
-        "#3D053D",
-        "#210214"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #210214 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #440B65 0%, transparent 45%), linear-gradient(135deg, #3D053D, #210214)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #210214 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #440B65 0%, transparent 45%), linear-gradient(135deg, #3D053D, #210214)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/058-галактический-индиго.json",
+      "importFile": "058-галактический-индиго.json"
     },
     {
       "number": 59,
-      "name": "Малиновый неон",
+      "name": "пурпурный-бархат",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#8F8405",
-        "#486402",
-        "#0F3800"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #486402, #8F8405 30%, #0F3800 70%, #486402)",
-        "dark": "linear-gradient(160deg, #486402, #8F8405 30%, #0F3800 70%, #486402)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/059-пурпурный-бархат.json",
+      "importFile": "059-пурпурный-бархат.json"
     },
     {
       "number": 60,
-      "name": "Фуксия после полуночи",
+      "name": "огненная-бронза",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#1087A8",
-        "#093B81",
-        "#060557"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #1087A8, #093B81 40%, #060557)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #1087A8, #093B81 40%, #060557)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/060-огненная-бронза.json",
+      "importFile": "060-огненная-бронза.json"
     },
     {
       "number": 61,
-      "name": "Пурпурный бархат",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#690235",
-        "#3D0008",
-        "#240B-1"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #690235 0%, transparent 58%), linear-gradient(135deg, #690235, #3D0008 52%, #240B-1)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #690235 0%, transparent 58%), linear-gradient(135deg, #690235, #3D0008 52%, #240B-1)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "тонкая-роза",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/061-тонкая-роза.json",
+      "importFile": "061-тонкая-роза.json"
     },
     {
       "number": 62,
-      "name": "Королевская слива",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#23850A",
-        "#055C13",
-        "#02311E"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #23850A, #02311E 35%, #055C13 68%, #23850A)",
-        "dark": "linear-gradient(125deg, #23850A, #02311E 35%, #055C13 68%, #23850A)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "кремовый-жемчуг",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/062-кремовый-жемчуг.json",
+      "importFile": "062-кремовый-жемчуг.json"
     },
     {
       "number": 63,
-      "name": "Черничная кожа",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#22159D",
-        "#3E0D77",
-        "#48074F"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #48074F 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #22159D 0%, transparent 45%), linear-gradient(135deg, #3E0D77, #48074F)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #48074F 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #22159D 0%, transparent 45%), linear-gradient(135deg, #3E0D77, #48074F)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "пастельный-абрикос",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/063-пастельный-абрикос.json",
+      "importFile": "063-пастельный-абрикос.json"
     },
     {
       "number": 64,
-      "name": "Аметистовый жар",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#602806",
-        "#362902",
-        "#1D2301"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #362902, #602806 30%, #1D2301 70%, #362902)",
-        "dark": "linear-gradient(160deg, #362902, #602806 30%, #1D2301 70%, #362902)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "сиреневый-тюль",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/064-сиреневый-тюль.json",
+      "importFile": "064-сиреневый-тюль.json"
     },
     {
       "number": 65,
-      "name": "Лиловый дым",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#0E7B58",
-        "#085154",
-        "#03182B"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #0E7B58, #085154 40%, #03182B)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #0E7B58, #085154 40%, #03182B)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "светлый-аквамарин",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/065-светлый-аквамарин.json",
+      "importFile": "065-светлый-аквамарин.json"
     },
     {
       "number": 66,
-      "name": "Глубокий индиго",
+      "name": "бордо-после-полуночи",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#A107A6",
-        "#7D0354",
-        "#510013"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #A107A6 0%, transparent 58%), linear-gradient(135deg, #A107A6, #7D0354 52%, #510013)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #A107A6 0%, transparent 58%), linear-gradient(135deg, #A107A6, #7D0354 52%, #510013)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/066-бордо-после-полуночи.json",
+      "importFile": "066-бордо-после-полуночи.json"
     },
     {
       "number": 67,
-      "name": "Ночная лазурь",
+      "name": "кобальтовая-ночь",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#445809",
-        "#142F04",
-        "#022204"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #445809, #022204 35%, #142F04 68%, #445809)",
-        "dark": "linear-gradient(125deg, #445809, #022204 35%, #142F04 68%, #445809)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/067-кобальтовая-ночь.json",
+      "importFile": "067-кобальтовая-ночь.json"
     },
     {
       "number": 68,
-      "name": "Синий океан",
+      "name": "темная-мята",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#033C81",
-        "#000856",
-        "#0E0029"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #0E0029 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #033C81 0%, transparent 45%), linear-gradient(135deg, #000856, #0E0029)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #0E0029 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #033C81 0%, transparent 45%), linear-gradient(135deg, #000856, #0E0029)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/068-темная-мята.json",
+      "importFile": "068-темная-мята.json"
     },
     {
       "number": 69,
-      "name": "Бирюзовая ночь",
+      "name": "винный-аметист",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#9C0D23",
-        "#741E07",
-        "#493003"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #741E07, #9C0D23 30%, #493003 70%, #741E07)",
-        "dark": "linear-gradient(160deg, #741E07, #9C0D23 30%, #493003 70%, #741E07)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/069-винный-аметист.json",
+      "importFile": "069-винный-аметист.json"
     },
     {
       "number": 70,
-      "name": "Изумрудный бархат",
+      "name": "копченый-янтарь",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#19B32E",
-        "#118D4F",
-        "#0A6660"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #19B32E, #118D4F 40%, #0A6660)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #19B32E, #118D4F 40%, #0A6660)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/070-копченый-янтарь.json",
+      "importFile": "070-копченый-янтарь.json"
     },
     {
       "number": 71,
-      "name": "Зелёный нефрит",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#370878",
-        "#3F034E",
-        "#23011B"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #370878 0%, transparent 58%), linear-gradient(135deg, #370878, #3F034E 52%, #23011B)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #370878 0%, transparent 58%), linear-gradient(135deg, #370878, #3F034E 52%, #23011B)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "тонкий-фарфор",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/071-тонкий-фарфор.json",
+      "importFile": "071-тонкий-фарфор.json"
     },
     {
       "number": 72,
-      "name": "Лесная магия",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#916D12",
-        "#636B0B",
-        "#234205"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #916D12, #234205 35%, #636B0B 68%, #916D12)",
-        "dark": "linear-gradient(125deg, #916D12, #234205 35%, #636B0B 68%, #916D12)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "пионовая-вуаль",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/072-пионовая-вуаль.json",
+      "importFile": "072-пионовая-вуаль.json"
     },
     {
       "number": 73,
-      "name": "Оливковый шёлк",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#09BCBE",
-        "#045E95",
-        "#01156A"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #01156A 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #09BCBE 0%, transparent 45%), linear-gradient(135deg, #045E95, #01156A)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #01156A 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #09BCBE 0%, transparent 45%), linear-gradient(135deg, #045E95, #01156A)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "морской-жемчуг",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/073-морской-жемчуг.json",
+      "importFile": "073-морской-жемчуг.json"
     },
     {
       "number": 74,
-      "name": "Золотая кожа",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#6F0C51",
-        "#47061B",
-        "#220502"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #47061B, #6F0C51 30%, #220502 70%, #47061B)",
-        "dark": "linear-gradient(160deg, #47061B, #6F0C51 30%, #220502 70%, #47061B)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "садовый-шалфей",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/074-садовый-шалфей.json",
+      "importFile": "074-садовый-шалфей.json"
     },
     {
       "number": 75,
-      "name": "Медовый виски",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#419905",
-        "#066F01",
-        "#00431A"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #419905, #066F01 40%, #00431A)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #419905, #066F01 40%, #00431A)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "лиловый-крем",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/075-лиловый-крем.json",
+      "importFile": "075-лиловый-крем.json"
     },
     {
       "number": 76,
-      "name": "Медный поцелуй",
+      "name": "черный-гранат",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#1022B2",
-        "#2A098B",
-        "#440561"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #1022B2 0%, transparent 58%), linear-gradient(135deg, #1022B2, #2A098B 52%, #440561)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #1022B2 0%, transparent 58%), linear-gradient(135deg, #1022B2, #2A098B 52%, #440561)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/076-черный-гранат.json",
+      "importFile": "076-черный-гранат.json"
     },
     {
       "number": 77,
-      "name": "Терракотовая ночь",
+      "name": "ночной-малахит",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#741602",
-        "#482700",
-        "#2424-1"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #741602, #2424-1 35%, #482700 68%, #741602)",
-        "dark": "linear-gradient(125deg, #741602, #2424-1 35%, #482700 68%, #741602)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/077-ночной-малахит.json",
+      "importFile": "077-ночной-малахит.json"
     },
     {
       "number": 78,
-      "name": "Карамельный дым",
+      "name": "синяя-искра",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#0A8F48",
-        "#056656",
-        "#022C3B"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #022C3B 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #0A8F48 0%, transparent 45%), linear-gradient(135deg, #056656, #022C3B)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #022C3B 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #0A8F48 0%, transparent 45%), linear-gradient(135deg, #056656, #022C3B)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/078-синяя-искра.json",
+      "importFile": "078-синяя-искра.json"
     },
     {
       "number": 79,
-      "name": "Шоколадный бархат",
+      "name": "темная-слива",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#8416A7",
-        "#810E73",
-        "#59082C"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #810E73, #8416A7 30%, #59082C 70%, #810E73)",
-        "dark": "linear-gradient(160deg, #810E73, #8416A7 30%, #59082C 70%, #810E73)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/079-темная-слива.json",
+      "importFile": "079-темная-слива.json"
     },
     {
       "number": 80,
-      "name": "Кофе с корицей",
+      "name": "горячая-медь",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#656B06",
-        "#264002",
-        "#062301"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #656B06, #264002 40%, #062301)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #656B06, #264002 40%, #062301)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/080-горячая-медь.json",
+      "importFile": "080-горячая-медь.json"
     },
     {
       "number": 81,
-      "name": "Каштановая кожа",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#0F5C85",
-        "#08215E",
-        "#0B0434"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #0F5C85 0%, transparent 58%), linear-gradient(135deg, #0F5C85, #08215E 52%, #0B0434)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #0F5C85 0%, transparent 58%), linear-gradient(135deg, #0F5C85, #08215E 52%, #0B0434)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "розовая-керамика",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/081-розовая-керамика.json",
+      "importFile": "081-розовая-керамика.json"
     },
     {
       "number": 82,
-      "name": "Тёплый янтарь",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#B10645",
-        "#880202",
-        "#5C2800"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #B10645, #5C2800 35%, #880202 68%, #B10645)",
-        "dark": "linear-gradient(125deg, #B10645, #5C2800 35%, #880202 68%, #B10645)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "карамельная-пастель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/082-карамельная-пастель.json",
+      "importFile": "082-карамельная-пастель.json"
     },
     {
       "number": 83,
-      "name": "Солнечная бронза",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#106209",
-        "#043914",
-        "#022219"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #022219 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #106209 0%, transparent 45%), linear-gradient(135deg, #043914, #022219)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #022219 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #106209 0%, transparent 45%), linear-gradient(135deg, #043914, #022219)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "васильковый-туман",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/083-васильковый-туман.json",
+      "importFile": "083-васильковый-туман.json"
     },
     {
       "number": 84,
-      "name": "Песок и золото",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#21038C",
-        "#390061",
-        "#34-133"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #390061, #21038C 30%, #34-133 70%, #390061)",
-        "dark": "linear-gradient(160deg, #390061, #21038C 30%, #34-133 70%, #390061)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "нежный-фиал",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/084-нежный-фиал.json",
+      "importFile": "084-нежный-фиал.json"
     },
     {
       "number": 85,
-      "name": "Шампанское ночью",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#A65B0C",
-        "#7E6F07",
-        "#3B5403"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #A65B0C, #7E6F07 40%, #3B5403)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #A65B0C, #7E6F07 40%, #3B5403)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "мятный-атлас",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/085-мятный-атлас.json",
+      "importFile": "085-мятный-атлас.json"
     },
     {
       "number": 86,
-      "name": "Бежевый нюд",
+      "name": "ночная-слива",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#0C5A4A",
-        "#062B32",
-        "#030F21"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #0C5A4A 0%, transparent 58%), linear-gradient(135deg, #0C5A4A, #062B32 52%, #030F21)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #0C5A4A 0%, transparent 58%), linear-gradient(135deg, #0C5A4A, #062B32 52%, #030F21)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/086-ночная-слива.json",
+      "importFile": "086-ночная-слива.json"
     },
     {
       "number": 87,
-      "name": "Пудровый нюд",
+      "name": "глубокий-океан",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#820877",
-        "#590331",
-        "#2D0106"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #820877, #2D0106 35%, #590331 68%, #820877)",
-        "dark": "linear-gradient(125deg, #820877, #2D0106 35%, #590331 68%, #820877)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/087-глубокий-океан.json",
+      "importFile": "087-глубокий-океан.json"
     },
     {
       "number": 88,
-      "name": "Розовая дымка",
+      "name": "черный-бархат",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#669B12",
-        "#25750B",
-        "#064C13"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #064C13 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #669B12 0%, transparent 45%), linear-gradient(135deg, #25750B, #064C13)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #064C13 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #669B12 0%, transparent 45%), linear-gradient(135deg, #25750B, #064C13)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/088-черный-бархат.json",
+      "importFile": "088-черный-бархат.json"
     },
     {
       "number": 89,
-      "name": "Сухая роза",
+      "name": "дымчатый-изумруд",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#04215D",
-        "#030132",
-        "#110024"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #030132, #04215D 30%, #110024 70%, #030132)",
-        "dark": "linear-gradient(160deg, #030132, #04215D 30%, #110024 70%, #030132)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/089-дымчатый-изумруд.json",
+      "importFile": "089-дымчатый-изумруд.json"
     },
     {
       "number": 90,
-      "name": "Сливовый румянец",
+      "name": "темное-шампанское",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#790C0F",
-        "#511F06",
-        "#271E02"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #790C0F, #511F06 40%, #271E02)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #790C0F, #511F06 40%, #271E02)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/090-темное-шампанское.json",
+      "importFile": "090-темное-шампанское.json"
     },
     {
       "number": 91,
-      "name": "Горячий коралл",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#04A42E",
-        "#017A4D",
-        "#-1484D"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #04A42E 0%, transparent 58%), linear-gradient(135deg, #04A42E, #017A4D 52%, #-1484D)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #04A42E 0%, transparent 58%), linear-gradient(135deg, #04A42E, #017A4D 52%, #-1484D)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "тонкий-аметист",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/091-тонкий-аметист.json",
+      "importFile": "091-тонкий-аметист.json"
     },
     {
       "number": 92,
-      "name": "Персиковый нектар",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#6F0FBD",
-        "#8A0995",
-        "#6C0447"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #6F0FBD, #6C0447 35%, #8A0995 68%, #6F0FBD)",
-        "dark": "linear-gradient(125deg, #6F0FBD, #6C0447 35%, #8A0995 68%, #6F0FBD)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "светлая-камелия",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/092-светлая-камелия.json",
+      "importFile": "092-светлая-камелия.json"
     },
     {
       "number": 93,
-      "name": "Мандариновая страсть",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#706110",
-        "#3B4909",
-        "#0E2003"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #0E2003 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #706110 0%, transparent 45%), linear-gradient(135deg, #3B4909, #0E2003)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #0E2003 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #706110 0%, transparent 45%), linear-gradient(135deg, #3B4909, #0E2003)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "серебряный-лотос",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/093-серебряный-лотос.json",
+      "importFile": "093-серебряный-лотос.json"
     },
     {
       "number": 94,
-      "name": "Красный апельсин",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#0A8699",
-        "#053A71",
-        "#020646"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #053A71, #0A8699 30%, #020646 70%, #053A71)",
-        "dark": "linear-gradient(160deg, #053A71, #0A8699 30%, #020646 70%, #053A71)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "медовая-пудра",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/094-медовая-пудра.json",
+      "importFile": "094-медовая-пудра.json"
     },
     {
       "number": 95,
-      "name": "Ледяной серебряный",
-      "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#B1166E",
-        "#8B0E27",
-        "#631D08"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #B1166E, #8B0E27 40%, #631D08)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #B1166E, #8B0E27 40%, #631D08)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "name": "садовая-мята",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/095-садовая-мята.json",
+      "importFile": "095-садовая-мята.json"
     },
     {
       "number": 96,
-      "name": "Стальной графит",
+      "name": "темный-фукс",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#257506",
-        "#024B08",
-        "#002313"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 18% 18%, #257506 0%, transparent 58%), linear-gradient(135deg, #257506, #024B08 52%, #002313)",
-        "dark": "radial-gradient(ellipse at 18% 18%, #257506 0%, transparent 58%), linear-gradient(135deg, #257506, #024B08 52%, #002313)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "radial-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/096-темный-фукс.json",
+      "importFile": "096-темный-фукс.json"
     },
     {
       "number": 97,
-      "name": "Серо-лиловый дым",
+      "name": "глубокий-сапфир",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#110F8F",
-        "#2D0868",
-        "#33043E"
-      ],
-      "background": {
-        "light": "linear-gradient(125deg, #110F8F, #33043E 35%, #2D0868 68%, #110F8F)",
-        "dark": "linear-gradient(125deg, #110F8F, #33043E 35%, #2D0868 68%, #110F8F)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "linear-gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/097-глубокий-сапфир.json",
+      "importFile": "097-глубокий-сапфир.json"
     },
     {
       "number": 98,
-      "name": "Чёрный и нефть",
+      "name": "черный-цитрус",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#BC3D06",
-        "#926301",
-        "#5C67-1"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 80% 8%, #5C67-1 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #BC3D06 0%, transparent 45%), linear-gradient(135deg, #926301, #5C67-1)",
-        "dark": "radial-gradient(ellipse at 80% 8%, #5C67-1 0%, transparent 50%), radial-gradient(ellipse at 10% 85%, #BC3D06 0%, transparent 45%), linear-gradient(135deg, #926301, #5C67-1)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "angled gradient",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/098-черный-цитрус.json",
+      "importFile": "098-черный-цитрус.json"
     },
     {
       "number": 99,
-      "name": "Белое золото",
+      "name": "нефтяная-роза",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#096C44",
-        "#044341",
-        "#021522"
-      ],
-      "background": {
-        "light": "linear-gradient(160deg, #044341, #096C44 30%, #021522 70%, #044341)",
-        "dark": "linear-gradient(160deg, #044341, #096C44 30%, #021522 70%, #044341)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "soft halo",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/099-нефтяная-роза.json",
+      "importFile": "099-нефтяная-роза.json"
     },
     {
       "number": 100,
-      "name": "Галактический шик",
+      "name": "зеленый-аметист",
       "category": "Сексуальные и чувственные",
-      "swatches": [
-        "#860297",
-        "#6C-150",
-        "#3E-113"
-      ],
-      "background": {
-        "light": "radial-gradient(ellipse at 35% 20%, #860297, #6C-150 40%, #3E-113)",
-        "dark": "radial-gradient(ellipse at 35% 20%, #860297, #6C-150 40%, #3E-113)"
-      },
-      "roles": {
-        "heading": "#FFF1FF",
-        "text": "#FFFFFF",
-        "foreignWord": "#FFE9F1",
-        "ipa": "#E5D6FF",
-        "translation": "#D7FFF0",
-        "term": "#FFC6E1",
-        "definition": "#DDEBFA",
-        "accent": "#FF9DB9"
-      },
-      "calloutText": "#FFFFFF",
-      "gradientStyle": "layered radial",
-      "backgroundFixedAcrossPhoneThemes": true
+      "path": "palettes/romantic-sensual/100-зеленый-аметист.json",
+      "importFile": "100-зеленый-аметист.json"
     }
   ]
 }
