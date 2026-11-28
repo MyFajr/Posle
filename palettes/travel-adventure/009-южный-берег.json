@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure------------",
+    "name": "Южный берег",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Тропический берег, лагуна и яркий бирюзовый прибой",
+    "description": "Авторская палитра путешествий «Южный берег». Тропический берег, лагуна и яркий бирюзовый прибой. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#D9FFFF",
+      "#C4F5FF",
+      "#C8FFE9",
+      "#D8FFF5",
+      "#6FE7D2"
+    ],
+    "defaultBackground": "bg-custom-travel------------",
+    "defaultBlocks": "user-blocks-travel------------",
+    "roles": {
+      "en": "#D9FFFF",
+      "letter": "#D9FFFF",
+      "ipa": "#C4F5FF",
+      "translation": "#C8FFE9",
+      "term": "#D8FFF5",
+      "definition": "#D2F8FF",
+      "focus": "#E8FFFF",
+      "secondary": "#E6FFF1",
+      "soft": "#CFFFFF",
+      "heading": "#E1FFFF",
+      "ink": "#F4FFFF"
+    },
+    "callouts": {
+      "rule": [
+        91,
+        218,
+        204
+      ],
+      "example": [
+        102,
+        229,
+        215
+      ],
+      "important": [
+        113,
+        240,
+        226
+      ],
+      "tip": [
+        124,
+        251,
+        196
+      ],
+      "warning": [
+        94,
+        221,
+        207
+      ],
+      "question": [
+        105,
+        232,
+        218
+      ],
+      "practice": [
+        116,
+        243,
+        229
+      ],
+      "success": [
+        127,
+        213,
+        199
+      ],
+      "info": [
+        97,
+        224,
+        210
+      ],
+      "note": [
+        108,
+        235,
+        221
+      ],
+      "quote": [
+        119,
+        246,
+        191
+      ],
+      "abstract": [
+        130,
+        216,
+        202
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        16,
+        39,
+        37
+      ],
+      "example": [
+        18,
+        41,
+        39
+      ],
+      "important": [
+        20,
+        43,
+        41
+      ],
+      "tip": [
+        22,
+        45,
+        35
+      ],
+      "warning": [
+        17,
+        40,
+        37
+      ],
+      "question": [
+        19,
+        42,
+        39
+      ],
+      "practice": [
+        21,
+        44,
+        41
+      ],
+      "success": [
+        23,
+        38,
+        36
+      ],
+      "info": [
+        17,
+        40,
+        38
+      ],
+      "note": [
+        19,
+        42,
+        40
+      ],
+      "quote": [
+        21,
+        44,
+        34
+      ],
+      "abstract": [
+        23,
+        39,
+        36
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        91,
+        218,
+        204
+      ],
+      "example": [
+        102,
+        229,
+        215
+      ],
+      "important": [
+        113,
+        240,
+        226
+      ],
+      "tip": [
+        124,
+        251,
+        196
+      ],
+      "warning": [
+        94,
+        221,
+        207
+      ],
+      "question": [
+        105,
+        232,
+        218
+      ],
+      "practice": [
+        116,
+        243,
+        229
+      ],
+      "success": [
+        127,
+        213,
+        199
+      ],
+      "info": [
+        97,
+        224,
+        210
+      ],
+      "note": [
+        108,
+        235,
+        221
+      ],
+      "quote": [
+        119,
+        246,
+        191
+      ],
+      "abstract": [
+        130,
+        216,
+        202
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel------------",
+    "name": "Южный берег — фон",
+    "label": "Южный берег — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 20% 75%, #166D68 0%, transparent 44%), linear-gradient(130deg, #07202A, #12464C 56%, #092832)",
+    "dark": "radial-gradient(circle at 20% 75%, #166D68 0%, transparent 44%), linear-gradient(130deg, #07202A, #12464C 56%, #092832)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel------------",
+    "name": "Южный берег — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Южный берег",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
