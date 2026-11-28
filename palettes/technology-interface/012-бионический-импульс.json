@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface--------------------",
+    "id": "technology-interface-bionic-pulse",
     "name": "Бионический импульс",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#D0FFF4",
       "#61F0B4"
     ],
-    "defaultBackground": "bg-custom-tech--------------------",
-    "defaultBlocks": "user-blocks-tech--------------------",
+    "defaultBackground": "bg-custom-tech-bionic-pulse",
+    "defaultBlocks": "user-blocks-tech-bionic-pulse",
     "roles": {
       "en": "#D0FFE9",
       "letter": "#D0FFE9",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech--------------------",
+    "id": "bg-custom-tech-bionic-pulse",
     "name": "Бионический импульс — фон",
     "label": "Бионический импульс — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech--------------------",
+    "id": "user-blocks-tech-bionic-pulse",
     "name": "Бионический импульс — блоки",
     "description": "Совместимый с ESDS стиль блоков для Бионический импульс",
     "category": "Технологические и интерфейсные",
