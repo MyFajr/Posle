@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-------------------",
+    "id": "technology-interface-azure-engine",
     "name": "Лазурный двигатель",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#D5FFF4",
       "#69AEFF"
     ],
-    "defaultBackground": "bg-custom-tech-------------------",
-    "defaultBlocks": "user-blocks-tech-------------------",
+    "defaultBackground": "bg-custom-tech-azure-engine",
+    "defaultBlocks": "user-blocks-tech-azure-engine",
     "roles": {
       "en": "#D6EDFF",
       "letter": "#D6EDFF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-------------------",
+    "id": "bg-custom-tech-azure-engine",
     "name": "Лазурный двигатель — фон",
     "label": "Лазурный двигатель — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-------------------",
+    "id": "user-blocks-tech-azure-engine",
     "name": "Лазурный двигатель — блоки",
     "description": "Совместимый с ESDS стиль блоков для Лазурный двигатель",
     "category": "Технологические и интерфейсные",
