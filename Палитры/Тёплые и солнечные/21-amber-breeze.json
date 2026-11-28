@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-21-amber-breeze",
     "name": "Amber Breeze — Янтарный терраса",
-    "mood": "Тёплые и солнечные: Янтарный терраса. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Янтарный терраса. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Amber Breeze — Янтарный терраса — фон",
     "label": "Amber Breeze — Янтарный терраса — фон",
     "group": "Тёплые и солнечные",
-    "light": "repeating-linear-gradient(145deg, #E6F2F9 0px, #E6F2F9 26px, #C8D6EF 26px, #C8D6EF 52px), linear-gradient(100deg, #97EDE4 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #E6F2F9 0px, #E6F2F9 26px, #C8D6EF 26px, #C8D6EF 52px), linear-gradient(100deg, #97EDE4 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #E6F2F9 0%, #C8D6EF 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #E6F2F9 0%, #C8D6EF 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

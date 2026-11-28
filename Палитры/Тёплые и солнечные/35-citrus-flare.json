@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-35-citrus-flare",
     "name": "Citrus Flare — Цитрусовый вспышка",
-    "mood": "Тёплые и солнечные: Цитрусовый вспышка. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Цитрусовый вспышка. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Citrus Flare — Цитрусовый вспышка — фон",
     "label": "Citrus Flare — Цитрусовый вспышка — фон",
     "group": "Тёплые и солнечные",
-    "light": "repeating-linear-gradient(107deg, #2D0B1D 0px, #2D0B1D 26px, #471522 26px, #471522 52px), linear-gradient(62deg, #931A93 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(107deg, #2D0B1D 0px, #2D0B1D 26px, #471522 26px, #471522 52px), linear-gradient(62deg, #931A93 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #471522 0%, #2D0B1D 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #471522 0%, #2D0B1D 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

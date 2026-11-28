@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-28-honey-grove",
     "name": "Honey Grove — Медовый роща",
-    "mood": "Тёплые и солнечные: Медовый роща. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Медовый роща. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Honey Grove — Медовый роща — фон",
     "label": "Honey Grove — Медовый роща — фон",
     "group": "Тёплые и солнечные",
-    "light": "conic-gradient(from 351deg at 70% 70%, #190B2D 0%, #371547 25%, #1A2093 50%, #371547 75%, #190B2D 100%)",
-    "dark": "conic-gradient(from 351deg at 70% 70%, #190B2D 0%, #371547 25%, #1A2093 50%, #371547 75%, #190B2D 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #1A2093 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #201A61 0%, transparent 45%), linear-gradient(261deg, #371547 0%, #190B2D 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #1A2093 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #201A61 0%, transparent 45%), linear-gradient(261deg, #371547 0%, #190B2D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

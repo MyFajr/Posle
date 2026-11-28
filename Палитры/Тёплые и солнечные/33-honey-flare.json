@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-33-honey-flare",
     "name": "Honey Flare — Медовый вспышка",
-    "mood": "Тёплые и солнечные: Медовый вспышка. Градиентный фон с эффектом «aurora».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Медовый вспышка. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Honey Flare — Медовый вспышка — фон",
     "label": "Honey Flare — Медовый вспышка — фон",
     "group": "Тёплые и солнечные",
-    "light": "radial-gradient(ellipse at 50% 0%, #6F1A93 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #551A61 0%, transparent 55%), linear-gradient(180deg, #471531 0%, #2D0B28 100%)",
-    "dark": "radial-gradient(ellipse at 50% 0%, #6F1A93 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #551A61 0%, transparent 55%), linear-gradient(180deg, #471531 0%, #2D0B28 100%)",
+    "light": "radial-gradient(ellipse at 50% 50%, #471531 0%, #2D0B28 55%, #05060a 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #471531 0%, #2D0B28 55%, #05060a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

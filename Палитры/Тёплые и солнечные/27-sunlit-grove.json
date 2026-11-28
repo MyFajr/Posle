@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-27-sunlit-grove",
     "name": "Sunlit Grove — Солнечный роща",
-    "mood": "Тёплые и солнечные: Солнечный роща. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Солнечный роща. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Sunlit Grove — Солнечный роща — фон",
     "label": "Sunlit Grove — Солнечный роща — фон",
     "group": "Тёплые и солнечные",
-    "light": "linear-gradient(0deg, #301547 0%, #301547 55%, #140B2D 55%, #140B2D 100%), radial-gradient(ellipse at 50% 55%, #1A3293 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #301547 0%, #301547 55%, #140B2D 55%, #140B2D 100%), radial-gradient(ellipse at 50% 55%, #1A3293 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #1A1E61 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #1A3293 0%, transparent 55%), linear-gradient(238deg, #301547 0%, #140B2D 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #1A1E61 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #1A3293 0%, transparent 55%), linear-gradient(238deg, #301547 0%, #140B2D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
