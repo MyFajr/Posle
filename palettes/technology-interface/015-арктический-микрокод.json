@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface---------------------",
+    "id": "technology-interface-arctic-microcode",
     "name": "Арктический микрокод",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#D8FFF6",
       "#72CFFF"
     ],
-    "defaultBackground": "bg-custom-tech---------------------",
-    "defaultBlocks": "user-blocks-tech---------------------",
+    "defaultBackground": "bg-custom-tech-arctic-microcode",
+    "defaultBlocks": "user-blocks-tech-arctic-microcode",
     "roles": {
       "en": "#E0F5FF",
       "letter": "#E0F5FF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech---------------------",
+    "id": "bg-custom-tech-arctic-microcode",
     "name": "Арктический микрокод — фон",
     "label": "Арктический микрокод — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech---------------------",
+    "id": "user-blocks-tech-arctic-microcode",
     "name": "Арктический микрокод — блоки",
     "description": "Совместимый с ESDS стиль блоков для Арктический микрокод",
     "category": "Технологические и интерфейсные",
