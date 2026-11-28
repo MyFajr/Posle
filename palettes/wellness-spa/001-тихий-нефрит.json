@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-001-тихий-нефрит",
+    "name": "тихий нефрит",
+    "category": "Wellness и спа",
+    "source": "user",
+    "mood": "Спокойствие, восстановление и природные материалы",
+    "description": "ESDS v5 · природный минеральный градиент, спокойная глубина, контрастные семантические роли и мягко оформленные учебные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#122117",
+      "#1D3934",
+      "#284653",
+      "#7DAAE8",
+      "#C77ECE",
+      "#78643A"
+    ],
+    "defaultBackground": "bg-custom-001-тихий-нефрит",
+    "defaultBlocks": "user-blocks-001-тихий-нефрит",
+    "roles": {
+      "en": "#7DAAE8",
+      "letter": "#E6D7B5",
+      "ipa": "#C77ECE",
+      "translation": "#E6DCC9",
+      "term": "#7DAAE8",
+      "definition": "#C77ECE",
+      "focus": "#6954D4",
+      "secondary": "#C77ECE",
+      "soft": "#78643A",
+      "heading": "#E6D7B5",
+      "ink": "#F4F1E7"
+    },
+    "callouts": {
+      "rule": [
+        70,
+        216,
+        118
+      ],
+      "example": [
+        70,
+        216,
+        194
+      ],
+      "important": [
+        70,
+        162,
+        216
+      ],
+      "tip": [
+        70,
+        87,
+        216
+      ],
+      "warning": [
+        128,
+        70,
+        216
+      ],
+      "question": [
+        204,
+        70,
+        216
+      ],
+      "practice": [
+        216,
+        70,
+        153
+      ],
+      "success": [
+        216,
+        70,
+        77
+      ],
+      "info": [
+        216,
+        138,
+        70
+      ],
+      "note": [
+        216,
+        213,
+        70
+      ],
+      "quote": [
+        143,
+        216,
+        70
+      ],
+      "abstract": [
+        70,
+        216,
+        72
+      ]
+    },
+    "calloutFills": {
+      "rule": "#183A23",
+      "example": "#183A35",
+      "important": "#182D3A",
+      "tip": "#181C3A",
+      "warning": "#25183A",
+      "question": "#37183A",
+      "practice": "#3A182B",
+      "success": "#3A1819",
+      "info": "#3A2818",
+      "note": "#3A3918",
+      "quote": "#293A18",
+      "abstract": "#183A18"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#46D876",
+      "example": "#46D8C2",
+      "important": "#46A2D8",
+      "tip": "#4657D8",
+      "warning": "#8046D8",
+      "question": "#CC46D8",
+      "practice": "#D84699",
+      "success": "#D8464D",
+      "info": "#D88A46",
+      "note": "#D8D546",
+      "quote": "#8FD846",
+      "abstract": "#46D848"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-001-тихий-нефрит",
+    "name": "тихий нефрит — фон",
+    "label": "тихий нефрит — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(ellipse at 18% 22%, #284653 0%, transparent 55%), linear-gradient(135deg, #122117, #1D3934 52%, #284653)",
+    "dark": "radial-gradient(ellipse at 18% 22%, #284653 0%, transparent 55%), linear-gradient(135deg, #122117, #1D3934 52%, #284653)",
+    "textColor": "#F4F1E7",
+    "darkTextColor": "#F4F1E7",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-001-тихий-нефрит",
+    "name": "тихий нефрит — учебные блоки",
+    "description": "Натуральные контрастные поверхности с мягкими рамками.",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
