@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------",
+    "name": "Океанская ночь",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Морская ночь, индиго глубины и мягкие голубые волны",
+    "description": "Авторская палитра путешествий «Океанская ночь». Морская ночь, индиго глубины и мягкие голубые волны. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E2EEFF",
+      "#D0E4FF",
+      "#D8FFF0",
+      "#E2FFF8",
+      "#9DBDFF"
+    ],
+    "defaultBackground": "bg-custom-travel---------------",
+    "defaultBlocks": "user-blocks-travel---------------",
+    "roles": {
+      "en": "#E2EEFF",
+      "letter": "#E2EEFF",
+      "ipa": "#D0E4FF",
+      "translation": "#D8FFF0",
+      "term": "#E2FFF8",
+      "definition": "#DCEAFF",
+      "focus": "#EDF4FF",
+      "secondary": "#E8FFF2",
+      "soft": "#D4E5FF",
+      "heading": "#E6EEFF",
+      "ink": "#F5F9FF"
+    },
+    "callouts": {
+      "rule": [
+        137,
+        176,
+        249
+      ],
+      "example": [
+        148,
+        187,
+        255
+      ],
+      "important": [
+        159,
+        198,
+        255
+      ],
+      "tip": [
+        170,
+        209,
+        241
+      ],
+      "warning": [
+        140,
+        179,
+        252
+      ],
+      "question": [
+        151,
+        190,
+        255
+      ],
+      "practice": [
+        162,
+        201,
+        255
+      ],
+      "success": [
+        173,
+        171,
+        244
+      ],
+      "info": [
+        143,
+        182,
+        255
+      ],
+      "note": [
+        154,
+        193,
+        255
+      ],
+      "quote": [
+        165,
+        204,
+        236
+      ],
+      "abstract": [
+        176,
+        174,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        25,
+        32,
+        45
+      ],
+      "example": [
+        27,
+        34,
+        46
+      ],
+      "important": [
+        29,
+        36,
+        46
+      ],
+      "tip": [
+        31,
+        38,
+        43
+      ],
+      "warning": [
+        25,
+        32,
+        45
+      ],
+      "question": [
+        27,
+        34,
+        46
+      ],
+      "practice": [
+        29,
+        36,
+        46
+      ],
+      "success": [
+        31,
+        31,
+        44
+      ],
+      "info": [
+        26,
+        33,
+        46
+      ],
+      "note": [
+        28,
+        35,
+        46
+      ],
+      "quote": [
+        30,
+        37,
+        42
+      ],
+      "abstract": [
+        32,
+        31,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        137,
+        176,
+        249
+      ],
+      "example": [
+        148,
+        187,
+        255
+      ],
+      "important": [
+        159,
+        198,
+        255
+      ],
+      "tip": [
+        170,
+        209,
+        241
+      ],
+      "warning": [
+        140,
+        179,
+        252
+      ],
+      "question": [
+        151,
+        190,
+        255
+      ],
+      "practice": [
+        162,
+        201,
+        255
+      ],
+      "success": [
+        173,
+        171,
+        244
+      ],
+      "info": [
+        143,
+        182,
+        255
+      ],
+      "note": [
+        154,
+        193,
+        255
+      ],
+      "quote": [
+        165,
+        204,
+        236
+      ],
+      "abstract": [
+        176,
+        174,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------",
+    "name": "Океанская ночь — фон",
+    "label": "Океанская ночь — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 18% 82%, #204C77 0%, transparent 44%), linear-gradient(135deg, #080F20, #142B47 58%, #0A1528)",
+    "dark": "radial-gradient(circle at 18% 82%, #204C77 0%, transparent 44%), linear-gradient(135deg, #080F20, #142B47 58%, #0A1528)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------",
+    "name": "Океанская ночь — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Океанская ночь",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
