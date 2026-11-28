@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-орбитальная-станция",
+    "name": "Орбитальная станция",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Космическая станция, звездное свечение и индиго-черный градиент",
+    "description": "Авторская технологическая палитра «Орбитальная станция». Космическая станция, звездное свечение и индиго-черный градиент. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#E5E8FF",
+      "#D1D8FF",
+      "#D6FFF0",
+      "#E2FFF8",
+      "#A1B2FF"
+    ],
+    "defaultBackground": "bg-custom-tech-орбитальная-станция",
+    "defaultBlocks": "user-blocks-tech-орбитальная-станция",
+    "roles": {
+      "en": "#E5E8FF",
+      "letter": "#E5E8FF",
+      "ipa": "#D1D8FF",
+      "translation": "#D6FFF0",
+      "term": "#E2FFF8",
+      "definition": "#DCE5FF",
+      "focus": "#EDF1FF",
+      "secondary": "#E8FFF2",
+      "soft": "#D3DFFF",
+      "heading": "#E5EBFF",
+      "ink": "#F5F7FF"
+    },
+    "callouts": {
+      "rule": [
+        141,
+        165,
+        249
+      ],
+      "example": [
+        152,
+        176,
+        255
+      ],
+      "important": [
+        163,
+        187,
+        255
+      ],
+      "tip": [
+        174,
+        198,
+        241
+      ],
+      "warning": [
+        144,
+        168,
+        252
+      ],
+      "question": [
+        155,
+        179,
+        255
+      ],
+      "practice": [
+        166,
+        190,
+        255
+      ],
+      "success": [
+        177,
+        160,
+        244
+      ],
+      "info": [
+        147,
+        171,
+        255
+      ],
+      "note": [
+        158,
+        182,
+        255
+      ],
+      "quote": [
+        169,
+        193,
+        236
+      ],
+      "abstract": [
+        180,
+        163,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        25,
+        30,
+        45
+      ],
+      "example": [
+        27,
+        32,
+        46
+      ],
+      "important": [
+        29,
+        34,
+        46
+      ],
+      "tip": [
+        31,
+        36,
+        43
+      ],
+      "warning": [
+        26,
+        30,
+        45
+      ],
+      "question": [
+        28,
+        32,
+        46
+      ],
+      "practice": [
+        30,
+        34,
+        46
+      ],
+      "success": [
+        32,
+        29,
+        44
+      ],
+      "info": [
+        26,
+        31,
+        46
+      ],
+      "note": [
+        28,
+        33,
+        46
+      ],
+      "quote": [
+        30,
+        35,
+        42
+      ],
+      "abstract": [
+        32,
+        29,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        141,
+        165,
+        249
+      ],
+      "example": [
+        152,
+        176,
+        255
+      ],
+      "important": [
+        163,
+        187,
+        255
+      ],
+      "tip": [
+        174,
+        198,
+        241
+      ],
+      "warning": [
+        144,
+        168,
+        252
+      ],
+      "question": [
+        155,
+        179,
+        255
+      ],
+      "practice": [
+        166,
+        190,
+        255
+      ],
+      "success": [
+        177,
+        160,
+        244
+      ],
+      "info": [
+        147,
+        171,
+        255
+      ],
+      "note": [
+        158,
+        182,
+        255
+      ],
+      "quote": [
+        169,
+        193,
+        236
+      ],
+      "abstract": [
+        180,
+        163,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-орбитальная-станция",
+    "name": "Орбитальная станция — фон",
+    "label": "Орбитальная станция — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 82% 18%, #303C7C 0%, transparent 43%), linear-gradient(135deg, #080A1C, #181D3B 55%, #0A0D22)",
+    "dark": "radial-gradient(circle at 82% 18%, #303C7C 0%, transparent 43%), linear-gradient(135deg, #080A1C, #181D3B 55%, #0A0D22)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-орбитальная-станция",
+    "name": "Орбитальная станция — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Орбитальная станция",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
