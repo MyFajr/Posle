@@ -19,121 +19,121 @@
     "defaultBackground": "bg-custom-черный-нефрит",
     "defaultBlocks": "user-blocks-черный-нефрит",
     "roles": {
-      "en": "#97EDD0",
-      "letter": "#97DEED",
-      "ipa": "#9797ED",
-      "translation": "#ED97ED",
-      "term": "#ED97A5",
-      "definition": "#EDB497",
-      "focus": "#DEED97",
-      "secondary": "#A5ED97",
-      "soft": "#97EDE6",
+      "en": "#74E7C0",
+      "letter": "#74D3E7",
+      "ipa": "#C2C2F4",
+      "translation": "#F1B1F1",
+      "term": "#F2B5BF",
+      "definition": "#EEBA9F",
+      "focus": "#D3E774",
+      "secondary": "#87E774",
+      "soft": "#74E7DE",
       "heading": "#FFFFFF",
       "ink": "#FFFFFF"
     },
     "callouts": {
       "rule": [
-        182,
-        247,
-        225
+        185,
+        243,
+        223
       ],
       "example": [
-        182,
-        235,
-        247
+        185,
+        232,
+        243
       ],
       "important": [
-        182,
-        201,
-        247
+        185,
+        203,
+        243
       ],
       "tip": [
-        196,
-        182,
-        247
+        198,
+        185,
+        243
       ],
       "warning": [
-        229,
-        182,
-        247
+        227,
+        185,
+        243
       ],
       "question": [
-        247,
-        182,
-        231
+        243,
+        185,
+        229
       ],
       "practice": [
-        247,
-        182,
-        197
+        243,
+        185,
+        199
       ],
       "success": [
-        247,
-        200,
-        182
+        243,
+        202,
+        185
       ],
       "info": [
-        247,
-        234,
-        182
+        243,
+        231,
+        185
       ],
       "note": [
-        226,
-        247,
-        182
+        225,
+        243,
+        185
       ],
       "quote": [
-        192,
-        247,
-        182
+        195,
+        243,
+        185
       ],
       "abstract": [
-        182,
-        247,
-        204
+        185,
+        243,
+        206
       ]
     },
     "calloutFills": {
-      "rule": "#86EAC8",
-      "example": "#86D7EA",
-      "important": "#86A4EA",
-      "tip": "#9B86EA",
-      "warning": "#CF86EA",
-      "question": "#EA86D1",
-      "practice": "#EA869D",
-      "success": "#EAA286",
-      "info": "#EAD686",
-      "note": "#CAEA86",
-      "quote": "#96EA86",
-      "abstract": "#86EAA9"
+      "rule": "#26D99C",
+      "example": "#26B7D9",
+      "important": "#265CD9",
+      "tip": "#4B26D9",
+      "warning": "#A926D9",
+      "question": "#D926AC",
+      "practice": "#D9264F",
+      "success": "#D95826",
+      "info": "#D9B526",
+      "note": "#A0D926",
+      "quote": "#42D926",
+      "abstract": "#26D965"
     },
     "calloutTexts": {
       "rule": "#151019",
       "example": "#151019",
-      "important": "#151019",
+      "important": "#FFFFFF",
       "tip": "#FFFFFF",
-      "warning": "#151019",
-      "question": "#151019",
-      "practice": "#151019",
-      "success": "#151019",
+      "warning": "#FFFFFF",
+      "question": "#FFFFFF",
+      "practice": "#FFFFFF",
+      "success": "#FFFFFF",
       "info": "#151019",
       "note": "#151019",
       "quote": "#151019",
       "abstract": "#151019"
     },
     "calloutBorders": {
-      "rule": "#B6F7E1",
-      "example": "#B6EBF7",
-      "important": "#B6C9F7",
-      "tip": "#C4B6F7",
-      "warning": "#E5B6F7",
-      "question": "#F7B6E7",
-      "practice": "#F7B6C5",
-      "success": "#F7C8B6",
-      "info": "#F7EAB6",
-      "note": "#E2F7B6",
-      "quote": "#C0F7B6",
-      "abstract": "#B6F7CC"
+      "rule": "#B9F3DF",
+      "example": "#B9E8F3",
+      "important": "#B9CBF3",
+      "tip": "#C6B9F3",
+      "warning": "#E3B9F3",
+      "question": "#F3B9E5",
+      "practice": "#F3B9C7",
+      "success": "#F3CAB9",
+      "info": "#F3E7B9",
+      "note": "#E1F3B9",
+      "quote": "#C3F3B9",
+      "abstract": "#B9F3CE"
     },
     "calloutFrames": {
       "rule": {
