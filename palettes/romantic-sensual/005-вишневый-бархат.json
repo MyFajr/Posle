@@ -6,7 +6,7 @@
     "name": "Вишнёвый бархат",
     "mood": "Глубокая чувственная роскошь",
     "description": "ESDS v5: градиентный фон, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
-    "category": "Сексуальные и чувственные",
+    "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
       "#160D1B",
@@ -202,7 +202,7 @@
     "id": "bg-custom-вишневый-бархат",
     "name": "Вишнёвый бархат — фон",
     "label": "Вишнёвый бархат — фон",
-    "group": "Сексуальные и чувственные",
+    "group": "Романтические и нежные",
     "light": "radial-gradient(ellipse at 59% 45%, #512039 0%, transparent 58%), linear-gradient(176deg, #160D1B, #512039 45%, #861F4A)",
     "dark": "radial-gradient(ellipse at 59% 45%, #512039 0%, transparent 58%), linear-gradient(176deg, #160D1B, #512039 45%, #861F4A)",
     "textColor": "#FFFFFF",
@@ -213,7 +213,7 @@
     "id": "user-blocks-вишневый-бархат",
     "name": "Вишнёвый бархат — учебные блоки",
     "description": "Контрастные цветовые поверхности и выразительные рамки.",
-    "category": "Сексуальные и чувственные",
+    "category": "Романтические и нежные",
     "base": "rich",
     "framePreset": "classic",
     "frameOverrides": {
