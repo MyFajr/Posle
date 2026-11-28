@@ -94,18 +94,18 @@
       ]
     },
     "calloutFills": {
-      "rule": "#0F574B",
-      "example": "#0F3E57",
-      "important": "#0F1957",
-      "tip": "#2B0F57",
-      "warning": "#500F57",
-      "question": "#570F39",
-      "practice": "#570F14",
-      "success": "#572F0F",
-      "info": "#686512",
-      "note": "#34570F",
-      "quote": "#0F570F",
-      "abstract": "#0F5734"
+      "rule": "#041613",
+      "example": "#040F16",
+      "important": "#040616",
+      "tip": "#0B0416",
+      "warning": "#140416",
+      "question": "#16040E",
+      "practice": "#160405",
+      "success": "#160C04",
+      "info": "#161504",
+      "note": "#0D1604",
+      "quote": "#041604",
+      "abstract": "#04160D"
     },
     "calloutTexts": {
       "rule": "#FFFFFF",
@@ -116,7 +116,7 @@
       "question": "#FFFFFF",
       "practice": "#FFFFFF",
       "success": "#FFFFFF",
-      "info": "#151019",
+      "info": "#FFFFFF",
       "note": "#FFFFFF",
       "quote": "#FFFFFF",
       "abstract": "#FFFFFF"
