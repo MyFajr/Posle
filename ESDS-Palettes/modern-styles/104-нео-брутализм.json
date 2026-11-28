@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-нео-брутализм",
+    "name": "Нео-брутализм",
+    "mood": "Современные направления и специальные стили: настроение «Нео-брутализм»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Современные направления и специальные стили",
+    "source": "user",
+    "swatches": [
+      "#ab4c7e",
+      "#95345b",
+      "#89dc74",
+      "#eacddc",
+      "#f1eaed",
+      "#f4c7d0"
+    ],
+    "defaultBackground": "bg-custom-нео-брутализм",
+    "defaultBlocks": "user-blocks-нео-брутализм",
+    "roles": {
+      "en": "#abe09e",
+      "letter": "#c6d4eb",
+      "ipa": "#bbe8b0",
+      "translation": "#9adfd2",
+      "term": "#eacbf1",
+      "definition": "#decfd7",
+      "focus": "#f4c7d0",
+      "secondary": "#f1ccc6",
+      "soft": "#d4d0ec",
+      "heading": "#eacddc",
+      "ink": "#f1eaed"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        129
+      ],
+      "example": [
+        212,
+        131,
+        104
+      ],
+      "important": [
+        212,
+        184,
+        104
+      ],
+      "tip": [
+        188,
+        212,
+        104
+      ],
+      "warning": [
+        136,
+        212,
+        104
+      ],
+      "question": [
+        104,
+        212,
+        124
+      ],
+      "practice": [
+        104,
+        212,
+        177
+      ],
+      "success": [
+        104,
+        196,
+        212
+      ],
+      "info": [
+        104,
+        143,
+        212
+      ],
+      "note": [
+        117,
+        104,
+        212
+      ],
+      "quote": [
+        169,
+        104,
+        212
+      ],
+      "abstract": [
+        212,
+        104,
+        203
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f27",
+      "example": "#42281f",
+      "important": "#42391f",
+      "tip": "#3a421f",
+      "warning": "#29421f",
+      "question": "#1f4226",
+      "practice": "#1f4236",
+      "success": "#1f3d42",
+      "info": "#1f2c42",
+      "note": "#231f42",
+      "quote": "#341f42",
+      "abstract": "#421f3f"
+    },
+    "calloutTexts": {
+      "rule": "#120608",
+      "example": "#120906",
+      "important": "#120f06",
+      "tip": "#0f1206",
+      "warning": "#091206",
+      "question": "#061208",
+      "practice": "#06120e",
+      "success": "#061012",
+      "info": "#060a12",
+      "note": "#070612",
+      "quote": "#0d0612",
+      "abstract": "#120611"
+    },
+    "calloutBorders": {
+      "rule": "#c95e77",
+      "example": "#c9795e",
+      "important": "#c9ad5e",
+      "tip": "#b2c95e",
+      "warning": "#7ec95e",
+      "question": "#5ec972",
+      "practice": "#5ec9a6",
+      "success": "#5eb9c9",
+      "info": "#5e85c9",
+      "note": "#6b5ec9",
+      "quote": "#9f5ec9",
+      "abstract": "#c95ec0"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-нео-брутализм",
+    "name": "Нео-брутализм — фон",
+    "label": "Нео-брутализм — фон",
+    "group": "Современные направления и специальные стили",
+    "light": "conic-gradient(from 220deg at 65% 35%, #95345b 0%, transparent 40%), linear-gradient(160deg, #ab4c7e, #78233a)",
+    "dark": "conic-gradient(from 220deg at 65% 35%, #95345b 0%, transparent 40%), linear-gradient(160deg, #ab4c7e, #78233a)",
+    "textColor": "#f1eaed",
+    "darkTextColor": "#f1eaed",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-нео-брутализм",
+    "name": "Нео-брутализм — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Современные направления и специальные стили",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

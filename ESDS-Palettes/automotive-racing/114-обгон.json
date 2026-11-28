@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-обгон",
+    "name": "Обгон",
+    "mood": "Автомобильные и гоночные: настроение «Обгон»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Автомобильные и гоночные",
+    "source": "user",
+    "swatches": [
+      "#656236",
+      "#484c21",
+      "#74bedc",
+      "#eae8cd",
+      "#f1f0ea",
+      "#cce887"
+    ],
+    "defaultBackground": "bg-custom-обгон",
+    "defaultBlocks": "user-blocks-обгон",
+    "roles": {
+      "en": "#92c7dd",
+      "letter": "#e3b0dd",
+      "ipa": "#b0d8e8",
+      "translation": "#cabdea",
+      "term": "#e7b9a6",
+      "definition": "#c4c3ab",
+      "focus": "#cce887",
+      "secondary": "#b3e495",
+      "soft": "#deafc1",
+      "heading": "#eae8cd",
+      "ink": "#f1f0ea"
+    },
+    "callouts": {
+      "rule": [
+        185,
+        212,
+        104
+      ],
+      "example": [
+        132,
+        212,
+        104
+      ],
+      "important": [
+        104,
+        212,
+        128
+      ],
+      "tip": [
+        104,
+        212,
+        180
+      ],
+      "warning": [
+        104,
+        192,
+        212
+      ],
+      "question": [
+        104,
+        140,
+        212
+      ],
+      "practice": [
+        120,
+        104,
+        212
+      ],
+      "success": [
+        173,
+        104,
+        212
+      ],
+      "info": [
+        212,
+        104,
+        199
+      ],
+      "note": [
+        212,
+        104,
+        147
+      ],
+      "quote": [
+        212,
+        113,
+        104
+      ],
+      "abstract": [
+        212,
+        166,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#39421f",
+      "example": "#28421f",
+      "important": "#1f4227",
+      "tip": "#1f4238",
+      "warning": "#1f3b42",
+      "question": "#1f2b42",
+      "practice": "#241f42",
+      "success": "#351f42",
+      "info": "#421f3e",
+      "note": "#421f2d",
+      "quote": "#42221f",
+      "abstract": "#42331f"
+    },
+    "calloutTexts": {
+      "rule": "#0f1206",
+      "example": "#091206",
+      "important": "#061208",
+      "tip": "#06120e",
+      "warning": "#061012",
+      "question": "#060a12",
+      "practice": "#080612",
+      "success": "#0d0612",
+      "info": "#120610",
+      "note": "#12060a",
+      "quote": "#120706",
+      "abstract": "#120d06"
+    },
+    "calloutBorders": {
+      "rule": "#aec95e",
+      "example": "#7bc95e",
+      "important": "#5ec976",
+      "tip": "#5ec9aa",
+      "warning": "#5eb5c9",
+      "question": "#5e82c9",
+      "practice": "#6f5ec9",
+      "success": "#a35ec9",
+      "info": "#c95ebd",
+      "note": "#c95e89",
+      "quote": "#c9685e",
+      "abstract": "#c99b5e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-обгон",
+    "name": "Обгон — фон",
+    "label": "Обгон — фон",
+    "group": "Автомобильные и гоночные",
+    "light": "linear-gradient(160deg, #282e11, #484c21 50%, #656236)",
+    "dark": "linear-gradient(160deg, #282e11, #484c21 50%, #656236)",
+    "textColor": "#f1f0ea",
+    "darkTextColor": "#f1f0ea",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-обгон",
+    "name": "Обгон — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Автомобильные и гоночные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

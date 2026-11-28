@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-чемпионский-кубок",
+    "name": "Чемпионский кубок",
+    "mood": "Автомобильные и гоночные: настроение «Чемпионский кубок»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Автомобильные и гоночные",
+    "source": "user",
+    "swatches": [
+      "#939452",
+      "#758039",
+      "#74b7dc",
+      "#0b0b05",
+      "#090906",
+      "#f9fdf2"
+    ],
+    "defaultBackground": "bg-custom-чемпионский-кубок",
+    "defaultBlocks": "user-blocks-чемпионский-кубок",
+    "roles": {
+      "en": "#04090c",
+      "letter": "#0f050d",
+      "ipa": "#03090c",
+      "translation": "#0b0613",
+      "term": "#0c0603",
+      "definition": "#090906",
+      "focus": "#f9fdf2",
+      "secondary": "#060c03",
+      "soft": "#0b0406",
+      "heading": "#0b0b05",
+      "ink": "#090906"
+    },
+    "callouts": {
+      "rule": [
+        177,
+        212,
+        104
+      ],
+      "example": [
+        125,
+        212,
+        104
+      ],
+      "important": [
+        104,
+        212,
+        135
+      ],
+      "tip": [
+        104,
+        212,
+        188
+      ],
+      "warning": [
+        104,
+        185,
+        212
+      ],
+      "question": [
+        104,
+        132,
+        212
+      ],
+      "practice": [
+        128,
+        104,
+        212
+      ],
+      "success": [
+        181,
+        104,
+        212
+      ],
+      "info": [
+        212,
+        104,
+        192
+      ],
+      "note": [
+        212,
+        104,
+        139
+      ],
+      "quote": [
+        212,
+        121,
+        104
+      ],
+      "abstract": [
+        212,
+        173,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#37421f",
+      "example": "#26421f",
+      "important": "#1f4229",
+      "tip": "#1f423a",
+      "warning": "#1f3942",
+      "question": "#1f2842",
+      "practice": "#271f42",
+      "success": "#381f42",
+      "info": "#421f3b",
+      "note": "#421f2a",
+      "quote": "#42241f",
+      "abstract": "#42351f"
+    },
+    "calloutTexts": {
+      "rule": "#0e1206",
+      "example": "#081206",
+      "important": "#061209",
+      "tip": "#06120f",
+      "warning": "#060f12",
+      "question": "#060912",
+      "practice": "#080612",
+      "success": "#0e0612",
+      "info": "#120610",
+      "note": "#12060a",
+      "quote": "#120806",
+      "abstract": "#120d06"
+    },
+    "calloutBorders": {
+      "rule": "#a7c95e",
+      "example": "#73c95e",
+      "important": "#5ec97d",
+      "tip": "#5ec9b1",
+      "warning": "#5eaec9",
+      "question": "#5e7ac9",
+      "practice": "#765ec9",
+      "success": "#aa5ec9",
+      "info": "#c95eb5",
+      "note": "#c95e81",
+      "quote": "#c96f5e",
+      "abstract": "#c9a35e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-чемпионский-кубок",
+    "name": "Чемпионский кубок — фон",
+    "label": "Чемпионский кубок — фон",
+    "group": "Автомобильные и гоночные",
+    "light": "radial-gradient(circle at 25% 30%, #2081b6 0%, transparent 30%), radial-gradient(circle at 70% 60%, #a92390 0%, transparent 35%), radial-gradient(circle at 90% 10%, #2081b6 0%, transparent 25%), linear-gradient(125deg, #939452, #758039 55%, #536526)",
+    "dark": "radial-gradient(circle at 25% 30%, #2081b6 0%, transparent 30%), radial-gradient(circle at 70% 60%, #a92390 0%, transparent 35%), radial-gradient(circle at 90% 10%, #2081b6 0%, transparent 25%), linear-gradient(125deg, #939452, #758039 55%, #536526)",
+    "textColor": "#090906",
+    "darkTextColor": "#090906",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-чемпионский-кубок",
+    "name": "Чемпионский кубок — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Автомобильные и гоночные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

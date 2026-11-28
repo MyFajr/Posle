@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-сухоцветы",
+    "name": "Сухоцветы",
+    "mood": "Бохо и Cottagecore: настроение «Сухоцветы»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Бохо и Cottagecore",
+    "source": "user",
+    "swatches": [
+      "#bdbbda",
+      "#a096d1",
+      "#a55627",
+      "#1e1c5f",
+      "#161528",
+      "#3f1584"
+    ],
+    "defaultBackground": "bg-custom-сухоцветы",
+    "defaultBlocks": "user-blocks-сухоцветы",
+    "roles": {
+      "en": "#4d2a14",
+      "letter": "#123a1b",
+      "ipa": "#462816",
+      "translation": "#232f0e",
+      "term": "#102f41",
+      "definition": "#333248",
+      "focus": "#3f1584",
+      "secondary": "#511769",
+      "soft": "#16362d",
+      "heading": "#1e1c5f",
+      "ink": "#161528"
+    },
+    "callouts": {
+      "rule": [
+        87,
+        43,
+        171
+      ],
+      "example": [
+        149,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        132
+      ],
+      "tip": [
+        171,
+        43,
+        69
+      ],
+      "warning": [
+        171,
+        78,
+        43
+      ],
+      "question": [
+        171,
+        141,
+        43
+      ],
+      "practice": [
+        140,
+        171,
+        43
+      ],
+      "success": [
+        78,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        70
+      ],
+      "note": [
+        43,
+        171,
+        132
+      ],
+      "quote": [
+        43,
+        149,
+        171
+      ],
+      "abstract": [
+        43,
+        87,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e7dff6",
+      "example": "#f2dff6",
+      "important": "#f6dfef",
+      "tip": "#f6dfe4",
+      "warning": "#f6e5df",
+      "question": "#f6f1df",
+      "practice": "#f0f6df",
+      "success": "#e5f6df",
+      "info": "#dff6e4",
+      "note": "#dff6ef",
+      "quote": "#dff2f6",
+      "abstract": "#dfe7f6"
+    },
+    "calloutTexts": {
+      "rule": "#0b090e",
+      "example": "#0d090e",
+      "important": "#0e090d",
+      "tip": "#0e090a",
+      "warning": "#0e0b09",
+      "question": "#0e0d09",
+      "practice": "#0d0e09",
+      "success": "#0b0e09",
+      "info": "#090e0a",
+      "note": "#090e0d",
+      "quote": "#090d0e",
+      "abstract": "#090b0e"
+    },
+    "calloutBorders": {
+      "rule": "#6136b5",
+      "example": "#9f36b5",
+      "important": "#b5368d",
+      "tip": "#b53650",
+      "warning": "#b55936",
+      "question": "#b59636",
+      "practice": "#96b536",
+      "success": "#59b536",
+      "info": "#36b551",
+      "note": "#36b58e",
+      "quote": "#369eb5",
+      "abstract": "#3661b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-сухоцветы",
+    "name": "Сухоцветы — фон",
+    "label": "Сухоцветы — фон",
+    "group": "Бохо и Cottagecore",
+    "light": "linear-gradient(45deg, #bdbbda, #a096d1 40%, #8c70c9 90%)",
+    "dark": "linear-gradient(45deg, #bdbbda, #a096d1 40%, #8c70c9 90%)",
+    "textColor": "#161528",
+    "darkTextColor": "#161528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-сухоцветы",
+    "name": "Сухоцветы — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Бохо и Cottagecore",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

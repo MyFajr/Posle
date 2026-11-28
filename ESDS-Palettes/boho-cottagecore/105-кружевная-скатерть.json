@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-кружевная-скатерть",
+    "name": "Кружевная скатерть",
+    "mood": "Бохо и Cottagecore: настроение «Кружевная скатерть»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Бохо и Cottagecore",
+    "source": "user",
+    "swatches": [
+      "#cfd0e6",
+      "#b0abdc",
+      "#a54e27",
+      "#1c1d5f",
+      "#151628",
+      "#421a9e"
+    ],
+    "defaultBackground": "bg-custom-кружевная-скатерть",
+    "defaultBlocks": "user-blocks-кружевная-скатерть",
+    "roles": {
+      "en": "#65311b",
+      "letter": "#16461d",
+      "ipa": "#5d311d",
+      "translation": "#384715",
+      "term": "#16455a",
+      "definition": "#3f3f5a",
+      "focus": "#421a9e",
+      "secondary": "#5d1c82",
+      "soft": "#1b4133",
+      "heading": "#1c1d5f",
+      "ink": "#151628"
+    },
+    "callouts": {
+      "rule": [
+        78,
+        43,
+        171
+      ],
+      "example": [
+        140,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        141
+      ],
+      "tip": [
+        171,
+        43,
+        78
+      ],
+      "warning": [
+        171,
+        69,
+        43
+      ],
+      "question": [
+        171,
+        132,
+        43
+      ],
+      "practice": [
+        149,
+        171,
+        43
+      ],
+      "success": [
+        87,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        61
+      ],
+      "note": [
+        43,
+        171,
+        123
+      ],
+      "quote": [
+        43,
+        158,
+        171
+      ],
+      "abstract": [
+        43,
+        96,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e5dff6",
+      "example": "#f0dff6",
+      "important": "#f6dff1",
+      "tip": "#f6dfe5",
+      "warning": "#f6e4df",
+      "question": "#f6efdf",
+      "practice": "#f2f6df",
+      "success": "#e7f6df",
+      "info": "#dff6e2",
+      "note": "#dff6ed",
+      "quote": "#dff4f6",
+      "abstract": "#dfe9f6"
+    },
+    "calloutTexts": {
+      "rule": "#0b090e",
+      "example": "#0d090e",
+      "important": "#0e090d",
+      "tip": "#0e090b",
+      "warning": "#0e0a09",
+      "question": "#0e0d09",
+      "practice": "#0d0e09",
+      "success": "#0b0e09",
+      "info": "#090e0a",
+      "note": "#090e0c",
+      "quote": "#090e0e",
+      "abstract": "#090b0e"
+    },
+    "calloutBorders": {
+      "rule": "#5936b5",
+      "example": "#9636b5",
+      "important": "#b53696",
+      "tip": "#b53659",
+      "warning": "#b55036",
+      "question": "#b58d36",
+      "practice": "#9fb536",
+      "success": "#61b536",
+      "info": "#36b548",
+      "note": "#36b585",
+      "quote": "#36a7b5",
+      "abstract": "#366ab5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-кружевная-скатерть",
+    "name": "Кружевная скатерть — фон",
+    "label": "Кружевная скатерть — фон",
+    "group": "Бохо и Cottagecore",
+    "light": "radial-gradient(circle at 85% 85%, #ebab8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88e796 0%, transparent 40%), linear-gradient(100deg, #cfd0e6, #b0abdc 60%, #9886d3)",
+    "dark": "radial-gradient(circle at 85% 85%, #ebab8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88e796 0%, transparent 40%), linear-gradient(100deg, #cfd0e6, #b0abdc 60%, #9886d3)",
+    "textColor": "#151628",
+    "darkTextColor": "#151628",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-кружевная-скатерть",
+    "name": "Кружевная скатерть — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Бохо и Cottagecore",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пятнашки",
+    "name": "Пятнашки",
+    "mood": "Детские и образовательные: настроение «Пятнашки»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#d4edeb",
+      "#aee0e4",
+      "#a52781",
+      "#1c5f5c",
+      "#152827",
+      "#135a76"
+    ],
+    "defaultBackground": "bg-custom-пятнашки",
+    "defaultBlocks": "user-blocks-пятнашки",
+    "roles": {
+      "en": "#89246c",
+      "letter": "#555d1d",
+      "ipa": "#8c2c70",
+      "translation": "#773b22",
+      "term": "#1a662f",
+      "definition": "#3f5a59",
+      "focus": "#135a76",
+      "secondary": "#1c4382",
+      "soft": "#3e6228",
+      "heading": "#1c5f5c",
+      "ink": "#152827"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        139,
+        171
+      ],
+      "example": [
+        43,
+        77,
+        171
+      ],
+      "important": [
+        71,
+        43,
+        171
+      ],
+      "tip": [
+        133,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        147
+      ],
+      "question": [
+        171,
+        43,
+        85
+      ],
+      "practice": [
+        171,
+        63,
+        43
+      ],
+      "success": [
+        171,
+        125,
+        43
+      ],
+      "info": [
+        156,
+        171,
+        43
+      ],
+      "note": [
+        94,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        54
+      ],
+      "abstract": [
+        43,
+        171,
+        116
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff0f6",
+      "example": "#dfe5f6",
+      "important": "#e4dff6",
+      "tip": "#efdff6",
+      "warning": "#f6dff2",
+      "question": "#f6dfe7",
+      "practice": "#f6e3df",
+      "success": "#f6eedf",
+      "info": "#f3f6df",
+      "note": "#e8f6df",
+      "quote": "#dff6e1",
+      "abstract": "#dff6ec"
+    },
+    "calloutTexts": {
+      "rule": "#090d0e",
+      "example": "#090b0e",
+      "important": "#0a090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090b",
+      "practice": "#0e0a09",
+      "success": "#0e0c09",
+      "info": "#0e0e09",
+      "note": "#0b0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0c"
+    },
+    "calloutBorders": {
+      "rule": "#3695b5",
+      "example": "#3657b5",
+      "important": "#5236b5",
+      "tip": "#8f36b5",
+      "warning": "#b5369d",
+      "question": "#b53660",
+      "practice": "#b54936",
+      "success": "#b58736",
+      "info": "#a5b536",
+      "note": "#68b536",
+      "quote": "#36b541",
+      "abstract": "#36b57e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пятнашки",
+    "name": "Пятнашки — фон",
+    "label": "Пятнашки — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 30% 15%, #eb8ed1 0%, transparent 40%), radial-gradient(circle at 75% 70%, #dbe788 0%, transparent 45%), linear-gradient(135deg, #d4edeb, #87cade)",
+    "dark": "radial-gradient(circle at 30% 15%, #eb8ed1 0%, transparent 40%), radial-gradient(circle at 75% 70%, #dbe788 0%, transparent 45%), linear-gradient(135deg, #d4edeb, #87cade)",
+    "textColor": "#152827",
+    "darkTextColor": "#152827",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пятнашки",
+    "name": "Пятнашки — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

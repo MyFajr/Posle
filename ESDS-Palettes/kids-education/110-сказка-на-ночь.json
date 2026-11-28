@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-сказка-на-ночь",
+    "name": "Сказка на ночь",
+    "mood": "Детские и образовательные: настроение «Сказка на ночь»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#b5ddde",
+      "#8eccd7",
+      "#a52778",
+      "#185253",
+      "#152728",
+      "#135376"
+    ],
+    "defaultBackground": "bg-custom-сказка-на-ночь",
+    "defaultBlocks": "user-blocks-сказка-на-ночь",
+    "roles": {
+      "en": "#892465",
+      "letter": "#47511a",
+      "ipa": "#802861",
+      "translation": "#774022",
+      "term": "#165a2e",
+      "definition": "#385151",
+      "focus": "#135376",
+      "secondary": "#1c3c82",
+      "soft": "#335723",
+      "heading": "#185253",
+      "ink": "#152728"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        130,
+        171
+      ],
+      "example": [
+        43,
+        68,
+        171
+      ],
+      "important": [
+        80,
+        43,
+        171
+      ],
+      "tip": [
+        142,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        138
+      ],
+      "question": [
+        171,
+        43,
+        76
+      ],
+      "practice": [
+        171,
+        72,
+        43
+      ],
+      "success": [
+        171,
+        134,
+        43
+      ],
+      "info": [
+        147,
+        171,
+        43
+      ],
+      "note": [
+        85,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        63
+      ],
+      "abstract": [
+        43,
+        171,
+        125
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfeff6",
+      "example": "#dfe4f6",
+      "important": "#e6dff6",
+      "tip": "#f1dff6",
+      "warning": "#f6dff0",
+      "question": "#f6dfe5",
+      "practice": "#f6e4df",
+      "success": "#f6efdf",
+      "info": "#f2f6df",
+      "note": "#e7f6df",
+      "quote": "#dff6e3",
+      "abstract": "#dff6ee"
+    },
+    "calloutTexts": {
+      "rule": "#090d0e",
+      "example": "#090a0e",
+      "important": "#0b090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090a",
+      "practice": "#0e0a09",
+      "success": "#0e0d09",
+      "info": "#0d0e09",
+      "note": "#0b0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0c"
+    },
+    "calloutBorders": {
+      "rule": "#368cb5",
+      "example": "#364eb5",
+      "important": "#5b36b5",
+      "tip": "#9836b5",
+      "warning": "#b53694",
+      "question": "#b53657",
+      "practice": "#b55236",
+      "success": "#b58f36",
+      "info": "#9db536",
+      "note": "#5fb536",
+      "quote": "#36b54a",
+      "abstract": "#36b587"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-сказка-на-ночь",
+    "name": "Сказка на ночь — фон",
+    "label": "Сказка на ночь — фон",
+    "group": "Детские и образовательные",
+    "light": "linear-gradient(75deg, #b5ddde, #8eccd7 35%, #66b2d1 75%, #8eccd7)",
+    "dark": "linear-gradient(75deg, #b5ddde, #8eccd7 35%, #66b2d1 75%, #8eccd7)",
+    "textColor": "#152728",
+    "darkTextColor": "#152728",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-сказка-на-ночь",
+    "name": "Сказка на ночь — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

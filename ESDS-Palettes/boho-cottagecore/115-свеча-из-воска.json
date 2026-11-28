@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-свеча-из-воска",
+    "name": "Свеча из воска",
+    "mood": "Бохо и Cottagecore: настроение «Свеча из воска»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Бохо и Cottagecore",
+    "source": "user",
+    "swatches": [
+      "#decfe6",
+      "#d2abdc",
+      "#a4a527",
+      "#491c5f",
+      "#221528",
+      "#761376"
+    ],
+    "defaultBackground": "bg-custom-свеча-из-воска",
+    "defaultBlocks": "user-blocks-свеча-из-воска",
+    "roles": {
+      "en": "#404011",
+      "letter": "#16463e",
+      "ipa": "#454616",
+      "translation": "#185318",
+      "term": "#23238b",
+      "definition": "#513f5a",
+      "focus": "#761376",
+      "secondary": "#821c5f",
+      "soft": "#234557",
+      "heading": "#491c5f",
+      "ink": "#221528"
+    },
+    "callouts": {
+      "rule": [
+        168,
+        43,
+        171
+      ],
+      "example": [
+        171,
+        43,
+        113
+      ],
+      "important": [
+        171,
+        43,
+        51
+      ],
+      "tip": [
+        171,
+        97,
+        43
+      ],
+      "warning": [
+        171,
+        159,
+        43
+      ],
+      "question": [
+        121,
+        171,
+        43
+      ],
+      "practice": [
+        59,
+        171,
+        43
+      ],
+      "success": [
+        43,
+        171,
+        89
+      ],
+      "info": [
+        43,
+        171,
+        151
+      ],
+      "note": [
+        43,
+        130,
+        171
+      ],
+      "quote": [
+        43,
+        68,
+        171
+      ],
+      "abstract": [
+        80,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f5dff6",
+      "example": "#f6dfec",
+      "important": "#f6dfe1",
+      "tip": "#f6e9df",
+      "warning": "#f6f4df",
+      "question": "#edf6df",
+      "practice": "#e2f6df",
+      "success": "#dff6e7",
+      "info": "#dff6f2",
+      "note": "#dfeff6",
+      "quote": "#dfe4f6",
+      "abstract": "#e6dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090e",
+      "example": "#0e090c",
+      "important": "#0e0909",
+      "tip": "#0e0b09",
+      "warning": "#0e0e09",
+      "question": "#0c0e09",
+      "practice": "#0a0e09",
+      "success": "#090e0b",
+      "info": "#090e0d",
+      "note": "#090d0e",
+      "quote": "#090a0e",
+      "abstract": "#0b090e"
+    },
+    "calloutBorders": {
+      "rule": "#b136b5",
+      "example": "#b5367b",
+      "important": "#b5363e",
+      "tip": "#b56c36",
+      "warning": "#b5a936",
+      "question": "#83b536",
+      "practice": "#46b536",
+      "success": "#36b563",
+      "info": "#36b5a0",
+      "note": "#368cb5",
+      "quote": "#364eb5",
+      "abstract": "#5b36b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-свеча-из-воска",
+    "name": "Свеча из воска — фон",
+    "label": "Свеча из воска — фон",
+    "group": "Бохо и Cottagecore",
+    "light": "radial-gradient(circle at 25% 30%, #eaeb8e 0%, transparent 30%), radial-gradient(circle at 70% 60%, #88e7d8 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eaeb8e 0%, transparent 25%), linear-gradient(125deg, #decfe6, #d2abdc 55%, #ce86d3)",
+    "dark": "radial-gradient(circle at 25% 30%, #eaeb8e 0%, transparent 30%), radial-gradient(circle at 70% 60%, #88e7d8 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eaeb8e 0%, transparent 25%), linear-gradient(125deg, #decfe6, #d2abdc 55%, #ce86d3)",
+    "textColor": "#221528",
+    "darkTextColor": "#221528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-свеча-из-воска",
+    "name": "Свеча из воска — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Бохо и Cottagecore",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

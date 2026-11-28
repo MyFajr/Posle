@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-счётные-палочки",
+    "name": "Счётные палочки",
+    "mood": "Детские и образовательные: настроение «Счётные палочки»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "swatches": [
+      "#b2e9cb",
+      "#87e6bf",
+      "#8c27a5",
+      "#1c5f3b",
+      "#15281e",
+      "#0f5c4c"
+    ],
+    "defaultBackground": "bg-custom-счётные-палочки",
+    "defaultBlocks": "user-blocks-счётные-палочки",
+    "roles": {
+      "en": "#752489",
+      "letter": "#694e21",
+      "ipa": "#782c8c",
+      "translation": "#772234",
+      "term": "#29661a",
+      "definition": "#3f5a4b",
+      "focus": "#0f5c4c",
+      "secondary": "#175e69",
+      "soft": "#505723",
+      "heading": "#1c5f3b",
+      "ink": "#15281e"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        141
+      ],
+      "example": [
+        43,
+        140,
+        171
+      ],
+      "important": [
+        43,
+        78,
+        171
+      ],
+      "tip": [
+        70,
+        43,
+        171
+      ],
+      "warning": [
+        132,
+        43,
+        171
+      ],
+      "question": [
+        171,
+        43,
+        148
+      ],
+      "practice": [
+        171,
+        43,
+        86
+      ],
+      "success": [
+        171,
+        62,
+        43
+      ],
+      "info": [
+        171,
+        124,
+        43
+      ],
+      "note": [
+        157,
+        171,
+        43
+      ],
+      "quote": [
+        95,
+        171,
+        43
+      ],
+      "abstract": [
+        43,
+        171,
+        53
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6f1",
+      "example": "#dff0f6",
+      "important": "#dfe5f6",
+      "tip": "#e4dff6",
+      "warning": "#efdff6",
+      "question": "#f6dff2",
+      "practice": "#f6dfe7",
+      "success": "#f6e3df",
+      "info": "#f6eedf",
+      "note": "#f3f6df",
+      "quote": "#e8f6df",
+      "abstract": "#dff6e1"
+    },
+    "calloutTexts": {
+      "rule": "#090e0d",
+      "example": "#090d0e",
+      "important": "#090b0e",
+      "tip": "#0a090e",
+      "warning": "#0d090e",
+      "question": "#0e090d",
+      "practice": "#0e090b",
+      "success": "#0e0a09",
+      "info": "#0e0c09",
+      "note": "#0e0e09",
+      "quote": "#0b0e09",
+      "abstract": "#090e0a"
+    },
+    "calloutBorders": {
+      "rule": "#36b597",
+      "example": "#3695b5",
+      "important": "#3658b5",
+      "tip": "#5136b5",
+      "warning": "#8e36b5",
+      "question": "#b5369e",
+      "practice": "#b53661",
+      "success": "#b54936",
+      "info": "#b58636",
+      "note": "#a6b536",
+      "quote": "#69b536",
+      "abstract": "#36b540"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-счётные-палочки",
+    "name": "Счётные палочки — фон",
+    "label": "Счётные палочки — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 15% 20%, #d88eeb 0%, transparent 55%), linear-gradient(150deg, #b2e9cb, #87e6bf 55%, #5be4bf)",
+    "dark": "radial-gradient(circle at 15% 20%, #d88eeb 0%, transparent 55%), linear-gradient(150deg, #b2e9cb, #87e6bf 55%, #5be4bf)",
+    "textColor": "#15281e",
+    "darkTextColor": "#15281e",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-счётные-палочки",
+    "name": "Счётные палочки — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
