@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-неоновый-вестибюль",
+    "name": "Неоновый вестибюль",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Коралловые неоновые дуги на тёмном архитектурном фоне",
+    "description": "Авторская технологическая палитра «Неоновый вестибюль». Коралловые неоновые дуги на тёмном архитектурном фоне. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#FFE3F0",
+      "#FFD0E4",
+      "#FFE5D9",
+      "#FFDCEC",
+      "#FF92C9"
+    ],
+    "defaultBackground": "bg-custom-tech-неоновый-вестибюль",
+    "defaultBlocks": "user-blocks-tech-неоновый-вестибюль",
+    "roles": {
+      "en": "#FFE3F0",
+      "letter": "#FFE3F0",
+      "ipa": "#FFD0E4",
+      "translation": "#FFE5D9",
+      "term": "#FFDCEC",
+      "definition": "#FFE4F2",
+      "focus": "#FFF0F7",
+      "secondary": "#FFF0D7",
+      "soft": "#FFDDE9",
+      "heading": "#FFE8F4",
+      "ink": "#FFF4F8"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        133,
+        195
+      ],
+      "example": [
+        246,
+        144,
+        206
+      ],
+      "important": [
+        255,
+        155,
+        217
+      ],
+      "tip": [
+        255,
+        166,
+        187
+      ],
+      "warning": [
+        238,
+        136,
+        198
+      ],
+      "question": [
+        249,
+        147,
+        209
+      ],
+      "practice": [
+        255,
+        158,
+        220
+      ],
+      "success": [
+        255,
+        128,
+        190
+      ],
+      "info": [
+        241,
+        139,
+        201
+      ],
+      "note": [
+        252,
+        150,
+        212
+      ],
+      "quote": [
+        255,
+        161,
+        182
+      ],
+      "abstract": [
+        255,
+        131,
+        193
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        24,
+        35
+      ],
+      "example": [
+        44,
+        26,
+        37
+      ],
+      "important": [
+        46,
+        28,
+        39
+      ],
+      "tip": [
+        46,
+        30,
+        34
+      ],
+      "warning": [
+        43,
+        24,
+        36
+      ],
+      "question": [
+        45,
+        26,
+        38
+      ],
+      "practice": [
+        46,
+        28,
+        40
+      ],
+      "success": [
+        46,
+        23,
+        34
+      ],
+      "info": [
+        43,
+        25,
+        36
+      ],
+      "note": [
+        45,
+        27,
+        38
+      ],
+      "quote": [
+        46,
+        29,
+        33
+      ],
+      "abstract": [
+        46,
+        24,
+        35
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        133,
+        195
+      ],
+      "example": [
+        246,
+        144,
+        206
+      ],
+      "important": [
+        255,
+        155,
+        217
+      ],
+      "tip": [
+        255,
+        166,
+        187
+      ],
+      "warning": [
+        238,
+        136,
+        198
+      ],
+      "question": [
+        249,
+        147,
+        209
+      ],
+      "practice": [
+        255,
+        158,
+        220
+      ],
+      "success": [
+        255,
+        128,
+        190
+      ],
+      "info": [
+        241,
+        139,
+        201
+      ],
+      "note": [
+        252,
+        150,
+        212
+      ],
+      "quote": [
+        255,
+        161,
+        182
+      ],
+      "abstract": [
+        255,
+        131,
+        193
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-неоновый-вестибюль",
+    "name": "Неоновый вестибюль — фон",
+    "label": "Неоновый вестибюль — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 20% 30%, #642943 0%, transparent 42%), linear-gradient(135deg, #130914, #321829 55%, #190B17)",
+    "dark": "radial-gradient(circle at 20% 30%, #642943 0%, transparent 42%), linear-gradient(135deg, #130914, #321829 55%, #190B17)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-неоновый-вестибюль",
+    "name": "Неоновый вестибюль — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Неоновый вестибюль",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
