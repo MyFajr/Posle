@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure-------------",
+    "name": "Сафари: олива",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Сафари, оливковые поля и песочный солнечный контраст",
+    "description": "Авторская палитра путешествий «Сафари: олива». Сафари, оливковые поля и песочный солнечный контраст. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F1F4D8",
+      "#DDE8B9",
+      "#D8FFE9",
+      "#F0E6D6",
+      "#C7DB7C"
+    ],
+    "defaultBackground": "bg-custom-travel-------------",
+    "defaultBlocks": "user-blocks-travel-------------",
+    "roles": {
+      "en": "#F1F4D8",
+      "letter": "#F1F4D8",
+      "ipa": "#DDE8B9",
+      "translation": "#D8FFE9",
+      "term": "#F0E6D6",
+      "definition": "#E7EBC8",
+      "focus": "#F6F8E8",
+      "secondary": "#F3EAD0",
+      "soft": "#DDEBC8",
+      "heading": "#EEF4D8",
+      "ink": "#F9FBEF"
+    },
+    "callouts": {
+      "rule": [
+        179,
+        206,
+        118
+      ],
+      "example": [
+        190,
+        217,
+        129
+      ],
+      "important": [
+        201,
+        228,
+        140
+      ],
+      "tip": [
+        212,
+        239,
+        110
+      ],
+      "warning": [
+        182,
+        209,
+        121
+      ],
+      "question": [
+        193,
+        220,
+        132
+      ],
+      "practice": [
+        204,
+        231,
+        143
+      ],
+      "success": [
+        215,
+        201,
+        113
+      ],
+      "info": [
+        185,
+        212,
+        124
+      ],
+      "note": [
+        196,
+        223,
+        135
+      ],
+      "quote": [
+        207,
+        234,
+        105
+      ],
+      "abstract": [
+        218,
+        204,
+        116
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        32,
+        37,
+        21
+      ],
+      "example": [
+        34,
+        39,
+        23
+      ],
+      "important": [
+        36,
+        41,
+        25
+      ],
+      "tip": [
+        38,
+        43,
+        20
+      ],
+      "warning": [
+        33,
+        38,
+        22
+      ],
+      "question": [
+        35,
+        40,
+        24
+      ],
+      "practice": [
+        37,
+        42,
+        26
+      ],
+      "success": [
+        39,
+        36,
+        20
+      ],
+      "info": [
+        33,
+        38,
+        22
+      ],
+      "note": [
+        35,
+        40,
+        24
+      ],
+      "quote": [
+        37,
+        42,
+        19
+      ],
+      "abstract": [
+        39,
+        37,
+        21
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        179,
+        206,
+        118
+      ],
+      "example": [
+        190,
+        217,
+        129
+      ],
+      "important": [
+        201,
+        228,
+        140
+      ],
+      "tip": [
+        212,
+        239,
+        110
+      ],
+      "warning": [
+        182,
+        209,
+        121
+      ],
+      "question": [
+        193,
+        220,
+        132
+      ],
+      "practice": [
+        204,
+        231,
+        143
+      ],
+      "success": [
+        215,
+        201,
+        113
+      ],
+      "info": [
+        185,
+        212,
+        124
+      ],
+      "note": [
+        196,
+        223,
+        135
+      ],
+      "quote": [
+        207,
+        234,
+        105
+      ],
+      "abstract": [
+        218,
+        204,
+        116
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel-------------",
+    "name": "Сафари: олива — фон",
+    "label": "Сафари: олива — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 18% 80%, #52602C 0%, transparent 44%), linear-gradient(135deg, #1B2010, #3B4020 58%, #202511)",
+    "dark": "radial-gradient(circle at 18% 80%, #52602C 0%, transparent 44%), linear-gradient(135deg, #1B2010, #3B4020 58%, #202511)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel-------------",
+    "name": "Сафари: олива — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Сафари: олива",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
