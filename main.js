@@ -4293,7 +4293,7 @@ class DesignStudioModal extends Modal {
         const choice = await this.choosePaletteCategory({
           title: 'Импорт ZIP-коллекции',
           description: nestedCategoryNames.size ? 'Категории вложенных ZIP создаются автоматически по имени архива. Для JSON-файлов верхнего уровня выберите категорию.' : 'Выберите, куда добавить палитры из архива.',
-          summary: 'Найдено палитр: ' + candidates.length + (nestedCategoryNames.size ? ' · категорий из вложенных ZIP: ' + nestedCategoryNames.size : '') + (errors.length ? ' · ошибок JSON: ' + errors.length : ''),
+          summary: 'Палитры: ' + candidates.slice(0, 12).map(item => item.palette.name).join(' · ') + (candidates.length > 12 ? ' · и ещё ' + (candidates.length - 12) : '') + (nestedCategoryNames.size ? ' · категории ZIP: ' + Array.from(nestedCategoryNames).join(', ') : '') + (errors.length ? ' · ошибок JSON: ' + errors.length : ''),
           suggestedName: manifestName || fileBase || defaultCategory || '',
           categories: this.getCategories('palettes')
         });
