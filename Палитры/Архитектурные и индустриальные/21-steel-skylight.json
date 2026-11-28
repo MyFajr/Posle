@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-21-steel-skylight",
     "name": "Steel Skylight — Стальной навес",
-    "mood": "Архитектурные и индустриальные: Стальной навес. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Стальной навес. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Steel Skylight — Стальной навес — фон",
     "label": "Steel Skylight — Стальной навес — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "repeating-linear-gradient(145deg, #F3ECF4 0px, #F3ECF4 26px, #E2D5DF 26px, #E2D5DF 52px), linear-gradient(100deg, #C2ADD7 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #F3ECF4 0px, #F3ECF4 26px, #E2D5DF 26px, #E2D5DF 52px), linear-gradient(100deg, #C2ADD7 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #F3ECF4 0%, #E2D5DF 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #F3ECF4 0%, #E2D5DF 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

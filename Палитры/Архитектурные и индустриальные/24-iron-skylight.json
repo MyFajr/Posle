@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-24-iron-skylight",
     "name": "Iron Skylight — Железный навес",
-    "mood": "Архитектурные и индустриальные: Железный навес. Градиентный фон с эффектом «light-shaft».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Железный навес. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Iron Skylight — Железный навес — фон",
     "label": "Iron Skylight — Железный навес — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "linear-gradient(160deg, transparent 0%, #653974 30%, transparent 42%), linear-gradient(169deg, #36262E 0%, #231520 100%)",
-    "dark": "linear-gradient(160deg, transparent 0%, #653974 30%, transparent 42%), linear-gradient(169deg, #36262E 0%, #231520 100%)",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #231520 41%, #36262E 100%), radial-gradient(ellipse at 50% 45%, #653974 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #231520 41%, #36262E 100%), radial-gradient(ellipse at 50% 45%, #653974 0%, transparent 38%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

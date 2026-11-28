@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-34-iron-foundry",
     "name": "Iron Foundry — Железный цех",
-    "mood": "Архитектурные и индустриальные: Железный цех. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Железный цех. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Iron Foundry — Железный цех — фон",
     "label": "Iron Foundry — Железный цех — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "radial-gradient(ellipse at 50% 50%, #362B26 0%, #231515 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #362B26 0%, #231515 55%, #05060A 100%)",
+    "light": "linear-gradient(84deg, #231515 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #743952 0%, transparent 60%)",
+    "dark": "linear-gradient(84deg, #231515 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #743952 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
