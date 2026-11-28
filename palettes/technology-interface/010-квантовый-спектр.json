@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-----------------",
+    "name": "Квантовый спектр",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Фиолетовая плазма, спектральное свечение и космическая глубина",
+    "description": "Авторская технологическая палитра «Квантовый спектр». Фиолетовая плазма, спектральное свечение и космическая глубина. Фоновый градиент автономен от темы Obsidian; цвета семантических ролей и Callout адаптированы под контраст.",
+    "swatches": [
+      "#F0D8FF",
+      "#E5C5FF",
+      "#D8C8FF",
+      "#FFD6F8",
+      "#C88CFF"
+    ],
+    "defaultBackground": "bg-custom-tech-----------------",
+    "defaultBlocks": "user-blocks-tech-----------------",
+    "roles": {
+      "en": "#F0D8FF",
+      "letter": "#F0D8FF",
+      "ipa": "#E5C5FF",
+      "translation": "#D8C8FF",
+      "term": "#FFD6F8",
+      "definition": "#E8D9FF",
+      "focus": "#F1E8FF",
+      "secondary": "#FFD8FB",
+      "soft": "#E0D3FF",
+      "heading": "#F4E0FF",
+      "ink": "#FCE8FF"
+    },
+    "callouts": {
+      "rule": [
+        180,
+        127,
+        249
+      ],
+      "example": [
+        191,
+        138,
+        255
+      ],
+      "important": [
+        202,
+        149,
+        255
+      ],
+      "tip": [
+        213,
+        160,
+        241
+      ],
+      "warning": [
+        183,
+        130,
+        252
+      ],
+      "question": [
+        194,
+        141,
+        255
+      ],
+      "practice": [
+        205,
+        152,
+        255
+      ],
+      "success": [
+        216,
+        122,
+        244
+      ],
+      "info": [
+        186,
+        133,
+        255
+      ],
+      "note": [
+        197,
+        144,
+        255
+      ],
+      "quote": [
+        208,
+        155,
+        236
+      ],
+      "abstract": [
+        219,
+        125,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        32,
+        23,
+        45
+      ],
+      "example": [
+        34,
+        25,
+        46
+      ],
+      "important": [
+        36,
+        27,
+        46
+      ],
+      "tip": [
+        38,
+        29,
+        43
+      ],
+      "warning": [
+        33,
+        23,
+        45
+      ],
+      "question": [
+        35,
+        25,
+        46
+      ],
+      "practice": [
+        37,
+        27,
+        46
+      ],
+      "success": [
+        39,
+        22,
+        44
+      ],
+      "info": [
+        33,
+        24,
+        46
+      ],
+      "note": [
+        35,
+        26,
+        46
+      ],
+      "quote": [
+        37,
+        28,
+        42
+      ],
+      "abstract": [
+        39,
+        23,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        180,
+        127,
+        249
+      ],
+      "example": [
+        191,
+        138,
+        255
+      ],
+      "important": [
+        202,
+        149,
+        255
+      ],
+      "tip": [
+        213,
+        160,
+        241
+      ],
+      "warning": [
+        183,
+        130,
+        252
+      ],
+      "question": [
+        194,
+        141,
+        255
+      ],
+      "practice": [
+        205,
+        152,
+        255
+      ],
+      "success": [
+        216,
+        122,
+        244
+      ],
+      "info": [
+        186,
+        133,
+        255
+      ],
+      "note": [
+        197,
+        144,
+        255
+      ],
+      "quote": [
+        208,
+        155,
+        236
+      ],
+      "abstract": [
+        219,
+        125,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-----------------",
+    "name": "Квантовый спектр — фон",
+    "label": "Квантовый спектр — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 30% 18%, #45206D 0%, transparent 44%), linear-gradient(130deg, #0D0920, #24133D 52%, #120A28)",
+    "dark": "radial-gradient(circle at 30% 18%, #45206D 0%, transparent 44%), linear-gradient(130deg, #0D0920, #24133D 52%, #120A28)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-----------------",
+    "name": "Квантовый спектр — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Квантовый спектр",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
