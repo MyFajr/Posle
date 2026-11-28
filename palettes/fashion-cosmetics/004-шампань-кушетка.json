@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-004-шампань-кушетка",
+    "name": "шампань кушетка",
+    "category": "Мода и косметика",
+    "source": "user",
+    "mood": "Высокая мода, пигменты и премиальные поверхности",
+    "description": "ESDS v5 · роскошный фактурный градиент, глубокие модные оттенки, контрастные семантические роли и оформленные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#251D0E",
+      "#51591C",
+      "#375625",
+      "#77EF6C",
+      "#62BCDA",
+      "#862D86"
+    ],
+    "defaultBackground": "bg-custom-004-шампань-кушетка",
+    "defaultBlocks": "user-blocks-004-шампань-кушетка",
+    "roles": {
+      "en": "#77EF6C",
+      "letter": "#F0D8E5",
+      "ipa": "#62BCDA",
+      "translation": "#F3DDE6",
+      "term": "#77EF6C",
+      "definition": "#62BCDA",
+      "focus": "#54D494",
+      "secondary": "#62BCDA",
+      "soft": "#862D86",
+      "heading": "#F0D8E5",
+      "ink": "#F9EFF3"
+    },
+    "callouts": {
+      "rule": [
+        216,
+        167,
+        70
+      ],
+      "example": [
+        189,
+        216,
+        70
+      ],
+      "important": [
+        114,
+        216,
+        70
+      ],
+      "tip": [
+        70,
+        216,
+        101
+      ],
+      "warning": [
+        70,
+        216,
+        177
+      ],
+      "question": [
+        70,
+        179,
+        216
+      ],
+      "practice": [
+        70,
+        104,
+        216
+      ],
+      "success": [
+        111,
+        70,
+        216
+      ],
+      "info": [
+        187,
+        70,
+        216
+      ],
+      "note": [
+        216,
+        70,
+        170
+      ],
+      "quote": [
+        216,
+        70,
+        94
+      ],
+      "abstract": [
+        216,
+        121,
+        70
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3A2F18",
+      "example": "#343A18",
+      "important": "#223A18",
+      "tip": "#183A1F",
+      "warning": "#183A31",
+      "question": "#18313A",
+      "practice": "#18203A",
+      "success": "#21183A",
+      "info": "#33183A",
+      "note": "#3A182F",
+      "quote": "#3A181D",
+      "abstract": "#3A2418"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#D8A746",
+      "example": "#BDD846",
+      "important": "#72D846",
+      "tip": "#46D865",
+      "warning": "#46D8B1",
+      "question": "#46B3D8",
+      "practice": "#4668D8",
+      "success": "#6F46D8",
+      "info": "#BB46D8",
+      "note": "#D846AA",
+      "quote": "#D8465E",
+      "abstract": "#D87946"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-004-шампань-кушетка",
+    "name": "шампань кушетка — фон",
+    "label": "шампань кушетка — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(ellipse at 18% 22%, #375625 0%, transparent 55%), linear-gradient(135deg, #251D0E, #51591C 52%, #375625)",
+    "dark": "radial-gradient(ellipse at 18% 22%, #375625 0%, transparent 55%), linear-gradient(135deg, #251D0E, #51591C 52%, #375625)",
+    "textColor": "#F9EFF3",
+    "darkTextColor": "#F9EFF3",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-004-шампань-кушетка",
+    "name": "шампань кушетка — учебные блоки",
+    "description": "Премиальные контрастные поверхности с выразительными рамками.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
