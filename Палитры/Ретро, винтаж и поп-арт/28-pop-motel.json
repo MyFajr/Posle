@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-28-pop-motel",
     "name": "Pop Motel — Поп-арт мотель",
-    "mood": "Ретро, винтаж и поп-арт: Поп-арт мотель. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Поп-арт мотель. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Pop Motel — Поп-арт мотель — фон",
     "label": "Pop Motel — Поп-арт мотель — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "conic-gradient(from 351deg at 70% 70%, #0A1F2F 0%, #132449 25%, #179790 50%, #132449 75%, #0A1F2F 100%)",
-    "dark": "conic-gradient(from 351deg at 70% 70%, #0A1F2F 0%, #132449 25%, #179790 50%, #132449 75%, #0A1F2F 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #179790 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #175D63 0%, transparent 45%), linear-gradient(261deg, #132449 0%, #0A1F2F 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #179790 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #175D63 0%, transparent 45%), linear-gradient(261deg, #132449 0%, #0A1F2F 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

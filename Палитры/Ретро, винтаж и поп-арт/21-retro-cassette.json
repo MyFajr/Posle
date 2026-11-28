@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-21-retro-cassette",
     "name": "Retro Cassette — Ретро кассета",
-    "mood": "Ретро, винтаж и поп-арт: Ретро кассета. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Ретро кассета. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Retro Cassette — Ретро кассета — фон",
     "label": "Retro Cassette — Ретро кассета — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "repeating-linear-gradient(145deg, #E6FAF2 0px, #E6FAF2 26px, #C7F0EA 26px, #C7F0EA 52px), linear-gradient(100deg, #95EFA1 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #E6FAF2 0px, #E6FAF2 26px, #C7F0EA 26px, #C7F0EA 52px), linear-gradient(100deg, #95EFA1 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #E6FAF2 0%, #C7F0EA 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #E6FAF2 0%, #C7F0EA 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

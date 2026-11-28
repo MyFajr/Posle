@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-31-retro-comics",
     "name": "Retro Comics — Ретро комикс",
-    "mood": "Ретро, винтаж и поп-арт: Ретро комикс. Градиентный фон с эффектом «conic».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «conic» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Ретро комикс. Градиентный фон с эффектом «bevel».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Retro Comics — Ретро комикс — фон",
     "label": "Retro Comics — Ретро комикс — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "conic-gradient(from 330deg at 30% 25%, #E6EAFA 0%, #C8C7F0 30%, #E6EAFA 60%, #C8C7F0 100%)",
-    "dark": "conic-gradient(from 330deg at 30% 25%, #E6EAFA 0%, #C8C7F0 30%, #E6EAFA 60%, #C8C7F0 100%)",
+    "light": "linear-gradient(330deg, #E6EAFA 0%, #C8C7F0 45%, #95D4EF 100%)",
+    "dark": "linear-gradient(330deg, #E6EAFA 0%, #C8C7F0 45%, #95D4EF 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

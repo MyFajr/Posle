@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-26-retro-motel",
     "name": "Retro Motel — Ретро мотель",
-    "mood": "Ретро, винтаж и поп-арт: Ретро мотель. Градиентный фон с эффектом «soft-mesh».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Ретро мотель. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Retro Motel — Ретро мотель — фон",
     "label": "Retro Motel — Ретро мотель — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "radial-gradient(circle at 20% 30%, #ACECE2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #95EFD5 0%, transparent 45%), linear-gradient(215deg, #E6F6FA 0%, #C7DDF0 100%)",
-    "dark": "radial-gradient(circle at 20% 30%, #ACECE2 0%, transparent 40%), radial-gradient(circle at 75% 70%, #95EFD5 0%, transparent 45%), linear-gradient(215deg, #E6F6FA 0%, #C7DDF0 100%)",
+    "light": "linear-gradient(0deg, #E6F6FA 0%, #E6F6FA 55%, #C7DDF0 55%, #C7DDF0 100%), radial-gradient(ellipse at 50% 55%, #95EFD5 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #E6F6FA 0%, #E6F6FA 55%, #C7DDF0 55%, #C7DDF0 100%), radial-gradient(ellipse at 50% 55%, #95EFD5 0%, transparent 45%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

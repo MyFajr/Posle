@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-35-neon-comics",
     "name": "Neon Comics — Неон комикс",
-    "mood": "Ретро, винтаж и поп-арт: Неон комикс. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Неон комикс. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Neon Comics — Неон комикс — фон",
     "label": "Neon Comics — Неон комикс — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "repeating-linear-gradient(107deg, #120A2F 0px, #120A2F 26px, #2E1349 26px, #2E1349 52px), linear-gradient(62deg, #173497 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(107deg, #120A2F 0px, #120A2F 26px, #2E1349 26px, #2E1349 52px), linear-gradient(62deg, #173497 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #2E1349 0%, #120A2F 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #2E1349 0%, #120A2F 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-25-neon-cassette",
     "name": "Neon Cassette — Неон кассета",
-    "mood": "Ретро, винтаж и поп-арт: Неон кассета. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Неон кассета. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Neon Cassette — Неон кассета — фон",
     "label": "Neon Cassette — Неон кассета — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #0A2C2F 41%, #133749 100%), radial-gradient(ellipse at 50% 45%, #179764 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #0A2C2F 41%, #133749 100%), radial-gradient(ellipse at 50% 45%, #179764 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #17634F 0%, transparent 40%), radial-gradient(circle at 75% 70%, #179764 0%, transparent 45%), linear-gradient(192deg, #133749 0%, #0A2C2F 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #17634F 0%, transparent 40%), radial-gradient(circle at 75% 70%, #179764 0%, transparent 45%), linear-gradient(192deg, #133749 0%, #0A2C2F 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
