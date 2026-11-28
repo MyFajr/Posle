@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-янтарный-синтез",
+    "name": "Янтарный синтез",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Тёплый янтарь, золотистые линии и фон ночного лабораторного дисплея",
+    "description": "Авторская технологическая палитра «Янтарный синтез». Тёплый янтарь, золотистые линии и фон ночного лабораторного дисплея. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#FFECCB",
+      "#FFDFAD",
+      "#FFE8D2",
+      "#FFF0DA",
+      "#F3BC69"
+    ],
+    "defaultBackground": "bg-custom-tech-янтарный-синтез",
+    "defaultBlocks": "user-blocks-tech-янтарный-синтез",
+    "roles": {
+      "en": "#FFECCB",
+      "letter": "#FFECCB",
+      "ipa": "#FFDFAD",
+      "translation": "#FFE8D2",
+      "term": "#FFF0DA",
+      "definition": "#FCE9CB",
+      "focus": "#FFF4E4",
+      "secondary": "#FFF0D0",
+      "soft": "#FFE6D1",
+      "heading": "#FFF1DC",
+      "ink": "#FFF8E9"
+    },
+    "callouts": {
+      "rule": [
+        223,
+        175,
+        99
+      ],
+      "example": [
+        234,
+        186,
+        110
+      ],
+      "important": [
+        245,
+        197,
+        121
+      ],
+      "tip": [
+        255,
+        208,
+        91
+      ],
+      "warning": [
+        226,
+        178,
+        102
+      ],
+      "question": [
+        237,
+        189,
+        113
+      ],
+      "practice": [
+        248,
+        200,
+        124
+      ],
+      "success": [
+        255,
+        170,
+        94
+      ],
+      "info": [
+        229,
+        181,
+        105
+      ],
+      "note": [
+        240,
+        192,
+        116
+      ],
+      "quote": [
+        251,
+        203,
+        86
+      ],
+      "abstract": [
+        255,
+        173,
+        97
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        40,
+        32,
+        18
+      ],
+      "example": [
+        42,
+        33,
+        20
+      ],
+      "important": [
+        44,
+        35,
+        22
+      ],
+      "tip": [
+        46,
+        37,
+        16
+      ],
+      "warning": [
+        41,
+        32,
+        18
+      ],
+      "question": [
+        43,
+        34,
+        20
+      ],
+      "practice": [
+        45,
+        36,
+        22
+      ],
+      "success": [
+        46,
+        31,
+        17
+      ],
+      "info": [
+        41,
+        33,
+        19
+      ],
+      "note": [
+        43,
+        35,
+        21
+      ],
+      "quote": [
+        45,
+        37,
+        15
+      ],
+      "abstract": [
+        46,
+        31,
+        17
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        223,
+        175,
+        99
+      ],
+      "example": [
+        234,
+        186,
+        110
+      ],
+      "important": [
+        245,
+        197,
+        121
+      ],
+      "tip": [
+        255,
+        208,
+        91
+      ],
+      "warning": [
+        226,
+        178,
+        102
+      ],
+      "question": [
+        237,
+        189,
+        113
+      ],
+      "practice": [
+        248,
+        200,
+        124
+      ],
+      "success": [
+        255,
+        170,
+        94
+      ],
+      "info": [
+        229,
+        181,
+        105
+      ],
+      "note": [
+        240,
+        192,
+        116
+      ],
+      "quote": [
+        251,
+        203,
+        86
+      ],
+      "abstract": [
+        255,
+        173,
+        97
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-янтарный-синтез",
+    "name": "Янтарный синтез — фон",
+    "label": "Янтарный синтез — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 22% 22%, #614318 0%, transparent 44%), linear-gradient(135deg, #140E06, #30220D 55%, #171005)",
+    "dark": "radial-gradient(circle at 22% 22%, #614318 0%, transparent 44%), linear-gradient(135deg, #140E06, #30220D 55%, #171005)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-янтарный-синтез",
+    "name": "Янтарный синтез — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Янтарный синтез",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
