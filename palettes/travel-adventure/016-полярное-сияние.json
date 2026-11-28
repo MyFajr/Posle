@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure----------------",
+    "name": "Полярное сияние",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Изумрудные и фиолетовые сияния на полярной ночи",
+    "description": "Авторская палитра путешествий «Полярное сияние». Изумрудные и фиолетовые сияния на полярной ночи. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E0FFF1",
+      "#C9FFE5",
+      "#D4FFF0",
+      "#E4FFF8",
+      "#A5F0C5"
+    ],
+    "defaultBackground": "bg-custom-travel----------------",
+    "defaultBlocks": "user-blocks-travel----------------",
+    "roles": {
+      "en": "#E0FFF1",
+      "letter": "#E0FFF1",
+      "ipa": "#C9FFE5",
+      "translation": "#D4FFF0",
+      "term": "#E4FFF8",
+      "definition": "#D6FFF3",
+      "focus": "#EEFFF8",
+      "secondary": "#E8FFF1",
+      "soft": "#D4FFF0",
+      "heading": "#E4FFF6",
+      "ink": "#F5FFFA"
+    },
+    "callouts": {
+      "rule": [
+        145,
+        227,
+        191
+      ],
+      "example": [
+        156,
+        238,
+        202
+      ],
+      "important": [
+        167,
+        249,
+        213
+      ],
+      "tip": [
+        178,
+        255,
+        183
+      ],
+      "warning": [
+        148,
+        230,
+        194
+      ],
+      "question": [
+        159,
+        241,
+        205
+      ],
+      "practice": [
+        170,
+        252,
+        216
+      ],
+      "success": [
+        181,
+        222,
+        186
+      ],
+      "info": [
+        151,
+        233,
+        197
+      ],
+      "note": [
+        162,
+        244,
+        208
+      ],
+      "quote": [
+        173,
+        255,
+        178
+      ],
+      "abstract": [
+        184,
+        225,
+        189
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        26,
+        41,
+        34
+      ],
+      "example": [
+        28,
+        43,
+        36
+      ],
+      "important": [
+        30,
+        45,
+        38
+      ],
+      "tip": [
+        32,
+        46,
+        33
+      ],
+      "warning": [
+        27,
+        41,
+        35
+      ],
+      "question": [
+        29,
+        43,
+        37
+      ],
+      "practice": [
+        31,
+        45,
+        39
+      ],
+      "success": [
+        33,
+        40,
+        33
+      ],
+      "info": [
+        27,
+        42,
+        35
+      ],
+      "note": [
+        29,
+        44,
+        37
+      ],
+      "quote": [
+        31,
+        46,
+        32
+      ],
+      "abstract": [
+        33,
+        41,
+        34
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        145,
+        227,
+        191
+      ],
+      "example": [
+        156,
+        238,
+        202
+      ],
+      "important": [
+        167,
+        249,
+        213
+      ],
+      "tip": [
+        178,
+        255,
+        183
+      ],
+      "warning": [
+        148,
+        230,
+        194
+      ],
+      "question": [
+        159,
+        241,
+        205
+      ],
+      "practice": [
+        170,
+        252,
+        216
+      ],
+      "success": [
+        181,
+        222,
+        186
+      ],
+      "info": [
+        151,
+        233,
+        197
+      ],
+      "note": [
+        162,
+        244,
+        208
+      ],
+      "quote": [
+        173,
+        255,
+        178
+      ],
+      "abstract": [
+        184,
+        225,
+        189
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel----------------",
+    "name": "Полярное сияние — фон",
+    "label": "Полярное сияние — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 22% 18%, #145347 0%, transparent 44%), radial-gradient(circle at 80% 75%, #3B2865 0%, transparent 40%), linear-gradient(135deg, #07111C, #152839 58%, #081521)",
+    "dark": "radial-gradient(circle at 22% 18%, #145347 0%, transparent 44%), radial-gradient(circle at 80% 75%, #3B2865 0%, transparent 40%), linear-gradient(135deg, #07111C, #152839 58%, #081521)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel----------------",
+    "name": "Полярное сияние — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Полярное сияние",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
