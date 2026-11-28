@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics------------------",
+    "name": "Коралловый макияж",
+    "category": "Мода и косметика",
+    "source": "user",
+    "mood": "Коралловая косметика, теплый цвет и выразительный летний акцент",
+    "description": "Авторская fashion-палитра «Коралловый макияж». Коралловая косметика, теплый цвет и выразительный летний акцент. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFE9F4",
+      "#FFD8EB",
+      "#D9D9FF",
+      "#FFE0F0",
+      "#F3A3D1"
+    ],
+    "defaultBackground": "bg-custom-fashion------------------",
+    "defaultBlocks": "user-blocks-fashion------------------",
+    "roles": {
+      "en": "#FFE9F4",
+      "letter": "#FFE9F4",
+      "ipa": "#FFD8EB",
+      "translation": "#D9D9FF",
+      "term": "#FFE0F0",
+      "definition": "#F8E4FF",
+      "focus": "#FFF0F8",
+      "secondary": "#FFE8FA",
+      "soft": "#E6DFFF",
+      "heading": "#FCE8F7",
+      "ink": "#FFF5FA"
+    },
+    "callouts": {
+      "rule": [
+        223,
+        150,
+        203
+      ],
+      "example": [
+        234,
+        161,
+        214
+      ],
+      "important": [
+        245,
+        172,
+        225
+      ],
+      "tip": [
+        255,
+        183,
+        195
+      ],
+      "warning": [
+        226,
+        153,
+        206
+      ],
+      "question": [
+        237,
+        164,
+        217
+      ],
+      "practice": [
+        248,
+        175,
+        228
+      ],
+      "success": [
+        255,
+        145,
+        198
+      ],
+      "info": [
+        229,
+        156,
+        209
+      ],
+      "note": [
+        240,
+        167,
+        220
+      ],
+      "quote": [
+        251,
+        178,
+        190
+      ],
+      "abstract": [
+        255,
+        148,
+        201
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        40,
+        27,
+        37
+      ],
+      "example": [
+        42,
+        29,
+        39
+      ],
+      "important": [
+        44,
+        31,
+        41
+      ],
+      "tip": [
+        46,
+        33,
+        35
+      ],
+      "warning": [
+        41,
+        28,
+        37
+      ],
+      "question": [
+        43,
+        30,
+        39
+      ],
+      "practice": [
+        45,
+        32,
+        41
+      ],
+      "success": [
+        46,
+        26,
+        36
+      ],
+      "info": [
+        41,
+        28,
+        38
+      ],
+      "note": [
+        43,
+        30,
+        40
+      ],
+      "quote": [
+        45,
+        32,
+        34
+      ],
+      "abstract": [
+        46,
+        27,
+        36
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        223,
+        150,
+        203
+      ],
+      "example": [
+        234,
+        161,
+        214
+      ],
+      "important": [
+        245,
+        172,
+        225
+      ],
+      "tip": [
+        255,
+        183,
+        195
+      ],
+      "warning": [
+        226,
+        153,
+        206
+      ],
+      "question": [
+        237,
+        164,
+        217
+      ],
+      "practice": [
+        248,
+        175,
+        228
+      ],
+      "success": [
+        255,
+        145,
+        198
+      ],
+      "info": [
+        229,
+        156,
+        209
+      ],
+      "note": [
+        240,
+        167,
+        220
+      ],
+      "quote": [
+        251,
+        178,
+        190
+      ],
+      "abstract": [
+        255,
+        148,
+        201
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion------------------",
+    "name": "Коралловый макияж — фон",
+    "label": "Коралловый макияж — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(circle at 75% 15%, #71375C 0%, transparent 44%), linear-gradient(135deg, #1B1020, #3B2438 58%, #201221)",
+    "dark": "radial-gradient(circle at 75% 15%, #71375C 0%, transparent 44%), linear-gradient(135deg, #1B1020, #3B2438 58%, #201221)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion------------------",
+    "name": "Коралловый макияж — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Коралловый макияж",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
