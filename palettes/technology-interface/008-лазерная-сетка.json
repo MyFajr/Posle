@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface---------------",
+    "id": "technology-interface-laser-grid",
     "name": "Лазерная сетка",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#B9FFDC",
       "#5CFF89"
     ],
-    "defaultBackground": "bg-custom-tech---------------",
-    "defaultBlocks": "user-blocks-tech---------------",
+    "defaultBackground": "bg-custom-tech-laser-grid",
+    "defaultBlocks": "user-blocks-tech-laser-grid",
     "roles": {
       "en": "#D9FFB8",
       "letter": "#D9FFB8",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech---------------",
+    "id": "bg-custom-tech-laser-grid",
     "name": "Лазерная сетка — фон",
     "label": "Лазерная сетка — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech---------------",
+    "id": "user-blocks-tech-laser-grid",
     "name": "Лазерная сетка — блоки",
     "description": "Совместимый с ESDS стиль блоков для Лазерная сетка",
     "category": "Технологические и интерфейсные",
