@@ -19,121 +19,121 @@
     "defaultBackground": "bg-custom-пурпурная-бездна",
     "defaultBlocks": "user-blocks-пурпурная-бездна",
     "roles": {
-      "en": "#CF97ED",
-      "letter": "#ED97E0",
-      "ipa": "#ED9798",
-      "translation": "#EDEB97",
-      "term": "#A7ED97",
-      "definition": "#97EDB2",
-      "focus": "#97E0ED",
-      "secondary": "#97A7ED",
-      "soft": "#E497ED",
+      "en": "#D9ACF1",
+      "letter": "#EFA4E4",
+      "ipa": "#F1ACAD",
+      "translation": "#E7E474",
+      "term": "#89E774",
+      "definition": "#74E798",
+      "focus": "#74D6E7",
+      "secondary": "#B1BDF1",
+      "soft": "#E8A8F0",
       "heading": "#FFFFFF",
       "ink": "#FFFFFF"
     },
     "callouts": {
       "rule": [
-        224,
-        182,
-        247
+        223,
+        185,
+        243
       ],
       "example": [
-        247,
-        182,
-        236
-      ],
-      "important": [
-        247,
-        182,
-        202
-      ],
-      "tip": [
-        247,
-        195,
-        182
-      ],
-      "warning": [
-        247,
-        228,
-        182
-      ],
-      "question": [
-        232,
-        247,
-        182
-      ],
-      "practice": [
-        198,
-        247,
-        182
-      ],
-      "success": [
-        182,
-        247,
-        199
-      ],
-      "info": [
-        182,
-        247,
+        243,
+        185,
         233
       ],
+      "important": [
+        243,
+        185,
+        203
+      ],
+      "tip": [
+        243,
+        197,
+        185
+      ],
+      "warning": [
+        243,
+        226,
+        185
+      ],
+      "question": [
+        229,
+        243,
+        185
+      ],
+      "practice": [
+        200,
+        243,
+        185
+      ],
+      "success": [
+        185,
+        243,
+        200
+      ],
+      "info": [
+        185,
+        243,
+        230
+      ],
       "note": [
-        182,
-        227,
-        247
+        185,
+        226,
+        243
       ],
       "quote": [
-        182,
-        194,
-        247
+        185,
+        196,
+        243
       ],
       "abstract": [
-        203,
-        182,
-        247
+        204,
+        185,
+        243
       ]
     },
     "calloutFills": {
-      "rule": "#C786EA",
-      "example": "#EA86D9",
-      "important": "#EA86A5",
-      "tip": "#EA9A86",
-      "warning": "#EACD86",
-      "question": "#D2EA86",
-      "practice": "#9FEA86",
-      "success": "#86EAA0",
-      "info": "#86EAD4",
-      "note": "#86CCEA",
-      "quote": "#8698EA",
-      "abstract": "#A786EA"
+      "rule": "#9A26D9",
+      "example": "#D926BB",
+      "important": "#D9265D",
+      "tip": "#D94A26",
+      "warning": "#D9A526",
+      "question": "#AED926",
+      "practice": "#53D926",
+      "success": "#26D954",
+      "info": "#26D9B2",
+      "note": "#44B0DF",
+      "quote": "#2646D9",
+      "abstract": "#6126D9"
     },
     "calloutTexts": {
-      "rule": "#151019",
-      "example": "#151019",
-      "important": "#151019",
-      "tip": "#151019",
+      "rule": "#FFFFFF",
+      "example": "#FFFFFF",
+      "important": "#FFFFFF",
+      "tip": "#FFFFFF",
       "warning": "#151019",
       "question": "#151019",
       "practice": "#151019",
       "success": "#151019",
       "info": "#151019",
       "note": "#151019",
-      "quote": "#151019",
+      "quote": "#FFFFFF",
       "abstract": "#FFFFFF"
     },
     "calloutBorders": {
-      "rule": "#E0B6F7",
-      "example": "#F7B6EC",
-      "important": "#F7B6CA",
-      "tip": "#F7C3B6",
-      "warning": "#F7E4B6",
-      "question": "#E8F7B6",
-      "practice": "#C6F7B6",
-      "success": "#B6F7C7",
-      "info": "#B6F7E9",
-      "note": "#B6E3F7",
-      "quote": "#B6C2F7",
-      "abstract": "#CBB6F7"
+      "rule": "#DFB9F3",
+      "example": "#F3B9E9",
+      "important": "#F3B9CB",
+      "tip": "#F3C5B9",
+      "warning": "#F3E2B9",
+      "question": "#E5F3B9",
+      "practice": "#C8F3B9",
+      "success": "#B9F3C8",
+      "info": "#B9F3E6",
+      "note": "#B9E2F3",
+      "quote": "#B9C4F3",
+      "abstract": "#CCB9F3"
     },
     "calloutFrames": {
       "rule": {
