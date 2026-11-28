@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-молочный-туман",
+    "name": "Молочный туман",
+    "mood": "Светлые и воздушные: настроение «Молочный туман»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Светлые и воздушные",
+    "source": "user",
+    "swatches": [
+      "#f1eaec",
+      "#e3cbcd",
+      "#27a533",
+      "#5f1c2c",
+      "#28151a",
+      "#9e261a"
+    ],
+    "defaultBackground": "bg-custom-молочный-туман",
+    "defaultBlocks": "user-blocks-молочный-туман",
+    "roles": {
+      "en": "#1b6522",
+      "letter": "#252b74",
+      "ipa": "#1d5d23",
+      "translation": "#1c595f",
+      "term": "#8b2381",
+      "definition": "#6c4b53",
+      "focus": "#9e261a",
+      "secondary": "#82481c",
+      "soft": "#653e98",
+      "heading": "#5f1c2c",
+      "ink": "#28151a"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        51,
+        43
+      ],
+      "example": [
+        171,
+        113,
+        43
+      ],
+      "important": [
+        168,
+        171,
+        43
+      ],
+      "tip": [
+        106,
+        171,
+        43
+      ],
+      "warning": [
+        44,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        104
+      ],
+      "practice": [
+        43,
+        171,
+        166
+      ],
+      "success": [
+        43,
+        114,
+        171
+      ],
+      "info": [
+        43,
+        52,
+        171
+      ],
+      "note": [
+        96,
+        43,
+        171
+      ],
+      "quote": [
+        158,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        123
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6e1df",
+      "example": "#f6ecdf",
+      "important": "#f5f6df",
+      "tip": "#eaf6df",
+      "warning": "#dff6df",
+      "question": "#dff6ea",
+      "practice": "#dff6f5",
+      "success": "#dfecf6",
+      "info": "#dfe1f6",
+      "note": "#e9dff6",
+      "quote": "#f4dff6",
+      "abstract": "#f6dfed"
+    },
+    "calloutTexts": {
+      "rule": "#0e0909",
+      "example": "#0e0c09",
+      "important": "#0e0e09",
+      "tip": "#0c0e09",
+      "warning": "#090e09",
+      "question": "#090e0c",
+      "practice": "#090e0e",
+      "success": "#090c0e",
+      "info": "#090a0e",
+      "note": "#0b090e",
+      "quote": "#0e090e",
+      "abstract": "#0e090c"
+    },
+    "calloutBorders": {
+      "rule": "#b53e36",
+      "example": "#b57b36",
+      "important": "#b1b536",
+      "tip": "#74b536",
+      "warning": "#37b536",
+      "question": "#36b572",
+      "practice": "#36b5b0",
+      "success": "#367cb5",
+      "info": "#363fb5",
+      "note": "#6a36b5",
+      "quote": "#a736b5",
+      "abstract": "#b53685"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-молочный-туман",
+    "name": "Молочный туман — фон",
+    "label": "Молочный туман — фон",
+    "group": "Светлые и воздушные",
+    "light": "linear-gradient(135deg, #f1eaec, #e3cbcd 48%, #d6aba9)",
+    "dark": "linear-gradient(135deg, #f1eaec, #e3cbcd 48%, #d6aba9)",
+    "textColor": "#28151a",
+    "darkTextColor": "#28151a",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-молочный-туман",
+    "name": "Молочный туман — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Светлые и воздушные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

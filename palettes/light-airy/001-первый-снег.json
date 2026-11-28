@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-первый-снег",
+    "name": "Первый снег",
+    "mood": "Светлые и воздушные: настроение «Первый снег»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Светлые и воздушные",
+    "source": "user",
+    "swatches": [
+      "#ebe6dc",
+      "#dfd8b9",
+      "#27a5a5",
+      "#5f491c",
+      "#282215",
+      "#5c5c0f"
+    ],
+    "defaultBackground": "bg-custom-первый-снег",
+    "defaultBlocks": "user-blocks-первый-снег",
+    "roles": {
+      "en": "#1b6465",
+      "letter": "#672574",
+      "ipa": "#1d5d5d",
+      "translation": "#232277",
+      "term": "#8b2323",
+      "definition": "#635945",
+      "focus": "#5c5c0f",
+      "secondary": "#445c14",
+      "soft": "#8d3a71",
+      "heading": "#5f491c",
+      "ink": "#282215"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        168,
+        43
+      ],
+      "example": [
+        113,
+        171,
+        43
+      ],
+      "important": [
+        51,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        97
+      ],
+      "warning": [
+        43,
+        171,
+        159
+      ],
+      "question": [
+        43,
+        122,
+        171
+      ],
+      "practice": [
+        43,
+        60,
+        171
+      ],
+      "success": [
+        88,
+        43,
+        171
+      ],
+      "info": [
+        150,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        130
+      ],
+      "quote": [
+        171,
+        43,
+        68
+      ],
+      "abstract": [
+        171,
+        80,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f5df",
+      "example": "#ecf6df",
+      "important": "#e1f6df",
+      "tip": "#dff6e9",
+      "warning": "#dff6f4",
+      "question": "#dfedf6",
+      "practice": "#dfe2f6",
+      "success": "#e7dff6",
+      "info": "#f2dff6",
+      "note": "#f6dfef",
+      "quote": "#f6dfe4",
+      "abstract": "#f6e6df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0e09",
+      "example": "#0c0e09",
+      "important": "#090e09",
+      "tip": "#090e0b",
+      "warning": "#090e0e",
+      "question": "#090c0e",
+      "practice": "#090a0e",
+      "success": "#0b090e",
+      "info": "#0d090e",
+      "note": "#0e090d",
+      "quote": "#0e090a",
+      "abstract": "#0e0b09"
+    },
+    "calloutBorders": {
+      "rule": "#b5b136",
+      "example": "#7bb536",
+      "important": "#3eb536",
+      "tip": "#36b56b",
+      "warning": "#36b5a8",
+      "question": "#3684b5",
+      "practice": "#3646b5",
+      "success": "#6336b5",
+      "info": "#a036b5",
+      "note": "#b5368c",
+      "quote": "#b5364f",
+      "abstract": "#b55a36"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-первый-снег",
+    "name": "Первый снег — фон",
+    "label": "Первый снег — фон",
+    "group": "Светлые и воздушные",
+    "light": "linear-gradient(160deg, #d6d195, #dfd8b9 50%, #ebe6dc)",
+    "dark": "linear-gradient(160deg, #d6d195, #dfd8b9 50%, #ebe6dc)",
+    "textColor": "#282215",
+    "darkTextColor": "#282215",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-первый-снег",
+    "name": "Первый снег — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Светлые и воздушные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

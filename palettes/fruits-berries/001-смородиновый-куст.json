@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-смородиновый-куст",
+    "name": "Смородиновый куст",
+    "mood": "Фруктовые и ягодные: настроение «Смородиновый куст»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Фруктовые и ягодные",
+    "source": "user",
+    "swatches": [
+      "#bee3d7",
+      "#97ddcf",
+      "#a527a5",
+      "#1c5f49",
+      "#152822",
+      "#0f5c5c"
+    ],
+    "defaultBackground": "bg-custom-смородиновый-куст",
+    "defaultBlocks": "user-blocks-смородиновый-куст",
+    "roles": {
+      "en": "#892489",
+      "letter": "#5d531d",
+      "ipa": "#8c2c8b",
+      "translation": "#772322",
+      "term": "#165a17",
+      "definition": "#3f5a51",
+      "focus": "#0f5c5c",
+      "secondary": "#1a5675",
+      "soft": "#465723",
+      "heading": "#1c5f49",
+      "ink": "#152822"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        168
+      ],
+      "example": [
+        43,
+        113,
+        171
+      ],
+      "important": [
+        43,
+        51,
+        171
+      ],
+      "tip": [
+        97,
+        43,
+        171
+      ],
+      "warning": [
+        159,
+        43,
+        171
+      ],
+      "question": [
+        171,
+        43,
+        122
+      ],
+      "practice": [
+        171,
+        43,
+        60
+      ],
+      "success": [
+        171,
+        88,
+        43
+      ],
+      "info": [
+        171,
+        150,
+        43
+      ],
+      "note": [
+        130,
+        171,
+        43
+      ],
+      "quote": [
+        68,
+        171,
+        43
+      ],
+      "abstract": [
+        43,
+        171,
+        80
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6f5",
+      "example": "#dfecf6",
+      "important": "#dfe1f6",
+      "tip": "#e9dff6",
+      "warning": "#f4dff6",
+      "question": "#f6dfed",
+      "practice": "#f6dfe2",
+      "success": "#f6e7df",
+      "info": "#f6f2df",
+      "note": "#eff6df",
+      "quote": "#e4f6df",
+      "abstract": "#dff6e6"
+    },
+    "calloutTexts": {
+      "rule": "#090e0e",
+      "example": "#090c0e",
+      "important": "#09090e",
+      "tip": "#0b090e",
+      "warning": "#0e090e",
+      "question": "#0e090c",
+      "practice": "#0e090a",
+      "success": "#0e0b09",
+      "info": "#0e0d09",
+      "note": "#0d0e09",
+      "quote": "#0a0e09",
+      "abstract": "#090e0b"
+    },
+    "calloutBorders": {
+      "rule": "#36b5b1",
+      "example": "#367bb5",
+      "important": "#363eb5",
+      "tip": "#6b36b5",
+      "warning": "#a836b5",
+      "question": "#b53684",
+      "practice": "#b53646",
+      "success": "#b56336",
+      "info": "#b5a036",
+      "note": "#8cb536",
+      "quote": "#4fb536",
+      "abstract": "#36b55a"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-смородиновый-куст",
+    "name": "Смородиновый куст — фон",
+    "label": "Смородиновый куст — фон",
+    "group": "Фруктовые и ягодные",
+    "light": "radial-gradient(circle at 30% 15%, #eb8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7d788 0%, transparent 45%), linear-gradient(135deg, #bee3d7, #6fd7d0)",
+    "dark": "radial-gradient(circle at 30% 15%, #eb8eeb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7d788 0%, transparent 45%), linear-gradient(135deg, #bee3d7, #6fd7d0)",
+    "textColor": "#152822",
+    "darkTextColor": "#152822",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-смородиновый-куст",
+    "name": "Смородиновый куст — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Фруктовые и ягодные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

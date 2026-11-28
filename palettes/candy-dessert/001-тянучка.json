@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-тянучка",
+    "name": "Тянучка",
+    "mood": "Конфетные и десертные: настроение «Тянучка»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Конфетные и десертные",
+    "source": "user",
+    "swatches": [
+      "#e3e8f0",
+      "#c0cae5",
+      "#a52730",
+      "#1c375f",
+      "#151d28",
+      "#1a239e"
+    ],
+    "defaultBackground": "bg-custom-тянучка",
+    "defaultBlocks": "user-blocks-тянучка",
+    "roles": {
+      "en": "#89242c",
+      "letter": "#2d5d1d",
+      "ipa": "#8c2c33",
+      "translation": "#534f18",
+      "term": "#165a55",
+      "definition": "#455163",
+      "focus": "#1a239e",
+      "secondary": "#371c82",
+      "soft": "#235731",
+      "heading": "#1c375f",
+      "ink": "#151d28"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        57,
+        171
+      ],
+      "example": [
+        91,
+        43,
+        171
+      ],
+      "important": [
+        153,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        127
+      ],
+      "warning": [
+        171,
+        43,
+        65
+      ],
+      "question": [
+        171,
+        83,
+        43
+      ],
+      "practice": [
+        171,
+        145,
+        43
+      ],
+      "success": [
+        136,
+        171,
+        43
+      ],
+      "info": [
+        74,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        74
+      ],
+      "quote": [
+        43,
+        171,
+        136
+      ],
+      "abstract": [
+        43,
+        144,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe2f6",
+      "example": "#e8dff6",
+      "important": "#f3dff6",
+      "tip": "#f6dfee",
+      "warning": "#f6dfe3",
+      "question": "#f6e6df",
+      "practice": "#f6f1df",
+      "success": "#f0f6df",
+      "info": "#e5f6df",
+      "note": "#dff6e5",
+      "quote": "#dff6f0",
+      "abstract": "#dff1f6"
+    },
+    "calloutTexts": {
+      "rule": "#090a0e",
+      "example": "#0b090e",
+      "important": "#0e090e",
+      "tip": "#0e090d",
+      "warning": "#0e090a",
+      "question": "#0e0b09",
+      "practice": "#0e0d09",
+      "success": "#0d0e09",
+      "info": "#0a0e09",
+      "note": "#090e0a",
+      "quote": "#090e0d",
+      "abstract": "#090d0e"
+    },
+    "calloutBorders": {
+      "rule": "#3643b5",
+      "example": "#6636b5",
+      "important": "#a336b5",
+      "tip": "#b53689",
+      "warning": "#b5364c",
+      "question": "#b55d36",
+      "practice": "#b59a36",
+      "success": "#92b536",
+      "info": "#54b536",
+      "note": "#36b555",
+      "quote": "#36b592",
+      "abstract": "#369ab5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-тянучка",
+    "name": "Тянучка — фон",
+    "label": "Тянучка — фон",
+    "group": "Конфетные и десертные",
+    "light": "radial-gradient(circle at 60% 25%, #eb8e95 0%, transparent 35%), linear-gradient(190deg, #c0cae5, #e3e8f0 40%, #9ca5dc)",
+    "dark": "radial-gradient(circle at 60% 25%, #eb8e95 0%, transparent 35%), linear-gradient(190deg, #c0cae5, #e3e8f0 40%, #9ca5dc)",
+    "textColor": "#151d28",
+    "darkTextColor": "#151d28",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-тянучка",
+    "name": "Тянучка — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Конфетные и десертные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

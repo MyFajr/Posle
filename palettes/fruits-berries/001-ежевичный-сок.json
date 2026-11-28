@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ежевичный-сок",
+    "name": "Ежевичный сок",
+    "mood": "Фруктовые и ягодные: настроение «Ежевичный сок»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Фруктовые и ягодные",
+    "source": "user",
+    "swatches": [
+      "#9ae2a7",
+      "#6de191",
+      "#6827a5",
+      "#1c5f28",
+      "#152819",
+      "#0f5c37"
+    ],
+    "defaultBackground": "bg-custom-ежевичный-сок",
+    "defaultBlocks": "user-blocks-ежевичный-сок",
+    "roles": {
+      "en": "#582489",
+      "letter": "#744025",
+      "ipa": "#5d2c8c",
+      "translation": "#77224b",
+      "term": "#375a16",
+      "definition": "#3f5a44",
+      "focus": "#0f5c37",
+      "secondary": "#145c51",
+      "soft": "#574f23",
+      "heading": "#1c5f28",
+      "ink": "#152819"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        105
+      ],
+      "example": [
+        43,
+        171,
+        167
+      ],
+      "important": [
+        43,
+        114,
+        171
+      ],
+      "tip": [
+        43,
+        52,
+        171
+      ],
+      "warning": [
+        96,
+        43,
+        171
+      ],
+      "question": [
+        158,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        123
+      ],
+      "success": [
+        171,
+        43,
+        60
+      ],
+      "info": [
+        171,
+        87,
+        43
+      ],
+      "note": [
+        171,
+        150,
+        43
+      ],
+      "quote": [
+        131,
+        171,
+        43
+      ],
+      "abstract": [
+        69,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6ea",
+      "example": "#dff6f5",
+      "important": "#dfecf6",
+      "tip": "#dfe1f6",
+      "warning": "#e9dff6",
+      "question": "#f4dff6",
+      "practice": "#f6dfed",
+      "success": "#f6dfe2",
+      "info": "#f6e7df",
+      "note": "#f6f2df",
+      "quote": "#eff6df",
+      "abstract": "#e4f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0c",
+      "example": "#090e0e",
+      "important": "#090c0e",
+      "tip": "#090a0e",
+      "warning": "#0b090e",
+      "question": "#0e090e",
+      "practice": "#0e090c",
+      "success": "#0e090a",
+      "info": "#0e0b09",
+      "note": "#0e0d09",
+      "quote": "#0d0e09",
+      "abstract": "#0a0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b573",
+      "example": "#36b5b0",
+      "important": "#367cb5",
+      "tip": "#363fb5",
+      "warning": "#6a36b5",
+      "question": "#a836b5",
+      "practice": "#b53685",
+      "success": "#b53647",
+      "info": "#b56236",
+      "note": "#b59f36",
+      "quote": "#8db536",
+      "abstract": "#50b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ежевичный-сок",
+    "name": "Ежевичный сок — фон",
+    "label": "Ежевичный сок — фон",
+    "group": "Фруктовые и ягодные",
+    "light": "radial-gradient(circle at 15% 20%, #be8eeb 0%, transparent 55%), linear-gradient(150deg, #9ae2a7, #6de191 55%, #41e088)",
+    "dark": "radial-gradient(circle at 15% 20%, #be8eeb 0%, transparent 55%), linear-gradient(150deg, #9ae2a7, #6de191 55%, #41e088)",
+    "textColor": "#152819",
+    "darkTextColor": "#152819",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ежевичный-сок",
+    "name": "Ежевичный сок — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Фруктовые и ягодные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-фисташковое-мороженое",
+    "name": "Фисташковое мороженое",
+    "mood": "Пастельные: настроение «Фисташковое мороженое»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Пастельные",
+    "source": "user",
+    "swatches": [
+      "#f4f4e9",
+      "#e6eac6",
+      "#2780a5",
+      "#5f5c1c",
+      "#282715",
+      "#4f6911"
+    ],
+    "defaultBackground": "bg-custom-фисташковое-мороженое",
+    "defaultBlocks": "user-blocks-фисташковое-мороженое",
+    "roles": {
+      "en": "#246b89",
+      "letter": "#74256a",
+      "ipa": "#286680",
+      "translation": "#3b2277",
+      "term": "#8b4223",
+      "definition": "#636245",
+      "focus": "#4f6911",
+      "secondary": "#356917",
+      "soft": "#983e5f",
+      "heading": "#5f5c1c",
+      "ink": "#282715"
+    },
+    "callouts": {
+      "rule": [
+        138,
+        171,
+        43
+      ],
+      "example": [
+        75,
+        171,
+        43
+      ],
+      "important": [
+        43,
+        171,
+        72
+      ],
+      "tip": [
+        43,
+        171,
+        135
+      ],
+      "warning": [
+        43,
+        146,
+        171
+      ],
+      "question": [
+        43,
+        84,
+        171
+      ],
+      "practice": [
+        64,
+        43,
+        171
+      ],
+      "success": [
+        126,
+        43,
+        171
+      ],
+      "info": [
+        171,
+        43,
+        155
+      ],
+      "note": [
+        171,
+        43,
+        93
+      ],
+      "quote": [
+        171,
+        55,
+        43
+      ],
+      "abstract": [
+        171,
+        117,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f0f6df",
+      "example": "#e5f6df",
+      "important": "#dff6e4",
+      "tip": "#dff6ef",
+      "warning": "#dff2f6",
+      "question": "#dfe6f6",
+      "practice": "#e3dff6",
+      "success": "#eedff6",
+      "info": "#f6dff3",
+      "note": "#f6dfe8",
+      "quote": "#f6e1df",
+      "abstract": "#f6ecdf"
+    },
+    "calloutTexts": {
+      "rule": "#0d0e09",
+      "example": "#0a0e09",
+      "important": "#090e0a",
+      "tip": "#090e0d",
+      "warning": "#090d0e",
+      "question": "#090b0e",
+      "practice": "#0a090e",
+      "success": "#0c090e",
+      "info": "#0e090e",
+      "note": "#0e090b",
+      "quote": "#0e0a09",
+      "abstract": "#0e0c09"
+    },
+    "calloutBorders": {
+      "rule": "#93b536",
+      "example": "#56b536",
+      "important": "#36b553",
+      "tip": "#36b590",
+      "warning": "#369cb5",
+      "question": "#365eb5",
+      "practice": "#4b36b5",
+      "success": "#8836b5",
+      "info": "#b536a4",
+      "note": "#b53667",
+      "quote": "#b54236",
+      "abstract": "#b57f36"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-фисташковое-мороженое",
+    "name": "Фисташковое мороженое — фон",
+    "label": "Фисташковое мороженое — фон",
+    "group": "Пастельные",
+    "light": "radial-gradient(ellipse at 50% 120%, #8ed0eb 0%, transparent 60%), linear-gradient(170deg, #f4f4e9, #e6eac6 45%, #d2e1a1)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #8ed0eb 0%, transparent 60%), linear-gradient(170deg, #f4f4e9, #e6eac6 45%, #d2e1a1)",
+    "textColor": "#282715",
+    "darkTextColor": "#282715",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-фисташковое-мороженое",
+    "name": "Фисташковое мороженое — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Пастельные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

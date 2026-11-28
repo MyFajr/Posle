@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-кокосовый-прибой",
+    "name": "Кокосовый прибой",
+    "mood": "Сочные и тропические: настроение «Кокосовый прибой»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сочные и тропические",
+    "source": "user",
+    "swatches": [
+      "#a0a3e4",
+      "#7e74e3",
+      "#a54b27",
+      "#11133b",
+      "#151628",
+      "#1b0b42"
+    ],
+    "defaultBackground": "bg-custom-кокосовый-прибой",
+    "defaultBlocks": "user-blocks-кокосовый-прибой",
+    "roles": {
+      "en": "#28130b",
+      "letter": "#071709",
+      "ipa": "#23120b",
+      "translation": "#131807",
+      "term": "#07161d",
+      "definition": "#13131b",
+      "focus": "#1b0b42",
+      "secondary": "#260c36",
+      "soft": "#091611",
+      "heading": "#11133b",
+      "ink": "#151628"
+    },
+    "callouts": {
+      "rule": [
+        76,
+        43,
+        171
+      ],
+      "example": [
+        138,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        143
+      ],
+      "tip": [
+        171,
+        43,
+        81
+      ],
+      "warning": [
+        171,
+        67,
+        43
+      ],
+      "question": [
+        171,
+        129,
+        43
+      ],
+      "practice": [
+        151,
+        171,
+        43
+      ],
+      "success": [
+        89,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        59
+      ],
+      "note": [
+        43,
+        171,
+        121
+      ],
+      "quote": [
+        43,
+        160,
+        171
+      ],
+      "abstract": [
+        43,
+        98,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e5dff6",
+      "example": "#f0dff6",
+      "important": "#f6dff1",
+      "tip": "#f6dfe6",
+      "warning": "#f6e4df",
+      "question": "#f6efdf",
+      "practice": "#f2f6df",
+      "success": "#e7f6df",
+      "info": "#dff6e2",
+      "note": "#dff6ed",
+      "quote": "#dff4f6",
+      "abstract": "#dfe9f6"
+    },
+    "calloutTexts": {
+      "rule": "#0a090e",
+      "example": "#0d090e",
+      "important": "#0e090d",
+      "tip": "#0e090b",
+      "warning": "#0e0a09",
+      "question": "#0e0d09",
+      "practice": "#0e0e09",
+      "success": "#0b0e09",
+      "info": "#090e0a",
+      "note": "#090e0c",
+      "quote": "#090e0e",
+      "abstract": "#090b0e"
+    },
+    "calloutBorders": {
+      "rule": "#5636b5",
+      "example": "#9436b5",
+      "important": "#b53698",
+      "tip": "#b5365b",
+      "warning": "#b54e36",
+      "question": "#b58b36",
+      "practice": "#a1b536",
+      "success": "#64b536",
+      "info": "#36b546",
+      "note": "#36b583",
+      "quote": "#36a9b5",
+      "abstract": "#366cb5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-кокосовый-прибой",
+    "name": "Кокосовый прибой — фон",
+    "label": "Кокосовый прибой — фон",
+    "group": "Сочные и тропические",
+    "light": "radial-gradient(circle at 85% 85%, #eba98e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88e794 0%, transparent 40%), linear-gradient(100deg, #a0a3e4, #7e74e3 60%, #6a47e1)",
+    "dark": "radial-gradient(circle at 85% 85%, #eba98e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88e794 0%, transparent 40%), linear-gradient(100deg, #a0a3e4, #7e74e3 60%, #6a47e1)",
+    "textColor": "#151628",
+    "darkTextColor": "#151628",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-кокосовый-прибой",
+    "name": "Кокосовый прибой — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сочные и тропические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
