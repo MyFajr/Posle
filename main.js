@@ -4201,12 +4201,12 @@ class DesignStudioModal extends Modal {
       modal.open();
     });
   }
-  async readPaletteZipEntries(buffer) {
+  async readPaletteZipEntries(buffer, options = {}) {
     const bytes = new Uint8Array(buffer);
     const view = new DataView(buffer);
     let eocd = -1;
     for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--) {
-      if (view.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+      if (i + 4 <= bytes.length && view.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
     }
     if (eocd < 0) throw new Error('ZIP-архив не распознан: отсутствует каталог ZIP.');
     const count = view.getUint16(eocd + 10, true);
@@ -4214,7 +4214,7 @@ class DesignStudioModal extends Modal {
     const entries = [];
     let offset = directoryOffset;
     for (let n = 0; n < count; n++) {
-      if (view.getUint32(offset, true) !== 0x02014b50) throw new Error('Повреждён центральный каталог ZIP.');
+      if (offset + 46 > bytes.length || view.getUint32(offset, true) !== 0x02014b50) throw new Error('Повреждён центральный каталог ZIP.');
       const method = view.getUint16(offset + 10, true);
       const compressedSize = view.getUint32(offset + 20, true);
       const uncompressedSize = view.getUint32(offset + 24, true);
@@ -4224,27 +4224,38 @@ class DesignStudioModal extends Modal {
       const localOffset = view.getUint32(offset + 42, true);
       const name = new TextDecoder().decode(bytes.slice(offset + 46, offset + 46 + nameLength));
       offset += 46 + nameLength + extraLength + commentLength;
-      if (!name.toLowerCase().endsWith('.json') || name.endsWith('/')) continue;
-      if (view.getUint32(localOffset, true) !== 0x04034b50) continue;
+      if (name.endsWith('/') || name.includes('\\')) continue;
+      if (localOffset + 30 > bytes.length || view.getUint32(localOffset, true) !== 0x04034b50) continue;
       const localNameLength = view.getUint16(localOffset + 26, true);
       const localExtraLength = view.getUint16(localOffset + 28, true);
       const dataStart = localOffset + 30 + localNameLength + localExtraLength;
+      if (dataStart + compressedSize > bytes.length) throw new Error('ZIP содержит повреждённый или обрезанный файл.');
       const compressed = bytes.slice(dataStart, dataStart + compressedSize);
       let data;
       if (method === 0) data = compressed;
       else if (method === 8) {
         if (typeof DecompressionStream === 'undefined') throw new Error('На этом WebView нет ZIP-дефлятора. Обнови Android System WebView и повтори импорт.');
-        let stream;
-        try { stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('deflate-raw')); }
-        catch (error) { throw new Error('WebView не поддерживает распаковку DEFLATE в ZIP.'); }
-        data = new Uint8Array(await new Response(stream).arrayBuffer());
+        try {
+          const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+          data = new Uint8Array(await new Response(stream).arrayBuffer());
+        } catch (error) { throw new Error('WebView не поддерживает распаковку DEFLATE в ZIP.'); }
       } else continue;
-      if (uncompressedSize && data.length !== uncompressedSize) throw new Error(`Размер JSON ${name} после распаковки не совпал.`);
-      entries.push({ name, text: new TextDecoder().decode(data) });
+      if (uncompressedSize && data.length !== uncompressedSize) throw new Error('Размер файла после распаковки не совпал: ' + name);
+      if (data.length > 20 * 1024 * 1024) throw new Error('ZIP-файл слишком большой (лимит 20 МБ на распакованный файл).');
+      const lower = name.toLowerCase();
+      if (lower.endsWith('.json')) entries.push({ name, text: new TextDecoder().decode(data), category: options.category || null });
+      else if (lower.endsWith('.zip')) {
+        const depth = Number(options.depth || 0);
+        if (depth >= 3) throw new Error('Слишком глубокая вложенность ZIP (максимум 3 уровня).');
+        const base = name.split('/').pop();
+        const category = base.toLowerCase().endsWith('.zip') ? base.slice(0, -4).trim() : base;
+        const nested = await this.readPaletteZipEntries(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), { depth: depth + 1, category: category || options.category || null });
+        entries.push(...nested);
+      }
     }
+    if (entries.length > 2000) throw new Error('В ZIP слишком много файлов (лимит 2000 JSON).');
     return entries;
   }
-
   async pickPaletteZip(defaultCategory = null) {
     const input = this.contentEl.createEl('input', { attr: { type: 'file', accept: '.zip,application/zip' } });
     input.style.display = 'none';
@@ -4254,7 +4265,7 @@ class DesignStudioModal extends Modal {
       try {
         const fileBase = String(file.name || '').replace(/\.zip$/i, '').trim() || 'Импортированная коллекция';
         const entries = await this.readPaletteZipEntries(await file.arrayBuffer());
-        const candidates = [], errors = [];
+        const candidates = [], errors = [], nestedCategoryNames = new Set();
         let manifestName = '';
         for (const entry of entries) {
           try {
@@ -4269,14 +4280,15 @@ class DesignStudioModal extends Modal {
             if (!raw.roles || typeof raw.roles !== 'object' || !ROLE_KEYS.every(key => isHexColor(raw.roles[key]))) throw new Error('неполные или неверные цветовые роли палитры ESDS');
             const schema = Number(parsed.schemaVersion || 1);
             if (!Number.isInteger(schema) || schema < 1 || schema > 5) throw new Error('версия палитры не поддерживается');
-            candidates.push({ data: parsed, palette: raw });
+            candidates.push({ data: parsed, palette: raw, category: entry.category || null });
+            if (entry.category) nestedCategoryNames.add(entry.category);
           } catch (error) { errors.push(entry.name + ': ' + (error.message || 'ошибка JSON')); }
         }
         if (!candidates.length) throw new Error('В ZIP не найдено корректных JSON-палитр ESDS.');
         const choice = await this.choosePaletteCategory({
           title: 'Импорт ZIP-коллекции',
-          description: 'Выберите, куда добавить палитры из архива.',
-          summary: 'Найдено палитр: ' + candidates.length + (errors.length ? ' · ошибок JSON: ' + errors.length : ''),
+          description: nestedCategoryNames.size ? 'Категории вложенных ZIP создаются автоматически по имени архива. Для JSON-файлов верхнего уровня выберите категорию.' : 'Выберите, куда добавить палитры из архива.',
+          summary: 'Найдено палитр: ' + candidates.length + (nestedCategoryNames.size ? ' · категорий из вложенных ZIP: ' + nestedCategoryNames.size : '') + (errors.length ? ' · ошибок JSON: ' + errors.length : ''),
           suggestedName: manifestName || fileBase || defaultCategory || '',
           categories: this.getCategories('palettes')
         });
@@ -4298,12 +4310,16 @@ class DesignStudioModal extends Modal {
         const before = clone(this.plugin.userData);
         try {
           const destination = await this.ensurePaletteCategory(choice.name);
+          const categoryCache = new Map([[choice.name, destination]]);
           for (const item of candidates) {
+            const categoryName = item.category || destination;
+            let target = categoryCache.get(categoryName);
+            if (!target) { target = await this.ensurePaletteCategory(categoryName); categoryCache.set(categoryName, target); }
             const payload = clone(item.data), palette = payload.palette || payload;
-            palette.category = destination; payload.palette = palette;
+            palette.category = target; payload.palette = palette;
             await this.importJson('palette', payload);
           }
-          new Notice('ZIP импортирован: добавлено ' + candidates.length + ', автоматически переименовано ' + renamed.length + ', ошибок JSON ' + errors.length + '.');
+          new Notice('ZIP импортирован: добавлено ' + candidates.length + ', категорий вложенных ZIP ' + nestedCategoryNames.size + ', автоматически переименовано ' + renamed.length + ', ошибок JSON ' + errors.length + '.');
           if (errors.length) console.warn('ESDS ZIP import: invalid JSON entries', errors);
           this.paletteCategory = destination; this.activeView = 'studio'; this.activeSection = 'palette'; this.render();
         } catch (error) {
