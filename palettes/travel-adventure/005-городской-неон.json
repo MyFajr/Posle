@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------",
+    "name": "Городской неон",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Ночная улица, отражения после дождя и розово-синий свет",
+    "description": "Авторская палитра путешествий «Городской неон». Ночная улица, отражения после дождя и розово-синий свет. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F5E7FF",
+      "#E6D7FF",
+      "#D9D9FF",
+      "#FFDDF5",
+      "#FF98DC"
+    ],
+    "defaultBackground": "bg-custom-travel---------------",
+    "defaultBlocks": "user-blocks-travel---------------",
+    "roles": {
+      "en": "#F5E7FF",
+      "letter": "#F5E7FF",
+      "ipa": "#E6D7FF",
+      "translation": "#D9D9FF",
+      "term": "#FFDDF5",
+      "definition": "#EEE4FF",
+      "focus": "#F6F0FF",
+      "secondary": "#FFE8FA",
+      "soft": "#E1DFFF",
+      "heading": "#F2E9FF",
+      "ink": "#FAF5FF"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        139,
+        214
+      ],
+      "example": [
+        246,
+        150,
+        225
+      ],
+      "important": [
+        255,
+        161,
+        236
+      ],
+      "tip": [
+        255,
+        172,
+        206
+      ],
+      "warning": [
+        238,
+        142,
+        217
+      ],
+      "question": [
+        249,
+        153,
+        228
+      ],
+      "practice": [
+        255,
+        164,
+        239
+      ],
+      "success": [
+        255,
+        134,
+        209
+      ],
+      "info": [
+        241,
+        145,
+        220
+      ],
+      "note": [
+        252,
+        156,
+        231
+      ],
+      "quote": [
+        255,
+        167,
+        201
+      ],
+      "abstract": [
+        255,
+        137,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        25,
+        39
+      ],
+      "example": [
+        44,
+        27,
+        41
+      ],
+      "important": [
+        46,
+        29,
+        42
+      ],
+      "tip": [
+        46,
+        31,
+        37
+      ],
+      "warning": [
+        43,
+        26,
+        39
+      ],
+      "question": [
+        45,
+        28,
+        41
+      ],
+      "practice": [
+        46,
+        30,
+        43
+      ],
+      "success": [
+        46,
+        24,
+        38
+      ],
+      "info": [
+        43,
+        26,
+        40
+      ],
+      "note": [
+        45,
+        28,
+        42
+      ],
+      "quote": [
+        46,
+        30,
+        36
+      ],
+      "abstract": [
+        46,
+        25,
+        38
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        139,
+        214
+      ],
+      "example": [
+        246,
+        150,
+        225
+      ],
+      "important": [
+        255,
+        161,
+        236
+      ],
+      "tip": [
+        255,
+        172,
+        206
+      ],
+      "warning": [
+        238,
+        142,
+        217
+      ],
+      "question": [
+        249,
+        153,
+        228
+      ],
+      "practice": [
+        255,
+        164,
+        239
+      ],
+      "success": [
+        255,
+        134,
+        209
+      ],
+      "info": [
+        241,
+        145,
+        220
+      ],
+      "note": [
+        252,
+        156,
+        231
+      ],
+      "quote": [
+        255,
+        167,
+        201
+      ],
+      "abstract": [
+        255,
+        137,
+        212
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------",
+    "name": "Городской неон — фон",
+    "label": "Городской неон — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 80% 16%, #56305F 0%, transparent 43%), linear-gradient(140deg, #100D1D, #24203A 55%, #131025)",
+    "dark": "radial-gradient(circle at 80% 16%, #56305F 0%, transparent 43%), linear-gradient(140deg, #100D1D, #24203A 55%, #131025)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------",
+    "name": "Городской неон — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Городской неон",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
