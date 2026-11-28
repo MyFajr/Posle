@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-музыкальный-фестиваль",
+    "name": "Музыкальный фестиваль",
+    "mood": "Музыка и ночная жизнь: настроение «Музыкальный фестиваль»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "swatches": [
+      "#3a294a",
+      "#271530",
+      "#dccd74",
+      "#dccdea",
+      "#edeaf1",
+      "#da87e8"
+    ],
+    "defaultBackground": "bg-custom-музыкальный-фестиваль",
+    "defaultBlocks": "user-blocks-музыкальный-фестиваль",
+    "roles": {
+      "en": "#ddd292",
+      "letter": "#8ed7c0",
+      "ipa": "#e8e0b0",
+      "translation": "#a4df9a",
+      "term": "#a6b0e7",
+      "definition": "#b8abc4",
+      "focus": "#da87e8",
+      "secondary": "#e495d6",
+      "soft": "#afd6de",
+      "heading": "#dccdea",
+      "ink": "#edeaf1"
+    },
+    "callouts": {
+      "rule": [
+        193,
+        104,
+        212
+      ],
+      "example": [
+        212,
+        104,
+        179
+      ],
+      "important": [
+        212,
+        104,
+        127
+      ],
+      "tip": [
+        212,
+        133,
+        104
+      ],
+      "warning": [
+        212,
+        186,
+        104
+      ],
+      "question": [
+        187,
+        212,
+        104
+      ],
+      "practice": [
+        134,
+        212,
+        104
+      ],
+      "success": [
+        104,
+        212,
+        126
+      ],
+      "info": [
+        104,
+        212,
+        178
+      ],
+      "note": [
+        104,
+        194,
+        212
+      ],
+      "quote": [
+        104,
+        141,
+        212
+      ],
+      "abstract": [
+        119,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3c1f42",
+      "example": "#421f37",
+      "important": "#421f26",
+      "tip": "#42281f",
+      "warning": "#42391f",
+      "question": "#3a421f",
+      "practice": "#29421f",
+      "success": "#1f4226",
+      "info": "#1f4237",
+      "note": "#1f3c42",
+      "quote": "#1f2b42",
+      "abstract": "#241f42"
+    },
+    "calloutTexts": {
+      "rule": "#100612",
+      "example": "#12060e",
+      "important": "#120608",
+      "tip": "#120906",
+      "warning": "#120f06",
+      "question": "#0f1206",
+      "practice": "#091206",
+      "success": "#061208",
+      "info": "#06120e",
+      "note": "#061012",
+      "quote": "#060a12",
+      "abstract": "#070612"
+    },
+    "calloutBorders": {
+      "rule": "#b65ec9",
+      "example": "#c95ea9",
+      "important": "#c95e75",
+      "tip": "#c97b5e",
+      "warning": "#c9af5e",
+      "question": "#b0c95e",
+      "practice": "#7cc95e",
+      "success": "#5ec974",
+      "info": "#5ec9a8",
+      "note": "#5eb7c9",
+      "quote": "#5e83c9",
+      "abstract": "#6d5ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-музыкальный-фестиваль",
+    "name": "Музыкальный фестиваль — фон",
+    "label": "Музыкальный фестиваль — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 30% 15%, #b6a020 0%, transparent 40%), radial-gradient(circle at 75% 70%, #23a97f 0%, transparent 45%), linear-gradient(135deg, #3a294a, #0f0611)",
+    "dark": "radial-gradient(circle at 30% 15%, #b6a020 0%, transparent 40%), radial-gradient(circle at 75% 70%, #23a97f 0%, transparent 45%), linear-gradient(135deg, #3a294a, #0f0611)",
+    "textColor": "#edeaf1",
+    "darkTextColor": "#edeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-музыкальный-фестиваль",
+    "name": "Музыкальный фестиваль — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

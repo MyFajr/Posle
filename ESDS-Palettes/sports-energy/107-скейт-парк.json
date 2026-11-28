@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-скейт-парк",
+    "name": "Скейт-парк",
+    "mood": "Спортивные и энергичные: настроение «Скейт-парк»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#e1b1da",
+      "#dc89c4",
+      "#66a527",
+      "#5f1c54",
+      "#281525",
+      "#69113d"
+    ],
+    "defaultBackground": "bg-custom-скейт-парк",
+    "defaultBlocks": "user-blocks-скейт-парк",
+    "roles": {
+      "en": "#21340e",
+      "letter": "#163646",
+      "ipa": "#263a12",
+      "translation": "#113b26",
+      "term": "#471d72",
+      "definition": "#483245",
+      "focus": "#69113d",
+      "secondary": "#691725",
+      "soft": "#283262",
+      "heading": "#5f1c54",
+      "ink": "#281525"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        112
+      ],
+      "example": [
+        171,
+        43,
+        50
+      ],
+      "important": [
+        171,
+        98,
+        43
+      ],
+      "tip": [
+        171,
+        160,
+        43
+      ],
+      "warning": [
+        120,
+        171,
+        43
+      ],
+      "question": [
+        58,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        90
+      ],
+      "success": [
+        43,
+        171,
+        152
+      ],
+      "info": [
+        43,
+        129,
+        171
+      ],
+      "note": [
+        43,
+        67,
+        171
+      ],
+      "quote": [
+        81,
+        43,
+        171
+      ],
+      "abstract": [
+        143,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfeb",
+      "example": "#f6dfe0",
+      "important": "#f6e9df",
+      "tip": "#f6f4df",
+      "warning": "#edf6df",
+      "question": "#e2f6df",
+      "practice": "#dff6e7",
+      "success": "#dff6f3",
+      "info": "#dfeef6",
+      "note": "#dfe3f6",
+      "quote": "#e6dff6",
+      "abstract": "#f1dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090c",
+      "example": "#0e0909",
+      "important": "#0e0b09",
+      "tip": "#0e0e09",
+      "warning": "#0c0e09",
+      "question": "#0a0e09",
+      "practice": "#090e0b",
+      "success": "#090e0e",
+      "info": "#090d0e",
+      "note": "#090a0e",
+      "quote": "#0b090e",
+      "abstract": "#0d090e"
+    },
+    "calloutBorders": {
+      "rule": "#b5367a",
+      "example": "#b5363d",
+      "important": "#b56c36",
+      "tip": "#b5aa36",
+      "warning": "#82b536",
+      "question": "#45b536",
+      "practice": "#36b564",
+      "success": "#36b5a1",
+      "info": "#368bb5",
+      "note": "#364eb5",
+      "quote": "#5c36b5",
+      "abstract": "#9936b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-скейт-парк",
+    "name": "Скейт-парк — фон",
+    "label": "Скейт-парк — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(ellipse at 50% 120%, #bdeb8e 0%, transparent 60%), linear-gradient(170deg, #e1b1da, #dc89c4 45%, #d85fa4)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #bdeb8e 0%, transparent 60%), linear-gradient(170deg, #e1b1da, #dc89c4 45%, #d85fa4)",
+    "textColor": "#281525",
+    "darkTextColor": "#281525",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-скейт-парк",
+    "name": "Скейт-парк — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

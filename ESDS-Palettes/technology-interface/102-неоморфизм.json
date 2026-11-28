@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-неоморфизм",
+    "name": "Неоморфизм",
+    "mood": "Технологические и интерфейсные: настроение «Неоморфизм»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#33241b",
+      "#17100a",
+      "#74dcbe",
+      "#ead8cd",
+      "#f1ecea",
+      "#e8cc87"
+    ],
+    "defaultBackground": "bg-custom-неоморфизм",
+    "defaultBlocks": "user-blocks-неоморфизм",
+    "roles": {
+      "en": "#92ddc7",
+      "letter": "#b68ed7",
+      "ipa": "#b0e8d8",
+      "translation": "#9aaedf",
+      "term": "#e7a6b9",
+      "definition": "#c4b5ab",
+      "focus": "#e8cc87",
+      "secondary": "#e1e495",
+      "soft": "#deafdc",
+      "heading": "#ead8cd",
+      "ink": "#f1ecea"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        178,
+        104
+      ],
+      "example": [
+        195,
+        212,
+        104
+      ],
+      "important": [
+        142,
+        212,
+        104
+      ],
+      "tip": [
+        104,
+        212,
+        118
+      ],
+      "warning": [
+        104,
+        212,
+        170
+      ],
+      "question": [
+        104,
+        202,
+        212
+      ],
+      "practice": [
+        104,
+        149,
+        212
+      ],
+      "success": [
+        111,
+        104,
+        212
+      ],
+      "info": [
+        163,
+        104,
+        212
+      ],
+      "note": [
+        212,
+        104,
+        209
+      ],
+      "quote": [
+        212,
+        104,
+        157
+      ],
+      "abstract": [
+        212,
+        104,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#42371f",
+      "example": "#3c421f",
+      "important": "#2b421f",
+      "tip": "#1f4224",
+      "warning": "#1f4234",
+      "question": "#1f3f42",
+      "practice": "#1f2e42",
+      "success": "#211f42",
+      "info": "#321f42",
+      "note": "#421f41",
+      "quote": "#421f30",
+      "abstract": "#421f1f"
+    },
+    "calloutTexts": {
+      "rule": "#120e06",
+      "example": "#101206",
+      "important": "#0a1206",
+      "tip": "#061207",
+      "warning": "#06120d",
+      "question": "#061112",
+      "practice": "#060b12",
+      "success": "#060612",
+      "info": "#0c0612",
+      "note": "#120611",
+      "quote": "#12060c",
+      "abstract": "#120606"
+    },
+    "calloutBorders": {
+      "rule": "#c9a75e",
+      "example": "#b8c95e",
+      "important": "#84c95e",
+      "tip": "#5ec96c",
+      "warning": "#5ec9a0",
+      "question": "#5ebfc9",
+      "practice": "#5e8bc9",
+      "success": "#655ec9",
+      "info": "#995ec9",
+      "note": "#c95ec6",
+      "quote": "#c95e92",
+      "abstract": "#c95e5f"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-неоморфизм",
+    "name": "Неоморфизм — фон",
+    "label": "Неоморфизм — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 15% 20%, #20b68b 0%, transparent 55%), linear-gradient(150deg, #33241b, #17100a 55%, #0b0904)",
+    "dark": "radial-gradient(circle at 15% 20%, #20b68b 0%, transparent 55%), linear-gradient(150deg, #33241b, #17100a 55%, #0b0904)",
+    "textColor": "#f1ecea",
+    "darkTextColor": "#f1ecea",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-неоморфизм",
+    "name": "Неоморфизм — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

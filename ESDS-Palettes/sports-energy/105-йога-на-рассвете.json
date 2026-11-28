@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-йога-на-рассвете",
+    "name": "Йога на рассвете",
+    "mood": "Спортивные и энергичные: настроение «Йога на рассвете»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#dfa1dd",
+      "#dc76cc",
+      "#78a527",
+      "#531852",
+      "#281527",
+      "#5c0f41"
+    ],
+    "defaultBackground": "bg-custom-йога-на-рассвете",
+    "defaultBlocks": "user-blocks-йога-на-рассвете",
+    "roles": {
+      "en": "#27340e",
+      "letter": "#12333a",
+      "ipa": "#232f0f",
+      "translation": "#0e2f1a",
+      "term": "#3b1d72",
+      "definition": "#362636",
+      "focus": "#5c0f41",
+      "secondary": "#5c142a",
+      "soft": "#1f2d4c",
+      "heading": "#531852",
+      "ink": "#281527"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        130
+      ],
+      "example": [
+        171,
+        43,
+        68
+      ],
+      "important": [
+        171,
+        80,
+        43
+      ],
+      "tip": [
+        171,
+        142,
+        43
+      ],
+      "warning": [
+        138,
+        171,
+        43
+      ],
+      "question": [
+        76,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        72
+      ],
+      "success": [
+        43,
+        171,
+        134
+      ],
+      "info": [
+        43,
+        147,
+        171
+      ],
+      "note": [
+        43,
+        85,
+        171
+      ],
+      "quote": [
+        63,
+        43,
+        171
+      ],
+      "abstract": [
+        125,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfef",
+      "example": "#f6dfe4",
+      "important": "#f6e6df",
+      "tip": "#f6f1df",
+      "warning": "#f0f6df",
+      "question": "#e5f6df",
+      "practice": "#dff6e4",
+      "success": "#dff6ef",
+      "info": "#dff2f6",
+      "note": "#dfe7f6",
+      "quote": "#e3dff6",
+      "abstract": "#eedff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090d",
+      "example": "#0e090a",
+      "important": "#0e0b09",
+      "tip": "#0e0d09",
+      "warning": "#0d0e09",
+      "question": "#0a0e09",
+      "practice": "#090e0a",
+      "success": "#090e0d",
+      "info": "#090d0e",
+      "note": "#090b0e",
+      "quote": "#0a090e",
+      "abstract": "#0c090e"
+    },
+    "calloutBorders": {
+      "rule": "#b5368c",
+      "example": "#b5364e",
+      "important": "#b55b36",
+      "tip": "#b59836",
+      "warning": "#94b536",
+      "question": "#57b536",
+      "practice": "#36b552",
+      "success": "#36b58f",
+      "info": "#369db5",
+      "note": "#365fb5",
+      "quote": "#4a36b5",
+      "abstract": "#8736b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-йога-на-рассвете",
+    "name": "Йога на рассвете — фон",
+    "label": "Йога на рассвете — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(circle at 85% 85%, #caeb8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88d5e7 0%, transparent 40%), linear-gradient(100deg, #dfa1dd, #dc76cc 60%, #d94bb0)",
+    "dark": "radial-gradient(circle at 85% 85%, #caeb8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88d5e7 0%, transparent 40%), linear-gradient(100deg, #dfa1dd, #dc76cc 60%, #d94bb0)",
+    "textColor": "#281527",
+    "darkTextColor": "#281527",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-йога-на-рассвете",
+    "name": "Йога на рассвете — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

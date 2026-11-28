@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-тренажёрный-зал",
+    "name": "Тренажёрный зал",
+    "mood": "Спортивные и энергичные: настроение «Тренажёрный зал»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#c371d6",
+      "#d041d8",
+      "#93a527",
+      "#1f0a24",
+      "#1b101e",
+      "#270623"
+    ],
+    "defaultBackground": "bg-custom-тренажёрный-зал",
+    "defaultBlocks": "user-blocks-тренажёрный-зал",
+    "roles": {
+      "en": "#0e1004",
+      "letter": "#071717",
+      "ipa": "#151707",
+      "translation": "#071809",
+      "term": "#130d35",
+      "definition": "#1a131b",
+      "focus": "#270623",
+      "secondary": "#2a091a",
+      "soft": "#0d1721",
+      "heading": "#1f0a24",
+      "ink": "#1b101e"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        157
+      ],
+      "example": [
+        171,
+        43,
+        95
+      ],
+      "important": [
+        171,
+        53,
+        43
+      ],
+      "tip": [
+        171,
+        115,
+        43
+      ],
+      "warning": [
+        165,
+        171,
+        43
+      ],
+      "question": [
+        103,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        45
+      ],
+      "success": [
+        43,
+        171,
+        107
+      ],
+      "info": [
+        43,
+        171,
+        169
+      ],
+      "note": [
+        43,
+        112,
+        171
+      ],
+      "quote": [
+        43,
+        50,
+        171
+      ],
+      "abstract": [
+        98,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dff3",
+      "example": "#f6dfe8",
+      "important": "#f6e1df",
+      "tip": "#f6ecdf",
+      "warning": "#f5f6df",
+      "question": "#eaf6df",
+      "practice": "#dff6df",
+      "success": "#dff6eb",
+      "info": "#dff6f6",
+      "note": "#dfebf6",
+      "quote": "#dfe0f6",
+      "abstract": "#e9dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090e",
+      "example": "#0e090b",
+      "important": "#0e0a09",
+      "tip": "#0e0c09",
+      "warning": "#0e0e09",
+      "question": "#0c0e09",
+      "practice": "#090e09",
+      "success": "#090e0c",
+      "info": "#090e0e",
+      "note": "#090c0e",
+      "quote": "#09090e",
+      "abstract": "#0b090e"
+    },
+    "calloutBorders": {
+      "rule": "#b536a6",
+      "example": "#b53669",
+      "important": "#b54036",
+      "tip": "#b57d36",
+      "warning": "#afb536",
+      "question": "#71b536",
+      "practice": "#36b538",
+      "success": "#36b575",
+      "info": "#36b5b2",
+      "note": "#367ab5",
+      "quote": "#363db5",
+      "abstract": "#6c36b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-тренажёрный-зал",
+    "name": "Тренажёрный зал — фон",
+    "label": "Тренажёрный зал — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(circle at 15% 20%, #ddeb8e 0%, transparent 55%), linear-gradient(150deg, #c371d6, #d041d8 55%, #ca21bc)",
+    "dark": "radial-gradient(circle at 15% 20%, #ddeb8e 0%, transparent 55%), linear-gradient(150deg, #c371d6, #d041d8 55%, #ca21bc)",
+    "textColor": "#1b101e",
+    "darkTextColor": "#1b101e",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-тренажёрный-зал",
+    "name": "Тренажёрный зал — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

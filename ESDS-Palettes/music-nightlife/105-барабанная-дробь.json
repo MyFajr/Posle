@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-барабанная-дробь",
+    "name": "Барабанная дробь",
+    "mood": "Музыка и ночная жизнь: настроение «Барабанная дробь»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "swatches": [
+      "#2d244a",
+      "#1d122f",
+      "#dcb074",
+      "#d4cdea",
+      "#ebeaf1",
+      "#bf87e8"
+    ],
+    "defaultBackground": "bg-custom-барабанная-дробь",
+    "defaultBlocks": "user-blocks-барабанная-дробь",
+    "roles": {
+      "en": "#ddbd92",
+      "letter": "#8ed7ac",
+      "ipa": "#e8d0b0",
+      "translation": "#b8df9a",
+      "term": "#a6c2e7",
+      "definition": "#b1abc4",
+      "focus": "#bf87e8",
+      "secondary": "#dd95e4",
+      "soft": "#afdeda",
+      "heading": "#d4cdea",
+      "ink": "#ebeaf1"
+    },
+    "callouts": {
+      "rule": [
+        162,
+        104,
+        212
+      ],
+      "example": [
+        212,
+        104,
+        210
+      ],
+      "important": [
+        212,
+        104,
+        157
+      ],
+      "tip": [
+        212,
+        104,
+        105
+      ],
+      "warning": [
+        212,
+        155,
+        104
+      ],
+      "question": [
+        212,
+        208,
+        104
+      ],
+      "practice": [
+        165,
+        212,
+        104
+      ],
+      "success": [
+        112,
+        212,
+        104
+      ],
+      "info": [
+        104,
+        212,
+        148
+      ],
+      "note": [
+        104,
+        212,
+        200
+      ],
+      "quote": [
+        104,
+        172,
+        212
+      ],
+      "abstract": [
+        104,
+        119,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#321f42",
+      "example": "#421f41",
+      "important": "#421f30",
+      "tip": "#421f1f",
+      "warning": "#42301f",
+      "question": "#42401f",
+      "practice": "#33421f",
+      "success": "#22421f",
+      "info": "#1f422d",
+      "note": "#1f423e",
+      "quote": "#1f3542",
+      "abstract": "#1f2442"
+    },
+    "calloutTexts": {
+      "rule": "#0c0612",
+      "example": "#120612",
+      "important": "#12060c",
+      "tip": "#120606",
+      "warning": "#120b06",
+      "question": "#121106",
+      "practice": "#0c1206",
+      "success": "#071206",
+      "info": "#06120b",
+      "note": "#061210",
+      "quote": "#060d12",
+      "abstract": "#060712"
+    },
+    "calloutBorders": {
+      "rule": "#985ec9",
+      "example": "#c95ec7",
+      "important": "#c95e93",
+      "tip": "#c95e5f",
+      "warning": "#c9915e",
+      "question": "#c9c55e",
+      "practice": "#9ac95e",
+      "success": "#67c95e",
+      "info": "#5ec98a",
+      "note": "#5ec9be",
+      "quote": "#5ea1c9",
+      "abstract": "#5e6ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-барабанная-дробь",
+    "name": "Барабанная дробь — фон",
+    "label": "Барабанная дробь — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 85% 85%, #b67620 0%, transparent 45%), radial-gradient(circle at 10% 90%, #23a959 0%, transparent 40%), linear-gradient(100deg, #2d244a, #1d122f 60%, #09050e)",
+    "dark": "radial-gradient(circle at 85% 85%, #b67620 0%, transparent 45%), radial-gradient(circle at 10% 90%, #23a959 0%, transparent 40%), linear-gradient(100deg, #2d244a, #1d122f 60%, #09050e)",
+    "textColor": "#ebeaf1",
+    "darkTextColor": "#ebeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-барабанная-дробь",
+    "name": "Барабанная дробь — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

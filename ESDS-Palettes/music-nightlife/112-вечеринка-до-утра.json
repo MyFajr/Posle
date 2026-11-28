@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-вечеринка-до-утра",
+    "name": "Вечеринка до утра",
+    "mood": "Музыка и ночная жизнь: настроение «Вечеринка до утра»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "swatches": [
+      "#2a1531",
+      "#110613",
+      "#d6dc74",
+      "#e2cdea",
+      "#efeaf1",
+      "#e887e2"
+    ],
+    "defaultBackground": "bg-custom-вечеринка-до-утра",
+    "defaultBlocks": "user-blocks-вечеринка-до-утра",
+    "roles": {
+      "en": "#d8dd92",
+      "letter": "#8ed7d0",
+      "ipa": "#e4e8b0",
+      "translation": "#9adf9f",
+      "term": "#aaa6e7",
+      "definition": "#beabc4",
+      "focus": "#e887e2",
+      "secondary": "#e495c5",
+      "soft": "#afccde",
+      "heading": "#e2cdea",
+      "ink": "#efeaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        209
+      ],
+      "example": [
+        212,
+        104,
+        157
+      ],
+      "important": [
+        212,
+        104,
+        104
+      ],
+      "tip": [
+        212,
+        156,
+        104
+      ],
+      "warning": [
+        212,
+        208,
+        104
+      ],
+      "question": [
+        164,
+        212,
+        104
+      ],
+      "practice": [
+        111,
+        212,
+        104
+      ],
+      "success": [
+        104,
+        212,
+        149
+      ],
+      "info": [
+        104,
+        212,
+        201
+      ],
+      "note": [
+        104,
+        171,
+        212
+      ],
+      "quote": [
+        104,
+        119,
+        212
+      ],
+      "abstract": [
+        141,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f41",
+      "example": "#421f30",
+      "important": "#421f1f",
+      "tip": "#42301f",
+      "warning": "#42411f",
+      "question": "#32421f",
+      "practice": "#21421f",
+      "success": "#1f422d",
+      "info": "#1f423e",
+      "note": "#1f3542",
+      "quote": "#1f2442",
+      "abstract": "#2b1f42"
+    },
+    "calloutTexts": {
+      "rule": "#120611",
+      "example": "#12060c",
+      "important": "#120606",
+      "tip": "#120b06",
+      "warning": "#121106",
+      "question": "#0c1206",
+      "practice": "#061206",
+      "success": "#06120b",
+      "info": "#061211",
+      "note": "#060d12",
+      "quote": "#060712",
+      "abstract": "#0a0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95ec6",
+      "example": "#c95e92",
+      "important": "#c95e5f",
+      "tip": "#c9925e",
+      "warning": "#c9c65e",
+      "question": "#9ac95e",
+      "practice": "#66c95e",
+      "success": "#5ec98b",
+      "info": "#5ec9be",
+      "note": "#5ea1c9",
+      "quote": "#5e6dc9",
+      "abstract": "#835ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-вечеринка-до-утра",
+    "name": "Вечеринка до утра — фон",
+    "label": "Вечеринка до утра — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "linear-gradient(120deg, #2a1531, #110613 30%, #0c030c 65%, #110613 90%)",
+    "dark": "linear-gradient(120deg, #2a1531, #110613 30%, #0c030c 65%, #110613 90%)",
+    "textColor": "#efeaf1",
+    "darkTextColor": "#efeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-вечеринка-до-утра",
+    "name": "Вечеринка до утра — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
