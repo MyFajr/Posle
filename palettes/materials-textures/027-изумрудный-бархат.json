@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures------------------",
+    "name": "Изумрудный бархат",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "mood": "Бархатная поверхность, изумрудные глубины и мягкая матовая роскошь",
+    "description": "Авторская палитра материалов и фактур «Изумрудный бархат». Бархатная поверхность, изумрудные глубины и мягкая матовая роскошь. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#D8FFE9",
+      "#C0F8D8",
+      "#C8FFE9",
+      "#D8FFF5",
+      "#74E8A6"
+    ],
+    "defaultBackground": "bg-custom-material------------------",
+    "defaultBlocks": "user-blocks-material------------------",
+    "roles": {
+      "en": "#D8FFE9",
+      "letter": "#D8FFE9",
+      "ipa": "#C0F8D8",
+      "translation": "#C8FFE9",
+      "term": "#D8FFF5",
+      "definition": "#C8F8E8",
+      "focus": "#E8FFF5",
+      "secondary": "#E8FFE2",
+      "soft": "#C8FFE4",
+      "heading": "#DFFFEF",
+      "ink": "#F4FFF8"
+    },
+    "callouts": {
+      "rule": [
+        96,
+        219,
+        160
+      ],
+      "example": [
+        107,
+        230,
+        171
+      ],
+      "important": [
+        118,
+        241,
+        182
+      ],
+      "tip": [
+        129,
+        252,
+        152
+      ],
+      "warning": [
+        99,
+        222,
+        163
+      ],
+      "question": [
+        110,
+        233,
+        174
+      ],
+      "practice": [
+        121,
+        244,
+        185
+      ],
+      "success": [
+        132,
+        214,
+        155
+      ],
+      "info": [
+        102,
+        225,
+        166
+      ],
+      "note": [
+        113,
+        236,
+        177
+      ],
+      "quote": [
+        124,
+        247,
+        147
+      ],
+      "abstract": [
+        135,
+        217,
+        158
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        17,
+        39,
+        29
+      ],
+      "example": [
+        19,
+        41,
+        31
+      ],
+      "important": [
+        21,
+        43,
+        33
+      ],
+      "tip": [
+        23,
+        45,
+        27
+      ],
+      "warning": [
+        18,
+        40,
+        29
+      ],
+      "question": [
+        20,
+        42,
+        31
+      ],
+      "practice": [
+        22,
+        44,
+        33
+      ],
+      "success": [
+        24,
+        39,
+        28
+      ],
+      "info": [
+        18,
+        41,
+        30
+      ],
+      "note": [
+        20,
+        42,
+        32
+      ],
+      "quote": [
+        22,
+        44,
+        26
+      ],
+      "abstract": [
+        24,
+        39,
+        28
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        96,
+        219,
+        160
+      ],
+      "example": [
+        107,
+        230,
+        171
+      ],
+      "important": [
+        118,
+        241,
+        182
+      ],
+      "tip": [
+        129,
+        252,
+        152
+      ],
+      "warning": [
+        99,
+        222,
+        163
+      ],
+      "question": [
+        110,
+        233,
+        174
+      ],
+      "practice": [
+        121,
+        244,
+        185
+      ],
+      "success": [
+        132,
+        214,
+        155
+      ],
+      "info": [
+        102,
+        225,
+        166
+      ],
+      "note": [
+        113,
+        236,
+        177
+      ],
+      "quote": [
+        124,
+        247,
+        147
+      ],
+      "abstract": [
+        135,
+        217,
+        158
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-material------------------",
+    "name": "Изумрудный бархат — фон",
+    "label": "Изумрудный бархат — фон",
+    "group": "Материалы и фактуры",
+    "light": "radial-gradient(circle at 18% 80%, #16543C 0%, transparent 44%), linear-gradient(135deg, #06140D, #103022 58%, #07160F)",
+    "dark": "radial-gradient(circle at 18% 80%, #16543C 0%, transparent 44%), linear-gradient(135deg, #06140D, #103022 58%, #07160F)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-material------------------",
+    "name": "Изумрудный бархат — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Изумрудный бархат",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
