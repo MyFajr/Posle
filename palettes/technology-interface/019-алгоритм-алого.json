@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface---------------",
+    "name": "Алгоритм: алого",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Пульс красного кода, алый свет и угольная глубина",
+    "description": "Авторская технологическая палитра «Алгоритм: алого». Пульс красного кода, алый свет и угольная глубина. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#FFE1E2",
+      "#FFD1D8",
+      "#FFE5D9",
+      "#FFDCEB",
+      "#FF8B99"
+    ],
+    "defaultBackground": "bg-custom-tech---------------",
+    "defaultBlocks": "user-blocks-tech---------------",
+    "roles": {
+      "en": "#FFE1E2",
+      "letter": "#FFE1E2",
+      "ipa": "#FFD1D8",
+      "translation": "#FFE5D9",
+      "term": "#FFDCEB",
+      "definition": "#FFE1DF",
+      "focus": "#FFF0EC",
+      "secondary": "#FFF0D7",
+      "soft": "#FFD9E2",
+      "heading": "#FFE8E8",
+      "ink": "#FFF1EE"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        126,
+        147
+      ],
+      "example": [
+        246,
+        137,
+        158
+      ],
+      "important": [
+        255,
+        148,
+        169
+      ],
+      "tip": [
+        255,
+        159,
+        139
+      ],
+      "warning": [
+        238,
+        129,
+        150
+      ],
+      "question": [
+        249,
+        140,
+        161
+      ],
+      "practice": [
+        255,
+        151,
+        172
+      ],
+      "success": [
+        255,
+        121,
+        142
+      ],
+      "info": [
+        241,
+        132,
+        153
+      ],
+      "note": [
+        252,
+        143,
+        164
+      ],
+      "quote": [
+        255,
+        154,
+        134
+      ],
+      "abstract": [
+        255,
+        124,
+        145
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        23,
+        26
+      ],
+      "example": [
+        44,
+        25,
+        28
+      ],
+      "important": [
+        46,
+        27,
+        30
+      ],
+      "tip": [
+        46,
+        29,
+        25
+      ],
+      "warning": [
+        43,
+        23,
+        27
+      ],
+      "question": [
+        45,
+        25,
+        29
+      ],
+      "practice": [
+        46,
+        27,
+        31
+      ],
+      "success": [
+        46,
+        22,
+        26
+      ],
+      "info": [
+        43,
+        24,
+        28
+      ],
+      "note": [
+        45,
+        26,
+        30
+      ],
+      "quote": [
+        46,
+        28,
+        24
+      ],
+      "abstract": [
+        46,
+        22,
+        26
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        126,
+        147
+      ],
+      "example": [
+        246,
+        137,
+        158
+      ],
+      "important": [
+        255,
+        148,
+        169
+      ],
+      "tip": [
+        255,
+        159,
+        139
+      ],
+      "warning": [
+        238,
+        129,
+        150
+      ],
+      "question": [
+        249,
+        140,
+        161
+      ],
+      "practice": [
+        255,
+        151,
+        172
+      ],
+      "success": [
+        255,
+        121,
+        142
+      ],
+      "info": [
+        241,
+        132,
+        153
+      ],
+      "note": [
+        252,
+        143,
+        164
+      ],
+      "quote": [
+        255,
+        154,
+        134
+      ],
+      "abstract": [
+        255,
+        124,
+        145
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech---------------",
+    "name": "Алгоритм: алого — фон",
+    "label": "Алгоритм: алого — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 20% 25%, #61221F 0%, transparent 46%), linear-gradient(135deg, #160A0D, #35161B 56%, #190B12)",
+    "dark": "radial-gradient(circle at 20% 25%, #61221F 0%, transparent 46%), linear-gradient(135deg, #160A0D, #35161B 56%, #190B12)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech---------------",
+    "name": "Алгоритм: алого — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Алгоритм: алого",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
