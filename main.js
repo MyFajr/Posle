@@ -4299,17 +4299,19 @@ class DesignStudioModal extends Modal {
         });
         if (!choice) return;
         const names = this.allPalettes().map(item => item.name || '');
+        const ids = this.allPalettes().map(item => item.id).filter(Boolean);
         const renamed = [];
         candidates.forEach(item => {
           const oldName = String(item.palette.name || 'Импортированная палитра').trim();
-          const existingPalette = (this.plugin.userData.palettes || []).find(existing =>
-            existing.id === item.palette.id ||
-            String(existing.name || '').toLocaleLowerCase() === oldName.toLocaleLowerCase()
-          );
-          const finalName = existingPalette ? existingPalette.name : esdsUniqueName(oldName, names, 100);
-          if (!existingPalette && finalName !== oldName) renamed.push(finalName);
+          const oldId = String(item.palette.id || '');
+          const nameConflict = names.some(name => String(name).toLocaleLowerCase() === oldName.toLocaleLowerCase());
+          const idConflict = !!oldId && ids.includes(oldId);
+          const finalName = nameConflict || idConflict ? esdsUniqueName(oldName, names, 100) : oldName;
+          if (finalName !== oldName) renamed.push(finalName);
           item.palette.name = finalName;
-          if (!existingPalette) names.push(finalName);
+          if (nameConflict || idConflict) item.palette.id = esdsUniqueId('user-' + slugify(finalName), ids);
+          if (finalName) names.push(finalName);
+          if (item.palette.id) ids.push(item.palette.id);
         });
         if (!confirm('Добавить ' + candidates.length + ' палитр в категорию «' + choice.name + '»? Совпадения будут автоматически переименованы.')) return;
         const before = clone(this.plugin.userData);
