@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-001-фотонный-разлом",
+    "name": "фотонный разлом",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Цифровая глубина и спектральная энергия",
+    "description": "ESDS v5 · уникальный цифровой градиент, яркие спектральные акценты, контрастные семантические роли и карточки; фон закреплён независимо от темы устройства.",
+    "swatches": [
+      "#1A0C22",
+      "#401137",
+      "#6C131E",
+      "#F6625A",
+      "#BCEA53",
+      "#25888D"
+    ],
+    "defaultBackground": "bg-custom-001-фотонный-разлом",
+    "defaultBlocks": "user-blocks-001-фотонный-разлом",
+    "roles": {
+      "en": "#F6625A",
+      "letter": "#E8BCF1",
+      "ipa": "#BCEA53",
+      "translation": "#DCEBFF",
+      "term": "#F6625A",
+      "definition": "#BCEA53",
+      "focus": "#E6944C",
+      "secondary": "#BCEA53",
+      "soft": "#25888D",
+      "heading": "#E8BCF1",
+      "ink": "#F4F2FF"
+    },
+    "callouts": {
+      "rule": [
+        168,
+        71,
+        225
+      ],
+      "example": [
+        225,
+        71,
+        202
+      ],
+      "important": [
+        225,
+        71,
+        122
+      ],
+      "tip": [
+        225,
+        99,
+        71
+      ],
+      "warning": [
+        225,
+        179,
+        71
+      ],
+      "question": [
+        192,
+        225,
+        71
+      ],
+      "practice": [
+        112,
+        225,
+        71
+      ],
+      "success": [
+        71,
+        225,
+        109
+      ],
+      "info": [
+        71,
+        225,
+        189
+      ],
+      "note": [
+        71,
+        181,
+        225
+      ],
+      "quote": [
+        71,
+        102,
+        225
+      ],
+      "abstract": [
+        120,
+        71,
+        225
+      ]
+    },
+    "calloutFills": {
+      "rule": "#321443",
+      "example": "#43143C",
+      "important": "#431423",
+      "tip": "#431C14",
+      "warning": "#433514",
+      "question": "#394314",
+      "practice": "#204314",
+      "success": "#14431F",
+      "info": "#144338",
+      "note": "#143643",
+      "quote": "#141D43",
+      "abstract": "#231443"
+    },
+    "calloutTexts": {
+      "rule": "#F7F9FF",
+      "example": "#F7F9FF",
+      "important": "#F7F9FF",
+      "tip": "#F7F9FF",
+      "warning": "#F7F9FF",
+      "question": "#F7F9FF",
+      "practice": "#F7F9FF",
+      "success": "#F7F9FF",
+      "info": "#F7F9FF",
+      "note": "#F7F9FF",
+      "quote": "#F7F9FF",
+      "abstract": "#F7F9FF"
+    },
+    "calloutBorders": {
+      "rule": "#A847E1",
+      "example": "#E147CA",
+      "important": "#E1477A",
+      "tip": "#E16347",
+      "warning": "#E1B347",
+      "question": "#C0E147",
+      "practice": "#70E147",
+      "success": "#47E16D",
+      "info": "#47E1BD",
+      "note": "#47B5E1",
+      "quote": "#4766E1",
+      "abstract": "#7847E1"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-001-фотонный-разлом",
+    "name": "фотонный разлом — фон",
+    "label": "фотонный разлом — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 22% 18%, #6C131E 0%, transparent 48%), linear-gradient(135deg, #1A0C22, #401137 58%, #6C131E)",
+    "dark": "radial-gradient(circle at 22% 18%, #6C131E 0%, transparent 48%), linear-gradient(135deg, #1A0C22, #401137 58%, #6C131E)",
+    "textColor": "#F4F2FF",
+    "darkTextColor": "#F4F2FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-001-фотонный-разлом",
+    "name": "фотонный разлом — учебные блоки",
+    "description": "Контрастные цифровые поверхности и выразительные рамки.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
