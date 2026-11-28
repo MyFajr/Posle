@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-13-graphite-facade",
     "name": "Graphite Facade — Графитовый фасад",
-    "mood": "Архитектурные и индустриальные: Графитовый фасад. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Графитовый фасад. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Graphite Facade — Графитовый фасад — фон",
     "label": "Graphite Facade — Графитовый фасад — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "linear-gradient(0deg, #2F2636 0%, #2F2636 55%, #191523 55%, #191523 100%), radial-gradient(ellipse at 50% 55%, #394374 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #2F2636 0%, #2F2636 55%, #191523 55%, #191523 100%), radial-gradient(ellipse at 50% 55%, #394374 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #30314B 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #394374 0%, transparent 55%), linear-gradient(276deg, #2F2636 0%, #191523 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #30314B 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #394374 0%, transparent 55%), linear-gradient(276deg, #2F2636 0%, #191523 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

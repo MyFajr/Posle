@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-14-iron-facade",
     "name": "Iron Facade — Железный фасад",
-    "mood": "Архитектурные и индустриальные: Железный фасад. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Железный фасад. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Iron Facade — Железный фасад — фон",
     "label": "Iron Facade — Железный фасад — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "conic-gradient(from 29deg at 70% 70%, #1A1523 0%, #302636 25%, #393E74 50%, #302636 75%, #1A1523 100%)",
-    "dark": "conic-gradient(from 29deg at 70% 70%, #1A1523 0%, #302636 25%, #393E74 50%, #302636 75%, #1A1523 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #393E74 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #31304B 0%, transparent 45%), linear-gradient(299deg, #302636 0%, #1A1523 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #393E74 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #31304B 0%, transparent 45%), linear-gradient(299deg, #302636 0%, #1A1523 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

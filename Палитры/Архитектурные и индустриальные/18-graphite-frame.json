@@ -4,8 +4,8 @@
   "palette": {
     "id": "architecture-industrial-18-graphite-frame",
     "name": "Graphite Frame — Графитовый каркас",
-    "mood": "Архитектурные и индустриальные: Графитовый каркас. Градиентный фон с эффектом «bevel».",
-    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Архитектурные и индустриальные: Графитовый каркас. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Архитектурные и индустриальные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Архитектурные и индустриальные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Graphite Frame — Графитовый каркас — фон",
     "label": "Graphite Frame — Графитовый каркас — фон",
     "group": "Архитектурные и индустриальные",
-    "light": "linear-gradient(31deg, #1F1523 0%, #362636 45%, #483974 100%)",
-    "dark": "linear-gradient(31deg, #1F1523 0%, #362636 45%, #483974 100%)",
+    "light": "radial-gradient(ellipse at 50% 0%, #483974 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #3A304B 0%, transparent 55%), linear-gradient(180deg, #362636 0%, #1F1523 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #483974 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #3A304B 0%, transparent 55%), linear-gradient(180deg, #362636 0%, #1F1523 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
