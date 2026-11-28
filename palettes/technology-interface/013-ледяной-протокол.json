@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-----------------",
+    "id": "technology-interface-ice-protocol",
     "name": "Ледяной протокол",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#D6FFF3",
       "#69C9FF"
     ],
-    "defaultBackground": "bg-custom-tech-----------------",
-    "defaultBlocks": "user-blocks-tech-----------------",
+    "defaultBackground": "bg-custom-tech-ice-protocol",
+    "defaultBlocks": "user-blocks-tech-ice-protocol",
     "roles": {
       "en": "#D5F2FF",
       "letter": "#D5F2FF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-----------------",
+    "id": "bg-custom-tech-ice-protocol",
     "name": "Ледяной протокол — фон",
     "label": "Ледяной протокол — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-----------------",
+    "id": "user-blocks-tech-ice-protocol",
     "name": "Ледяной протокол — блоки",
     "description": "Совместимый с ESDS стиль блоков для Ледяной протокол",
     "category": "Технологические и интерфейсные",
