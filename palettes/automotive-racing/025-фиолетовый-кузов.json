@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "automotive-racing-----------------",
+    "name": "Фиолетовый кузов",
+    "category": "Автомобильные и гоночные",
+    "source": "user",
+    "mood": "Фиолетовый автомобильный дизайн, сливовые оттенки и ночной глянец",
+    "description": "Авторская автомобильная и гоночная палитра «Фиолетовый кузов». Фиолетовый автомобильный дизайн, сливовые оттенки и ночной глянец. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F0E7FF",
+      "#E0D5FF",
+      "#D9D9FF",
+      "#F2DFFF",
+      "#C49AFF"
+    ],
+    "defaultBackground": "bg-custom-auto-----------------",
+    "defaultBlocks": "user-blocks-auto-----------------",
+    "roles": {
+      "en": "#F0E7FF",
+      "letter": "#F0E7FF",
+      "ipa": "#E0D5FF",
+      "translation": "#D9D9FF",
+      "term": "#F2DFFF",
+      "definition": "#E8E3FF",
+      "focus": "#F4EEFF",
+      "secondary": "#FFE8FA",
+      "soft": "#DEDFFF",
+      "heading": "#F1E9FF",
+      "ink": "#FAF5FF"
+    },
+    "callouts": {
+      "rule": [
+        176,
+        141,
+        249
+      ],
+      "example": [
+        187,
+        152,
+        255
+      ],
+      "important": [
+        198,
+        163,
+        255
+      ],
+      "tip": [
+        209,
+        174,
+        241
+      ],
+      "warning": [
+        179,
+        144,
+        252
+      ],
+      "question": [
+        190,
+        155,
+        255
+      ],
+      "practice": [
+        201,
+        166,
+        255
+      ],
+      "success": [
+        212,
+        136,
+        244
+      ],
+      "info": [
+        182,
+        147,
+        255
+      ],
+      "note": [
+        193,
+        158,
+        255
+      ],
+      "quote": [
+        204,
+        169,
+        236
+      ],
+      "abstract": [
+        215,
+        139,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        32,
+        25,
+        45
+      ],
+      "example": [
+        34,
+        27,
+        46
+      ],
+      "important": [
+        36,
+        29,
+        46
+      ],
+      "tip": [
+        38,
+        31,
+        43
+      ],
+      "warning": [
+        32,
+        26,
+        45
+      ],
+      "question": [
+        34,
+        28,
+        46
+      ],
+      "practice": [
+        36,
+        30,
+        46
+      ],
+      "success": [
+        38,
+        24,
+        44
+      ],
+      "info": [
+        33,
+        26,
+        46
+      ],
+      "note": [
+        35,
+        28,
+        46
+      ],
+      "quote": [
+        37,
+        30,
+        42
+      ],
+      "abstract": [
+        39,
+        25,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        176,
+        141,
+        249
+      ],
+      "example": [
+        187,
+        152,
+        255
+      ],
+      "important": [
+        198,
+        163,
+        255
+      ],
+      "tip": [
+        209,
+        174,
+        241
+      ],
+      "warning": [
+        179,
+        144,
+        252
+      ],
+      "question": [
+        190,
+        155,
+        255
+      ],
+      "practice": [
+        201,
+        166,
+        255
+      ],
+      "success": [
+        212,
+        136,
+        244
+      ],
+      "info": [
+        182,
+        147,
+        255
+      ],
+      "note": [
+        193,
+        158,
+        255
+      ],
+      "quote": [
+        204,
+        169,
+        236
+      ],
+      "abstract": [
+        215,
+        139,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-auto-----------------",
+    "name": "Фиолетовый кузов — фон",
+    "label": "Фиолетовый кузов — фон",
+    "group": "Автомобильные и гоночные",
+    "light": "radial-gradient(circle at 20% 20%, #4A3478 0%, transparent 44%), linear-gradient(135deg, #121025, #2B2142 56%, #161229)",
+    "dark": "radial-gradient(circle at 20% 20%, #4A3478 0%, transparent 44%), linear-gradient(135deg, #121025, #2B2142 56%, #161229)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-auto-----------------",
+    "name": "Фиолетовый кузов — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Фиолетовый кузов",
+    "category": "Автомобильные и гоночные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
