@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "fashion-cosmetics--------------",
+    "name": "Черный бархат",
+    "category": "Мода и косметика",
+    "source": "user",
+    "mood": "Черный бархат, контрастная роскошь и глубокий матовый фон",
+    "description": "Авторская fashion-палитра «Черный бархат». Черный бархат, контрастная роскошь и глубокий матовый фон. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F0F5F8",
+      "#DCE7F0",
+      "#D8F4EA",
+      "#F2DDEB",
+      "#B8D7EE"
+    ],
+    "defaultBackground": "bg-custom-fashion--------------",
+    "defaultBlocks": "user-blocks-fashion--------------",
+    "roles": {
+      "en": "#F0F5F8",
+      "letter": "#F0F5F8",
+      "ipa": "#DCE7F0",
+      "translation": "#D8F4EA",
+      "term": "#F2DDEB",
+      "definition": "#DDECF8",
+      "focus": "#E7EEF5",
+      "secondary": "#F2E3D4",
+      "soft": "#D8E9F5",
+      "heading": "#E8F5FF",
+      "ink": "#E6F0F6"
+    },
+    "callouts": {
+      "rule": [
+        164,
+        202,
+        232
+      ],
+      "example": [
+        175,
+        213,
+        243
+      ],
+      "important": [
+        186,
+        224,
+        254
+      ],
+      "tip": [
+        197,
+        235,
+        224
+      ],
+      "warning": [
+        167,
+        205,
+        235
+      ],
+      "question": [
+        178,
+        216,
+        246
+      ],
+      "practice": [
+        189,
+        227,
+        255
+      ],
+      "success": [
+        200,
+        197,
+        227
+      ],
+      "info": [
+        170,
+        208,
+        238
+      ],
+      "note": [
+        181,
+        219,
+        249
+      ],
+      "quote": [
+        192,
+        230,
+        219
+      ],
+      "abstract": [
+        203,
+        200,
+        230
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        30,
+        36,
+        42
+      ],
+      "example": [
+        32,
+        38,
+        44
+      ],
+      "important": [
+        33,
+        40,
+        46
+      ],
+      "tip": [
+        35,
+        42,
+        40
+      ],
+      "warning": [
+        30,
+        37,
+        42
+      ],
+      "question": [
+        32,
+        39,
+        44
+      ],
+      "practice": [
+        34,
+        41,
+        46
+      ],
+      "success": [
+        36,
+        35,
+        41
+      ],
+      "info": [
+        31,
+        37,
+        43
+      ],
+      "note": [
+        33,
+        39,
+        45
+      ],
+      "quote": [
+        35,
+        41,
+        39
+      ],
+      "abstract": [
+        37,
+        36,
+        41
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        164,
+        202,
+        232
+      ],
+      "example": [
+        175,
+        213,
+        243
+      ],
+      "important": [
+        186,
+        224,
+        254
+      ],
+      "tip": [
+        197,
+        235,
+        224
+      ],
+      "warning": [
+        167,
+        205,
+        235
+      ],
+      "question": [
+        178,
+        216,
+        246
+      ],
+      "practice": [
+        189,
+        227,
+        255
+      ],
+      "success": [
+        200,
+        197,
+        227
+      ],
+      "info": [
+        170,
+        208,
+        238
+      ],
+      "note": [
+        181,
+        219,
+        249
+      ],
+      "quote": [
+        192,
+        230,
+        219
+      ],
+      "abstract": [
+        203,
+        200,
+        230
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-fashion--------------",
+    "name": "Черный бархат — фон",
+    "label": "Черный бархат — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(circle at 78% 12%, #34434B 0%, transparent 42%), linear-gradient(135deg, #090C0F, #20252A 58%, #101318)",
+    "dark": "radial-gradient(circle at 78% 12%, #34434B 0%, transparent 42%), linear-gradient(135deg, #090C0F, #20252A 58%, #101318)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-fashion--------------",
+    "name": "Черный бархат — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Черный бархат",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
