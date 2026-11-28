@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "music-nightlife----------------",
+    "name": "Бархатная опера",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "mood": "Оперная сцена, глубокий винный бархат и золотистое сияние",
+    "description": "Авторская музыкальная палитра «Бархатная опера». Оперная сцена, глубокий винный бархат и золотистое сияние. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFE9D9",
+      "#FFD8C7",
+      "#FFE5DB",
+      "#FFDFEC",
+      "#E8B16C"
+    ],
+    "defaultBackground": "bg-custom-music----------------",
+    "defaultBlocks": "user-blocks-music----------------",
+    "roles": {
+      "en": "#FFE9D9",
+      "letter": "#FFE9D9",
+      "ipa": "#FFD8C7",
+      "translation": "#FFE5DB",
+      "term": "#FFDFEC",
+      "definition": "#F8E4FF",
+      "focus": "#FFF0EB",
+      "secondary": "#FFF0D7",
+      "soft": "#FFDCD8",
+      "heading": "#FFEAE2",
+      "ink": "#FFF4EE"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        164,
+        102
+      ],
+      "example": [
+        223,
+        175,
+        113
+      ],
+      "important": [
+        234,
+        186,
+        124
+      ],
+      "tip": [
+        245,
+        197,
+        94
+      ],
+      "warning": [
+        215,
+        167,
+        105
+      ],
+      "question": [
+        226,
+        178,
+        116
+      ],
+      "practice": [
+        237,
+        189,
+        127
+      ],
+      "success": [
+        248,
+        159,
+        97
+      ],
+      "info": [
+        218,
+        170,
+        108
+      ],
+      "note": [
+        229,
+        181,
+        119
+      ],
+      "quote": [
+        240,
+        192,
+        89
+      ],
+      "abstract": [
+        251,
+        162,
+        100
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        38,
+        30,
+        18
+      ],
+      "example": [
+        40,
+        32,
+        20
+      ],
+      "important": [
+        42,
+        33,
+        22
+      ],
+      "tip": [
+        44,
+        35,
+        17
+      ],
+      "warning": [
+        39,
+        30,
+        19
+      ],
+      "question": [
+        41,
+        32,
+        21
+      ],
+      "practice": [
+        43,
+        34,
+        23
+      ],
+      "success": [
+        45,
+        29,
+        17
+      ],
+      "info": [
+        39,
+        31,
+        19
+      ],
+      "note": [
+        41,
+        33,
+        21
+      ],
+      "quote": [
+        43,
+        35,
+        16
+      ],
+      "abstract": [
+        45,
+        29,
+        18
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        212,
+        164,
+        102
+      ],
+      "example": [
+        223,
+        175,
+        113
+      ],
+      "important": [
+        234,
+        186,
+        124
+      ],
+      "tip": [
+        245,
+        197,
+        94
+      ],
+      "warning": [
+        215,
+        167,
+        105
+      ],
+      "question": [
+        226,
+        178,
+        116
+      ],
+      "practice": [
+        237,
+        189,
+        127
+      ],
+      "success": [
+        248,
+        159,
+        97
+      ],
+      "info": [
+        218,
+        170,
+        108
+      ],
+      "note": [
+        229,
+        181,
+        119
+      ],
+      "quote": [
+        240,
+        192,
+        89
+      ],
+      "abstract": [
+        251,
+        162,
+        100
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-music----------------",
+    "name": "Бархатная опера — фон",
+    "label": "Бархатная опера — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 18% 18%, #5B302D 0%, transparent 44%), linear-gradient(135deg, #1B0D12, #39211F 58%, #21120F)",
+    "dark": "radial-gradient(circle at 18% 18%, #5B302D 0%, transparent 44%), linear-gradient(135deg, #1B0D12, #39211F 58%, #21120F)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-music----------------",
+    "name": "Бархатная опера — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Бархатная опера",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
