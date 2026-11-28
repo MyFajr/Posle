@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-бокал-вина",
+    "name": "Бокал вина",
+    "mood": "Романтические и нежные: настроение «Бокал вина»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#d19491",
+      "#cd7a66",
+      "#27a558",
+      "#471815",
+      "#281615",
+      "#351a09"
+    ],
+    "defaultBackground": "bg-custom-бокал-вина",
+    "defaultBlocks": "user-blocks-бокал-вина",
+    "roles": {
+      "en": "#0b2816",
+      "letter": "#261a51",
+      "ipa": "#0b2314",
+      "translation": "#0e222f",
+      "term": "#41102e",
+      "definition": "#2d201f",
+      "focus": "#351a09",
+      "secondary": "#2a2109",
+      "soft": "#371b41",
+      "heading": "#471815",
+      "ink": "#281615"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        89,
+        43
+      ],
+      "example": [
+        171,
+        151,
+        43
+      ],
+      "important": [
+        130,
+        171,
+        43
+      ],
+      "tip": [
+        68,
+        171,
+        43
+      ],
+      "warning": [
+        43,
+        171,
+        80
+      ],
+      "question": [
+        43,
+        171,
+        142
+      ],
+      "practice": [
+        43,
+        138,
+        171
+      ],
+      "success": [
+        43,
+        76,
+        171
+      ],
+      "info": [
+        72,
+        43,
+        171
+      ],
+      "note": [
+        134,
+        43,
+        171
+      ],
+      "quote": [
+        171,
+        43,
+        147
+      ],
+      "abstract": [
+        171,
+        43,
+        85
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6e7df",
+      "example": "#f6f2df",
+      "important": "#eff6df",
+      "tip": "#e4f6df",
+      "warning": "#dff6e6",
+      "question": "#dff6f1",
+      "practice": "#dff0f6",
+      "success": "#dfe5f6",
+      "info": "#e4dff6",
+      "note": "#efdff6",
+      "quote": "#f6dff2",
+      "abstract": "#f6dfe7"
+    },
+    "calloutTexts": {
+      "rule": "#0e0b09",
+      "example": "#0e0d09",
+      "important": "#0d0e09",
+      "tip": "#0a0e09",
+      "warning": "#090e0b",
+      "question": "#090e0d",
+      "practice": "#090d0e",
+      "success": "#090a0e",
+      "info": "#0a090e",
+      "note": "#0d090e",
+      "quote": "#0e090d",
+      "abstract": "#0e090b"
+    },
+    "calloutBorders": {
+      "rule": "#b56336",
+      "example": "#b5a036",
+      "important": "#8cb536",
+      "tip": "#4eb536",
+      "warning": "#36b55b",
+      "question": "#36b598",
+      "practice": "#3694b5",
+      "success": "#3657b5",
+      "info": "#5236b5",
+      "note": "#8f36b5",
+      "quote": "#b5369d",
+      "abstract": "#b5365f"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-бокал-вина",
+    "name": "Бокал вина — фон",
+    "label": "Бокал вина — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(circle at 85% 85%, #8eebb2 0%, transparent 45%), radial-gradient(circle at 10% 90%, #9e88e7 0%, transparent 40%), linear-gradient(100deg, #d19491, #cd7a66 60%, #c96a3c)",
+    "dark": "radial-gradient(circle at 85% 85%, #8eebb2 0%, transparent 45%), radial-gradient(circle at 10% 90%, #9e88e7 0%, transparent 40%), linear-gradient(100deg, #d19491, #cd7a66 60%, #c96a3c)",
+    "textColor": "#281615",
+    "darkTextColor": "#281615",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-бокал-вина",
+    "name": "Бокал вина — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

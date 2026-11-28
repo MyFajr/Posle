@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-шпинель",
+    "name": "Шпинель",
+    "mood": "Драгоценные камни и самоцветы: настроение «Шпинель»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#391c39",
+      "#1c0b1a",
+      "#bcdc74",
+      "#e9cdea",
+      "#f1eaf1",
+      "#e887ca"
+    ],
+    "defaultBackground": "bg-custom-шпинель",
+    "defaultBlocks": "user-blocks-шпинель",
+    "roles": {
+      "en": "#c5dd92",
+      "letter": "#8eccd7",
+      "ipa": "#d6e8b0",
+      "translation": "#9adfb0",
+      "term": "#bba6e7",
+      "definition": "#c4abc4",
+      "focus": "#e887ca",
+      "secondary": "#e495b1",
+      "soft": "#afc0de",
+      "heading": "#e9cdea",
+      "ink": "#f1eaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        182
+      ],
+      "example": [
+        212,
+        104,
+        130
+      ],
+      "important": [
+        212,
+        131,
+        104
+      ],
+      "tip": [
+        212,
+        183,
+        104
+      ],
+      "warning": [
+        189,
+        212,
+        104
+      ],
+      "question": [
+        137,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        123
+      ],
+      "success": [
+        104,
+        212,
+        176
+      ],
+      "info": [
+        104,
+        196,
+        212
+      ],
+      "note": [
+        104,
+        144,
+        212
+      ],
+      "quote": [
+        116,
+        104,
+        212
+      ],
+      "abstract": [
+        169,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f38",
+      "example": "#421f27",
+      "important": "#42281f",
+      "tip": "#42381f",
+      "warning": "#3a421f",
+      "question": "#2a421f",
+      "practice": "#1f4225",
+      "success": "#1f4236",
+      "info": "#1f3d42",
+      "note": "#1f2c42",
+      "quote": "#231f42",
+      "abstract": "#341f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060e",
+      "example": "#120609",
+      "important": "#120906",
+      "tip": "#120f06",
+      "warning": "#0f1206",
+      "question": "#091206",
+      "practice": "#061208",
+      "success": "#06120e",
+      "info": "#061012",
+      "note": "#060a12",
+      "quote": "#070612",
+      "abstract": "#0d0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95eab",
+      "example": "#c95e78",
+      "important": "#c9795e",
+      "tip": "#c9ad5e",
+      "warning": "#b3c95e",
+      "question": "#7fc95e",
+      "practice": "#5ec972",
+      "success": "#5ec9a5",
+      "info": "#5ebac9",
+      "note": "#5e86c9",
+      "quote": "#6a5ec9",
+      "abstract": "#9e5ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-шпинель",
+    "name": "Шпинель — фон",
+    "label": "Шпинель — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "linear-gradient(120deg, #391c39, #1c0b1a 30%, #0c040a 65%, #1c0b1a 90%)",
+    "dark": "linear-gradient(120deg, #391c39, #1c0b1a 30%, #0c040a 65%, #1c0b1a 90%)",
+    "textColor": "#f1eaf1",
+    "darkTextColor": "#f1eaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-шпинель",
+    "name": "Шпинель — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

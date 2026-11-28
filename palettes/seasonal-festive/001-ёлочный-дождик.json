@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ёлочный-дождик",
+    "name": "Ёлочный дождик",
+    "mood": "Сезонные и праздничные: настроение «Ёлочный дождик»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сезонные и праздничные",
+    "source": "user",
+    "swatches": [
+      "#bfbbdb",
+      "#a595d3",
+      "#a56127",
+      "#241c5f",
+      "#181528",
+      "#411376"
+    ],
+    "defaultBackground": "bg-custom-ёлочный-дождик",
+    "defaultBlocks": "user-blocks-ёлочный-дождик",
+    "roles": {
+      "en": "#402711",
+      "letter": "#123a1e",
+      "ipa": "#462c16",
+      "translation": "#202f0e",
+      "term": "#13334e",
+      "definition": "#353248",
+      "focus": "#411376",
+      "secondary": "#4d145c",
+      "soft": "#163630",
+      "heading": "#241c5f",
+      "ink": "#181528"
+    },
+    "callouts": {
+      "rule": [
+        98,
+        43,
+        171
+      ],
+      "example": [
+        160,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        121
+      ],
+      "tip": [
+        171,
+        43,
+        59
+      ],
+      "warning": [
+        171,
+        89,
+        43
+      ],
+      "question": [
+        171,
+        151,
+        43
+      ],
+      "practice": [
+        129,
+        171,
+        43
+      ],
+      "success": [
+        67,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        81
+      ],
+      "note": [
+        43,
+        171,
+        143
+      ],
+      "quote": [
+        43,
+        138,
+        171
+      ],
+      "abstract": [
+        43,
+        76,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e9dff6",
+      "example": "#f4dff6",
+      "important": "#f6dfed",
+      "tip": "#f6dfe2",
+      "warning": "#f6e7df",
+      "question": "#f6f2df",
+      "practice": "#eff6df",
+      "success": "#e4f6df",
+      "info": "#dff6e6",
+      "note": "#dff6f1",
+      "quote": "#dff0f6",
+      "abstract": "#dfe5f6"
+    },
+    "calloutTexts": {
+      "rule": "#0b090e",
+      "example": "#0e090e",
+      "important": "#0e090c",
+      "tip": "#0e090a",
+      "warning": "#0e0b09",
+      "question": "#0e0e09",
+      "practice": "#0d0e09",
+      "success": "#0a0e09",
+      "info": "#090e0b",
+      "note": "#090e0d",
+      "quote": "#090d0e",
+      "abstract": "#090a0e"
+    },
+    "calloutBorders": {
+      "rule": "#6c36b5",
+      "example": "#a936b5",
+      "important": "#b53683",
+      "tip": "#b53646",
+      "warning": "#b56436",
+      "question": "#b5a136",
+      "practice": "#8bb536",
+      "success": "#4eb536",
+      "info": "#36b55b",
+      "note": "#36b598",
+      "quote": "#3694b5",
+      "abstract": "#3656b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ёлочный-дождик",
+    "name": "Ёлочный дождик — фон",
+    "label": "Ёлочный дождик — фон",
+    "group": "Сезонные и праздничные",
+    "light": "radial-gradient(circle at 60% 25%, #ebb98e 0%, transparent 35%), linear-gradient(190deg, #a595d3, #bfbbdb 40%, #936fcc)",
+    "dark": "radial-gradient(circle at 60% 25%, #ebb98e 0%, transparent 35%), linear-gradient(190deg, #a595d3, #bfbbdb 40%, #936fcc)",
+    "textColor": "#181528",
+    "darkTextColor": "#181528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ёлочный-дождик",
+    "name": "Ёлочный дождик — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сезонные и праздничные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

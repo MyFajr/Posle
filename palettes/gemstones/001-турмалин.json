@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-турмалин",
+    "name": "Турмалин",
+    "mood": "Драгоценные камни и самоцветы: настроение «Турмалин»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#633160",
+      "#491d41",
+      "#b4dc74",
+      "#eacde8",
+      "#f1eaf0",
+      "#e887c3"
+    ],
+    "defaultBackground": "bg-custom-турмалин",
+    "defaultBlocks": "user-blocks-турмалин",
+    "roles": {
+      "en": "#c0dd92",
+      "letter": "#8ec7d7",
+      "ipa": "#d3e8b0",
+      "translation": "#9adfb5",
+      "term": "#bfa6e7",
+      "definition": "#c4abc3",
+      "focus": "#e887c3",
+      "secondary": "#e495ab",
+      "soft": "#afbdde",
+      "heading": "#eacde8",
+      "ink": "#f1eaf0"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        174
+      ],
+      "example": [
+        212,
+        104,
+        122
+      ],
+      "important": [
+        212,
+        138,
+        104
+      ],
+      "tip": [
+        212,
+        191,
+        104
+      ],
+      "warning": [
+        182,
+        212,
+        104
+      ],
+      "question": [
+        129,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        131
+      ],
+      "success": [
+        104,
+        212,
+        183
+      ],
+      "info": [
+        104,
+        189,
+        212
+      ],
+      "note": [
+        104,
+        136,
+        212
+      ],
+      "quote": [
+        124,
+        104,
+        212
+      ],
+      "abstract": [
+        176,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f36",
+      "example": "#421f25",
+      "important": "#422a1f",
+      "tip": "#423b1f",
+      "warning": "#38421f",
+      "question": "#27421f",
+      "practice": "#1f4228",
+      "success": "#1f4239",
+      "info": "#1f3a42",
+      "note": "#1f2942",
+      "quote": "#251f42",
+      "abstract": "#361f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060e",
+      "example": "#120608",
+      "important": "#120906",
+      "tip": "#120f06",
+      "warning": "#0e1206",
+      "question": "#081206",
+      "practice": "#061209",
+      "success": "#06120f",
+      "info": "#060f12",
+      "note": "#060912",
+      "quote": "#080612",
+      "abstract": "#0e0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95ea4",
+      "example": "#c95e70",
+      "important": "#c9805e",
+      "tip": "#c9b45e",
+      "warning": "#abc95e",
+      "question": "#77c95e",
+      "practice": "#5ec979",
+      "success": "#5ec9ad",
+      "info": "#5eb2c9",
+      "note": "#5e7ec9",
+      "quote": "#725ec9",
+      "abstract": "#a65ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-турмалин",
+    "name": "Турмалин — фон",
+    "label": "Турмалин — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(ellipse at 15% 85%, #238ca9 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #491d41 0%, transparent 30%), linear-gradient(140deg, #633160, #2a0e21)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #238ca9 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #491d41 0%, transparent 30%), linear-gradient(140deg, #633160, #2a0e21)",
+    "textColor": "#f1eaf0",
+    "darkTextColor": "#f1eaf0",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-турмалин",
+    "name": "Турмалин — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

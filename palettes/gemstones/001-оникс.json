@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-оникс",
+    "name": "Оникс",
+    "mood": "Драгоценные камни и самоцветы: настроение «Оникс»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Драгоценные камни и самоцветы",
+    "source": "user",
+    "swatches": [
+      "#523762",
+      "#41214a",
+      "#dcd974",
+      "#dfcdea",
+      "#eeeaf1",
+      "#e587e8"
+    ],
+    "defaultBackground": "bg-custom-оникс",
+    "defaultBlocks": "user-blocks-оникс",
+    "roles": {
+      "en": "#ddda92",
+      "letter": "#8ed7c8",
+      "ipa": "#e8e6b0",
+      "translation": "#9ddf9a",
+      "term": "#a6a9e7",
+      "definition": "#bbabc4",
+      "focus": "#e587e8",
+      "secondary": "#e495cd",
+      "soft": "#afd0de",
+      "heading": "#dfcdea",
+      "ink": "#eeeaf1"
+    },
+    "callouts": {
+      "rule": [
+        205,
+        104,
+        212
+      ],
+      "example": [
+        212,
+        104,
+        168
+      ],
+      "important": [
+        212,
+        104,
+        115
+      ],
+      "tip": [
+        212,
+        145,
+        104
+      ],
+      "warning": [
+        212,
+        198,
+        104
+      ],
+      "question": [
+        175,
+        212,
+        104
+      ],
+      "practice": [
+        122,
+        212,
+        104
+      ],
+      "success": [
+        104,
+        212,
+        138
+      ],
+      "info": [
+        104,
+        212,
+        190
+      ],
+      "note": [
+        104,
+        182,
+        212
+      ],
+      "quote": [
+        104,
+        130,
+        212
+      ],
+      "abstract": [
+        131,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3f1f42",
+      "example": "#421f33",
+      "important": "#421f23",
+      "tip": "#422c1f",
+      "warning": "#423d1f",
+      "question": "#36421f",
+      "practice": "#25421f",
+      "success": "#1f422a",
+      "info": "#1f423b",
+      "note": "#1f3842",
+      "quote": "#1f2742",
+      "abstract": "#281f42"
+    },
+    "calloutTexts": {
+      "rule": "#110612",
+      "example": "#12060d",
+      "important": "#120607",
+      "tip": "#120a06",
+      "warning": "#121006",
+      "question": "#0e1206",
+      "practice": "#081206",
+      "success": "#061209",
+      "info": "#06120f",
+      "note": "#060e12",
+      "quote": "#060912",
+      "abstract": "#090612"
+    },
+    "calloutBorders": {
+      "rule": "#c25ec9",
+      "example": "#c95e9d",
+      "important": "#c95e69",
+      "tip": "#c9875e",
+      "warning": "#c9bb5e",
+      "question": "#a4c95e",
+      "practice": "#71c95e",
+      "success": "#5ec980",
+      "info": "#5ec9b4",
+      "note": "#5eabc9",
+      "quote": "#5e78c9",
+      "abstract": "#795ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-оникс",
+    "name": "Оникс — фон",
+    "label": "Оникс — фон",
+    "group": "Драгоценные камни и самоцветы",
+    "light": "radial-gradient(ellipse at 50% 120%, #b6b120 0%, transparent 60%), linear-gradient(170deg, #523762, #41214a 45%, #2a112c)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #b6b120 0%, transparent 60%), linear-gradient(170deg, #523762, #41214a 45%, #2a112c)",
+    "textColor": "#eeeaf1",
+    "darkTextColor": "#eeeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-оникс",
+    "name": "Оникс — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Драгоценные камни и самоцветы",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

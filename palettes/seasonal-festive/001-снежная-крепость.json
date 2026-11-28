@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-снежная-крепость",
+    "name": "Снежная крепость",
+    "mood": "Сезонные и праздничные: настроение «Снежная крепость»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сезонные и праздничные",
+    "source": "user",
+    "swatches": [
+      "#827fbf",
+      "#6854bc",
+      "#a55827",
+      "#e4e3f7",
+      "#e8e8f3",
+      "#eae0fa"
+    ],
+    "defaultBackground": "bg-custom-снежная-крепость",
+    "defaultBlocks": "user-blocks-снежная-крепость",
+    "roles": {
+      "en": "#f5e5db",
+      "letter": "#cdefd4",
+      "ipa": "#f3e3d8",
+      "translation": "#dbedc0",
+      "term": "#daebf6",
+      "definition": "#eaeaf0",
+      "focus": "#eae0fa",
+      "secondary": "#f4e6f9",
+      "soft": "#d0ece4",
+      "heading": "#e4e3f7",
+      "ink": "#e8e8f3"
+    },
+    "callouts": {
+      "rule": [
+        89,
+        43,
+        171
+      ],
+      "example": [
+        151,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        130
+      ],
+      "tip": [
+        171,
+        43,
+        68
+      ],
+      "warning": [
+        171,
+        80,
+        43
+      ],
+      "question": [
+        171,
+        142,
+        43
+      ],
+      "practice": [
+        138,
+        171,
+        43
+      ],
+      "success": [
+        76,
+        171,
+        43
+      ],
+      "info": [
+        43,
+        171,
+        72
+      ],
+      "note": [
+        43,
+        171,
+        134
+      ],
+      "quote": [
+        43,
+        147,
+        171
+      ],
+      "abstract": [
+        43,
+        85,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e7dff6",
+      "example": "#f2dff6",
+      "important": "#f6dfef",
+      "tip": "#f6dfe4",
+      "warning": "#f6e6df",
+      "question": "#f6f1df",
+      "practice": "#f0f6df",
+      "success": "#e5f6df",
+      "info": "#dff6e4",
+      "note": "#dff6ef",
+      "quote": "#dff2f6",
+      "abstract": "#dfe7f6"
+    },
+    "calloutTexts": {
+      "rule": "#0b090e",
+      "example": "#0d090e",
+      "important": "#0e090d",
+      "tip": "#0e090a",
+      "warning": "#0e0b09",
+      "question": "#0e0d09",
+      "practice": "#0d0e09",
+      "success": "#0a0e09",
+      "info": "#090e0a",
+      "note": "#090e0d",
+      "quote": "#090d0e",
+      "abstract": "#090b0e"
+    },
+    "calloutBorders": {
+      "rule": "#6336b5",
+      "example": "#a036b5",
+      "important": "#b5368c",
+      "tip": "#b5364e",
+      "warning": "#b55b36",
+      "question": "#b59836",
+      "practice": "#94b536",
+      "success": "#57b536",
+      "info": "#36b552",
+      "note": "#36b58f",
+      "quote": "#369db5",
+      "abstract": "#365fb5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-снежная-крепость",
+    "name": "Снежная крепость — фон",
+    "label": "Снежная крепость — фон",
+    "group": "Сезонные и праздничные",
+    "light": "linear-gradient(75deg, #827fbf, #6854bc 35%, #5d39a9 75%, #6854bc)",
+    "dark": "linear-gradient(75deg, #827fbf, #6854bc 35%, #5d39a9 75%, #6854bc)",
+    "textColor": "#e8e8f3",
+    "darkTextColor": "#e8e8f3",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-снежная-крепость",
+    "name": "Снежная крепость — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сезонные и праздничные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-бетонная-плита",
+    "name": "Бетонная плита",
+    "mood": "Архитектурные и индустриальные: настроение «Бетонная плита»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#9fb1ab",
+      "#7ba89e",
+      "#a227a5",
+      "#113b2c",
+      "#152821",
+      "#093534"
+    ],
+    "defaultBackground": "bg-custom-бетонная-плита",
+    "defaultBlocks": "user-blocks-бетонная-плита",
+    "roles": {
+      "en": "#571859",
+      "letter": "#3a3312",
+      "ipa": "#501a51",
+      "translation": "#5f1c1d",
+      "term": "#0e350d",
+      "definition": "#263630",
+      "focus": "#093534",
+      "secondary": "#0f3343",
+      "soft": "#2c3616",
+      "heading": "#113b2c",
+      "ink": "#152821"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        164
+      ],
+      "example": [
+        43,
+        117,
+        171
+      ],
+      "important": [
+        43,
+        54,
+        171
+      ],
+      "tip": [
+        93,
+        43,
+        171
+      ],
+      "warning": [
+        156,
+        43,
+        171
+      ],
+      "question": [
+        171,
+        43,
+        125
+      ],
+      "practice": [
+        171,
+        43,
+        63
+      ],
+      "success": [
+        171,
+        85,
+        43
+      ],
+      "info": [
+        171,
+        147,
+        43
+      ],
+      "note": [
+        134,
+        171,
+        43
+      ],
+      "quote": [
+        72,
+        171,
+        43
+      ],
+      "abstract": [
+        43,
+        171,
+        76
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6f5",
+      "example": "#dfecf6",
+      "important": "#dfe1f6",
+      "tip": "#e8dff6",
+      "warning": "#f3dff6",
+      "question": "#f6dfee",
+      "practice": "#f6dfe3",
+      "success": "#f6e7df",
+      "info": "#f6f2df",
+      "note": "#eff6df",
+      "quote": "#e4f6df",
+      "abstract": "#dff6e5"
+    },
+    "calloutTexts": {
+      "rule": "#090e0e",
+      "example": "#090c0e",
+      "important": "#090a0e",
+      "tip": "#0b090e",
+      "warning": "#0e090e",
+      "question": "#0e090c",
+      "practice": "#0e090a",
+      "success": "#0e0b09",
+      "info": "#0e0d09",
+      "note": "#0d0e09",
+      "quote": "#0a0e09",
+      "abstract": "#090e0a"
+    },
+    "calloutBorders": {
+      "rule": "#36b5ad",
+      "example": "#367fb5",
+      "important": "#3641b5",
+      "tip": "#6836b5",
+      "warning": "#a536b5",
+      "question": "#b53687",
+      "practice": "#b5364a",
+      "success": "#b55f36",
+      "info": "#b59d36",
+      "note": "#8fb536",
+      "quote": "#52b536",
+      "abstract": "#36b557"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-бетонная-плита",
+    "name": "Бетонная плита — фон",
+    "label": "Бетонная плита — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "linear-gradient(135deg, #9fb1ab, #7ba89e 48%, #5a9b95)",
+    "dark": "linear-gradient(135deg, #9fb1ab, #7ba89e 48%, #5a9b95)",
+    "textColor": "#152821",
+    "darkTextColor": "#152821",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-бетонная-плита",
+    "name": "Бетонная плита — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

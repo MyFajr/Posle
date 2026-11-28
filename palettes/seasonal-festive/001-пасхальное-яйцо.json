@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пасхальное-яйцо",
+    "name": "Пасхальное яйцо",
+    "mood": "Сезонные и праздничные: настроение «Пасхальное яйцо»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сезонные и праздничные",
+    "source": "user",
+    "swatches": [
+      "#6d8ec7",
+      "#405fc7",
+      "#a5272b",
+      "#e3eaf7",
+      "#e8ecf3",
+      "#edeefc"
+    ],
+    "defaultBackground": "bg-custom-пасхальное-яйцо",
+    "defaultBlocks": "user-blocks-пасхальное-яйцо",
+    "roles": {
+      "en": "#f9e7e7",
+      "letter": "#d3efcd",
+      "ipa": "#f6e4e4",
+      "translation": "#edebc0",
+      "term": "#c2f0ee",
+      "definition": "#eaecf0",
+      "focus": "#edeefc",
+      "secondary": "#ece6f9",
+      "soft": "#dbf0e1",
+      "heading": "#e3eaf7",
+      "ink": "#e8ecf3"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        51,
+        171
+      ],
+      "example": [
+        97,
+        43,
+        171
+      ],
+      "important": [
+        159,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        122
+      ],
+      "warning": [
+        171,
+        43,
+        60
+      ],
+      "question": [
+        171,
+        88,
+        43
+      ],
+      "practice": [
+        171,
+        150,
+        43
+      ],
+      "success": [
+        130,
+        171,
+        43
+      ],
+      "info": [
+        68,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        80
+      ],
+      "quote": [
+        43,
+        171,
+        142
+      ],
+      "abstract": [
+        43,
+        139,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe1f6",
+      "example": "#e9dff6",
+      "important": "#f4dff6",
+      "tip": "#f6dfed",
+      "warning": "#f6dfe2",
+      "question": "#f6e7df",
+      "practice": "#f6f2df",
+      "success": "#eff6df",
+      "info": "#e4f6df",
+      "note": "#dff6e6",
+      "quote": "#dff6f1",
+      "abstract": "#dff0f6"
+    },
+    "calloutTexts": {
+      "rule": "#09090e",
+      "example": "#0b090e",
+      "important": "#0e090e",
+      "tip": "#0e090c",
+      "warning": "#0e090a",
+      "question": "#0e0b09",
+      "practice": "#0e0d09",
+      "success": "#0d0e09",
+      "info": "#0a0e09",
+      "note": "#090e0b",
+      "quote": "#090e0d",
+      "abstract": "#090d0e"
+    },
+    "calloutBorders": {
+      "rule": "#363eb5",
+      "example": "#6b36b5",
+      "important": "#a836b5",
+      "tip": "#b53684",
+      "warning": "#b53646",
+      "question": "#b56336",
+      "practice": "#b5a036",
+      "success": "#8cb536",
+      "info": "#4fb536",
+      "note": "#36b55a",
+      "quote": "#36b598",
+      "abstract": "#3695b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пасхальное-яйцо",
+    "name": "Пасхальное яйцо — фон",
+    "label": "Пасхальное яйцо — фон",
+    "group": "Сезонные и праздничные",
+    "light": "conic-gradient(from 220deg at 65% 35%, #405fc7 0%, transparent 40%), linear-gradient(160deg, #6d8ec7, #2a37ae)",
+    "dark": "conic-gradient(from 220deg at 65% 35%, #405fc7 0%, transparent 40%), linear-gradient(160deg, #6d8ec7, #2a37ae)",
+    "textColor": "#e8ecf3",
+    "darkTextColor": "#e8ecf3",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пасхальное-яйцо",
+    "name": "Пасхальное яйцо — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сезонные и праздничные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

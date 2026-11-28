@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ржавый-кран",
+    "name": "Ржавый кран",
+    "mood": "Архитектурные и индустриальные: настроение «Ржавый кран»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Архитектурные и индустриальные",
+    "source": "user",
+    "swatches": [
+      "#abbdbf",
+      "#88acb4",
+      "#a52773",
+      "#11393b",
+      "#152728",
+      "#0f3e5c"
+    ],
+    "defaultBackground": "bg-custom-ржавый-кран",
+    "defaultBlocks": "user-blocks-ржавый-кран",
+    "roles": {
+      "en": "#651b47",
+      "letter": "#313a12",
+      "ipa": "#5d1d44",
+      "translation": "#532f18",
+      "term": "#104124",
+      "definition": "#2c3e3f",
+      "focus": "#0f3e5c",
+      "secondary": "#1a3275",
+      "soft": "#25411b",
+      "heading": "#11393b",
+      "ink": "#152728"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        125,
+        171
+      ],
+      "example": [
+        43,
+        63,
+        171
+      ],
+      "important": [
+        85,
+        43,
+        171
+      ],
+      "tip": [
+        147,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        133
+      ],
+      "question": [
+        171,
+        43,
+        71
+      ],
+      "practice": [
+        171,
+        77,
+        43
+      ],
+      "success": [
+        171,
+        139,
+        43
+      ],
+      "info": [
+        142,
+        171,
+        43
+      ],
+      "note": [
+        80,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        68
+      ],
+      "abstract": [
+        43,
+        171,
+        130
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfeef6",
+      "example": "#dfe3f6",
+      "important": "#e7dff6",
+      "tip": "#f2dff6",
+      "warning": "#f6dfef",
+      "question": "#f6dfe4",
+      "practice": "#f6e5df",
+      "success": "#f6f0df",
+      "info": "#f1f6df",
+      "note": "#e6f6df",
+      "quote": "#dff6e4",
+      "abstract": "#dff6ef"
+    },
+    "calloutTexts": {
+      "rule": "#090c0e",
+      "example": "#090a0e",
+      "important": "#0b090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090a",
+      "practice": "#0e0b09",
+      "success": "#0e0d09",
+      "info": "#0d0e09",
+      "note": "#0b0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0d"
+    },
+    "calloutBorders": {
+      "rule": "#3687b5",
+      "example": "#3649b5",
+      "important": "#6036b5",
+      "tip": "#9d36b5",
+      "warning": "#b5368f",
+      "question": "#b53652",
+      "practice": "#b55736",
+      "success": "#b59536",
+      "info": "#98b536",
+      "note": "#5ab536",
+      "quote": "#36b54f",
+      "abstract": "#36b58c"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ржавый-кран",
+    "name": "Ржавый кран — фон",
+    "label": "Ржавый кран — фон",
+    "group": "Архитектурные и индустриальные",
+    "light": "radial-gradient(ellipse at 50% 120%, #eb8ec6 0%, transparent 60%), linear-gradient(170deg, #abbdbf, #88acb4 45%, #6493aa)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #eb8ec6 0%, transparent 60%), linear-gradient(170deg, #abbdbf, #88acb4 45%, #6493aa)",
+    "textColor": "#152728",
+    "darkTextColor": "#152728",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ржавый-кран",
+    "name": "Ржавый кран — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Архитектурные и индустриальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-хвойная-гирлянда",
+    "name": "Хвойная гирлянда",
+    "mood": "Сезонные и праздничные: настроение «Хвойная гирлянда»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сезонные и праздничные",
+    "source": "user",
+    "swatches": [
+      "#7da8d2",
+      "#5080d1",
+      "#a5273c",
+      "#0a1724",
+      "#0b0f14",
+      "#091035"
+    ],
+    "defaultBackground": "bg-custom-хвойная-гирлянда",
+    "defaultBlocks": "user-blocks-хвойная-гирлянда",
+    "roles": {
+      "en": "#280b10",
+      "letter": "#0d1707",
+      "ipa": "#230b0f",
+      "translation": "#181507",
+      "term": "#04100e",
+      "definition": "#0d0f12",
+      "focus": "#091035",
+      "secondary": "#130c36",
+      "soft": "#09160b",
+      "heading": "#0a1724",
+      "ink": "#0b0f14"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        69,
+        171
+      ],
+      "example": [
+        79,
+        43,
+        171
+      ],
+      "important": [
+        141,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        140
+      ],
+      "warning": [
+        171,
+        43,
+        78
+      ],
+      "question": [
+        171,
+        70,
+        43
+      ],
+      "practice": [
+        171,
+        132,
+        43
+      ],
+      "success": [
+        148,
+        171,
+        43
+      ],
+      "info": [
+        86,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        62
+      ],
+      "quote": [
+        43,
+        171,
+        124
+      ],
+      "abstract": [
+        43,
+        157,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe4f6",
+      "example": "#e6dff6",
+      "important": "#f1dff6",
+      "tip": "#f6dff0",
+      "warning": "#f6dfe5",
+      "question": "#f6e4df",
+      "practice": "#f6efdf",
+      "success": "#f2f6df",
+      "info": "#e7f6df",
+      "note": "#dff6e3",
+      "quote": "#dff6ee",
+      "abstract": "#dff3f6"
+    },
+    "calloutTexts": {
+      "rule": "#090a0e",
+      "example": "#0b090e",
+      "important": "#0d090e",
+      "tip": "#0e090d",
+      "warning": "#0e090b",
+      "question": "#0e0a09",
+      "practice": "#0e0d09",
+      "success": "#0d0e09",
+      "info": "#0b0e09",
+      "note": "#090e0a",
+      "quote": "#090e0c",
+      "abstract": "#090e0e"
+    },
+    "calloutBorders": {
+      "rule": "#3650b5",
+      "example": "#5936b5",
+      "important": "#9736b5",
+      "tip": "#b53695",
+      "warning": "#b53658",
+      "question": "#b55136",
+      "practice": "#b58e36",
+      "success": "#9eb536",
+      "info": "#61b536",
+      "note": "#36b549",
+      "quote": "#36b586",
+      "abstract": "#36a6b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-хвойная-гирлянда",
+    "name": "Хвойная гирлянда — фон",
+    "label": "Хвойная гирлянда — фон",
+    "group": "Сезонные и праздничные",
+    "light": "radial-gradient(circle at 15% 20%, #eb8e9e 0%, transparent 55%), linear-gradient(150deg, #7da8d2, #5080d1 55%, #2b50c9)",
+    "dark": "radial-gradient(circle at 15% 20%, #eb8e9e 0%, transparent 55%), linear-gradient(150deg, #7da8d2, #5080d1 55%, #2b50c9)",
+    "textColor": "#0b0f14",
+    "darkTextColor": "#0b0f14",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-хвойная-гирлянда",
+    "name": "Хвойная гирлянда — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сезонные и праздничные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
