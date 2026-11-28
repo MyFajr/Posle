@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "wellness-spa-------------",
+    "name": "Мягкий песок",
+    "category": "Wellness и спа",
+    "source": "user",
+    "mood": "Теплый песок, природный баланс и мягкий медовый оттенок",
+    "description": "Авторская wellness-палитра «Мягкий песок». Теплый песок, природный баланс и мягкий медовый оттенок. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFF0D7",
+      "#FFE1B7",
+      "#FFE9D5",
+      "#FFF0E0",
+      "#E9B56B"
+    ],
+    "defaultBackground": "bg-custom-wellness-------------",
+    "defaultBlocks": "user-blocks-wellness-------------",
+    "roles": {
+      "en": "#FFF0D7",
+      "letter": "#FFF0D7",
+      "ipa": "#FFE1B7",
+      "translation": "#FFE9D5",
+      "term": "#FFF0E0",
+      "definition": "#FCE9CD",
+      "focus": "#FFF5E7",
+      "secondary": "#FFF1D8",
+      "soft": "#FFE8D3",
+      "heading": "#FFF2E0",
+      "ink": "#FFF9ED"
+    },
+    "callouts": {
+      "rule": [
+        213,
+        168,
+        101
+      ],
+      "example": [
+        224,
+        179,
+        112
+      ],
+      "important": [
+        235,
+        190,
+        123
+      ],
+      "tip": [
+        246,
+        201,
+        93
+      ],
+      "warning": [
+        216,
+        171,
+        104
+      ],
+      "question": [
+        227,
+        182,
+        115
+      ],
+      "practice": [
+        238,
+        193,
+        126
+      ],
+      "success": [
+        249,
+        163,
+        96
+      ],
+      "info": [
+        219,
+        174,
+        107
+      ],
+      "note": [
+        230,
+        185,
+        118
+      ],
+      "quote": [
+        241,
+        196,
+        88
+      ],
+      "abstract": [
+        252,
+        166,
+        99
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        38,
+        30,
+        18
+      ],
+      "example": [
+        40,
+        32,
+        20
+      ],
+      "important": [
+        42,
+        34,
+        22
+      ],
+      "tip": [
+        44,
+        36,
+        17
+      ],
+      "warning": [
+        39,
+        31,
+        19
+      ],
+      "question": [
+        41,
+        33,
+        21
+      ],
+      "practice": [
+        43,
+        35,
+        23
+      ],
+      "success": [
+        45,
+        29,
+        17
+      ],
+      "info": [
+        39,
+        31,
+        19
+      ],
+      "note": [
+        41,
+        33,
+        21
+      ],
+      "quote": [
+        43,
+        35,
+        16
+      ],
+      "abstract": [
+        45,
+        30,
+        18
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        213,
+        168,
+        101
+      ],
+      "example": [
+        224,
+        179,
+        112
+      ],
+      "important": [
+        235,
+        190,
+        123
+      ],
+      "tip": [
+        246,
+        201,
+        93
+      ],
+      "warning": [
+        216,
+        171,
+        104
+      ],
+      "question": [
+        227,
+        182,
+        115
+      ],
+      "practice": [
+        238,
+        193,
+        126
+      ],
+      "success": [
+        249,
+        163,
+        96
+      ],
+      "info": [
+        219,
+        174,
+        107
+      ],
+      "note": [
+        230,
+        185,
+        118
+      ],
+      "quote": [
+        241,
+        196,
+        88
+      ],
+      "abstract": [
+        252,
+        166,
+        99
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-wellness-------------",
+    "name": "Мягкий песок — фон",
+    "label": "Мягкий песок — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(circle at 20% 20%, #765020 0%, transparent 44%), linear-gradient(135deg, #291A0C, #4D351B 58%, #301F0D)",
+    "dark": "radial-gradient(circle at 20% 20%, #765020 0%, transparent 44%), linear-gradient(135deg, #291A0C, #4D351B 58%, #301F0D)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-wellness-------------",
+    "name": "Мягкий песок — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Мягкий песок",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
