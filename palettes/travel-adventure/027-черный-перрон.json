@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure--------------",
+    "name": "Черный перрон",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Железнодорожный путь, угольный металл и янтарные сигналы",
+    "description": "Авторская палитра путешествий «Черный перрон». Железнодорожный путь, угольный металл и янтарные сигналы. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F4EBDD",
+      "#E8DAC7",
+      "#D9F9ED",
+      "#F4E1D8",
+      "#E6B76C"
+    ],
+    "defaultBackground": "bg-custom-travel--------------",
+    "defaultBlocks": "user-blocks-travel--------------",
+    "roles": {
+      "en": "#F4EBDD",
+      "letter": "#F4EBDD",
+      "ipa": "#E8DAC7",
+      "translation": "#D9F9ED",
+      "term": "#F4E1D8",
+      "definition": "#E8E3D0",
+      "focus": "#F7F2E6",
+      "secondary": "#F5EAD0",
+      "soft": "#E6E0D0",
+      "heading": "#F2E8D8",
+      "ink": "#FAF5EA"
+    },
+    "callouts": {
+      "rule": [
+        210,
+        170,
+        102
+      ],
+      "example": [
+        221,
+        181,
+        113
+      ],
+      "important": [
+        232,
+        192,
+        124
+      ],
+      "tip": [
+        243,
+        203,
+        94
+      ],
+      "warning": [
+        213,
+        173,
+        105
+      ],
+      "question": [
+        224,
+        184,
+        116
+      ],
+      "practice": [
+        235,
+        195,
+        127
+      ],
+      "success": [
+        246,
+        165,
+        97
+      ],
+      "info": [
+        216,
+        176,
+        108
+      ],
+      "note": [
+        227,
+        187,
+        119
+      ],
+      "quote": [
+        238,
+        198,
+        89
+      ],
+      "abstract": [
+        249,
+        168,
+        100
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        38,
+        31,
+        18
+      ],
+      "example": [
+        40,
+        33,
+        20
+      ],
+      "important": [
+        42,
+        35,
+        22
+      ],
+      "tip": [
+        44,
+        37,
+        17
+      ],
+      "warning": [
+        38,
+        31,
+        19
+      ],
+      "question": [
+        40,
+        33,
+        21
+      ],
+      "practice": [
+        42,
+        35,
+        23
+      ],
+      "success": [
+        44,
+        30,
+        17
+      ],
+      "info": [
+        39,
+        32,
+        19
+      ],
+      "note": [
+        41,
+        34,
+        21
+      ],
+      "quote": [
+        43,
+        36,
+        16
+      ],
+      "abstract": [
+        45,
+        30,
+        18
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        210,
+        170,
+        102
+      ],
+      "example": [
+        221,
+        181,
+        113
+      ],
+      "important": [
+        232,
+        192,
+        124
+      ],
+      "tip": [
+        243,
+        203,
+        94
+      ],
+      "warning": [
+        213,
+        173,
+        105
+      ],
+      "question": [
+        224,
+        184,
+        116
+      ],
+      "practice": [
+        235,
+        195,
+        127
+      ],
+      "success": [
+        246,
+        165,
+        97
+      ],
+      "info": [
+        216,
+        176,
+        108
+      ],
+      "note": [
+        227,
+        187,
+        119
+      ],
+      "quote": [
+        238,
+        198,
+        89
+      ],
+      "abstract": [
+        249,
+        168,
+        100
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel--------------",
+    "name": "Черный перрон — фон",
+    "label": "Черный перрон — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 80% 16%, #5B401D 0%, transparent 43%), linear-gradient(140deg, #090B0D, #232326 58%, #0E1012)",
+    "dark": "radial-gradient(circle at 80% 16%, #5B401D 0%, transparent 43%), linear-gradient(140deg, #090B0D, #232326 58%, #0E1012)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel--------------",
+    "name": "Черный перрон — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Черный перрон",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
