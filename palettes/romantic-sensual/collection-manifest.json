@@ -1,0 +1,718 @@
+{
+  "type": "esds-palette-collection",
+  "name": "100 Romantic & Sensual Palettes",
+  "version": 2,
+  "total": 100,
+  "groups": [
+    {
+      "name": "Романтические и нежные",
+      "count": 50
+    },
+    {
+      "name": "Сексуальные и чувственные",
+      "count": 50
+    }
+  ],
+  "files": [
+    {
+      "number": 1,
+      "name": "жемчужное-утро",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/001-жемчужное-утро.json",
+      "importFile": "001-жемчужное-утро.json"
+    },
+    {
+      "number": 2,
+      "name": "лавандовый-шелк",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/002-лавандовый-шелк.json",
+      "importFile": "002-лавандовый-шелк.json"
+    },
+    {
+      "number": 3,
+      "name": "медовый-поцелуй",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/003-медовый-поцелуй.json",
+      "importFile": "003-медовый-поцелуй.json"
+    },
+    {
+      "number": 4,
+      "name": "тихая-бирюза",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/004-тихая-бирюза.json",
+      "importFile": "004-тихая-бирюза.json"
+    },
+    {
+      "number": 5,
+      "name": "вишневый-бархат",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/005-вишневый-бархат.json",
+      "importFile": "005-вишневый-бархат.json"
+    },
+    {
+      "number": 6,
+      "name": "темный-сапфир",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/006-темный-сапфир.json",
+      "importFile": "006-темный-сапфир.json"
+    },
+    {
+      "number": 7,
+      "name": "изумрудный-шепот",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/007-изумрудный-шепот.json",
+      "importFile": "007-изумрудный-шепот.json"
+    },
+    {
+      "number": 8,
+      "name": "черная-орхидея",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/008-черная-орхидея.json",
+      "importFile": "008-черная-орхидея.json"
+    },
+    {
+      "number": 9,
+      "name": "шоколадная-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/009-шоколадная-ночь.json",
+      "importFile": "009-шоколадная-ночь.json"
+    },
+    {
+      "number": 10,
+      "name": "рубиновая-искра",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/010-рубиновая-искра.json",
+      "importFile": "010-рубиновая-искра.json"
+    },
+    {
+      "number": 11,
+      "name": "персиковый-нектар",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/011-персиковый-нектар.json",
+      "importFile": "011-персиковый-нектар.json"
+    },
+    {
+      "number": 12,
+      "name": "сиреневое-облако",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/012-сиреневое-облако.json",
+      "importFile": "012-сиреневое-облако.json"
+    },
+    {
+      "number": 13,
+      "name": "пудровая-роза",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/013-пудровая-роза.json",
+      "importFile": "013-пудровая-роза.json"
+    },
+    {
+      "number": 14,
+      "name": "мятная-пастель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/014-мятная-пастель.json",
+      "importFile": "014-мятная-пастель.json"
+    },
+    {
+      "number": 15,
+      "name": "лунный-жемчуг",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/015-лунный-жемчуг.json",
+      "importFile": "015-лунный-жемчуг.json"
+    },
+    {
+      "number": 16,
+      "name": "ночной-гранат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/016-ночной-гранат.json",
+      "importFile": "016-ночной-гранат.json"
+    },
+    {
+      "number": 17,
+      "name": "электрический-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/017-электрический-аметист.json",
+      "importFile": "017-электрический-аметист.json"
+    },
+    {
+      "number": 18,
+      "name": "темный-океан",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/018-темный-океан.json",
+      "importFile": "018-темный-океан.json"
+    },
+    {
+      "number": 19,
+      "name": "карамельная-кожа",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/019-карамельная-кожа.json",
+      "importFile": "019-карамельная-кожа.json"
+    },
+    {
+      "number": 20,
+      "name": "пурпурный-дым",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/020-пурпурный-дым.json",
+      "importFile": "020-пурпурный-дым.json"
+    },
+    {
+      "number": 21,
+      "name": "розовое-золото",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/021-розовое-золото.json",
+      "importFile": "021-розовое-золото.json"
+    },
+    {
+      "number": 22,
+      "name": "ледяная-лаванда",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/022-ледяная-лаванда.json",
+      "importFile": "022-ледяная-лаванда.json"
+    },
+    {
+      "number": 23,
+      "name": "кремовая-роза",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/023-кремовая-роза.json",
+      "importFile": "023-кремовая-роза.json"
+    },
+    {
+      "number": 24,
+      "name": "морская-пена",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/024-морская-пена.json",
+      "importFile": "024-морская-пена.json"
+    },
+    {
+      "number": 25,
+      "name": "пыльный-ирис",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/025-пыльный-ирис.json",
+      "importFile": "025-пыльный-ирис.json"
+    },
+    {
+      "number": 26,
+      "name": "черный-нефрит",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/026-черный-нефрит.json",
+      "importFile": "026-черный-нефрит.json"
+    },
+    {
+      "number": 27,
+      "name": "индиго-вуаль",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/027-индиго-вуаль.json",
+      "importFile": "027-индиго-вуаль.json"
+    },
+    {
+      "number": 28,
+      "name": "бронзовая-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/028-бронзовая-ночь.json",
+      "importFile": "028-бронзовая-ночь.json"
+    },
+    {
+      "number": 29,
+      "name": "малиновый-бар",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/029-малиновый-бар.json",
+      "importFile": "029-малиновый-бар.json"
+    },
+    {
+      "number": 30,
+      "name": "глубокая-бирюза",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/030-глубокая-бирюза.json",
+      "importFile": "030-глубокая-бирюза.json"
+    },
+    {
+      "number": 31,
+      "name": "теплый-шелк",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/031-теплый-шелк.json",
+      "importFile": "031-теплый-шелк.json"
+    },
+    {
+      "number": 32,
+      "name": "мальва-в-росе",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/032-мальва-в-росе.json",
+      "importFile": "032-мальва-в-росе.json"
+    },
+    {
+      "number": 33,
+      "name": "пионовый-сад",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/033-пионовый-сад.json",
+      "importFile": "033-пионовый-сад.json"
+    },
+    {
+      "number": 34,
+      "name": "голубая-лагуна",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/034-голубая-лагуна.json",
+      "importFile": "034-голубая-лагуна.json"
+    },
+    {
+      "number": 35,
+      "name": "солнечный-муслин",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/035-солнечный-муслин.json",
+      "importFile": "035-солнечный-муслин.json"
+    },
+    {
+      "number": 36,
+      "name": "вулканический-шелк",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/036-вулканический-шелк.json",
+      "importFile": "036-вулканический-шелк.json"
+    },
+    {
+      "number": 37,
+      "name": "кобальтовый-соблазн",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/037-кобальтовый-соблазн.json",
+      "importFile": "037-кобальтовый-соблазн.json"
+    },
+    {
+      "number": 38,
+      "name": "зеленый-бархат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/038-зеленый-бархат.json",
+      "importFile": "038-зеленый-бархат.json"
+    },
+    {
+      "number": 39,
+      "name": "пурпурная-бездна",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/039-пурпурная-бездна.json",
+      "importFile": "039-пурпурная-бездна.json"
+    },
+    {
+      "number": 40,
+      "name": "медная-тень",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/040-медная-тень.json",
+      "importFile": "040-медная-тень.json"
+    },
+    {
+      "number": 41,
+      "name": "розовая-дымка",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/041-розовая-дымка.json",
+      "importFile": "041-розовая-дымка.json"
+    },
+    {
+      "number": 42,
+      "name": "сливочная-сакура",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/042-сливочная-сакура.json",
+      "importFile": "042-сливочная-сакура.json"
+    },
+    {
+      "number": 43,
+      "name": "северная-акварель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/043-северная-акварель.json",
+      "importFile": "043-северная-акварель.json"
+    },
+    {
+      "number": 44,
+      "name": "шалфейный-рассвет",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/044-шалфейный-рассвет.json",
+      "importFile": "044-шалфейный-рассвет.json"
+    },
+    {
+      "number": 45,
+      "name": "лиловая-дымка",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/045-лиловая-дымка.json",
+      "importFile": "045-лиловая-дымка.json"
+    },
+    {
+      "number": 46,
+      "name": "темный-кашемир",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/046-темный-кашемир.json",
+      "importFile": "046-темный-кашемир.json"
+    },
+    {
+      "number": 47,
+      "name": "синий-шелк",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/047-синий-шелк.json",
+      "importFile": "047-синий-шелк.json"
+    },
+    {
+      "number": 48,
+      "name": "малахитовая-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/048-малахитовая-ночь.json",
+      "importFile": "048-малахитовая-ночь.json"
+    },
+    {
+      "number": 49,
+      "name": "дымчатый-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/049-дымчатый-аметист.json",
+      "importFile": "049-дымчатый-аметист.json"
+    },
+    {
+      "number": 50,
+      "name": "теплый-обсидиан",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/050-теплый-обсидиан.json",
+      "importFile": "050-теплый-обсидиан.json"
+    },
+    {
+      "number": 51,
+      "name": "розовый-опал",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/051-розовый-опал.json",
+      "importFile": "051-розовый-опал.json"
+    },
+    {
+      "number": 52,
+      "name": "молочный-перламутр",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/052-молочный-перламутр.json",
+      "importFile": "052-молочный-перламутр.json"
+    },
+    {
+      "number": 53,
+      "name": "коралловый-шелк",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/053-коралловый-шелк.json",
+      "importFile": "053-коралловый-шелк.json"
+    },
+    {
+      "number": 54,
+      "name": "лавандовый-туман",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/054-лавандовый-туман.json",
+      "importFile": "054-лавандовый-туман.json"
+    },
+    {
+      "number": 55,
+      "name": "лесная-пастель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/055-лесная-пастель.json",
+      "importFile": "055-лесная-пастель.json"
+    },
+    {
+      "number": 56,
+      "name": "темный-рубин",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/056-темный-рубин.json",
+      "importFile": "056-темный-рубин.json"
+    },
+    {
+      "number": 57,
+      "name": "нефритовый-соблазн",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/057-нефритовый-соблазн.json",
+      "importFile": "057-нефритовый-соблазн.json"
+    },
+    {
+      "number": 58,
+      "name": "галактический-индиго",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/058-галактический-индиго.json",
+      "importFile": "058-галактический-индиго.json"
+    },
+    {
+      "number": 59,
+      "name": "пурпурный-бархат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/059-пурпурный-бархат.json",
+      "importFile": "059-пурпурный-бархат.json"
+    },
+    {
+      "number": 60,
+      "name": "огненная-бронза",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/060-огненная-бронза.json",
+      "importFile": "060-огненная-бронза.json"
+    },
+    {
+      "number": 61,
+      "name": "тонкая-роза",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/061-тонкая-роза.json",
+      "importFile": "061-тонкая-роза.json"
+    },
+    {
+      "number": 62,
+      "name": "кремовый-жемчуг",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/062-кремовый-жемчуг.json",
+      "importFile": "062-кремовый-жемчуг.json"
+    },
+    {
+      "number": 63,
+      "name": "пастельный-абрикос",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/063-пастельный-абрикос.json",
+      "importFile": "063-пастельный-абрикос.json"
+    },
+    {
+      "number": 64,
+      "name": "сиреневый-тюль",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/064-сиреневый-тюль.json",
+      "importFile": "064-сиреневый-тюль.json"
+    },
+    {
+      "number": 65,
+      "name": "светлый-аквамарин",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/065-светлый-аквамарин.json",
+      "importFile": "065-светлый-аквамарин.json"
+    },
+    {
+      "number": 66,
+      "name": "бордо-после-полуночи",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/066-бордо-после-полуночи.json",
+      "importFile": "066-бордо-после-полуночи.json"
+    },
+    {
+      "number": 67,
+      "name": "кобальтовая-ночь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/067-кобальтовая-ночь.json",
+      "importFile": "067-кобальтовая-ночь.json"
+    },
+    {
+      "number": 68,
+      "name": "темная-мята",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/068-темная-мята.json",
+      "importFile": "068-темная-мята.json"
+    },
+    {
+      "number": 69,
+      "name": "винный-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/069-винный-аметист.json",
+      "importFile": "069-винный-аметист.json"
+    },
+    {
+      "number": 70,
+      "name": "копченый-янтарь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/070-копченый-янтарь.json",
+      "importFile": "070-копченый-янтарь.json"
+    },
+    {
+      "number": 71,
+      "name": "тонкий-фарфор",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/071-тонкий-фарфор.json",
+      "importFile": "071-тонкий-фарфор.json"
+    },
+    {
+      "number": 72,
+      "name": "пионовая-вуаль",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/072-пионовая-вуаль.json",
+      "importFile": "072-пионовая-вуаль.json"
+    },
+    {
+      "number": 73,
+      "name": "морской-жемчуг",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/073-морской-жемчуг.json",
+      "importFile": "073-морской-жемчуг.json"
+    },
+    {
+      "number": 74,
+      "name": "садовый-шалфей",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/074-садовый-шалфей.json",
+      "importFile": "074-садовый-шалфей.json"
+    },
+    {
+      "number": 75,
+      "name": "лиловый-крем",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/075-лиловый-крем.json",
+      "importFile": "075-лиловый-крем.json"
+    },
+    {
+      "number": 76,
+      "name": "черный-гранат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/076-черный-гранат.json",
+      "importFile": "076-черный-гранат.json"
+    },
+    {
+      "number": 77,
+      "name": "ночной-малахит",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/077-ночной-малахит.json",
+      "importFile": "077-ночной-малахит.json"
+    },
+    {
+      "number": 78,
+      "name": "синяя-искра",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/078-синяя-искра.json",
+      "importFile": "078-синяя-искра.json"
+    },
+    {
+      "number": 79,
+      "name": "темная-слива",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/079-темная-слива.json",
+      "importFile": "079-темная-слива.json"
+    },
+    {
+      "number": 80,
+      "name": "горячая-медь",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/080-горячая-медь.json",
+      "importFile": "080-горячая-медь.json"
+    },
+    {
+      "number": 81,
+      "name": "розовая-керамика",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/081-розовая-керамика.json",
+      "importFile": "081-розовая-керамика.json"
+    },
+    {
+      "number": 82,
+      "name": "карамельная-пастель",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/082-карамельная-пастель.json",
+      "importFile": "082-карамельная-пастель.json"
+    },
+    {
+      "number": 83,
+      "name": "васильковый-туман",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/083-васильковый-туман.json",
+      "importFile": "083-васильковый-туман.json"
+    },
+    {
+      "number": 84,
+      "name": "нежный-фиал",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/084-нежный-фиал.json",
+      "importFile": "084-нежный-фиал.json"
+    },
+    {
+      "number": 85,
+      "name": "мятный-атлас",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/085-мятный-атлас.json",
+      "importFile": "085-мятный-атлас.json"
+    },
+    {
+      "number": 86,
+      "name": "ночная-слива",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/086-ночная-слива.json",
+      "importFile": "086-ночная-слива.json"
+    },
+    {
+      "number": 87,
+      "name": "глубокий-океан",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/087-глубокий-океан.json",
+      "importFile": "087-глубокий-океан.json"
+    },
+    {
+      "number": 88,
+      "name": "черный-бархат",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/088-черный-бархат.json",
+      "importFile": "088-черный-бархат.json"
+    },
+    {
+      "number": 89,
+      "name": "дымчатый-изумруд",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/089-дымчатый-изумруд.json",
+      "importFile": "089-дымчатый-изумруд.json"
+    },
+    {
+      "number": 90,
+      "name": "темное-шампанское",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/090-темное-шампанское.json",
+      "importFile": "090-темное-шампанское.json"
+    },
+    {
+      "number": 91,
+      "name": "тонкий-аметист",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/091-тонкий-аметист.json",
+      "importFile": "091-тонкий-аметист.json"
+    },
+    {
+      "number": 92,
+      "name": "светлая-камелия",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/092-светлая-камелия.json",
+      "importFile": "092-светлая-камелия.json"
+    },
+    {
+      "number": 93,
+      "name": "серебряный-лотос",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/093-серебряный-лотос.json",
+      "importFile": "093-серебряный-лотос.json"
+    },
+    {
+      "number": 94,
+      "name": "медовая-пудра",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/094-медовая-пудра.json",
+      "importFile": "094-медовая-пудра.json"
+    },
+    {
+      "number": 95,
+      "name": "садовая-мята",
+      "category": "Романтические и нежные",
+      "path": "palettes/romantic-sensual/095-садовая-мята.json",
+      "importFile": "095-садовая-мята.json"
+    },
+    {
+      "number": 96,
+      "name": "темный-фукс",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/096-темный-фукс.json",
+      "importFile": "096-темный-фукс.json"
+    },
+    {
+      "number": 97,
+      "name": "глубокий-сапфир",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/097-глубокий-сапфир.json",
+      "importFile": "097-глубокий-сапфир.json"
+    },
+    {
+      "number": 98,
+      "name": "черный-цитрус",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/098-черный-цитрус.json",
+      "importFile": "098-черный-цитрус.json"
+    },
+    {
+      "number": 99,
+      "name": "нефтяная-роза",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/099-нефтяная-роза.json",
+      "importFile": "099-нефтяная-роза.json"
+    },
+    {
+      "number": 100,
+      "name": "зеленый-аметист",
+      "category": "Сексуальные и чувственные",
+      "path": "palettes/romantic-sensual/100-зеленый-аметист.json",
+      "importFile": "100-зеленый-аметист.json"
+    }
+  ]
+}
