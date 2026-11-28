@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------------",
+    "name": "Коралловый архипелаг",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Морской коралл, теплые острова и ясный бирюзовый горизонт",
+    "description": "Авторская палитра путешествий «Коралловый архипелаг». Морской коралл, теплые острова и ясный бирюзовый горизонт. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#FFE6DA",
+      "#FFD4C8",
+      "#FFE5DD",
+      "#FFDFEC",
+      "#FF9C83"
+    ],
+    "defaultBackground": "bg-custom-travel---------------------",
+    "defaultBlocks": "user-blocks-travel---------------------",
+    "roles": {
+      "en": "#FFE6DA",
+      "letter": "#FFE6DA",
+      "ipa": "#FFD4C8",
+      "translation": "#FFE5DD",
+      "term": "#FFDFEC",
+      "definition": "#FFE6DC",
+      "focus": "#FFF2EB",
+      "secondary": "#FFF0D8",
+      "soft": "#FFDDD9",
+      "heading": "#FFEAE2",
+      "ink": "#FFF4EE"
+    },
+    "callouts": {
+      "rule": [
+        235,
+        143,
+        125
+      ],
+      "example": [
+        246,
+        154,
+        136
+      ],
+      "important": [
+        255,
+        165,
+        147
+      ],
+      "tip": [
+        255,
+        176,
+        117
+      ],
+      "warning": [
+        238,
+        146,
+        128
+      ],
+      "question": [
+        249,
+        157,
+        139
+      ],
+      "practice": [
+        255,
+        168,
+        150
+      ],
+      "success": [
+        255,
+        138,
+        120
+      ],
+      "info": [
+        241,
+        149,
+        131
+      ],
+      "note": [
+        252,
+        160,
+        142
+      ],
+      "quote": [
+        255,
+        171,
+        112
+      ],
+      "abstract": [
+        255,
+        141,
+        123
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        42,
+        26,
+        23
+      ],
+      "example": [
+        44,
+        28,
+        24
+      ],
+      "important": [
+        46,
+        30,
+        26
+      ],
+      "tip": [
+        46,
+        32,
+        21
+      ],
+      "warning": [
+        43,
+        26,
+        23
+      ],
+      "question": [
+        45,
+        28,
+        25
+      ],
+      "practice": [
+        46,
+        30,
+        27
+      ],
+      "success": [
+        46,
+        25,
+        22
+      ],
+      "info": [
+        43,
+        27,
+        24
+      ],
+      "note": [
+        45,
+        29,
+        26
+      ],
+      "quote": [
+        46,
+        31,
+        20
+      ],
+      "abstract": [
+        46,
+        25,
+        22
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        235,
+        143,
+        125
+      ],
+      "example": [
+        246,
+        154,
+        136
+      ],
+      "important": [
+        255,
+        165,
+        147
+      ],
+      "tip": [
+        255,
+        176,
+        117
+      ],
+      "warning": [
+        238,
+        146,
+        128
+      ],
+      "question": [
+        249,
+        157,
+        139
+      ],
+      "practice": [
+        255,
+        168,
+        150
+      ],
+      "success": [
+        255,
+        138,
+        120
+      ],
+      "info": [
+        241,
+        149,
+        131
+      ],
+      "note": [
+        252,
+        160,
+        142
+      ],
+      "quote": [
+        255,
+        171,
+        112
+      ],
+      "abstract": [
+        255,
+        141,
+        123
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------------",
+    "name": "Коралловый архипелаг — фон",
+    "label": "Коралловый архипелаг — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 75% 20%, #71372C 0%, transparent 44%), linear-gradient(135deg, #16222C, #3B2A31 56%, #1B242D)",
+    "dark": "radial-gradient(circle at 75% 20%, #71372C 0%, transparent 44%), linear-gradient(135deg, #16222C, #3B2A31 56%, #1B242D)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------------",
+    "name": "Коралловый архипелаг — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Коралловый архипелаг",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
