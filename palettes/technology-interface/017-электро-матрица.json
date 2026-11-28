@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface----------------",
+    "id": "technology-interface-electro-matrix",
     "name": "Электро-матрица",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#D0FFF4",
       "#55F0E7"
     ],
-    "defaultBackground": "bg-custom-tech----------------",
-    "defaultBlocks": "user-blocks-tech----------------",
+    "defaultBackground": "bg-custom-tech-electro-matrix",
+    "defaultBlocks": "user-blocks-tech-electro-matrix",
     "roles": {
       "en": "#D2FFFF",
       "letter": "#D2FFFF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech----------------",
+    "id": "bg-custom-tech-electro-matrix",
     "name": "Электро-матрица — фон",
     "label": "Электро-матрица — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech----------------",
+    "id": "user-blocks-tech-electro-matrix",
     "name": "Электро-матрица — блоки",
     "description": "Совместимый с ESDS стиль блоков для Электро-матрица",
     "category": "Технологические и интерфейсные",
