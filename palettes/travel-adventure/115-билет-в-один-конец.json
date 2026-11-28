@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-билет-в-один-конец",
+    "name": "Билет в один конец",
+    "mood": "Путешествия и приключения: настроение «Билет в один конец»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "swatches": [
+      "#e6d7c7",
+      "#dfc8a1",
+      "#27a591",
+      "#5f3e1c",
+      "#281f15",
+      "#5c500f"
+    ],
+    "defaultBackground": "bg-custom-билет-в-один-конец",
+    "defaultBlocks": "user-blocks-билет-в-один-конец",
+    "roles": {
+      "en": "#18594e",
+      "letter": "#5a2574",
+      "ipa": "#1d5d53",
+      "translation": "#223077",
+      "term": "#8b2333",
+      "definition": "#5a4d3f",
+      "focus": "#5c500f",
+      "secondary": "#454f11",
+      "soft": "#823575",
+      "heading": "#5f3e1c",
+      "ink": "#281f15"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        147,
+        43
+      ],
+      "example": [
+        134,
+        171,
+        43
+      ],
+      "important": [
+        72,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        76
+      ],
+      "warning": [
+        43,
+        171,
+        138
+      ],
+      "question": [
+        43,
+        143,
+        171
+      ],
+      "practice": [
+        43,
+        81,
+        171
+      ],
+      "success": [
+        67,
+        43,
+        171
+      ],
+      "info": [
+        129,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        151
+      ],
+      "quote": [
+        171,
+        43,
+        89
+      ],
+      "abstract": [
+        171,
+        59,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f2df",
+      "example": "#eff6df",
+      "important": "#e4f6df",
+      "tip": "#dff6e5",
+      "warning": "#dff6f0",
+      "question": "#dff1f6",
+      "practice": "#dfe6f6",
+      "success": "#e4dff6",
+      "info": "#efdff6",
+      "note": "#f6dff2",
+      "quote": "#f6dfe7",
+      "abstract": "#f6e2df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0d09",
+      "example": "#0d0e09",
+      "important": "#0a0e09",
+      "tip": "#090e0a",
+      "warning": "#090e0d",
+      "question": "#090d0e",
+      "practice": "#090b0e",
+      "success": "#0a090e",
+      "info": "#0d090e",
+      "note": "#0e090e",
+      "quote": "#0e090b",
+      "abstract": "#0e0a09"
+    },
+    "calloutBorders": {
+      "rule": "#b59c36",
+      "example": "#90b536",
+      "important": "#53b536",
+      "tip": "#36b556",
+      "warning": "#36b594",
+      "question": "#3698b5",
+      "practice": "#365bb5",
+      "success": "#4e36b5",
+      "info": "#8b36b5",
+      "note": "#b536a1",
+      "quote": "#b53664",
+      "abstract": "#b54636"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-билет-в-один-конец",
+    "name": "Билет в один конец — фон",
+    "label": "Билет в один конец — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 25% 30%, #8eebdc 0%, transparent 30%), radial-gradient(circle at 70% 60%, #c888e7 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8eebdc 0%, transparent 25%), linear-gradient(125deg, #e6d7c7, #dfc8a1 55%, #d8c37a)",
+    "dark": "radial-gradient(circle at 25% 30%, #8eebdc 0%, transparent 30%), radial-gradient(circle at 70% 60%, #c888e7 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8eebdc 0%, transparent 25%), linear-gradient(125deg, #e6d7c7, #dfc8a1 55%, #d8c37a)",
+    "textColor": "#281f15",
+    "darkTextColor": "#281f15",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-билет-в-один-конец",
+    "name": "Билет в один конец — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пруд-с-лотосами",
+    "name": "Пруд с лотосами",
+    "mood": "Wellness и спа: настроение «Пруд с лотосами»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Wellness и спа",
+    "source": "user",
+    "swatches": [
+      "#e0e8dc",
+      "#c1dcba",
+      "#2728a5",
+      "#335f1c",
+      "#1c2815",
+      "#126911"
+    ],
+    "defaultBackground": "bg-custom-пруд-с-лотосами",
+    "defaultBlocks": "user-blocks-пруд-с-лотосами",
+    "roles": {
+      "en": "#242689",
+      "letter": "#742533",
+      "ipa": "#2c2d8c",
+      "translation": "#752277",
+      "term": "#5a5916",
+      "definition": "#485a3f",
+      "focus": "#126911",
+      "secondary": "#145c2b",
+      "soft": "#774731",
+      "heading": "#335f1c",
+      "ink": "#1c2815"
+    },
+    "callouts": {
+      "rule": [
+        49,
+        171,
+        43
+      ],
+      "example": [
+        43,
+        171,
+        99
+      ],
+      "important": [
+        43,
+        171,
+        161
+      ],
+      "tip": [
+        43,
+        120,
+        171
+      ],
+      "warning": [
+        43,
+        57,
+        171
+      ],
+      "question": [
+        90,
+        43,
+        171
+      ],
+      "practice": [
+        153,
+        43,
+        171
+      ],
+      "success": [
+        171,
+        43,
+        128
+      ],
+      "info": [
+        171,
+        43,
+        66
+      ],
+      "note": [
+        171,
+        82,
+        43
+      ],
+      "quote": [
+        171,
+        144,
+        43
+      ],
+      "abstract": [
+        137,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e0f6df",
+      "example": "#dff6e9",
+      "important": "#dff6f4",
+      "tip": "#dfedf6",
+      "warning": "#dfe2f6",
+      "question": "#e8dff6",
+      "practice": "#f3dff6",
+      "success": "#f6dfee",
+      "info": "#f6dfe3",
+      "note": "#f6e6df",
+      "quote": "#f6f1df",
+      "abstract": "#f0f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e09",
+      "example": "#090e0b",
+      "important": "#090e0e",
+      "tip": "#090c0e",
+      "warning": "#090a0e",
+      "question": "#0b090e",
+      "practice": "#0e090e",
+      "success": "#0e090d",
+      "info": "#0e090a",
+      "note": "#0e0b09",
+      "quote": "#0e0d09",
+      "abstract": "#0d0e09"
+    },
+    "calloutBorders": {
+      "rule": "#3cb536",
+      "example": "#36b56d",
+      "important": "#36b5ab",
+      "tip": "#3682b5",
+      "warning": "#3644b5",
+      "question": "#6536b5",
+      "practice": "#a236b5",
+      "success": "#b5368a",
+      "info": "#b5364d",
+      "note": "#b55c36",
+      "quote": "#b59a36",
+      "abstract": "#92b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пруд-с-лотосами",
+    "name": "Пруд с лотосами — фон",
+    "label": "Пруд с лотосами — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(circle at 30% 15%, #8e90eb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e78899 0%, transparent 45%), linear-gradient(135deg, #e0e8dc, #9cd098)",
+    "dark": "radial-gradient(circle at 30% 15%, #8e90eb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e78899 0%, transparent 45%), linear-gradient(135deg, #e0e8dc, #9cd098)",
+    "textColor": "#1c2815",
+    "darkTextColor": "#1c2815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пруд-с-лотосами",
+    "name": "Пруд с лотосами — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

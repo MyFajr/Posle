@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-дорожная-карта",
+    "name": "Дорожная карта",
+    "mood": "Путешествия и приключения: настроение «Дорожная карта»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "swatches": [
+      "#e0c8d4",
+      "#d7a4b5",
+      "#38a527",
+      "#5f1c3b",
+      "#28151e",
+      "#841525"
+    ],
+    "defaultBackground": "bg-custom-дорожная-карта",
+    "defaultBlocks": "user-blocks-дорожная-карта",
+    "roles": {
+      "en": "#1c4d14",
+      "letter": "#253d74",
+      "ipa": "#1d4616",
+      "translation": "#154740",
+      "term": "#661d72",
+      "definition": "#513844",
+      "focus": "#841525",
+      "secondary": "#752b1a",
+      "soft": "#443582",
+      "heading": "#5f1c3b",
+      "ink": "#28151e"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        65
+      ],
+      "example": [
+        171,
+        83,
+        43
+      ],
+      "important": [
+        171,
+        145,
+        43
+      ],
+      "tip": [
+        136,
+        171,
+        43
+      ],
+      "warning": [
+        74,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        74
+      ],
+      "practice": [
+        43,
+        171,
+        136
+      ],
+      "success": [
+        43,
+        144,
+        171
+      ],
+      "info": [
+        43,
+        82,
+        171
+      ],
+      "note": [
+        66,
+        43,
+        171
+      ],
+      "quote": [
+        128,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        153
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfe3",
+      "example": "#f6e6df",
+      "important": "#f6f1df",
+      "tip": "#f0f6df",
+      "warning": "#e5f6df",
+      "question": "#dff6e5",
+      "practice": "#dff6f0",
+      "success": "#dff1f6",
+      "info": "#dfe6f6",
+      "note": "#e3dff6",
+      "quote": "#eedff6",
+      "abstract": "#f6dff3"
+    },
+    "calloutTexts": {
+      "rule": "#0e090a",
+      "example": "#0e0b09",
+      "important": "#0e0d09",
+      "tip": "#0d0e09",
+      "warning": "#0a0e09",
+      "question": "#090e0a",
+      "practice": "#090e0d",
+      "success": "#090d0e",
+      "info": "#090b0e",
+      "note": "#0a090e",
+      "quote": "#0d090e",
+      "abstract": "#0e090e"
+    },
+    "calloutBorders": {
+      "rule": "#b5364c",
+      "example": "#b55d36",
+      "important": "#b59a36",
+      "tip": "#92b536",
+      "warning": "#54b536",
+      "question": "#36b555",
+      "practice": "#36b592",
+      "success": "#369ab5",
+      "info": "#365db5",
+      "note": "#4c36b5",
+      "quote": "#8a36b5",
+      "abstract": "#b536a2"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-дорожная-карта",
+    "name": "Дорожная карта — фон",
+    "label": "Дорожная карта — фон",
+    "group": "Путешествия и приключения",
+    "light": "linear-gradient(135deg, #e0c8d4, #d7a4b5 48%, #ce7f8f)",
+    "dark": "linear-gradient(135deg, #e0c8d4, #d7a4b5 48%, #ce7f8f)",
+    "textColor": "#28151e",
+    "darkTextColor": "#28151e",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-дорожная-карта",
+    "name": "Дорожная карта — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

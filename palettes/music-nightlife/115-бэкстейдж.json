@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-бэкстейдж",
+    "name": "Бэкстейдж",
+    "mood": "Музыка и ночная жизнь: настроение «Бэкстейдж»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "swatches": [
+      "#48244a",
+      "#2f122d",
+      "#c0dc74",
+      "#e8cdea",
+      "#f0eaf1",
+      "#e887ce"
+    ],
+    "defaultBackground": "bg-custom-бэкстейдж",
+    "defaultBlocks": "user-blocks-бэкстейдж",
+    "roles": {
+      "en": "#c8dd92",
+      "letter": "#8ecfd7",
+      "ipa": "#d9e8b0",
+      "translation": "#9adfad",
+      "term": "#b8a6e7",
+      "definition": "#c3abc4",
+      "focus": "#e887ce",
+      "secondary": "#e495b4",
+      "soft": "#afc2de",
+      "heading": "#e8cdea",
+      "ink": "#f0eaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        186
+      ],
+      "example": [
+        212,
+        104,
+        134
+      ],
+      "important": [
+        212,
+        126,
+        104
+      ],
+      "tip": [
+        212,
+        179,
+        104
+      ],
+      "warning": [
+        194,
+        212,
+        104
+      ],
+      "question": [
+        141,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        119
+      ],
+      "success": [
+        104,
+        212,
+        171
+      ],
+      "info": [
+        104,
+        201,
+        212
+      ],
+      "note": [
+        104,
+        148,
+        212
+      ],
+      "quote": [
+        112,
+        104,
+        212
+      ],
+      "abstract": [
+        164,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f3a",
+      "example": "#421f29",
+      "important": "#42261f",
+      "tip": "#42371f",
+      "warning": "#3c421f",
+      "question": "#2b421f",
+      "practice": "#1f4224",
+      "success": "#1f4235",
+      "info": "#1f3e42",
+      "note": "#1f2d42",
+      "quote": "#221f42",
+      "abstract": "#321f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060f",
+      "example": "#120609",
+      "important": "#120806",
+      "tip": "#120e06",
+      "warning": "#101206",
+      "question": "#0a1206",
+      "practice": "#061207",
+      "success": "#06120d",
+      "info": "#061112",
+      "note": "#060b12",
+      "quote": "#070612",
+      "abstract": "#0c0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95eb0",
+      "example": "#c95e7c",
+      "important": "#c9745e",
+      "tip": "#c9a85e",
+      "warning": "#b7c95e",
+      "question": "#83c95e",
+      "practice": "#5ec96d",
+      "success": "#5ec9a1",
+      "info": "#5ebec9",
+      "note": "#5e8ac9",
+      "quote": "#665ec9",
+      "abstract": "#9a5ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-бэкстейдж",
+    "name": "Бэкстейдж — фон",
+    "label": "Бэкстейдж — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 25% 30%, #8db620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #239ba9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8db620 0%, transparent 25%), linear-gradient(125deg, #48244a, #2f122d 55%, #0e050c)",
+    "dark": "radial-gradient(circle at 25% 30%, #8db620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #239ba9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8db620 0%, transparent 25%), linear-gradient(125deg, #48244a, #2f122d 55%, #0e050c)",
+    "textColor": "#f0eaf1",
+    "darkTextColor": "#f0eaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-бэкстейдж",
+    "name": "Бэкстейдж — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

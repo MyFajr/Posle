@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-велосипед",
+    "name": "Велосипед",
+    "mood": "Спортивные и энергичные: настроение «Велосипед»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#dbabcd",
+      "#d682b1",
+      "#55a527",
+      "#531841",
+      "#281522",
+      "#5c0f2b"
+    ],
+    "defaultBackground": "bg-custom-велосипед",
+    "defaultBlocks": "user-blocks-велосипед",
+    "roles": {
+      "en": "#1c340e",
+      "letter": "#162f46",
+      "ipa": "#1a2f0f",
+      "translation": "#0e2f23",
+      "term": "#4a1a66",
+      "definition": "#3f2c39",
+      "focus": "#5c0f2b",
+      "secondary": "#5c1416",
+      "soft": "#282a62",
+      "heading": "#531841",
+      "ink": "#281522"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        94
+      ],
+      "example": [
+        171,
+        54,
+        43
+      ],
+      "important": [
+        171,
+        116,
+        43
+      ],
+      "tip": [
+        165,
+        171,
+        43
+      ],
+      "warning": [
+        102,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        45
+      ],
+      "practice": [
+        43,
+        171,
+        108
+      ],
+      "success": [
+        43,
+        171,
+        170
+      ],
+      "info": [
+        43,
+        111,
+        171
+      ],
+      "note": [
+        43,
+        49,
+        171
+      ],
+      "quote": [
+        99,
+        43,
+        171
+      ],
+      "abstract": [
+        161,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfe8",
+      "example": "#f6e1df",
+      "important": "#f6ecdf",
+      "tip": "#f5f6df",
+      "warning": "#eaf6df",
+      "question": "#dff6e0",
+      "practice": "#dff6eb",
+      "success": "#dff6f6",
+      "info": "#dfebf6",
+      "note": "#dfe0f6",
+      "quote": "#e9dff6",
+      "abstract": "#f4dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090b",
+      "example": "#0e0a09",
+      "important": "#0e0c09",
+      "tip": "#0e0e09",
+      "warning": "#0c0e09",
+      "question": "#090e09",
+      "practice": "#090e0c",
+      "success": "#090e0e",
+      "info": "#090c0e",
+      "note": "#09090e",
+      "quote": "#0b090e",
+      "abstract": "#0e090e"
+    },
+    "calloutBorders": {
+      "rule": "#b53668",
+      "example": "#b54136",
+      "important": "#b57e36",
+      "tip": "#aeb536",
+      "warning": "#71b536",
+      "question": "#36b538",
+      "practice": "#36b576",
+      "success": "#36b5b3",
+      "info": "#3679b5",
+      "note": "#363cb5",
+      "quote": "#6d36b5",
+      "abstract": "#ab36b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-велосипед",
+    "name": "Велосипед — фон",
+    "label": "Велосипед — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(circle at 30% 15%, #b0eb8e 0%, transparent 40%), radial-gradient(circle at 75% 70%, #88bae7 0%, transparent 45%), linear-gradient(135deg, #dbabcd, #d15a8d)",
+    "dark": "radial-gradient(circle at 30% 15%, #b0eb8e 0%, transparent 40%), radial-gradient(circle at 75% 70%, #88bae7 0%, transparent 45%), linear-gradient(135deg, #dbabcd, #d15a8d)",
+    "textColor": "#281522",
+    "darkTextColor": "#281522",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-велосипед",
+    "name": "Велосипед — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

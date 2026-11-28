@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-клавиатура",
+    "name": "Клавиатура",
+    "mood": "Технологические и интерфейсные: настроение «Клавиатура»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "swatches": [
+      "#29281b",
+      "#0e0e08",
+      "#74c0dc",
+      "#eae8cd",
+      "#f1f0ea",
+      "#cee887"
+    ],
+    "defaultBackground": "bg-custom-клавиатура",
+    "defaultBlocks": "user-blocks-клавиатура",
+    "roles": {
+      "en": "#92c8dd",
+      "letter": "#d78ecf",
+      "ipa": "#b0d9e8",
+      "translation": "#ad9adf",
+      "term": "#e7b8a6",
+      "definition": "#c4c3ab",
+      "focus": "#cee887",
+      "secondary": "#b4e495",
+      "soft": "#deafc2",
+      "heading": "#eae8cd",
+      "ink": "#f1f0ea"
+    },
+    "callouts": {
+      "rule": [
+        186,
+        212,
+        104
+      ],
+      "example": [
+        134,
+        212,
+        104
+      ],
+      "important": [
+        104,
+        212,
+        126
+      ],
+      "tip": [
+        104,
+        212,
+        179
+      ],
+      "warning": [
+        104,
+        194,
+        212
+      ],
+      "question": [
+        104,
+        141,
+        212
+      ],
+      "practice": [
+        119,
+        104,
+        212
+      ],
+      "success": [
+        171,
+        104,
+        212
+      ],
+      "info": [
+        212,
+        104,
+        201
+      ],
+      "note": [
+        212,
+        104,
+        148
+      ],
+      "quote": [
+        212,
+        112,
+        104
+      ],
+      "abstract": [
+        212,
+        164,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3a421f",
+      "example": "#29421f",
+      "important": "#1f4226",
+      "tip": "#1f4237",
+      "warning": "#1f3c42",
+      "question": "#1f2b42",
+      "practice": "#241f42",
+      "success": "#351f42",
+      "info": "#421f3e",
+      "note": "#421f2d",
+      "quote": "#42221f",
+      "abstract": "#42321f"
+    },
+    "calloutTexts": {
+      "rule": "#0f1206",
+      "example": "#091206",
+      "important": "#061208",
+      "tip": "#06120e",
+      "warning": "#061012",
+      "question": "#060a12",
+      "practice": "#070612",
+      "success": "#0d0612",
+      "info": "#120611",
+      "note": "#12060b",
+      "quote": "#120706",
+      "abstract": "#120c06"
+    },
+    "calloutBorders": {
+      "rule": "#b0c95e",
+      "example": "#7cc95e",
+      "important": "#5ec974",
+      "tip": "#5ec9a8",
+      "warning": "#5eb7c9",
+      "question": "#5e83c9",
+      "practice": "#6d5ec9",
+      "success": "#a15ec9",
+      "info": "#c95ebe",
+      "note": "#c95e8a",
+      "quote": "#c9665e",
+      "abstract": "#c99a5e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-клавиатура",
+    "name": "Клавиатура — фон",
+    "label": "Клавиатура — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "linear-gradient(75deg, #29281b, #0e0e08 35%, #090a05 75%, #0e0e08)",
+    "dark": "linear-gradient(75deg, #29281b, #0e0e08 35%, #090a05 75%, #0e0e08)",
+    "textColor": "#f1f0ea",
+    "darkTextColor": "#f1f0ea",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-клавиатура",
+    "name": "Клавиатура — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

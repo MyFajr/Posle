@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-тяжёлая-атлетика",
+    "name": "Тяжёлая атлетика",
+    "mood": "Спортивные и энергичные: настроение «Тяжёлая атлетика»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#d5a5bf",
+      "#cf7d9f",
+      "#43a527",
+      "#471531",
+      "#281520",
+      "#4f0d1c"
+    ],
+    "defaultBackground": "bg-custom-тяжёлая-атлетика",
+    "defaultBlocks": "user-blocks-тяжёлая-атлетика",
+    "roles": {
+      "en": "#17340e",
+      "letter": "#162946",
+      "ipa": "#162f0f",
+      "translation": "#0e2f28",
+      "term": "#41134e",
+      "definition": "#36262f",
+      "focus": "#4f0d1c",
+      "secondary": "#4f1811",
+      "soft": "#292357",
+      "heading": "#471531",
+      "ink": "#281520"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        76
+      ],
+      "example": [
+        171,
+        72,
+        43
+      ],
+      "important": [
+        171,
+        134,
+        43
+      ],
+      "tip": [
+        147,
+        171,
+        43
+      ],
+      "warning": [
+        84,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        63
+      ],
+      "practice": [
+        43,
+        171,
+        126
+      ],
+      "success": [
+        43,
+        155,
+        171
+      ],
+      "info": [
+        43,
+        93,
+        171
+      ],
+      "note": [
+        55,
+        43,
+        171
+      ],
+      "quote": [
+        117,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        164
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfe5",
+      "example": "#f6e4df",
+      "important": "#f6efdf",
+      "tip": "#f2f6df",
+      "warning": "#e7f6df",
+      "question": "#dff6e3",
+      "practice": "#dff6ee",
+      "success": "#dff3f6",
+      "info": "#dfe8f6",
+      "note": "#e1dff6",
+      "quote": "#ecdff6",
+      "abstract": "#f6dff5"
+    },
+    "calloutTexts": {
+      "rule": "#0e090a",
+      "example": "#0e0a09",
+      "important": "#0e0d09",
+      "tip": "#0d0e09",
+      "warning": "#0b0e09",
+      "question": "#090e0a",
+      "practice": "#090e0c",
+      "success": "#090e0e",
+      "info": "#090b0e",
+      "note": "#0a090e",
+      "quote": "#0c090e",
+      "abstract": "#0e090e"
+    },
+    "calloutBorders": {
+      "rule": "#b53656",
+      "example": "#b55336",
+      "important": "#b59036",
+      "tip": "#9cb536",
+      "warning": "#5fb536",
+      "question": "#36b54a",
+      "practice": "#36b587",
+      "success": "#36a5b5",
+      "info": "#3667b5",
+      "note": "#4236b5",
+      "quote": "#7f36b5",
+      "abstract": "#b536ad"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-тяжёлая-атлетика",
+    "name": "Тяжёлая атлетика — фон",
+    "label": "Тяжёлая атлетика — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(circle at 60% 25%, #a3eb8e 0%, transparent 35%), linear-gradient(190deg, #cf7d9f, #d5a5bf 40%, #c95476)",
+    "dark": "radial-gradient(circle at 60% 25%, #a3eb8e 0%, transparent 35%), linear-gradient(190deg, #cf7d9f, #d5a5bf 40%, #c95476)",
+    "textColor": "#281520",
+    "darkTextColor": "#281520",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-тяжёлая-атлетика",
+    "name": "Тяжёлая атлетика — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

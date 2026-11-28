@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-спортивный-кубок",
+    "name": "Спортивный кубок",
+    "mood": "Спортивные и энергичные: настроение «Спортивный кубок»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "swatches": [
+      "#dfa1b2",
+      "#dc7685",
+      "#27a52e",
+      "#471523",
+      "#28151a",
+      "#4f110d"
+    ],
+    "defaultBackground": "bg-custom-спортивный-кубок",
+    "defaultBlocks": "user-blocks-спортивный-кубок",
+    "roles": {
+      "en": "#0b280c",
+      "letter": "#1d245d",
+      "ipa": "#0f2f10",
+      "translation": "#0e2e2f",
+      "term": "#41103f",
+      "definition": "#36262a",
+      "focus": "#4f110d",
+      "secondary": "#43230f",
+      "soft": "#311f4c",
+      "heading": "#471523",
+      "ink": "#28151a"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        46,
+        43
+      ],
+      "example": [
+        171,
+        108,
+        43
+      ],
+      "important": [
+        171,
+        170,
+        43
+      ],
+      "tip": [
+        111,
+        171,
+        43
+      ],
+      "warning": [
+        48,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        99
+      ],
+      "practice": [
+        43,
+        171,
+        162
+      ],
+      "success": [
+        43,
+        119,
+        171
+      ],
+      "info": [
+        43,
+        57,
+        171
+      ],
+      "note": [
+        91,
+        43,
+        171
+      ],
+      "quote": [
+        153,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        128
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6e0df",
+      "example": "#f6ebdf",
+      "important": "#f6f6df",
+      "tip": "#ebf6df",
+      "warning": "#e0f6df",
+      "question": "#dff6e9",
+      "practice": "#dff6f4",
+      "success": "#dfedf6",
+      "info": "#dfe2f6",
+      "note": "#e8dff6",
+      "quote": "#f3dff6",
+      "abstract": "#f6dfee"
+    },
+    "calloutTexts": {
+      "rule": "#0e0909",
+      "example": "#0e0c09",
+      "important": "#0e0e09",
+      "tip": "#0c0e09",
+      "warning": "#090e09",
+      "question": "#090e0b",
+      "practice": "#090e0e",
+      "success": "#090c0e",
+      "info": "#090a0e",
+      "note": "#0b090e",
+      "quote": "#0e090e",
+      "abstract": "#0e090d"
+    },
+    "calloutBorders": {
+      "rule": "#b53936",
+      "example": "#b57636",
+      "important": "#b5b336",
+      "tip": "#79b536",
+      "warning": "#3bb536",
+      "question": "#36b56e",
+      "practice": "#36b5ab",
+      "success": "#3681b5",
+      "info": "#3644b5",
+      "note": "#6536b5",
+      "quote": "#a236b5",
+      "abstract": "#b5368a"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-спортивный-кубок",
+    "name": "Спортивный кубок — фон",
+    "label": "Спортивный кубок — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(circle at 25% 30%, #8eeb94 0%, transparent 30%), radial-gradient(circle at 70% 60%, #8893e7 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8eeb94 0%, transparent 25%), linear-gradient(125deg, #dfa1b2, #dc7685 55%, #d94b4c)",
+    "dark": "radial-gradient(circle at 25% 30%, #8eeb94 0%, transparent 30%), radial-gradient(circle at 70% 60%, #8893e7 0%, transparent 35%), radial-gradient(circle at 90% 10%, #8eeb94 0%, transparent 25%), linear-gradient(125deg, #dfa1b2, #dc7685 55%, #d94b4c)",
+    "textColor": "#28151a",
+    "darkTextColor": "#28151a",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-спортивный-кубок",
+    "name": "Спортивный кубок — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

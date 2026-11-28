@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ароматерапия",
+    "name": "Ароматерапия",
+    "mood": "Wellness и спа: настроение «Ароматерапия»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Wellness и спа",
+    "source": "user",
+    "swatches": [
+      "#dee2c9",
+      "#c9d8a4",
+      "#2766a5",
+      "#495318",
+      "#252815",
+      "#365c0f"
+    ],
+    "defaultBackground": "bg-custom-ароматерапия",
+    "defaultBlocks": "user-blocks-ароматерапия",
+    "roles": {
+      "en": "#245789",
+      "letter": "#74255a",
+      "ipa": "#285480",
+      "translation": "#4c2277",
+      "term": "#72471d",
+      "definition": "#565a3f",
+      "focus": "#365c0f",
+      "secondary": "#205c14",
+      "soft": "#8d3a48",
+      "heading": "#495318",
+      "ink": "#252815"
+    },
+    "callouts": {
+      "rule": [
+        112,
+        171,
+        43
+      ],
+      "example": [
+        50,
+        171,
+        43
+      ],
+      "important": [
+        43,
+        171,
+        98
+      ],
+      "tip": [
+        43,
+        171,
+        160
+      ],
+      "warning": [
+        43,
+        120,
+        171
+      ],
+      "question": [
+        43,
+        58,
+        171
+      ],
+      "practice": [
+        90,
+        43,
+        171
+      ],
+      "success": [
+        152,
+        43,
+        171
+      ],
+      "info": [
+        171,
+        43,
+        129
+      ],
+      "note": [
+        171,
+        43,
+        67
+      ],
+      "quote": [
+        171,
+        81,
+        43
+      ],
+      "abstract": [
+        171,
+        143,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#ebf6df",
+      "example": "#e0f6df",
+      "important": "#dff6e9",
+      "tip": "#dff6f4",
+      "warning": "#dfedf6",
+      "question": "#dfe2f6",
+      "practice": "#e7dff6",
+      "success": "#f3dff6",
+      "info": "#f6dfee",
+      "note": "#f6dfe3",
+      "quote": "#f6e6df",
+      "abstract": "#f6f1df"
+    },
+    "calloutTexts": {
+      "rule": "#0c0e09",
+      "example": "#090e09",
+      "important": "#090e0b",
+      "tip": "#090e0e",
+      "warning": "#090c0e",
+      "question": "#090a0e",
+      "practice": "#0b090e",
+      "success": "#0e090e",
+      "info": "#0e090d",
+      "note": "#0e090a",
+      "quote": "#0e0b09",
+      "abstract": "#0e0d09"
+    },
+    "calloutBorders": {
+      "rule": "#7ab536",
+      "example": "#3db536",
+      "important": "#36b56c",
+      "tip": "#36b5aa",
+      "warning": "#3682b5",
+      "question": "#3645b5",
+      "practice": "#6436b5",
+      "success": "#a136b5",
+      "info": "#b5368b",
+      "note": "#b5364e",
+      "quote": "#b55c36",
+      "abstract": "#b59936"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ароматерапия",
+    "name": "Ароматерапия — фон",
+    "label": "Ароматерапия — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(circle at 15% 20%, #8ebdeb 0%, transparent 55%), linear-gradient(150deg, #dee2c9, #c9d8a4 55%, #add07f)",
+    "dark": "radial-gradient(circle at 15% 20%, #8ebdeb 0%, transparent 55%), linear-gradient(150deg, #dee2c9, #c9d8a4 55%, #add07f)",
+    "textColor": "#252815",
+    "darkTextColor": "#252815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ароматерапия",
+    "name": "Ароматерапия — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
