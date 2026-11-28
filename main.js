@@ -4212,6 +4212,7 @@ class DesignStudioModal extends Modal {
     const count = view.getUint16(eocd + 10, true);
     const directoryOffset = view.getUint32(eocd + 16, true);
     const entries = [];
+    const budget = options.budget || { totalBytes: 0, files: 0 };
     let offset = directoryOffset;
     for (let n = 0; n < count; n++) {
       if (offset + 46 > bytes.length || view.getUint32(offset, true) !== 0x02014b50) throw new Error('Повреждён центральный каталог ZIP.');
@@ -4242,6 +4243,10 @@ class DesignStudioModal extends Modal {
       } else continue;
       if (uncompressedSize && data.length !== uncompressedSize) throw new Error('Размер файла после распаковки не совпал: ' + name);
       if (data.length > 20 * 1024 * 1024) throw new Error('ZIP-файл слишком большой (лимит 20 МБ на распакованный файл).');
+      budget.totalBytes += data.length;
+      budget.files++;
+      if (budget.totalBytes > 50 * 1024 * 1024) throw new Error('Суммарный размер распакованных данных превышает лимит 50 МБ.');
+      if (budget.files > 5000) throw new Error('В ZIP слишком много файлов (лимит 5000).');
       const lower = name.toLowerCase();
       if (lower.endsWith('.json')) entries.push({ name, text: new TextDecoder().decode(data), category: options.category || null });
       else if (lower.endsWith('.zip')) {
@@ -4249,7 +4254,7 @@ class DesignStudioModal extends Modal {
         if (depth >= 3) throw new Error('Слишком глубокая вложенность ZIP (максимум 3 уровня).');
         const base = name.split('/').pop();
         const category = base.toLowerCase().endsWith('.zip') ? base.slice(0, -4).trim() : base;
-        const nested = await this.readPaletteZipEntries(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), { depth: depth + 1, category: category || options.category || null });
+        const nested = await this.readPaletteZipEntries(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), { depth: depth + 1, category: category || options.category || null, budget });
         entries.push(...nested);
       }
     }
