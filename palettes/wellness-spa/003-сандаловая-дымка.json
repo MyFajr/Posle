@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-003-сандаловая-дымка",
+    "name": "сандаловая дымка",
+    "category": "Wellness и спа",
+    "source": "user",
+    "mood": "Спокойствие, восстановление и природные материалы",
+    "description": "ESDS v5 · природный минеральный градиент, спокойная глубина, контрастные семантические роли и мягко оформленные учебные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#35281D",
+      "#474424",
+      "#506732",
+      "#9BE87D",
+      "#7ECACE",
+      "#6C3A78"
+    ],
+    "defaultBackground": "bg-custom-003-сандаловая-дымка",
+    "defaultBlocks": "user-blocks-003-сандаловая-дымка",
+    "roles": {
+      "en": "#9BE87D",
+      "letter": "#E6D7B5",
+      "ipa": "#7ECACE",
+      "translation": "#E6DCC9",
+      "term": "#9BE87D",
+      "definition": "#7ECACE",
+      "focus": "#54D47A",
+      "secondary": "#7ECACE",
+      "soft": "#6C3A78",
+      "heading": "#E6D7B5",
+      "ink": "#F4F1E7"
+    },
+    "callouts": {
+      "rule": [
+        216,
+        138,
+        70
+      ],
+      "example": [
+        216,
+        213,
+        70
+      ],
+      "important": [
+        143,
+        216,
+        70
+      ],
+      "tip": [
+        70,
+        216,
+        72
+      ],
+      "warning": [
+        70,
+        216,
+        148
+      ],
+      "question": [
+        70,
+        208,
+        216
+      ],
+      "practice": [
+        70,
+        133,
+        216
+      ],
+      "success": [
+        82,
+        70,
+        216
+      ],
+      "info": [
+        157,
+        70,
+        216
+      ],
+      "note": [
+        216,
+        70,
+        199
+      ],
+      "quote": [
+        216,
+        70,
+        123
+      ],
+      "abstract": [
+        216,
+        92,
+        70
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3A2818",
+      "example": "#3A3918",
+      "important": "#293A18",
+      "tip": "#183A18",
+      "warning": "#183A2A",
+      "question": "#18383A",
+      "practice": "#18273A",
+      "success": "#1B183A",
+      "info": "#2C183A",
+      "note": "#3A1836",
+      "quote": "#3A1824",
+      "abstract": "#3A1D18"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#D88A46",
+      "example": "#D8D546",
+      "important": "#8FD846",
+      "tip": "#46D848",
+      "warning": "#46D894",
+      "question": "#46D0D8",
+      "practice": "#4685D8",
+      "success": "#5246D8",
+      "info": "#9D46D8",
+      "note": "#D846C7",
+      "quote": "#D8467B",
+      "abstract": "#D85C46"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-003-сандаловая-дымка",
+    "name": "сандаловая дымка — фон",
+    "label": "сандаловая дымка — фон",
+    "group": "Wellness и спа",
+    "light": "radial-gradient(circle at 75% 15%, #506732 0%, transparent 45%), linear-gradient(145deg, #35281D, #474424, #506732)",
+    "dark": "radial-gradient(circle at 75% 15%, #506732 0%, transparent 45%), linear-gradient(145deg, #35281D, #474424, #506732)",
+    "textColor": "#F4F1E7",
+    "darkTextColor": "#F4F1E7",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-003-сандаловая-дымка",
+    "name": "сандаловая дымка — учебные блоки",
+    "description": "Натуральные контрастные поверхности с мягкими рамками.",
+    "category": "Wellness и спа",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
