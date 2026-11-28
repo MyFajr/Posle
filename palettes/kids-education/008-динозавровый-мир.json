@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "kids-education-----------------",
+    "name": "Динозавровый мир",
+    "category": "Детские и образовательные",
+    "source": "user",
+    "mood": "Динозавры, джунгли и яркая доисторическая зелень",
+    "description": "Авторская детская и образовательная палитра «Динозавровый мир». Динозавры, джунгли и яркая доисторическая зелень. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#EDFFD9",
+      "#D8F7B9",
+      "#D8FFE9",
+      "#E2FFF8",
+      "#B8E878"
+    ],
+    "defaultBackground": "bg-custom-kids-----------------",
+    "defaultBlocks": "user-blocks-kids-----------------",
+    "roles": {
+      "en": "#EDFFD9",
+      "letter": "#EDFFD9",
+      "ipa": "#D8F7B9",
+      "translation": "#D8FFE9",
+      "term": "#E2FFF8",
+      "definition": "#DFF7D0",
+      "focus": "#F4FFE8",
+      "secondary": "#E8FFF2",
+      "soft": "#D4F1D8",
+      "heading": "#E7F9E7",
+      "ink": "#F7FFF8"
+    },
+    "callouts": {
+      "rule": [
+        164,
+        219,
+        114
+      ],
+      "example": [
+        175,
+        230,
+        125
+      ],
+      "important": [
+        186,
+        241,
+        136
+      ],
+      "tip": [
+        197,
+        252,
+        106
+      ],
+      "warning": [
+        167,
+        222,
+        117
+      ],
+      "question": [
+        178,
+        233,
+        128
+      ],
+      "practice": [
+        189,
+        244,
+        139
+      ],
+      "success": [
+        200,
+        214,
+        109
+      ],
+      "info": [
+        170,
+        225,
+        120
+      ],
+      "note": [
+        181,
+        236,
+        131
+      ],
+      "quote": [
+        192,
+        247,
+        101
+      ],
+      "abstract": [
+        203,
+        217,
+        112
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        30,
+        39,
+        21
+      ],
+      "example": [
+        32,
+        41,
+        23
+      ],
+      "important": [
+        33,
+        43,
+        24
+      ],
+      "tip": [
+        35,
+        45,
+        19
+      ],
+      "warning": [
+        30,
+        40,
+        21
+      ],
+      "question": [
+        32,
+        42,
+        23
+      ],
+      "practice": [
+        34,
+        44,
+        25
+      ],
+      "success": [
+        36,
+        39,
+        20
+      ],
+      "info": [
+        31,
+        41,
+        22
+      ],
+      "note": [
+        33,
+        42,
+        24
+      ],
+      "quote": [
+        35,
+        44,
+        18
+      ],
+      "abstract": [
+        37,
+        39,
+        20
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        164,
+        219,
+        114
+      ],
+      "example": [
+        175,
+        230,
+        125
+      ],
+      "important": [
+        186,
+        241,
+        136
+      ],
+      "tip": [
+        197,
+        252,
+        106
+      ],
+      "warning": [
+        167,
+        222,
+        117
+      ],
+      "question": [
+        178,
+        233,
+        128
+      ],
+      "practice": [
+        189,
+        244,
+        139
+      ],
+      "success": [
+        200,
+        214,
+        109
+      ],
+      "info": [
+        170,
+        225,
+        120
+      ],
+      "note": [
+        181,
+        236,
+        131
+      ],
+      "quote": [
+        192,
+        247,
+        101
+      ],
+      "abstract": [
+        203,
+        217,
+        112
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-kids-----------------",
+    "name": "Динозавровый мир — фон",
+    "label": "Динозавровый мир — фон",
+    "group": "Детские и образовательные",
+    "light": "radial-gradient(circle at 18% 80%, #426B27 0%, transparent 44%), linear-gradient(135deg, #10200D, #2D431B 58%, #14270E)",
+    "dark": "radial-gradient(circle at 18% 80%, #426B27 0%, transparent 44%), linear-gradient(135deg, #10200D, #2D431B 58%, #14270E)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-kids-----------------",
+    "name": "Динозавровый мир — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Динозавровый мир",
+    "category": "Детские и образовательные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
