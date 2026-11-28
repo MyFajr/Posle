@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------",
+    "name": "Ночной перевал",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Темный хвойный перевал, глубокий синий и точечный свет",
+    "description": "Авторская палитра путешествий «Ночной перевал». Темный хвойный перевал, глубокий синий и точечный свет. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E2F3FF",
+      "#CDE8FF",
+      "#D1FFE9",
+      "#E0FFF5",
+      "#83D5FF"
+    ],
+    "defaultBackground": "bg-custom-travel---------------",
+    "defaultBlocks": "user-blocks-travel---------------",
+    "roles": {
+      "en": "#E2F3FF",
+      "letter": "#E2F3FF",
+      "ipa": "#CDE8FF",
+      "translation": "#D1FFE9",
+      "term": "#E0FFF5",
+      "definition": "#D8F3FF",
+      "focus": "#ECFAFF",
+      "secondary": "#E8FFF2",
+      "soft": "#D2EEFF",
+      "heading": "#E4F8FF",
+      "ink": "#F5FCFF"
+    },
+    "callouts": {
+      "rule": [
+        111,
+        200,
+        249
+      ],
+      "example": [
+        122,
+        211,
+        255
+      ],
+      "important": [
+        133,
+        222,
+        255
+      ],
+      "tip": [
+        144,
+        233,
+        241
+      ],
+      "warning": [
+        114,
+        203,
+        252
+      ],
+      "question": [
+        125,
+        214,
+        255
+      ],
+      "practice": [
+        136,
+        225,
+        255
+      ],
+      "success": [
+        147,
+        195,
+        244
+      ],
+      "info": [
+        117,
+        206,
+        255
+      ],
+      "note": [
+        128,
+        217,
+        255
+      ],
+      "quote": [
+        139,
+        228,
+        236
+      ],
+      "abstract": [
+        150,
+        198,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        20,
+        36,
+        45
+      ],
+      "example": [
+        22,
+        38,
+        46
+      ],
+      "important": [
+        24,
+        40,
+        46
+      ],
+      "tip": [
+        26,
+        42,
+        43
+      ],
+      "warning": [
+        21,
+        37,
+        45
+      ],
+      "question": [
+        23,
+        39,
+        46
+      ],
+      "practice": [
+        24,
+        41,
+        46
+      ],
+      "success": [
+        26,
+        35,
+        44
+      ],
+      "info": [
+        21,
+        37,
+        46
+      ],
+      "note": [
+        23,
+        39,
+        46
+      ],
+      "quote": [
+        25,
+        41,
+        42
+      ],
+      "abstract": [
+        27,
+        36,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        111,
+        200,
+        249
+      ],
+      "example": [
+        122,
+        211,
+        255
+      ],
+      "important": [
+        133,
+        222,
+        255
+      ],
+      "tip": [
+        144,
+        233,
+        241
+      ],
+      "warning": [
+        114,
+        203,
+        252
+      ],
+      "question": [
+        125,
+        214,
+        255
+      ],
+      "practice": [
+        136,
+        225,
+        255
+      ],
+      "success": [
+        147,
+        195,
+        244
+      ],
+      "info": [
+        117,
+        206,
+        255
+      ],
+      "note": [
+        128,
+        217,
+        255
+      ],
+      "quote": [
+        139,
+        228,
+        236
+      ],
+      "abstract": [
+        150,
+        198,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------",
+    "name": "Ночной перевал — фон",
+    "label": "Ночной перевал — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 18% 15%, #284A5D 0%, transparent 44%), linear-gradient(135deg, #07111C, #172B3B 58%, #091522)",
+    "dark": "radial-gradient(circle at 18% 15%, #284A5D 0%, transparent 44%), linear-gradient(135deg, #07111C, #172B3B 58%, #091522)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------",
+    "name": "Ночной перевал — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Ночной перевал",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
