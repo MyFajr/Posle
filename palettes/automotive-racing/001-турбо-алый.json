@@ -339,6 +339,18 @@
         "width": 2.2,
         "radius": 16
       }
+    },
+    "background": {
+      "id": "bg-custom-turbo-ale",
+      "name": "Турбо-алый — фон",
+      "label": "Турбо-алый — фон",
+      "group": "Автомобильные и гоночные",
+      "category": "Автомобильные и гоночные",
+      "light": "radial-gradient(ellipse at 82% 18%, #A72832 0%, transparent 58%), linear-gradient(120deg, #180B10 0%, #43151D 52%, #170A11 100%)",
+      "dark": "radial-gradient(ellipse at 82% 18%, #A72832 0%, transparent 58%), linear-gradient(120deg, #180B10 0%, #43151D 52%, #170A11 100%)",
+      "textColor": "#FFF3EB",
+      "darkTextColor": "#FFF3EB",
+      "source": "user"
     }
   },
   "background": {
