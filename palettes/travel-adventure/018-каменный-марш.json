@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure--------------",
+    "name": "Каменный марш",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Серые скалы, минимализм и прохладный горный воздух",
+    "description": "Авторская палитра путешествий «Каменный марш». Серые скалы, минимализм и прохладный горный воздух. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F1F6FA",
+      "#DCE8F2",
+      "#D9F9ED",
+      "#F2E0EA",
+      "#BACDE0"
+    ],
+    "defaultBackground": "bg-custom-travel--------------",
+    "defaultBlocks": "user-blocks-travel--------------",
+    "roles": {
+      "en": "#F1F6FA",
+      "letter": "#F1F6FA",
+      "ipa": "#DCE8F2",
+      "translation": "#D9F9ED",
+      "term": "#F2E0EA",
+      "definition": "#E3EEF7",
+      "focus": "#F3F8FC",
+      "secondary": "#F4EAD8",
+      "soft": "#DDEAF6",
+      "heading": "#EAF5FF",
+      "ink": "#F7FBFF"
+    },
+    "callouts": {
+      "rule": [
+        166,
+        192,
+        218
+      ],
+      "example": [
+        177,
+        203,
+        229
+      ],
+      "important": [
+        188,
+        214,
+        240
+      ],
+      "tip": [
+        199,
+        225,
+        210
+      ],
+      "warning": [
+        169,
+        195,
+        221
+      ],
+      "question": [
+        180,
+        206,
+        232
+      ],
+      "practice": [
+        191,
+        217,
+        243
+      ],
+      "success": [
+        202,
+        187,
+        213
+      ],
+      "info": [
+        172,
+        198,
+        224
+      ],
+      "note": [
+        183,
+        209,
+        235
+      ],
+      "quote": [
+        194,
+        220,
+        205
+      ],
+      "abstract": [
+        205,
+        190,
+        216
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        30,
+        35,
+        39
+      ],
+      "example": [
+        32,
+        37,
+        41
+      ],
+      "important": [
+        34,
+        39,
+        43
+      ],
+      "tip": [
+        36,
+        41,
+        38
+      ],
+      "warning": [
+        30,
+        35,
+        40
+      ],
+      "question": [
+        32,
+        37,
+        42
+      ],
+      "practice": [
+        34,
+        39,
+        44
+      ],
+      "success": [
+        36,
+        34,
+        38
+      ],
+      "info": [
+        31,
+        36,
+        40
+      ],
+      "note": [
+        33,
+        38,
+        42
+      ],
+      "quote": [
+        35,
+        40,
+        37
+      ],
+      "abstract": [
+        37,
+        34,
+        39
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        166,
+        192,
+        218
+      ],
+      "example": [
+        177,
+        203,
+        229
+      ],
+      "important": [
+        188,
+        214,
+        240
+      ],
+      "tip": [
+        199,
+        225,
+        210
+      ],
+      "warning": [
+        169,
+        195,
+        221
+      ],
+      "question": [
+        180,
+        206,
+        232
+      ],
+      "practice": [
+        191,
+        217,
+        243
+      ],
+      "success": [
+        202,
+        187,
+        213
+      ],
+      "info": [
+        172,
+        198,
+        224
+      ],
+      "note": [
+        183,
+        209,
+        235
+      ],
+      "quote": [
+        194,
+        220,
+        205
+      ],
+      "abstract": [
+        205,
+        190,
+        216
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel--------------",
+    "name": "Каменный марш — фон",
+    "label": "Каменный марш — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 20% 20%, #48545E 0%, transparent 42%), linear-gradient(135deg, #14191E, #2C333A 58%, #1A2026)",
+    "dark": "radial-gradient(circle at 20% 20%, #48545E 0%, transparent 42%), linear-gradient(135deg, #14191E, #2C333A 58%, #1A2026)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel--------------",
+    "name": "Каменный марш — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Каменный марш",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
