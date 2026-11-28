@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-007-бархатная-слива",
+    "name": "бархатная слива",
+    "category": "Мода и косметика",
+    "source": "user",
+    "mood": "Высокая мода, пигменты и премиальные поверхности",
+    "description": "ESDS v5 · роскошный фактурный градиент, глубокие модные оттенки, контрастные семантические роли и оформленные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#1F0E25",
+      "#511A45",
+      "#562533",
+      "#EF6C6C",
+      "#B2DA62",
+      "#2D7E86"
+    ],
+    "defaultBackground": "bg-custom-007-бархатная-слива",
+    "defaultBlocks": "user-blocks-007-бархатная-слива",
+    "roles": {
+      "en": "#EF6C6C",
+      "letter": "#F0D8E5",
+      "ipa": "#B2DA62",
+      "translation": "#F3DDE6",
+      "term": "#EF6C6C",
+      "definition": "#B2DA62",
+      "focus": "#D49F54",
+      "secondary": "#B2DA62",
+      "soft": "#2D7E86",
+      "heading": "#F0D8E5",
+      "ink": "#F9EFF3"
+    },
+    "callouts": {
+      "rule": [
+        179,
+        70,
+        216
+      ],
+      "example": [
+        216,
+        70,
+        177
+      ],
+      "important": [
+        216,
+        70,
+        101
+      ],
+      "tip": [
+        216,
+        114,
+        70
+      ],
+      "warning": [
+        216,
+        189,
+        70
+      ],
+      "question": [
+        167,
+        216,
+        70
+      ],
+      "practice": [
+        92,
+        216,
+        70
+      ],
+      "success": [
+        70,
+        216,
+        123
+      ],
+      "info": [
+        70,
+        216,
+        199
+      ],
+      "note": [
+        70,
+        157,
+        216
+      ],
+      "quote": [
+        70,
+        82,
+        216
+      ],
+      "abstract": [
+        133,
+        70,
+        216
+      ]
+    },
+    "calloutFills": {
+      "rule": "#31183A",
+      "example": "#3A1831",
+      "important": "#3A181F",
+      "tip": "#3A2218",
+      "warning": "#3A3418",
+      "question": "#2F3A18",
+      "practice": "#1D3A18",
+      "success": "#183A24",
+      "info": "#183A36",
+      "note": "#182C3A",
+      "quote": "#181B3A",
+      "abstract": "#27183A"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#B346D8",
+      "example": "#D846B1",
+      "important": "#D84665",
+      "tip": "#D87246",
+      "warning": "#D8BD46",
+      "question": "#A7D846",
+      "practice": "#5CD846",
+      "success": "#46D87B",
+      "info": "#46D8C7",
+      "note": "#469DD8",
+      "quote": "#4652D8",
+      "abstract": "#8546D8"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-007-бархатная-слива",
+    "name": "бархатная слива — фон",
+    "label": "бархатная слива — фон",
+    "group": "Мода и косметика",
+    "light": "radial-gradient(ellipse at 18% 22%, #562533 0%, transparent 55%), linear-gradient(135deg, #1F0E25, #511A45 52%, #562533)",
+    "dark": "radial-gradient(ellipse at 18% 22%, #562533 0%, transparent 55%), linear-gradient(135deg, #1F0E25, #511A45 52%, #562533)",
+    "textColor": "#F9EFF3",
+    "darkTextColor": "#F9EFF3",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-007-бархатная-слива",
+    "name": "бархатная слива — учебные блоки",
+    "description": "Премиальные контрастные поверхности с выразительными рамками.",
+    "category": "Мода и косметика",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
