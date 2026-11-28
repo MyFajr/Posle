@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface------------------",
+    "name": "Плазменный каскад",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Магента-плазма, горячие световые выбросы и темный реактор",
+    "description": "Авторская технологическая палитра «Плазменный каскад». Магента-плазма, горячие световые выбросы и темный реактор. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#FFE0FA",
+      "#F8CFFF",
+      "#D9D4FF",
+      "#FFD8F4",
+      "#F18BFF"
+    ],
+    "defaultBackground": "bg-custom-tech------------------",
+    "defaultBlocks": "user-blocks-tech------------------",
+    "roles": {
+      "en": "#FFE0FA",
+      "letter": "#FFE0FA",
+      "ipa": "#F8CFFF",
+      "translation": "#D9D4FF",
+      "term": "#FFD8F4",
+      "definition": "#F1DFFF",
+      "focus": "#F8EEFF",
+      "secondary": "#FFE4F8",
+      "soft": "#E3D8FF",
+      "heading": "#F7E5FF",
+      "ink": "#FFF0FC"
+    },
+    "callouts": {
+      "rule": [
+        221,
+        126,
+        249
+      ],
+      "example": [
+        232,
+        137,
+        255
+      ],
+      "important": [
+        243,
+        148,
+        255
+      ],
+      "tip": [
+        254,
+        159,
+        241
+      ],
+      "warning": [
+        224,
+        129,
+        252
+      ],
+      "question": [
+        235,
+        140,
+        255
+      ],
+      "practice": [
+        246,
+        151,
+        255
+      ],
+      "success": [
+        255,
+        121,
+        244
+      ],
+      "info": [
+        227,
+        132,
+        255
+      ],
+      "note": [
+        238,
+        143,
+        255
+      ],
+      "quote": [
+        249,
+        154,
+        236
+      ],
+      "abstract": [
+        255,
+        124,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        40,
+        23,
+        45
+      ],
+      "example": [
+        42,
+        25,
+        46
+      ],
+      "important": [
+        44,
+        27,
+        46
+      ],
+      "tip": [
+        46,
+        29,
+        43
+      ],
+      "warning": [
+        40,
+        23,
+        45
+      ],
+      "question": [
+        42,
+        25,
+        46
+      ],
+      "practice": [
+        44,
+        27,
+        46
+      ],
+      "success": [
+        46,
+        22,
+        44
+      ],
+      "info": [
+        41,
+        24,
+        46
+      ],
+      "note": [
+        43,
+        26,
+        46
+      ],
+      "quote": [
+        45,
+        28,
+        42
+      ],
+      "abstract": [
+        46,
+        22,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        221,
+        126,
+        249
+      ],
+      "example": [
+        232,
+        137,
+        255
+      ],
+      "important": [
+        243,
+        148,
+        255
+      ],
+      "tip": [
+        254,
+        159,
+        241
+      ],
+      "warning": [
+        224,
+        129,
+        252
+      ],
+      "question": [
+        235,
+        140,
+        255
+      ],
+      "practice": [
+        246,
+        151,
+        255
+      ],
+      "success": [
+        255,
+        121,
+        244
+      ],
+      "info": [
+        227,
+        132,
+        255
+      ],
+      "note": [
+        238,
+        143,
+        255
+      ],
+      "quote": [
+        249,
+        154,
+        236
+      ],
+      "abstract": [
+        255,
+        124,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech------------------",
+    "name": "Плазменный каскад — фон",
+    "label": "Плазменный каскад — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 30% 25%, #592454 0%, transparent 42%), linear-gradient(135deg, #130817, #2C1533 56%, #160A1B)",
+    "dark": "radial-gradient(circle at 30% 25%, #592454 0%, transparent 42%), linear-gradient(135deg, #130817, #2C1533 56%, #160A1B)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech------------------",
+    "name": "Плазменный каскад — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Плазменный каскад",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
