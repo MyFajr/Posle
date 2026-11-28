@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "music-nightlife-------------",
+    "name": "Ледяной ритм",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "mood": "Холодный электронный ритм, ледяной синий и прозрачные волны",
+    "description": "Авторская музыкальная палитра «Ледяной ритм». Холодный электронный ритм, ледяной синий и прозрачные волны. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E2EEFF",
+      "#D0E4FF",
+      "#D8FFF0",
+      "#E2FFF8",
+      "#93BFFF"
+    ],
+    "defaultBackground": "bg-custom-music-------------",
+    "defaultBlocks": "user-blocks-music-------------",
+    "roles": {
+      "en": "#E2EEFF",
+      "letter": "#E2EEFF",
+      "ipa": "#D0E4FF",
+      "translation": "#D8FFF0",
+      "term": "#E2FFF8",
+      "definition": "#DCEAFF",
+      "focus": "#EDF4FF",
+      "secondary": "#E8FFF2",
+      "soft": "#D4E5FF",
+      "heading": "#E6EEFF",
+      "ink": "#F5F9FF"
+    },
+    "callouts": {
+      "rule": [
+        127,
+        178,
+        249
+      ],
+      "example": [
+        138,
+        189,
+        255
+      ],
+      "important": [
+        149,
+        200,
+        255
+      ],
+      "tip": [
+        160,
+        211,
+        241
+      ],
+      "warning": [
+        130,
+        181,
+        252
+      ],
+      "question": [
+        141,
+        192,
+        255
+      ],
+      "practice": [
+        152,
+        203,
+        255
+      ],
+      "success": [
+        163,
+        173,
+        244
+      ],
+      "info": [
+        133,
+        184,
+        255
+      ],
+      "note": [
+        144,
+        195,
+        255
+      ],
+      "quote": [
+        155,
+        206,
+        236
+      ],
+      "abstract": [
+        166,
+        176,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        23,
+        32,
+        45
+      ],
+      "example": [
+        25,
+        34,
+        46
+      ],
+      "important": [
+        27,
+        36,
+        46
+      ],
+      "tip": [
+        29,
+        38,
+        43
+      ],
+      "warning": [
+        23,
+        33,
+        45
+      ],
+      "question": [
+        25,
+        35,
+        46
+      ],
+      "practice": [
+        27,
+        37,
+        46
+      ],
+      "success": [
+        29,
+        31,
+        44
+      ],
+      "info": [
+        24,
+        33,
+        46
+      ],
+      "note": [
+        26,
+        35,
+        46
+      ],
+      "quote": [
+        28,
+        37,
+        42
+      ],
+      "abstract": [
+        30,
+        32,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        127,
+        178,
+        249
+      ],
+      "example": [
+        138,
+        189,
+        255
+      ],
+      "important": [
+        149,
+        200,
+        255
+      ],
+      "tip": [
+        160,
+        211,
+        241
+      ],
+      "warning": [
+        130,
+        181,
+        252
+      ],
+      "question": [
+        141,
+        192,
+        255
+      ],
+      "practice": [
+        152,
+        203,
+        255
+      ],
+      "success": [
+        163,
+        173,
+        244
+      ],
+      "info": [
+        133,
+        184,
+        255
+      ],
+      "note": [
+        144,
+        195,
+        255
+      ],
+      "quote": [
+        155,
+        206,
+        236
+      ],
+      "abstract": [
+        166,
+        176,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-music-------------",
+    "name": "Ледяной ритм — фон",
+    "label": "Ледяной ритм — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 80% 18%, #1C4E8B 0%, transparent 44%), linear-gradient(135deg, #080E20, #142A4B 58%, #0A1528)",
+    "dark": "radial-gradient(circle at 80% 18%, #1C4E8B 0%, transparent 44%), linear-gradient(135deg, #080E20, #142A4B 58%, #0A1528)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-music-------------",
+    "name": "Ледяной ритм — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Ледяной ритм",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
