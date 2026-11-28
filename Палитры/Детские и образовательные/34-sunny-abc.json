@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-34-sunny-abc",
     "name": "Sunny ABC — Солнечный азбука",
-    "mood": "Детские и образовательные: Солнечный азбука. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Солнечный азбука. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Sunny ABC — Солнечный азбука — фон",
     "label": "Sunny ABC — Солнечный азбука — фон",
     "group": "Детские и образовательные",
-    "light": "radial-gradient(ellipse at 50% 50%, #461621 0%, #2D0B1C 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #461621 0%, #2D0B1C 55%, #05060A 100%)",
+    "light": "linear-gradient(84deg, #2D0B1C 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #921C8E 0%, transparent 60%)",
+    "dark": "linear-gradient(84deg, #2D0B1C 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #921C8E 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

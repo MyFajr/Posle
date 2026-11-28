@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-35-rainbow-abc",
     "name": "Rainbow ABC — Радужный азбука",
-    "mood": "Детские и образовательные: Радужный азбука. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Радужный азбука. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rainbow ABC — Радужный азбука — фон",
     "label": "Rainbow ABC — Радужный азбука — фон",
     "group": "Детские и образовательные",
-    "light": "repeating-linear-gradient(107deg, #2D0B16 0px, #2D0B16 26px, #461619 26px, #461619 52px), linear-gradient(62deg, #921C7A 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(107deg, #2D0B16 0px, #2D0B16 26px, #461619 26px, #461619 52px), linear-gradient(62deg, #921C7A 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #461619 0%, #2D0B16 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #461619 0%, #2D0B16 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

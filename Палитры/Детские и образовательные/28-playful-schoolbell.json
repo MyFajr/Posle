@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-28-playful-schoolbell",
     "name": "Playful Schoolbell — Игривый звонок",
-    "mood": "Детские и образовательные: Игривый звонок. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Игривый звонок. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Playful Schoolbell — Игривый звонок — фон",
     "label": "Playful Schoolbell — Игривый звонок — фон",
     "group": "Детские и образовательные",
-    "light": "conic-gradient(from 351deg at 70% 70%, #1C0B2D 0%, #3B1646 25%, #201C92 50%, #3B1646 75%, #1C0B2D 100%)",
-    "dark": "conic-gradient(from 351deg at 70% 70%, #1C0B2D 0%, #3B1646 25%, #201C92 50%, #3B1646 75%, #1C0B2D 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #201C92 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #261B5F 0%, transparent 45%), linear-gradient(261deg, #3B1646 0%, #1C0B2D 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #201C92 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #261B5F 0%, transparent 45%), linear-gradient(261deg, #3B1646 0%, #1C0B2D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

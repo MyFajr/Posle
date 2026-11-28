@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-20-rainbow-playground",
     "name": "Rainbow Playground — Радужный площадка",
-    "mood": "Детские и образовательные: Радужный площадка. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Радужный площадка. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rainbow Playground — Радужный площадка — фон",
     "label": "Rainbow Playground — Радужный площадка — фон",
     "group": "Детские и образовательные",
-    "light": "radial-gradient(ellipse at 50% 50%, #163146 0%, #0B272D 55%, #05060A 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #163146 0%, #0B272D 55%, #05060A 100%)",
+    "light": "linear-gradient(122deg, #0B272D 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #1C926E 0%, transparent 60%)",
+    "dark": "linear-gradient(122deg, #0B272D 0%, #04050a 100%), radial-gradient(ellipse at 50% 45%, #1C926E 0%, transparent 60%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

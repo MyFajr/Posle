@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-27-cheerful-schoolbell",
     "name": "Cheerful Schoolbell — Весёлый звонок",
-    "mood": "Детские и образовательные: Весёлый звонок. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Весёлый звонок. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Cheerful Schoolbell — Весёлый звонок — фон",
     "label": "Cheerful Schoolbell — Весёлый звонок — фон",
     "group": "Детские и образовательные",
-    "light": "linear-gradient(0deg, #331646 0%, #331646 55%, #160B2D 55%, #160B2D 100%), radial-gradient(ellipse at 50% 55%, #1C2B92 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #331646 0%, #331646 55%, #160B2D 55%, #160B2D 100%), radial-gradient(ellipse at 50% 55%, #1C2B92 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #1B1B5F 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #1C2B92 0%, transparent 55%), linear-gradient(238deg, #331646 0%, #160B2D 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #1B1B5F 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #1C2B92 0%, transparent 55%), linear-gradient(238deg, #331646 0%, #160B2D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

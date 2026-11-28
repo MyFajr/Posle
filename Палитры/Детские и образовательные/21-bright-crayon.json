@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-21-bright-crayon",
     "name": "Bright Crayon — Яркий мелок",
-    "mood": "Детские и образовательные: Яркий мелок. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Яркий мелок. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Bright Crayon — Яркий мелок — фон",
     "label": "Bright Crayon — Яркий мелок — фон",
     "group": "Детские и образовательные",
-    "light": "repeating-linear-gradient(145deg, #E7F3F9 0px, #E7F3F9 26px, #C9D8EE 26px, #C9D8EE 52px), linear-gradient(100deg, #98EBE0 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #E7F3F9 0px, #E7F3F9 26px, #C9D8EE 26px, #C9D8EE 52px), linear-gradient(100deg, #98EBE0 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #E7F3F9 0%, #C9D8EE 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #E7F3F9 0%, #C9D8EE 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

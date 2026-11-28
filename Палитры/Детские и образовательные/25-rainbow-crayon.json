@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-25-rainbow-crayon",
     "name": "Rainbow Crayon — Радужный мелок",
-    "mood": "Детские и образовательные: Радужный мелок. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Радужный мелок. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rainbow Crayon — Радужный мелок — фон",
     "label": "Rainbow Crayon — Радужный мелок — фон",
     "group": "Детские и образовательные",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #0B0B2D 41%, #231646 100%), radial-gradient(ellipse at 50% 45%, #1C5392 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #0B0B2D 41%, #231646 100%), radial-gradient(ellipse at 50% 45%, #1C5392 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #1B325F 0%, transparent 40%), radial-gradient(circle at 75% 70%, #1C5392 0%, transparent 45%), linear-gradient(192deg, #231646 0%, #0B0B2D 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #1B325F 0%, transparent 40%), radial-gradient(circle at 75% 70%, #1C5392 0%, transparent 45%), linear-gradient(192deg, #231646 0%, #0B0B2D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
