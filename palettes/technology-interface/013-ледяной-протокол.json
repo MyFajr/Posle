@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-----------------",
+    "name": "Ледяной протокол",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Слои ледяного стекла, голубые блики и стерильная ясность",
+    "description": "Авторская технологическая палитра «Ледяной протокол». Слои ледяного стекла, голубые блики и стерильная ясность. Фоновый градиент автономен от темы Obsidian; цвета семантических ролей и Callout адаптированы под контраст.",
+    "swatches": [
+      "#D5F2FF",
+      "#BCE8FF",
+      "#C6F8E8",
+      "#D6FFF3",
+      "#69C9FF"
+    ],
+    "defaultBackground": "bg-custom-tech-----------------",
+    "defaultBlocks": "user-blocks-tech-----------------",
+    "roles": {
+      "en": "#D5F2FF",
+      "letter": "#D5F2FF",
+      "ipa": "#BCE8FF",
+      "translation": "#C6F8E8",
+      "term": "#D6FFF3",
+      "definition": "#C8F3FF",
+      "focus": "#E2F8FF",
+      "secondary": "#E4FFF0",
+      "soft": "#C5EEFF",
+      "heading": "#D9F9FF",
+      "ink": "#F0FBFF"
+    },
+    "callouts": {
+      "rule": [
+        85,
+        188,
+        249
+      ],
+      "example": [
+        96,
+        199,
+        255
+      ],
+      "important": [
+        107,
+        210,
+        255
+      ],
+      "tip": [
+        118,
+        221,
+        241
+      ],
+      "warning": [
+        88,
+        191,
+        252
+      ],
+      "question": [
+        99,
+        202,
+        255
+      ],
+      "practice": [
+        110,
+        213,
+        255
+      ],
+      "success": [
+        121,
+        183,
+        244
+      ],
+      "info": [
+        91,
+        194,
+        255
+      ],
+      "note": [
+        102,
+        205,
+        255
+      ],
+      "quote": [
+        113,
+        216,
+        236
+      ],
+      "abstract": [
+        124,
+        186,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        15,
+        34,
+        45
+      ],
+      "example": [
+        17,
+        36,
+        46
+      ],
+      "important": [
+        19,
+        38,
+        46
+      ],
+      "tip": [
+        21,
+        40,
+        43
+      ],
+      "warning": [
+        16,
+        34,
+        45
+      ],
+      "question": [
+        18,
+        36,
+        46
+      ],
+      "practice": [
+        20,
+        38,
+        46
+      ],
+      "success": [
+        22,
+        33,
+        44
+      ],
+      "info": [
+        16,
+        35,
+        46
+      ],
+      "note": [
+        18,
+        37,
+        46
+      ],
+      "quote": [
+        20,
+        39,
+        42
+      ],
+      "abstract": [
+        22,
+        33,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        85,
+        188,
+        249
+      ],
+      "example": [
+        96,
+        199,
+        255
+      ],
+      "important": [
+        107,
+        210,
+        255
+      ],
+      "tip": [
+        118,
+        221,
+        241
+      ],
+      "warning": [
+        88,
+        191,
+        252
+      ],
+      "question": [
+        99,
+        202,
+        255
+      ],
+      "practice": [
+        110,
+        213,
+        255
+      ],
+      "success": [
+        121,
+        183,
+        244
+      ],
+      "info": [
+        91,
+        194,
+        255
+      ],
+      "note": [
+        102,
+        205,
+        255
+      ],
+      "quote": [
+        113,
+        216,
+        236
+      ],
+      "abstract": [
+        124,
+        186,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-----------------",
+    "name": "Ледяной протокол — фон",
+    "label": "Ледяной протокол — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 14% 12%, #194E73 0%, transparent 46%), linear-gradient(145deg, #061323, #102D49 55%, #08172B)",
+    "dark": "radial-gradient(circle at 14% 12%, #194E73 0%, transparent 46%), linear-gradient(145deg, #061323, #102D49 55%, #08172B)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-----------------",
+    "name": "Ледяной протокол — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Ледяной протокол",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
