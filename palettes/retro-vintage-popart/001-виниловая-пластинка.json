@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-виниловая-пластинка",
+    "name": "Виниловая пластинка",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Виниловая пластинка»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#b67ac5",
+      "#bb4fc3",
+      "#95a527",
+      "#140718",
+      "#120b14",
+      "#1a0417"
+    ],
+    "defaultBackground": "bg-custom-виниловая-пластинка",
+    "defaultBlocks": "user-blocks-виниловая-пластинка",
+    "roles": {
+      "en": "#0b0c03",
+      "letter": "#040c0b",
+      "ipa": "#0b0c04",
+      "translation": "#030c05",
+      "term": "#0a071d",
+      "definition": "#110d12",
+      "focus": "#1a0417",
+      "secondary": "#1d0613",
+      "soft": "#04080b",
+      "heading": "#140718",
+      "ink": "#120b14"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        159
+      ],
+      "example": [
+        171,
+        43,
+        97
+      ],
+      "important": [
+        171,
+        51,
+        43
+      ],
+      "tip": [
+        171,
+        113,
+        43
+      ],
+      "warning": [
+        168,
+        171,
+        43
+      ],
+      "question": [
+        105,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        43
+      ],
+      "success": [
+        43,
+        171,
+        105
+      ],
+      "info": [
+        43,
+        171,
+        167
+      ],
+      "note": [
+        43,
+        114,
+        171
+      ],
+      "quote": [
+        43,
+        52,
+        171
+      ],
+      "abstract": [
+        96,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dff4",
+      "example": "#f6dfe9",
+      "important": "#f6e1df",
+      "tip": "#f6ecdf",
+      "warning": "#f5f6df",
+      "question": "#eaf6df",
+      "practice": "#dff6df",
+      "success": "#dff6ea",
+      "info": "#dff6f5",
+      "note": "#dfecf6",
+      "quote": "#dfe1f6",
+      "abstract": "#e9dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090e",
+      "example": "#0e090b",
+      "important": "#0e0909",
+      "tip": "#0e0c09",
+      "warning": "#0e0e09",
+      "question": "#0c0e09",
+      "practice": "#090e09",
+      "success": "#090e0c",
+      "info": "#090e0e",
+      "note": "#090c0e",
+      "quote": "#090a0e",
+      "abstract": "#0b090e"
+    },
+    "calloutBorders": {
+      "rule": "#b536a8",
+      "example": "#b5366b",
+      "important": "#b53e36",
+      "tip": "#b57b36",
+      "warning": "#b1b536",
+      "question": "#74b536",
+      "practice": "#36b536",
+      "success": "#36b573",
+      "info": "#36b5b0",
+      "note": "#367cb5",
+      "quote": "#363fb5",
+      "abstract": "#6a36b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-виниловая-пластинка",
+    "name": "Виниловая пластинка — фон",
+    "label": "Виниловая пластинка — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 15% 20%, #dfeb8e 0%, transparent 55%), linear-gradient(150deg, #b67ac5, #bb4fc3 55%, #b133a9)",
+    "dark": "radial-gradient(circle at 15% 20%, #dfeb8e 0%, transparent 55%), linear-gradient(150deg, #b67ac5, #bb4fc3 55%, #b133a9)",
+    "textColor": "#120b14",
+    "darkTextColor": "#120b14",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-виниловая-пластинка",
+    "name": "Виниловая пластинка — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

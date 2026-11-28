@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-чёрная-дыра",
+    "name": "Чёрная дыра",
+    "mood": "Космические и фантазийные: настроение «Чёрная дыра»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#1d3b47",
+      "#0d1d29",
+      "#dc749a",
+      "#cde1ea",
+      "#eaeff1",
+      "#87abe8"
+    ],
+    "defaultBackground": "bg-custom-чёрная-дыра",
+    "defaultBlocks": "user-blocks-чёрная-дыра",
+    "roles": {
+      "en": "#dd92ae",
+      "letter": "#b5d78e",
+      "ipa": "#e8b0c5",
+      "translation": "#dfc69a",
+      "term": "#a6e7d0",
+      "definition": "#abbdc4",
+      "focus": "#87abe8",
+      "secondary": "#9598e4",
+      "soft": "#b1deaf",
+      "heading": "#cde1ea",
+      "ink": "#eaeff1"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        147,
+        212
+      ],
+      "example": [
+        113,
+        104,
+        212
+      ],
+      "important": [
+        165,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        207
+      ],
+      "warning": [
+        212,
+        104,
+        154
+      ],
+      "question": [
+        212,
+        106,
+        104
+      ],
+      "practice": [
+        212,
+        158,
+        104
+      ],
+      "success": [
+        212,
+        211,
+        104
+      ],
+      "info": [
+        162,
+        212,
+        104
+      ],
+      "note": [
+        109,
+        212,
+        104
+      ],
+      "quote": [
+        104,
+        212,
+        151
+      ],
+      "abstract": [
+        104,
+        212,
+        203
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f2d42",
+      "example": "#221f42",
+      "important": "#331f42",
+      "tip": "#421f40",
+      "warning": "#421f2f",
+      "question": "#42201f",
+      "practice": "#42301f",
+      "success": "#42411f",
+      "info": "#32421f",
+      "note": "#21421f",
+      "quote": "#1f422e",
+      "abstract": "#1f423f"
+    },
+    "calloutTexts": {
+      "rule": "#060b12",
+      "example": "#070612",
+      "important": "#0d0612",
+      "tip": "#120611",
+      "warning": "#12060b",
+      "question": "#120606",
+      "practice": "#120c06",
+      "success": "#121206",
+      "info": "#0c1206",
+      "note": "#061206",
+      "quote": "#06120b",
+      "abstract": "#061211"
+    },
+    "calloutBorders": {
+      "rule": "#5e89c9",
+      "example": "#675ec9",
+      "important": "#9b5ec9",
+      "tip": "#c95ec4",
+      "warning": "#c95e90",
+      "question": "#c9605e",
+      "practice": "#c9945e",
+      "success": "#c9c85e",
+      "info": "#97c95e",
+      "note": "#64c95e",
+      "quote": "#5ec98d",
+      "abstract": "#5ec9c1"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-чёрная-дыра",
+    "name": "Чёрная дыра — фон",
+    "label": "Чёрная дыра — фон",
+    "group": "Космические и фантазийные",
+    "light": "radial-gradient(ellipse at 80% 10%, #b62057 0%, transparent 50%), linear-gradient(115deg, #1d3b47 20%, #0d1d29, #03070c)",
+    "dark": "radial-gradient(ellipse at 80% 10%, #b62057 0%, transparent 50%), linear-gradient(115deg, #1d3b47 20%, #0d1d29, #03070c)",
+    "textColor": "#eaeff1",
+    "darkTextColor": "#eaeff1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-чёрная-дыра",
+    "name": "Чёрная дыра — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

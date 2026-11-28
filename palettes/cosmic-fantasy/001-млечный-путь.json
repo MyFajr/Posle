@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-млечный-путь",
+    "name": "Млечный путь",
+    "mood": "Космические и фантазийные: настроение «Млечный путь»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#111b26",
+      "#05090f",
+      "#dc7485",
+      "#cddbea",
+      "#eaedf1",
+      "#8796e8"
+    ],
+    "defaultBackground": "bg-custom-млечный-путь",
+    "defaultBlocks": "user-blocks-млечный-путь",
+    "roles": {
+      "en": "#dd929e",
+      "letter": "#a6d78e",
+      "ipa": "#e8b0b9",
+      "translation": "#dfd49a",
+      "term": "#a6e7dd",
+      "definition": "#abb7c4",
+      "focus": "#8796e8",
+      "secondary": "#a395e4",
+      "soft": "#afdeb8",
+      "heading": "#cddbea",
+      "ink": "#eaedf1"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        124,
+        212
+      ],
+      "example": [
+        136,
+        104,
+        212
+      ],
+      "important": [
+        188,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        184
+      ],
+      "warning": [
+        212,
+        104,
+        132
+      ],
+      "question": [
+        212,
+        128,
+        104
+      ],
+      "practice": [
+        212,
+        181,
+        104
+      ],
+      "success": [
+        191,
+        212,
+        104
+      ],
+      "info": [
+        139,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        121
+      ],
+      "quote": [
+        104,
+        212,
+        174
+      ],
+      "abstract": [
+        104,
+        199,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f2642",
+      "example": "#291f42",
+      "important": "#3a1f42",
+      "tip": "#421f39",
+      "warning": "#421f28",
+      "question": "#42271f",
+      "practice": "#42381f",
+      "success": "#3b421f",
+      "info": "#2a421f",
+      "note": "#1f4225",
+      "quote": "#1f4235",
+      "abstract": "#1f3d42"
+    },
+    "calloutTexts": {
+      "rule": "#060812",
+      "example": "#090612",
+      "important": "#0f0612",
+      "tip": "#12060f",
+      "warning": "#120609",
+      "question": "#120806",
+      "practice": "#120e06",
+      "success": "#0f1206",
+      "info": "#0a1206",
+      "note": "#061208",
+      "quote": "#06120d",
+      "abstract": "#061012"
+    },
+    "calloutBorders": {
+      "rule": "#5e73c9",
+      "example": "#7e5ec9",
+      "important": "#b25ec9",
+      "tip": "#c95eae",
+      "warning": "#c95e7a",
+      "question": "#c9775e",
+      "practice": "#c9aa5e",
+      "success": "#b5c95e",
+      "info": "#81c95e",
+      "note": "#5ec96f",
+      "quote": "#5ec9a3",
+      "abstract": "#5ebcc9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-млечный-путь",
+    "name": "Млечный путь — фон",
+    "label": "Млечный путь — фон",
+    "group": "Космические и фантазийные",
+    "light": "linear-gradient(45deg, #111b26, #05090f 40%, #04050c 90%)",
+    "dark": "linear-gradient(45deg, #111b26, #05090f 40%, #04050c 90%)",
+    "textColor": "#eaedf1",
+    "darkTextColor": "#eaedf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-млечный-путь",
+    "name": "Млечный путь — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

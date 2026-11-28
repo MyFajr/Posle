@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-комета",
+    "name": "Комета",
+    "mood": "Космические и фантазийные: настроение «Комета»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#121521",
+      "#06070e",
+      "#dc8174",
+      "#cdd3ea",
+      "#eaebf1",
+      "#9387e8"
+    ],
+    "defaultBackground": "bg-custom-комета",
+    "defaultBlocks": "user-blocks-комета",
+    "roles": {
+      "en": "#dd9c92",
+      "letter": "#91d78e",
+      "ipa": "#e8b7b0",
+      "translation": "#d7df9a",
+      "term": "#a6dfe7",
+      "definition": "#abb0c4",
+      "focus": "#9387e8",
+      "secondary": "#b995e4",
+      "soft": "#afdec5",
+      "heading": "#cdd3ea",
+      "ink": "#eaebf1"
+    },
+    "callouts": {
+      "rule": [
+        114,
+        104,
+        212
+      ],
+      "example": [
+        166,
+        104,
+        212
+      ],
+      "important": [
+        212,
+        104,
+        206
+      ],
+      "tip": [
+        212,
+        104,
+        154
+      ],
+      "warning": [
+        212,
+        106,
+        104
+      ],
+      "question": [
+        212,
+        159,
+        104
+      ],
+      "practice": [
+        212,
+        211,
+        104
+      ],
+      "success": [
+        161,
+        212,
+        104
+      ],
+      "info": [
+        109,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        152
+      ],
+      "quote": [
+        104,
+        212,
+        204
+      ],
+      "abstract": [
+        104,
+        168,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#221f42",
+      "example": "#331f42",
+      "important": "#421f40",
+      "tip": "#421f2f",
+      "warning": "#42201f",
+      "question": "#42311f",
+      "practice": "#42421f",
+      "success": "#31421f",
+      "info": "#21421f",
+      "note": "#1f422e",
+      "quote": "#1f423f",
+      "abstract": "#1f3442"
+    },
+    "calloutTexts": {
+      "rule": "#070612",
+      "example": "#0d0612",
+      "important": "#120611",
+      "tip": "#12060b",
+      "warning": "#120606",
+      "question": "#120c06",
+      "practice": "#121206",
+      "success": "#0c1206",
+      "info": "#061206",
+      "note": "#06120b",
+      "quote": "#061211",
+      "abstract": "#060d12"
+    },
+    "calloutBorders": {
+      "rule": "#685ec9",
+      "example": "#9c5ec9",
+      "important": "#c95ec3",
+      "tip": "#c95e90",
+      "warning": "#c9615e",
+      "question": "#c9955e",
+      "practice": "#c9c85e",
+      "success": "#97c95e",
+      "info": "#63c95e",
+      "note": "#5ec98d",
+      "quote": "#5ec9c1",
+      "abstract": "#5e9ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-комета",
+    "name": "Комета — фон",
+    "label": "Комета — фон",
+    "group": "Космические и фантазийные",
+    "light": "linear-gradient(75deg, #121521, #06070e 35%, #05040b 75%, #06070e)",
+    "dark": "linear-gradient(75deg, #121521, #06070e 35%, #05040b 75%, #06070e)",
+    "textColor": "#eaebf1",
+    "darkTextColor": "#eaebf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-комета",
+    "name": "Комета — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

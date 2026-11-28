@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-гравюра",
+    "name": "Гравюра",
+    "mood": "Артистические и экспериментальные: настроение «Гравюра»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Артистические и экспериментальные",
+    "source": "user",
+    "swatches": [
+      "#9ec488",
+      "#75c05e",
+      "#272ba5",
+      "#274715",
+      "#1c2815",
+      "#0c420b"
+    ],
+    "defaultBackground": "bg-custom-гравюра",
+    "defaultBlocks": "user-blocks-гравюра",
+    "roles": {
+      "en": "#242789",
+      "letter": "#69212f",
+      "ipa": "#2c2f8c",
+      "translation": "#681f6b",
+      "term": "#414010",
+      "definition": "#333f2c",
+      "focus": "#0c420b",
+      "secondary": "#0f431f",
+      "soft": "#573323",
+      "heading": "#274715",
+      "ink": "#1c2815"
+    },
+    "callouts": {
+      "rule": [
+        51,
+        171,
+        43
+      ],
+      "example": [
+        43,
+        171,
+        97
+      ],
+      "important": [
+        43,
+        171,
+        159
+      ],
+      "tip": [
+        43,
+        122,
+        171
+      ],
+      "warning": [
+        43,
+        60,
+        171
+      ],
+      "question": [
+        88,
+        43,
+        171
+      ],
+      "practice": [
+        150,
+        43,
+        171
+      ],
+      "success": [
+        171,
+        43,
+        130
+      ],
+      "info": [
+        171,
+        43,
+        68
+      ],
+      "note": [
+        171,
+        80,
+        43
+      ],
+      "quote": [
+        171,
+        142,
+        43
+      ],
+      "abstract": [
+        139,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e1f6df",
+      "example": "#dff6e9",
+      "important": "#dff6f4",
+      "tip": "#dfedf6",
+      "warning": "#dfe2f6",
+      "question": "#e7dff6",
+      "practice": "#f2dff6",
+      "success": "#f6dfef",
+      "info": "#f6dfe4",
+      "note": "#f6e6df",
+      "quote": "#f6f1df",
+      "abstract": "#f0f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e09",
+      "example": "#090e0b",
+      "important": "#090e0e",
+      "tip": "#090c0e",
+      "warning": "#090a0e",
+      "question": "#0b090e",
+      "practice": "#0d090e",
+      "success": "#0e090d",
+      "info": "#0e090a",
+      "note": "#0e0b09",
+      "quote": "#0e0d09",
+      "abstract": "#0d0e09"
+    },
+    "calloutBorders": {
+      "rule": "#3eb536",
+      "example": "#36b56b",
+      "important": "#36b5a8",
+      "tip": "#3684b5",
+      "warning": "#3646b5",
+      "question": "#6336b5",
+      "practice": "#a036b5",
+      "success": "#b5368c",
+      "info": "#b5364f",
+      "note": "#b55a36",
+      "quote": "#b59836",
+      "abstract": "#95b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-гравюра",
+    "name": "Гравюра — фон",
+    "label": "Гравюра — фон",
+    "group": "Артистические и экспериментальные",
+    "light": "radial-gradient(circle at 30% 15%, #8e91eb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7889b 0%, transparent 45%), linear-gradient(135deg, #9ec488, #48b43c)",
+    "dark": "radial-gradient(circle at 30% 15%, #8e91eb 0%, transparent 40%), radial-gradient(circle at 75% 70%, #e7889b 0%, transparent 45%), linear-gradient(135deg, #9ec488, #48b43c)",
+    "textColor": "#1c2815",
+    "darkTextColor": "#1c2815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-гравюра",
+    "name": "Гравюра — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Артистические и экспериментальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

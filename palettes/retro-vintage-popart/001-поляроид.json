@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-поляроид",
+    "name": "Поляроид",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Поляроид»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#bfa4c9",
+      "#b87ec1",
+      "#9ea527",
+      "#391547",
+      "#231528",
+      "#420b3e"
+    ],
+    "defaultBackground": "bg-custom-поляроид",
+    "defaultBlocks": "user-blocks-поляроид",
+    "roles": {
+      "en": "#27280b",
+      "letter": "#0f2f2b",
+      "ipa": "#21230b",
+      "translation": "#0e2f10",
+      "term": "#1e1a66",
+      "definition": "#322636",
+      "focus": "#420b3e",
+      "secondary": "#4f1137",
+      "soft": "#162a36",
+      "heading": "#391547",
+      "ink": "#231528"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        168
+      ],
+      "example": [
+        171,
+        43,
+        106
+      ],
+      "important": [
+        171,
+        43,
+        44
+      ],
+      "tip": [
+        171,
+        104,
+        43
+      ],
+      "warning": [
+        171,
+        166,
+        43
+      ],
+      "question": [
+        114,
+        171,
+        43
+      ],
+      "practice": [
+        52,
+        171,
+        43
+      ],
+      "success": [
+        43,
+        171,
+        96
+      ],
+      "info": [
+        43,
+        171,
+        158
+      ],
+      "note": [
+        43,
+        123,
+        171
+      ],
+      "quote": [
+        43,
+        61,
+        171
+      ],
+      "abstract": [
+        87,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dff5",
+      "example": "#f6dfea",
+      "important": "#f6dfdf",
+      "tip": "#f6eadf",
+      "warning": "#f6f5df",
+      "question": "#ecf6df",
+      "practice": "#e1f6df",
+      "success": "#dff6e9",
+      "info": "#dff6f4",
+      "note": "#dfedf6",
+      "quote": "#dfe2f6",
+      "abstract": "#e7dff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090e",
+      "example": "#0e090c",
+      "important": "#0e0909",
+      "tip": "#0e0c09",
+      "warning": "#0e0e09",
+      "question": "#0c0e09",
+      "practice": "#0a0e09",
+      "success": "#090e0b",
+      "info": "#090e0e",
+      "note": "#090c0e",
+      "quote": "#090a0e",
+      "abstract": "#0b090e"
+    },
+    "calloutBorders": {
+      "rule": "#b536b1",
+      "example": "#b53674",
+      "important": "#b53637",
+      "tip": "#b57236",
+      "warning": "#b5b036",
+      "question": "#7cb536",
+      "practice": "#3fb536",
+      "success": "#36b56a",
+      "info": "#36b5a7",
+      "note": "#3685b5",
+      "quote": "#3648b5",
+      "abstract": "#6136b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-поляроид",
+    "name": "Поляроид — фон",
+    "label": "Поляроид — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "linear-gradient(135deg, #bfa4c9, #b87ec1 48%, #b958ba)",
+    "dark": "linear-gradient(135deg, #bfa4c9, #b87ec1 48%, #b958ba)",
+    "textColor": "#231528",
+    "darkTextColor": "#231528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-поляроид",
+    "name": "Поляроид — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

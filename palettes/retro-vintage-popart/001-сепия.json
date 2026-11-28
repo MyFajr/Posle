@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-сепия",
+    "name": "Сепия",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Сепия»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#be7db9",
+      "#ba52a4",
+      "#71a527",
+      "#0c030b",
+      "#0a050a",
+      "#0d0209"
+    ],
+    "defaultBackground": "bg-custom-сепия",
+    "defaultBlocks": "user-blocks-сепия",
+    "roles": {
+      "en": "#080c03",
+      "letter": "#040a0c",
+      "ipa": "#080c04",
+      "translation": "#030c07",
+      "term": "#090410",
+      "definition": "#090609",
+      "focus": "#0d0209",
+      "secondary": "#110407",
+      "soft": "#04060b",
+      "heading": "#0c030b",
+      "ink": "#0a050a"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        123
+      ],
+      "example": [
+        171,
+        43,
+        61
+      ],
+      "important": [
+        171,
+        87,
+        43
+      ],
+      "tip": [
+        171,
+        149,
+        43
+      ],
+      "warning": [
+        132,
+        171,
+        43
+      ],
+      "question": [
+        69,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        78
+      ],
+      "success": [
+        43,
+        171,
+        141
+      ],
+      "info": [
+        43,
+        140,
+        171
+      ],
+      "note": [
+        43,
+        78,
+        171
+      ],
+      "quote": [
+        70,
+        43,
+        171
+      ],
+      "abstract": [
+        132,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfed",
+      "example": "#f6dfe2",
+      "important": "#f6e7df",
+      "tip": "#f6f2df",
+      "warning": "#eff6df",
+      "question": "#e4f6df",
+      "practice": "#dff6e5",
+      "success": "#dff6f1",
+      "info": "#dff0f6",
+      "note": "#dfe5f6",
+      "quote": "#e4dff6",
+      "abstract": "#efdff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090c",
+      "example": "#0e090a",
+      "important": "#0e0b09",
+      "tip": "#0e0d09",
+      "warning": "#0d0e09",
+      "question": "#0a0e09",
+      "practice": "#090e0b",
+      "success": "#090e0d",
+      "info": "#090d0e",
+      "note": "#090b0e",
+      "quote": "#0a090e",
+      "abstract": "#0d090e"
+    },
+    "calloutBorders": {
+      "rule": "#b53685",
+      "example": "#b53648",
+      "important": "#b56136",
+      "tip": "#b59f36",
+      "warning": "#8db536",
+      "question": "#50b536",
+      "practice": "#36b559",
+      "success": "#36b596",
+      "info": "#3696b5",
+      "note": "#3659b5",
+      "quote": "#5136b5",
+      "abstract": "#8e36b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-сепия",
+    "name": "Сепия — фон",
+    "label": "Сепия — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "linear-gradient(45deg, #be7db9, #ba52a4 40%, #a63880 90%)",
+    "dark": "linear-gradient(45deg, #be7db9, #ba52a4 40%, #a63880 90%)",
+    "textColor": "#0a050a",
+    "darkTextColor": "#0a050a",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-сепия",
+    "name": "Сепия — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

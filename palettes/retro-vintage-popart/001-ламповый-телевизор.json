@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-ламповый-телевизор",
+    "name": "Ламповый телевизор",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Ламповый телевизор»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#c9a4b9",
+      "#c17e9c",
+      "#45a527",
+      "#471532",
+      "#281520",
+      "#4f0d1d"
+    ],
+    "defaultBackground": "bg-custom-ламповый-телевизор",
+    "defaultBlocks": "user-blocks-ламповый-телевизор",
+    "roles": {
+      "en": "#12280b",
+      "letter": "#162946",
+      "ipa": "#162f0f",
+      "translation": "#0e2f27",
+      "term": "#40134e",
+      "definition": "#2d1f27",
+      "focus": "#4f0d1d",
+      "secondary": "#4f1711",
+      "soft": "#231f4c",
+      "heading": "#471532",
+      "ink": "#281520"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        78
+      ],
+      "example": [
+        171,
+        70,
+        43
+      ],
+      "important": [
+        171,
+        132,
+        43
+      ],
+      "tip": [
+        149,
+        171,
+        43
+      ],
+      "warning": [
+        87,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        61
+      ],
+      "practice": [
+        43,
+        171,
+        123
+      ],
+      "success": [
+        43,
+        157,
+        171
+      ],
+      "info": [
+        43,
+        95,
+        171
+      ],
+      "note": [
+        53,
+        43,
+        171
+      ],
+      "quote": [
+        115,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        166
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfe5",
+      "example": "#f6e4df",
+      "important": "#f6efdf",
+      "tip": "#f2f6df",
+      "warning": "#e7f6df",
+      "question": "#dff6e2",
+      "practice": "#dff6ed",
+      "success": "#dff4f6",
+      "info": "#dfe8f6",
+      "note": "#e1dff6",
+      "quote": "#ecdff6",
+      "abstract": "#f6dff5"
+    },
+    "calloutTexts": {
+      "rule": "#0e090b",
+      "example": "#0e0a09",
+      "important": "#0e0d09",
+      "tip": "#0d0e09",
+      "warning": "#0b0e09",
+      "question": "#090e0a",
+      "practice": "#090e0c",
+      "success": "#090e0e",
+      "info": "#090b0e",
+      "note": "#0a090e",
+      "quote": "#0c090e",
+      "abstract": "#0e090e"
+    },
+    "calloutBorders": {
+      "rule": "#b53659",
+      "example": "#b55136",
+      "important": "#b58e36",
+      "tip": "#9eb536",
+      "warning": "#61b536",
+      "question": "#36b548",
+      "practice": "#36b585",
+      "success": "#36a7b5",
+      "info": "#3669b5",
+      "note": "#4036b5",
+      "quote": "#7d36b5",
+      "abstract": "#b536af"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-ламповый-телевизор",
+    "name": "Ламповый телевизор — фон",
+    "label": "Ламповый телевизор — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 60% 25%, #a5eb8e 0%, transparent 35%), linear-gradient(190deg, #c17e9c, #c9a4b9 40%, #ba5876)",
+    "dark": "radial-gradient(circle at 60% 25%, #a5eb8e 0%, transparent 35%), linear-gradient(190deg, #c17e9c, #c9a4b9 40%, #ba5876)",
+    "textColor": "#281520",
+    "darkTextColor": "#281520",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-ламповый-телевизор",
+    "name": "Ламповый телевизор — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

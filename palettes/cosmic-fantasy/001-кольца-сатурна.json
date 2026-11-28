@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-кольца-сатурна",
+    "name": "Кольца Сатурна",
+    "mood": "Космические и фантазийные: настроение «Кольца Сатурна»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#223146",
+      "#10172a",
+      "#dc747d",
+      "#cdd9ea",
+      "#eaedf1",
+      "#878fe8"
+    ],
+    "defaultBackground": "bg-custom-кольца-сатурна",
+    "defaultBlocks": "user-blocks-кольца-сатурна",
+    "roles": {
+      "en": "#dd9299",
+      "letter": "#a0d78e",
+      "ipa": "#e8b0b5",
+      "translation": "#dfd99a",
+      "term": "#a6e7e2",
+      "definition": "#abb6c4",
+      "focus": "#878fe8",
+      "secondary": "#a995e4",
+      "soft": "#afdebb",
+      "heading": "#cdd9ea",
+      "ink": "#eaedf1"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        117,
+        212
+      ],
+      "example": [
+        143,
+        104,
+        212
+      ],
+      "important": [
+        196,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        177
+      ],
+      "warning": [
+        212,
+        104,
+        124
+      ],
+      "question": [
+        212,
+        136,
+        104
+      ],
+      "practice": [
+        212,
+        188,
+        104
+      ],
+      "success": [
+        184,
+        212,
+        104
+      ],
+      "info": [
+        131,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        129
+      ],
+      "quote": [
+        104,
+        212,
+        181
+      ],
+      "abstract": [
+        104,
+        191,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f2342",
+      "example": "#2c1f42",
+      "important": "#3d1f42",
+      "tip": "#421f36",
+      "warning": "#421f26",
+      "question": "#42291f",
+      "practice": "#423a1f",
+      "success": "#39421f",
+      "info": "#28421f",
+      "note": "#1f4227",
+      "quote": "#1f4238",
+      "abstract": "#1f3b42"
+    },
+    "calloutTexts": {
+      "rule": "#060712",
+      "example": "#0a0612",
+      "important": "#100612",
+      "tip": "#12060e",
+      "warning": "#120608",
+      "question": "#120906",
+      "practice": "#120f06",
+      "success": "#0f1206",
+      "info": "#091206",
+      "note": "#061208",
+      "quote": "#06120e",
+      "abstract": "#060f12"
+    },
+    "calloutBorders": {
+      "rule": "#5e6bc9",
+      "example": "#855ec9",
+      "important": "#b95ec9",
+      "tip": "#c95ea6",
+      "warning": "#c95e72",
+      "question": "#c97e5e",
+      "practice": "#c9b25e",
+      "success": "#adc95e",
+      "info": "#79c95e",
+      "note": "#5ec977",
+      "quote": "#5ec9ab",
+      "abstract": "#5eb4c9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-кольца-сатурна",
+    "name": "Кольца Сатурна — фон",
+    "label": "Кольца Сатурна — фон",
+    "group": "Космические и фантазийные",
+    "light": "radial-gradient(ellipse at 50% 120%, #b6202d 0%, transparent 60%), linear-gradient(170deg, #223146, #10172a 45%, #04050c)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #b6202d 0%, transparent 60%), linear-gradient(170deg, #223146, #10172a 45%, #04050c)",
+    "textColor": "#eaedf1",
+    "darkTextColor": "#eaedf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-кольца-сатурна",
+    "name": "Кольца Сатурна — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

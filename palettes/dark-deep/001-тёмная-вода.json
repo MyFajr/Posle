@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-тёмная-вода",
+    "name": "Тёмная вода",
+    "mood": "Тёмные и глубокие: настроение «Тёмная вода»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Тёмные и глубокие",
+    "source": "user",
+    "swatches": [
+      "#281e2a",
+      "#100911",
+      "#d0dc74",
+      "#e3cdea",
+      "#efeaf1",
+      "#e887dd"
+    ],
+    "defaultBackground": "bg-custom-тёмная-вода",
+    "defaultBlocks": "user-blocks-тёмная-вода",
+    "roles": {
+      "en": "#d4dd92",
+      "letter": "#8ed7d4",
+      "ipa": "#e2e8b0",
+      "translation": "#9adfa2",
+      "term": "#aea6e7",
+      "definition": "#bfabc4",
+      "focus": "#e887dd",
+      "secondary": "#e495c1",
+      "soft": "#afc9de",
+      "heading": "#e3cdea",
+      "ink": "#efeaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        203
+      ],
+      "example": [
+        212,
+        104,
+        151
+      ],
+      "important": [
+        212,
+        109,
+        104
+      ],
+      "tip": [
+        212,
+        162,
+        104
+      ],
+      "warning": [
+        211,
+        212,
+        104
+      ],
+      "question": [
+        158,
+        212,
+        104
+      ],
+      "practice": [
+        106,
+        212,
+        104
+      ],
+      "success": [
+        104,
+        212,
+        154
+      ],
+      "info": [
+        104,
+        212,
+        207
+      ],
+      "note": [
+        104,
+        165,
+        212
+      ],
+      "quote": [
+        104,
+        113,
+        212
+      ],
+      "abstract": [
+        147,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f3f",
+      "example": "#421f2e",
+      "important": "#42211f",
+      "tip": "#42321f",
+      "warning": "#41421f",
+      "question": "#30421f",
+      "practice": "#20421f",
+      "success": "#1f422f",
+      "info": "#1f4240",
+      "note": "#1f3342",
+      "quote": "#1f2242",
+      "abstract": "#2d1f42"
+    },
+    "calloutTexts": {
+      "rule": "#120611",
+      "example": "#12060b",
+      "important": "#120606",
+      "tip": "#120c06",
+      "warning": "#121206",
+      "question": "#0c1206",
+      "practice": "#061206",
+      "success": "#06120b",
+      "info": "#061211",
+      "note": "#060d12",
+      "quote": "#060712",
+      "abstract": "#0b0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95ec1",
+      "example": "#c95e8d",
+      "important": "#c9645e",
+      "tip": "#c9975e",
+      "warning": "#c8c95e",
+      "question": "#94c95e",
+      "practice": "#60c95e",
+      "success": "#5ec990",
+      "info": "#5ec9c4",
+      "note": "#5e9bc9",
+      "quote": "#5e67c9",
+      "abstract": "#895ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-тёмная-вода",
+    "name": "Тёмная вода — фон",
+    "label": "Тёмная вода — фон",
+    "group": "Тёмные и глубокие",
+    "light": "radial-gradient(ellipse at 15% 85%, #23a9a3 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #100911 0%, transparent 30%), linear-gradient(140deg, #281e2a, #0a050a)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #23a9a3 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #100911 0%, transparent 30%), linear-gradient(140deg, #281e2a, #0a050a)",
+    "textColor": "#efeaf1",
+    "darkTextColor": "#efeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-тёмная-вода",
+    "name": "Тёмная вода — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Тёмные и глубокие",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

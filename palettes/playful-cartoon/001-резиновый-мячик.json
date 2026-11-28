@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-резиновый-мячик",
+    "name": "Резиновый мячик",
+    "mood": "Игровые и мультяшные: настроение «Резиновый мячик»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Игровые и мультяшные",
+    "source": "user",
+    "swatches": [
+      "#ebdad2",
+      "#e3c4ad",
+      "#27a576",
+      "#5f2f1c",
+      "#281b15",
+      "#694811"
+    ],
+    "defaultBackground": "bg-custom-резиновый-мячик",
+    "defaultBlocks": "user-blocks-резиновый-мячик",
+    "roles": {
+      "en": "#185940",
+      "letter": "#492574",
+      "ipa": "#1d5d45",
+      "translation": "#224277",
+      "term": "#8b234a",
+      "definition": "#634e45",
+      "focus": "#694811",
+      "secondary": "#4f4d11",
+      "soft": "#7f3582",
+      "heading": "#5f2f1c",
+      "ink": "#281b15"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        119,
+        43
+      ],
+      "example": [
+        162,
+        171,
+        43
+      ],
+      "important": [
+        99,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        48
+      ],
+      "warning": [
+        43,
+        171,
+        111
+      ],
+      "question": [
+        43,
+        170,
+        171
+      ],
+      "practice": [
+        43,
+        108,
+        171
+      ],
+      "success": [
+        43,
+        46,
+        171
+      ],
+      "info": [
+        102,
+        43,
+        171
+      ],
+      "note": [
+        164,
+        43,
+        171
+      ],
+      "quote": [
+        171,
+        43,
+        117
+      ],
+      "abstract": [
+        171,
+        43,
+        54
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6eddf",
+      "example": "#f4f6df",
+      "important": "#e9f6df",
+      "tip": "#dff6e0",
+      "warning": "#dff6eb",
+      "question": "#dff6f6",
+      "practice": "#dfebf6",
+      "success": "#dfe0f6",
+      "info": "#eadff6",
+      "note": "#f5dff6",
+      "quote": "#f6dfec",
+      "abstract": "#f6dfe1"
+    },
+    "calloutTexts": {
+      "rule": "#0e0c09",
+      "example": "#0e0e09",
+      "important": "#0b0e09",
+      "tip": "#090e09",
+      "warning": "#090e0c",
+      "question": "#090e0e",
+      "practice": "#090c0e",
+      "success": "#09090e",
+      "info": "#0c090e",
+      "note": "#0e090e",
+      "quote": "#0e090c",
+      "abstract": "#0e090a"
+    },
+    "calloutBorders": {
+      "rule": "#b58136",
+      "example": "#abb536",
+      "important": "#6eb536",
+      "tip": "#36b53b",
+      "warning": "#36b579",
+      "question": "#36b3b5",
+      "practice": "#3676b5",
+      "success": "#3639b5",
+      "info": "#7036b5",
+      "note": "#ad36b5",
+      "quote": "#b5367f",
+      "abstract": "#b53641"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-резиновый-мячик",
+    "name": "Резиновый мячик — фон",
+    "label": "Резиновый мячик — фон",
+    "group": "Игровые и мультяшные",
+    "light": "linear-gradient(135deg, #ebdad2, #e3c4ad 48%, #dcb686)",
+    "dark": "linear-gradient(135deg, #ebdad2, #e3c4ad 48%, #dcb686)",
+    "textColor": "#281b15",
+    "darkTextColor": "#281b15",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-резиновый-мячик",
+    "name": "Резиновый мячик — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Игровые и мультяшные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

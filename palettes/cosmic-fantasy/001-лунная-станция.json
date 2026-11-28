@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-лунная-станция",
+    "name": "Лунная станция",
+    "mood": "Космические и фантазийные: настроение «Лунная станция»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#1c3040",
+      "#0c1623",
+      "#dc748c",
+      "#cdddea",
+      "#eaeef1",
+      "#879de8"
+    ],
+    "defaultBackground": "bg-custom-лунная-станция",
+    "defaultBlocks": "user-blocks-лунная-станция",
+    "roles": {
+      "en": "#dd92a3",
+      "letter": "#abd78e",
+      "ipa": "#e8b0bd",
+      "translation": "#dfd09a",
+      "term": "#a6e7d9",
+      "definition": "#abb9c4",
+      "focus": "#879de8",
+      "secondary": "#9d95e4",
+      "soft": "#afdeb4",
+      "heading": "#cdddea",
+      "ink": "#eaeef1"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        132,
+        212
+      ],
+      "example": [
+        128,
+        104,
+        212
+      ],
+      "important": [
+        181,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        192
+      ],
+      "warning": [
+        212,
+        104,
+        139
+      ],
+      "question": [
+        212,
+        121,
+        104
+      ],
+      "practice": [
+        212,
+        173,
+        104
+      ],
+      "success": [
+        199,
+        212,
+        104
+      ],
+      "info": [
+        147,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        114
+      ],
+      "quote": [
+        104,
+        212,
+        166
+      ],
+      "abstract": [
+        104,
+        206,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f2842",
+      "example": "#271f42",
+      "important": "#381f42",
+      "tip": "#421f3b",
+      "warning": "#421f2a",
+      "question": "#42241f",
+      "practice": "#42351f",
+      "success": "#3e421f",
+      "info": "#2d421f",
+      "note": "#1f4222",
+      "quote": "#1f4233",
+      "abstract": "#1f4042"
+    },
+    "calloutTexts": {
+      "rule": "#060912",
+      "example": "#080612",
+      "important": "#0e0612",
+      "tip": "#120610",
+      "warning": "#12060a",
+      "question": "#120806",
+      "practice": "#120d06",
+      "success": "#101206",
+      "info": "#0a1206",
+      "note": "#061207",
+      "quote": "#06120d",
+      "abstract": "#061112"
+    },
+    "calloutBorders": {
+      "rule": "#5e7ac9",
+      "example": "#765ec9",
+      "important": "#aa5ec9",
+      "tip": "#c95eb5",
+      "warning": "#c95e81",
+      "question": "#c96f5e",
+      "practice": "#c9a35e",
+      "success": "#bcc95e",
+      "info": "#88c95e",
+      "note": "#5ec968",
+      "quote": "#5ec99c",
+      "abstract": "#5ec3c9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-лунная-станция",
+    "name": "Лунная станция — фон",
+    "label": "Лунная станция — фон",
+    "group": "Космические и фантазийные",
+    "light": "radial-gradient(circle at 85% 85%, #b62042 0%, transparent 45%), radial-gradient(circle at 10% 90%, #58a923 0%, transparent 40%), linear-gradient(100deg, #1c3040, #0c1623 60%, #03060c)",
+    "dark": "radial-gradient(circle at 85% 85%, #b62042 0%, transparent 45%), radial-gradient(circle at 10% 90%, #58a923 0%, transparent 40%), linear-gradient(100deg, #1c3040, #0c1623 60%, #03060c)",
+    "textColor": "#eaeef1",
+    "darkTextColor": "#eaeef1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-лунная-станция",
+    "name": "Лунная станция — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

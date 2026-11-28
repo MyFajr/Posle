@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-поп-арт-афиша",
+    "name": "Поп-арт афиша",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Поп-арт афиша»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#d2a1d1",
+      "#cc79c0",
+      "#7aa527",
+      "#471547",
+      "#281528",
+      "#4f0d38"
+    ],
+    "defaultBackground": "bg-custom-поп-арт-афиша",
+    "defaultBlocks": "user-blocks-поп-арт-афиша",
+    "roles": {
+      "en": "#1e280b",
+      "letter": "#0f292f",
+      "ipa": "#242f0f",
+      "translation": "#0e2f19",
+      "term": "#341a66",
+      "definition": "#362636",
+      "focus": "#4f0d38",
+      "secondary": "#4f1126",
+      "soft": "#1b2741",
+      "heading": "#471547",
+      "ink": "#281528"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        132
+      ],
+      "example": [
+        171,
+        43,
+        70
+      ],
+      "important": [
+        171,
+        78,
+        43
+      ],
+      "tip": [
+        171,
+        140,
+        43
+      ],
+      "warning": [
+        141,
+        171,
+        43
+      ],
+      "question": [
+        78,
+        171,
+        43
+      ],
+      "practice": [
+        43,
+        171,
+        69
+      ],
+      "success": [
+        43,
+        171,
+        132
+      ],
+      "info": [
+        43,
+        149,
+        171
+      ],
+      "note": [
+        43,
+        87,
+        171
+      ],
+      "quote": [
+        61,
+        43,
+        171
+      ],
+      "abstract": [
+        123,
+        43,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfef",
+      "example": "#f6dfe4",
+      "important": "#f6e5df",
+      "tip": "#f6f0df",
+      "warning": "#f1f6df",
+      "question": "#e5f6df",
+      "practice": "#dff6e4",
+      "success": "#dff6ef",
+      "info": "#dff2f6",
+      "note": "#dfe7f6",
+      "quote": "#e2dff6",
+      "abstract": "#eddff6"
+    },
+    "calloutTexts": {
+      "rule": "#0e090d",
+      "example": "#0e090a",
+      "important": "#0e0b09",
+      "tip": "#0e0d09",
+      "warning": "#0d0e09",
+      "question": "#0b0e09",
+      "practice": "#090e0a",
+      "success": "#090e0d",
+      "info": "#090d0e",
+      "note": "#090b0e",
+      "quote": "#0a090e",
+      "abstract": "#0c090e"
+    },
+    "calloutBorders": {
+      "rule": "#b5368e",
+      "example": "#b53651",
+      "important": "#b55936",
+      "tip": "#b59636",
+      "warning": "#96b536",
+      "question": "#59b536",
+      "practice": "#36b550",
+      "success": "#36b58d",
+      "info": "#369fb5",
+      "note": "#3661b5",
+      "quote": "#4836b5",
+      "abstract": "#8536b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-поп-арт-афиша",
+    "name": "Поп-арт афиша — фон",
+    "label": "Поп-арт афиша — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "radial-gradient(circle at 85% 85%, #cceb8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88d6e7 0%, transparent 40%), linear-gradient(100deg, #d2a1d1, #cc79c0 60%, #c651a6)",
+    "dark": "radial-gradient(circle at 85% 85%, #cceb8e 0%, transparent 45%), radial-gradient(circle at 10% 90%, #88d6e7 0%, transparent 40%), linear-gradient(100deg, #d2a1d1, #cc79c0 60%, #c651a6)",
+    "textColor": "#281528",
+    "darkTextColor": "#281528",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-поп-арт-афиша",
+    "name": "Поп-арт афиша — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

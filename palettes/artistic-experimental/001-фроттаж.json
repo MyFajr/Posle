@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-фроттаж",
+    "name": "Фроттаж",
+    "mood": "Артистические и экспериментальные: настроение «Фроттаж»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Артистические и экспериментальные",
+    "source": "user",
+    "swatches": [
+      "#62954d",
+      "#408034",
+      "#7874dc",
+      "#f6faf4",
+      "#f7f9f6",
+      "#f2fdf3"
+    ],
+    "defaultBackground": "bg-custom-фроттаж",
+    "defaultBlocks": "user-blocks-фроттаж",
+    "roles": {
+      "en": "#f4f3fb",
+      "letter": "#fbf4f5",
+      "ipa": "#f3f3fc",
+      "translation": "#fbf3fb",
+      "term": "#fafbef",
+      "definition": "#f7f9f6",
+      "focus": "#f2fdf3",
+      "secondary": "#f3fcf6",
+      "soft": "#fbf7f4",
+      "heading": "#f6faf4",
+      "ink": "#f7f9f6"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        212,
+        105
+      ],
+      "example": [
+        104,
+        212,
+        157
+      ],
+      "important": [
+        104,
+        212,
+        209
+      ],
+      "tip": [
+        104,
+        163,
+        212
+      ],
+      "warning": [
+        104,
+        110,
+        212
+      ],
+      "question": [
+        150,
+        104,
+        212
+      ],
+      "practice": [
+        202,
+        104,
+        212
+      ],
+      "success": [
+        212,
+        104,
+        170
+      ],
+      "info": [
+        212,
+        104,
+        118
+      ],
+      "note": [
+        212,
+        143,
+        104
+      ],
+      "quote": [
+        212,
+        195,
+        104
+      ],
+      "abstract": [
+        177,
+        212,
+        104
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f421f",
+      "example": "#1f4230",
+      "important": "#1f4241",
+      "tip": "#1f3242",
+      "warning": "#1f2142",
+      "question": "#2e1f42",
+      "practice": "#3f1f42",
+      "success": "#421f34",
+      "info": "#421f23",
+      "note": "#422b1f",
+      "quote": "#423c1f",
+      "abstract": "#37421f"
+    },
+    "calloutTexts": {
+      "rule": "#061206",
+      "example": "#06120c",
+      "important": "#061212",
+      "tip": "#060c12",
+      "warning": "#060612",
+      "question": "#0b0612",
+      "practice": "#110612",
+      "success": "#12060d",
+      "info": "#120607",
+      "note": "#120a06",
+      "quote": "#121006",
+      "abstract": "#0e1206"
+    },
+    "calloutBorders": {
+      "rule": "#5ec95f",
+      "example": "#5ec993",
+      "important": "#5ec9c7",
+      "tip": "#5e99c9",
+      "warning": "#5e65c9",
+      "question": "#8c5ec9",
+      "practice": "#bf5ec9",
+      "success": "#c95ea0",
+      "info": "#c95e6c",
+      "note": "#c9855e",
+      "quote": "#c9b85e",
+      "abstract": "#a7c95e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-фроттаж",
+    "name": "Фроттаж — фон",
+    "label": "Фроттаж — фон",
+    "group": "Артистические и экспериментальные",
+    "light": "linear-gradient(75deg, #62954d, #408034 35%, #256323 75%, #408034)",
+    "dark": "linear-gradient(75deg, #62954d, #408034 35%, #256323 75%, #408034)",
+    "textColor": "#f7f9f6",
+    "darkTextColor": "#f7f9f6",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-фроттаж",
+    "name": "Фроттаж — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Артистические и экспериментальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

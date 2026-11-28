@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пояс-астероидов",
+    "name": "Пояс астероидов",
+    "mood": "Космические и фантазийные: настроение «Пояс астероидов»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Космические и фантазийные",
+    "source": "user",
+    "swatches": [
+      "#0e1a21",
+      "#050a0f",
+      "#dc7493",
+      "#cddfea",
+      "#eaeef1",
+      "#87a4e8"
+    ],
+    "defaultBackground": "bg-custom-пояс-астероидов",
+    "defaultBlocks": "user-blocks-пояс-астероидов",
+    "roles": {
+      "en": "#dd92a9",
+      "letter": "#b0d78e",
+      "ipa": "#e8b0c1",
+      "translation": "#dfcb9a",
+      "term": "#a6e7d4",
+      "definition": "#abbbc4",
+      "focus": "#87a4e8",
+      "secondary": "#9895e4",
+      "soft": "#afdeb1",
+      "heading": "#cddfea",
+      "ink": "#eaeef1"
+    },
+    "callouts": {
+      "rule": [
+        104,
+        140,
+        212
+      ],
+      "example": [
+        120,
+        104,
+        212
+      ],
+      "important": [
+        173,
+        104,
+        212
+      ],
+      "tip": [
+        212,
+        104,
+        199
+      ],
+      "warning": [
+        212,
+        104,
+        147
+      ],
+      "question": [
+        212,
+        113,
+        104
+      ],
+      "practice": [
+        212,
+        166,
+        104
+      ],
+      "success": [
+        207,
+        212,
+        104
+      ],
+      "info": [
+        154,
+        212,
+        104
+      ],
+      "note": [
+        104,
+        212,
+        106
+      ],
+      "quote": [
+        104,
+        212,
+        158
+      ],
+      "abstract": [
+        104,
+        212,
+        211
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1f2b42",
+      "example": "#241f42",
+      "important": "#351f42",
+      "tip": "#421f3e",
+      "warning": "#421f2d",
+      "question": "#42221f",
+      "practice": "#42331f",
+      "success": "#40421f",
+      "info": "#2f421f",
+      "note": "#1f4220",
+      "quote": "#1f4231",
+      "abstract": "#1f4241"
+    },
+    "calloutTexts": {
+      "rule": "#060a12",
+      "example": "#080612",
+      "important": "#0d0612",
+      "tip": "#120610",
+      "warning": "#12060a",
+      "question": "#120706",
+      "practice": "#120d06",
+      "success": "#111206",
+      "info": "#0b1206",
+      "note": "#061206",
+      "quote": "#06120c",
+      "abstract": "#061212"
+    },
+    "calloutBorders": {
+      "rule": "#5e82c9",
+      "example": "#6f5ec9",
+      "important": "#a35ec9",
+      "tip": "#c95ebd",
+      "warning": "#c95e89",
+      "question": "#c9685e",
+      "practice": "#c99b5e",
+      "success": "#c4c95e",
+      "info": "#90c95e",
+      "note": "#5ec960",
+      "quote": "#5ec994",
+      "abstract": "#5ec9c8"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пояс-астероидов",
+    "name": "Пояс астероидов — фон",
+    "label": "Пояс астероидов — фон",
+    "group": "Космические и фантазийные",
+    "light": "conic-gradient(from 220deg at 65% 35%, #050a0f 0%, transparent 40%), linear-gradient(160deg, #0e1a21, #03060c)",
+    "dark": "conic-gradient(from 220deg at 65% 35%, #050a0f 0%, transparent 40%), linear-gradient(160deg, #0e1a21, #03060c)",
+    "textColor": "#eaeef1",
+    "darkTextColor": "#eaeef1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пояс-астероидов",
+    "name": "Пояс астероидов — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Космические и фантазийные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

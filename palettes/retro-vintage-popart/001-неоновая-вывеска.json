@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-неоновая-вывеска",
+    "name": "Неоновая вывеска",
+    "mood": "Ретро, винтаж и поп-арт: настроение «Неоновая вывеска»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Ретро, винтаж и поп-арт",
+    "source": "user",
+    "swatches": [
+      "#c57aa0",
+      "#c34f7a",
+      "#3ca527",
+      "#0c0308",
+      "#0a0508",
+      "#0d0204"
+    ],
+    "defaultBackground": "bg-custom-неоновая-вывеска",
+    "defaultBlocks": "user-blocks-неоновая-вывеска",
+    "roles": {
+      "en": "#050c03",
+      "letter": "#04060c",
+      "ipa": "#050c04",
+      "translation": "#030c0a",
+      "term": "#0b030c",
+      "definition": "#090608",
+      "focus": "#0d0204",
+      "secondary": "#0d0403",
+      "soft": "#05040b",
+      "heading": "#0c0308",
+      "ink": "#0a0508"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        43,
+        69
+      ],
+      "example": [
+        171,
+        79,
+        43
+      ],
+      "important": [
+        171,
+        141,
+        43
+      ],
+      "tip": [
+        140,
+        171,
+        43
+      ],
+      "warning": [
+        78,
+        171,
+        43
+      ],
+      "question": [
+        43,
+        171,
+        70
+      ],
+      "practice": [
+        43,
+        171,
+        132
+      ],
+      "success": [
+        43,
+        148,
+        171
+      ],
+      "info": [
+        43,
+        86,
+        171
+      ],
+      "note": [
+        62,
+        43,
+        171
+      ],
+      "quote": [
+        124,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        157
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6dfe4",
+      "example": "#f6e6df",
+      "important": "#f6f1df",
+      "tip": "#f0f6df",
+      "warning": "#e5f6df",
+      "question": "#dff6e4",
+      "practice": "#dff6ef",
+      "success": "#dff2f6",
+      "info": "#dfe7f6",
+      "note": "#e3dff6",
+      "quote": "#eedff6",
+      "abstract": "#f6dff3"
+    },
+    "calloutTexts": {
+      "rule": "#0e090a",
+      "example": "#0e0b09",
+      "important": "#0e0d09",
+      "tip": "#0d0e09",
+      "warning": "#0b0e09",
+      "question": "#090e0a",
+      "practice": "#090e0d",
+      "success": "#090d0e",
+      "info": "#090b0e",
+      "note": "#0a090e",
+      "quote": "#0c090e",
+      "abstract": "#0e090e"
+    },
+    "calloutBorders": {
+      "rule": "#b53650",
+      "example": "#b55936",
+      "important": "#b59736",
+      "tip": "#95b536",
+      "warning": "#58b536",
+      "question": "#36b551",
+      "practice": "#36b58e",
+      "success": "#369eb5",
+      "info": "#3661b5",
+      "note": "#4936b5",
+      "quote": "#8636b5",
+      "abstract": "#b536a6"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-неоновая-вывеска",
+    "name": "Неоновая вывеска — фон",
+    "label": "Неоновая вывеска — фон",
+    "group": "Ретро, винтаж и поп-арт",
+    "light": "linear-gradient(120deg, #c57aa0, #c34f7a 30%, #b13351 65%, #c34f7a 90%)",
+    "dark": "linear-gradient(120deg, #c57aa0, #c34f7a 30%, #b13351 65%, #c34f7a 90%)",
+    "textColor": "#0a0508",
+    "darkTextColor": "#0a0508",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-неоновая-вывеска",
+    "name": "Неоновая вывеска — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Ретро, винтаж и поп-арт",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
