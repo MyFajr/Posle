@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-12-cheerful-balloon",
     "name": "Cheerful Balloon — Весёлый шарик",
-    "mood": "Детские и образовательные: Весёлый шарик. Градиентный фон с эффектом «soft-mesh».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Весёлый шарик. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Cheerful Balloon — Весёлый шарик — фон",
     "label": "Cheerful Balloon — Весёлый шарик — фон",
     "group": "Детские и образовательные",
-    "light": "radial-gradient(circle at 20% 30%, #3D5F1B 0%, transparent 40%), radial-gradient(circle at 75% 70%, #66921C 0%, transparent 45%), linear-gradient(253deg, #16461B 0%, #112D0B 100%)",
-    "dark": "radial-gradient(circle at 20% 30%, #3D5F1B 0%, transparent 40%), radial-gradient(circle at 75% 70%, #66921C 0%, transparent 45%), linear-gradient(253deg, #16461B 0%, #112D0B 100%)",
+    "light": "linear-gradient(0deg, #16461B 0%, #16461B 55%, #112D0B 55%, #112D0B 100%), radial-gradient(ellipse at 50% 55%, #66921C 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #16461B 0%, #16461B 55%, #112D0B 55%, #112D0B 100%), radial-gradient(ellipse at 50% 55%, #66921C 0%, transparent 45%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

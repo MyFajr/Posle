@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-07-cheerful-pencil",
     "name": "Cheerful Pencil — Весёлый карандаш",
-    "mood": "Детские и образовательные: Весёлый карандаш. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Весёлый карандаш. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Cheerful Pencil — Весёлый карандаш — фон",
     "label": "Cheerful Pencil — Весёлый карандаш — фон",
     "group": "Детские и образовательные",
-    "light": "repeating-linear-gradient(183deg, #2D2D0B 0px, #2D2D0B 26px, #394616 26px, #394616 52px), linear-gradient(138deg, #925B1C 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(183deg, #2D2D0B 0px, #2D2D0B 26px, #394616 26px, #394616 52px), linear-gradient(138deg, #925B1C 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #394616 0%, #2D2D0B 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #394616 0%, #2D2D0B 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

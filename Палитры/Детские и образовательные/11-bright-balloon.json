@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-11-bright-balloon",
     "name": "Bright Balloon — Яркий шарик",
-    "mood": "Детские и образовательные: Яркий шарик. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Яркий шарик. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Bright Balloon — Яркий шарик — фон",
     "label": "Bright Balloon — Яркий шарик — фон",
     "group": "Детские и образовательные",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #EDF9E7 41%, #CBEEC9 100%), radial-gradient(ellipse at 50% 45%, #DBEB98 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #EDF9E7 41%, #CBEEC9 100%), radial-gradient(ellipse at 50% 45%, #DBEB98 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #D6E9AF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #DBEB98 0%, transparent 45%), linear-gradient(230deg, #EDF9E7 0%, #CBEEC9 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #D6E9AF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #DBEB98 0%, transparent 45%), linear-gradient(230deg, #EDF9E7 0%, #CBEEC9 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

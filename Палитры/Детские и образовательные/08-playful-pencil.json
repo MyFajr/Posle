@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-08-playful-pencil",
     "name": "Playful Pencil — Игривый карандаш",
-    "mood": "Детские и образовательные: Игривый карандаш. Градиентный фон с эффектом «depth».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Игривый карандаш. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Playful Pencil — Игривый карандаш — фон",
     "label": "Playful Pencil — Игривый карандаш — фон",
     "group": "Детские и образовательные",
-    "light": "linear-gradient(180deg, #314616 0%, #272D0B 70%, #04050A 100%)",
-    "dark": "linear-gradient(180deg, #314616 0%, #272D0B 70%, #04050A 100%)",
+    "light": "radial-gradient(circle at 85% 15%, #926E1C 0%, transparent 45%), linear-gradient(161deg, #314616 0%, #272D0B 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #926E1C 0%, transparent 45%), linear-gradient(161deg, #314616 0%, #272D0B 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

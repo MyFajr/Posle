@@ -4,8 +4,8 @@
   "palette": {
     "id": "kids-education-04-sunny-classroom",
     "name": "Sunny Classroom — Солнечный класс",
-    "mood": "Детские и образовательные: Солнечный класс. Градиентный фон с эффектом «bevel».",
-    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Детские и образовательные: Солнечный класс. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Детские и образовательные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Детские и образовательные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Sunny Classroom — Солнечный класс — фон",
     "label": "Sunny Classroom — Солнечный класс — фон",
     "group": "Детские и образовательные",
-    "light": "linear-gradient(69deg, #2D1C0B 0%, #463B16 45%, #92201C 100%)",
-    "dark": "linear-gradient(69deg, #2D1C0B 0%, #463B16 45%, #92201C 100%)",
+    "light": "radial-gradient(ellipse at 50% 0%, #92201C 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #5F261B 0%, transparent 55%), linear-gradient(180deg, #463B16 0%, #2D1C0B 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #92201C 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #5F261B 0%, transparent 55%), linear-gradient(180deg, #463B16 0%, #2D1C0B 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
