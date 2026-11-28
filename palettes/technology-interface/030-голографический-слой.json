@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-голографический-слой",
+    "name": "Голографический слой",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Радужное стекло, голубой и розовый голографический блик",
+    "description": "Авторская технологическая палитра «Голографический слой». Радужное стекло, голубой и розовый голографический блик. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#E0F5FF",
+      "#CDE9FF",
+      "#D5FFF0",
+      "#E0FFF7",
+      "#8FE5FF"
+    ],
+    "defaultBackground": "bg-custom-tech-голографический-слой",
+    "defaultBlocks": "user-blocks-tech-голографический-слой",
+    "roles": {
+      "en": "#E0F5FF",
+      "letter": "#E0F5FF",
+      "ipa": "#CDE9FF",
+      "translation": "#D5FFF0",
+      "term": "#E0FFF7",
+      "definition": "#D5F3FF",
+      "focus": "#EAFBFF",
+      "secondary": "#E8FFF2",
+      "soft": "#D1EFFF",
+      "heading": "#E3F8FF",
+      "ink": "#F4FCFF"
+    },
+    "callouts": {
+      "rule": [
+        123,
+        216,
+        249
+      ],
+      "example": [
+        134,
+        227,
+        255
+      ],
+      "important": [
+        145,
+        238,
+        255
+      ],
+      "tip": [
+        156,
+        249,
+        241
+      ],
+      "warning": [
+        126,
+        219,
+        252
+      ],
+      "question": [
+        137,
+        230,
+        255
+      ],
+      "practice": [
+        148,
+        241,
+        255
+      ],
+      "success": [
+        159,
+        211,
+        244
+      ],
+      "info": [
+        129,
+        222,
+        255
+      ],
+      "note": [
+        140,
+        233,
+        255
+      ],
+      "quote": [
+        151,
+        244,
+        236
+      ],
+      "abstract": [
+        162,
+        214,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        22,
+        39,
+        45
+      ],
+      "example": [
+        24,
+        41,
+        46
+      ],
+      "important": [
+        26,
+        43,
+        46
+      ],
+      "tip": [
+        28,
+        45,
+        43
+      ],
+      "warning": [
+        23,
+        39,
+        45
+      ],
+      "question": [
+        25,
+        41,
+        46
+      ],
+      "practice": [
+        27,
+        43,
+        46
+      ],
+      "success": [
+        29,
+        38,
+        44
+      ],
+      "info": [
+        23,
+        40,
+        46
+      ],
+      "note": [
+        25,
+        42,
+        46
+      ],
+      "quote": [
+        27,
+        44,
+        42
+      ],
+      "abstract": [
+        29,
+        39,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        123,
+        216,
+        249
+      ],
+      "example": [
+        134,
+        227,
+        255
+      ],
+      "important": [
+        145,
+        238,
+        255
+      ],
+      "tip": [
+        156,
+        249,
+        241
+      ],
+      "warning": [
+        126,
+        219,
+        252
+      ],
+      "question": [
+        137,
+        230,
+        255
+      ],
+      "practice": [
+        148,
+        241,
+        255
+      ],
+      "success": [
+        159,
+        211,
+        244
+      ],
+      "info": [
+        129,
+        222,
+        255
+      ],
+      "note": [
+        140,
+        233,
+        255
+      ],
+      "quote": [
+        151,
+        244,
+        236
+      ],
+      "abstract": [
+        162,
+        214,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-голографический-слой",
+    "name": "Голографический слой — фон",
+    "label": "Голографический слой — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 75% 20%, #24516D 0%, transparent 42%), linear-gradient(140deg, #091323, #1B2942 55%, #10172B)",
+    "dark": "radial-gradient(circle at 75% 20%, #24516D 0%, transparent 42%), linear-gradient(140deg, #091323, #1B2942 55%, #10172B)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-голографический-слой",
+    "name": "Голографический слой — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Голографический слой",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
