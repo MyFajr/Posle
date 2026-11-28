@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-садовая-мята",
+    "name": "Садовая мята",
+    "mood": "Нежность и воздушность",
+    "description": "ESDS v5: градиентный фон, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Романтические и нежные",
+    "source": "user",
+    "swatches": [
+      "#E2F0E7",
+      "#B7D6C6",
+      "#83B59B",
+      "#151019",
+      "#701782",
+      "#172982"
+    ],
+    "defaultBackground": "bg-custom-садовая-мята",
+    "defaultBlocks": "user-blocks-садовая-мята",
+    "roles": {
+      "en": "#151019",
+      "letter": "#151019",
+      "ipa": "#172982",
+      "translation": "#701782",
+      "term": "#82173B",
+      "definition": "#822917",
+      "focus": "#151019",
+      "secondary": "#151019",
+      "soft": "#151019",
+      "heading": "#151019",
+      "ink": "#151019"
+    },
+    "callouts": {
+      "rule": [
+        15,
+        138,
+        77
+      ],
+      "example": [
+        15,
+        136,
+        138
+      ],
+      "important": [
+        15,
+        72,
+        138
+      ],
+      "tip": [
+        21,
+        15,
+        138
+      ],
+      "warning": [
+        85,
+        15,
+        138
+      ],
+      "question": [
+        138,
+        15,
+        128
+      ],
+      "practice": [
+        138,
+        15,
+        64
+      ],
+      "success": [
+        138,
+        30,
+        15
+      ],
+      "info": [
+        138,
+        93,
+        15
+      ],
+      "note": [
+        119,
+        138,
+        15
+      ],
+      "quote": [
+        56,
+        138,
+        15
+      ],
+      "abstract": [
+        15,
+        138,
+        38
+      ]
+    },
+    "calloutFills": {
+      "rule": "#1DA561",
+      "example": "#1DA2A5",
+      "important": "#1D5CA5",
+      "tip": "#241DA5",
+      "warning": "#6A1DA5",
+      "question": "#A51D99",
+      "practice": "#A51D53",
+      "success": "#A52D1D",
+      "info": "#A5731D",
+      "note": "#90A51D",
+      "quote": "#4AA51D",
+      "abstract": "#1DA536"
+    },
+    "calloutTexts": {
+      "rule": "#151019",
+      "example": "#151019",
+      "important": "#151019",
+      "tip": "#FFFFFF",
+      "warning": "#FFFFFF",
+      "question": "#151019",
+      "practice": "#FFFFFF",
+      "success": "#151019",
+      "info": "#151019",
+      "note": "#151019",
+      "quote": "#151019",
+      "abstract": "#151019"
+    },
+    "calloutBorders": {
+      "rule": "#0F8A4D",
+      "example": "#0F888A",
+      "important": "#0F488A",
+      "tip": "#150F8A",
+      "warning": "#550F8A",
+      "question": "#8A0F80",
+      "practice": "#8A0F40",
+      "success": "#8A1E0F",
+      "info": "#8A5D0F",
+      "note": "#778A0F",
+      "quote": "#388A0F",
+      "abstract": "#0F8A26"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "top",
+        "width": 1.6,
+        "radius": 12
+      },
+      "important": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 10
+      },
+      "question": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "left",
+        "width": 1.6,
+        "radius": 16
+      },
+      "info": {
+        "preset": "top",
+        "width": 1.6,
+        "radius": 10
+      },
+      "note": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "dashed",
+        "width": 1.6,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-садовая-мята",
+    "name": "Садовая мята — фон",
+    "label": "Садовая мята — фон",
+    "group": "Романтические и нежные",
+    "light": "radial-gradient(ellipse at 72% 54%, #B7D6C6 0%, transparent 58%), linear-gradient(193deg, #E2F0E7, #B7D6C6 45%, #83B59B)",
+    "dark": "radial-gradient(ellipse at 72% 54%, #B7D6C6 0%, transparent 58%), linear-gradient(193deg, #E2F0E7, #B7D6C6 45%, #83B59B)",
+    "textColor": "#151019",
+    "darkTextColor": "#151019",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-садовая-мята",
+    "name": "Садовая мята — учебные блоки",
+    "description": "Контрастные цветовые поверхности и выразительные рамки.",
+    "category": "Романтические и нежные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.74,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.74,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.79,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.77,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.77,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
