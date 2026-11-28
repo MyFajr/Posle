@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-07-sunlit-meadow",
     "name": "Sunlit Meadow — Солнечный луг",
-    "mood": "Тёплые и солнечные: Солнечный луг. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Солнечный луг. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Sunlit Meadow — Солнечный луг — фон",
     "label": "Sunlit Meadow — Солнечный луг — фон",
     "group": "Тёплые и солнечные",
-    "light": "repeating-linear-gradient(183deg, #242D0B 0px, #242D0B 26px, #2C4715 26px, #2C4715 52px), linear-gradient(138deg, #937B1A 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(183deg, #242D0B 0px, #242D0B 26px, #2C4715 26px, #2C4715 52px), linear-gradient(138deg, #937B1A 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #2C4715 0%, #242D0B 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #2C4715 0%, #242D0B 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

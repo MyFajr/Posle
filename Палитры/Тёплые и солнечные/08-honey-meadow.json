@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-08-honey-meadow",
     "name": "Honey Meadow — Медовый луг",
-    "mood": "Тёплые и солнечные: Медовый луг. Градиентный фон с эффектом «depth».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Медовый луг. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Honey Meadow — Медовый луг — фон",
     "label": "Honey Meadow — Медовый луг — фон",
     "group": "Тёплые и солнечные",
-    "light": "linear-gradient(180deg, #254715 0%, #1F2D0B 70%, #04050A 100%)",
-    "dark": "linear-gradient(180deg, #254715 0%, #1F2D0B 70%, #04050A 100%)",
+    "light": "radial-gradient(circle at 85% 15%, #938D1A 0%, transparent 45%), linear-gradient(161deg, #254715 0%, #1F2D0B 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #938D1A 0%, transparent 45%), linear-gradient(161deg, #254715 0%, #1F2D0B 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-09-golden-meadow",
     "name": "Golden Meadow — Золотой луг",
-    "mood": "Тёплые и солнечные: Золотой луг. Градиентный фон с эффектом «corner-glow».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Золотой луг. Градиентный фон с эффектом «light-shaft».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Golden Meadow — Золотой луг — фон",
     "label": "Golden Meadow — Золотой луг — фон",
     "group": "Тёплые и солнечные",
-    "light": "radial-gradient(circle at 85% 15%, #87931A 0%, transparent 45%), linear-gradient(184deg, #1D4715 0%, #1A2D0B 100%)",
-    "dark": "radial-gradient(circle at 85% 15%, #87931A 0%, transparent 45%), linear-gradient(184deg, #1D4715 0%, #1A2D0B 100%)",
+    "light": "linear-gradient(160deg, transparent 0%, #87931A 30%, transparent 42%), linear-gradient(184deg, #1D4715 0%, #1A2D0B 100%)",
+    "dark": "linear-gradient(160deg, transparent 0%, #87931A 30%, transparent 42%), linear-gradient(184deg, #1D4715 0%, #1A2D0B 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

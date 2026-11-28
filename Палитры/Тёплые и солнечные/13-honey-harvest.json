@@ -4,8 +4,8 @@
   "palette": {
     "id": "warm-sunny-13-honey-harvest",
     "name": "Honey Harvest — Медовый жатва",
-    "mood": "Тёплые и солнечные: Медовый жатва. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Тёплые и солнечные: Медовый жатва. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Тёплые и солнечные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Тёплые и солнечные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Honey Harvest — Медовый жатва — фон",
     "label": "Honey Harvest — Медовый жатва — фон",
     "group": "Тёплые и солнечные",
-    "light": "linear-gradient(0deg, #15472B 0%, #15472B 55%, #0B2D10 55%, #0B2D10 100%), radial-gradient(ellipse at 50% 55%, #3E931A 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #15472B 0%, #15472B 55%, #0B2D10 55%, #0B2D10 100%), radial-gradient(ellipse at 50% 55%, #3E931A 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #26611A 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #3E931A 0%, transparent 55%), linear-gradient(276deg, #15472B 0%, #0B2D10 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #26611A 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #3E931A 0%, transparent 55%), linear-gradient(276deg, #15472B 0%, #0B2D10 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
