@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-005-ледяной-рывок",
+    "name": "ледяной рывок",
+    "category": "Спортивные и энергичные",
+    "source": "user",
+    "mood": "Скорость, динамика, тренировки и победа",
+    "description": "ESDS v5 · динамический спортивный градиент, яркие сигнальные акценты, контрастные семантические роли и оформленные карточки; фон не зависит от темы устройства.",
+    "swatches": [
+      "#0C2532",
+      "#0D194A",
+      "#341A70",
+      "#BA64F7",
+      "#E75562",
+      "#4A862D"
+    ],
+    "defaultBackground": "bg-custom-005-ледяной-рывок",
+    "defaultBlocks": "user-blocks-005-ледяной-рывок",
+    "roles": {
+      "en": "#BA64F7",
+      "letter": "#F4E4D6",
+      "ipa": "#E75562",
+      "translation": "#F3DDE6",
+      "term": "#BA64F7",
+      "definition": "#E75562",
+      "focus": "#D454BF",
+      "secondary": "#E75562",
+      "soft": "#4A862D",
+      "heading": "#F4E4D6",
+      "ink": "#F9F5F0"
+    },
+    "callouts": {
+      "rule": [
+        70,
+        167,
+        216
+      ],
+      "example": [
+        70,
+        92,
+        216
+      ],
+      "important": [
+        123,
+        70,
+        216
+      ],
+      "tip": [
+        199,
+        70,
+        216
+      ],
+      "warning": [
+        216,
+        70,
+        157
+      ],
+      "question": [
+        216,
+        70,
+        82
+      ],
+      "practice": [
+        216,
+        133,
+        70
+      ],
+      "success": [
+        216,
+        208,
+        70
+      ],
+      "info": [
+        148,
+        216,
+        70
+      ],
+      "note": [
+        72,
+        216,
+        70
+      ],
+      "quote": [
+        70,
+        216,
+        143
+      ],
+      "abstract": [
+        70,
+        213,
+        216
+      ]
+    },
+    "calloutFills": {
+      "rule": "#182F3A",
+      "example": "#181D3A",
+      "important": "#24183A",
+      "tip": "#36183A",
+      "warning": "#3A182C",
+      "question": "#3A181B",
+      "practice": "#3A2718",
+      "success": "#3A3818",
+      "info": "#2A3A18",
+      "note": "#183A18",
+      "quote": "#183A29",
+      "abstract": "#18393A"
+    },
+    "calloutTexts": {
+      "rule": "#F8F7F1",
+      "example": "#F8F7F1",
+      "important": "#F8F7F1",
+      "tip": "#F8F7F1",
+      "warning": "#F8F7F1",
+      "question": "#F8F7F1",
+      "practice": "#F8F7F1",
+      "success": "#F8F7F1",
+      "info": "#F8F7F1",
+      "note": "#F8F7F1",
+      "quote": "#F8F7F1",
+      "abstract": "#F8F7F1"
+    },
+    "calloutBorders": {
+      "rule": "#46A7D8",
+      "example": "#465CD8",
+      "important": "#7B46D8",
+      "tip": "#C746D8",
+      "warning": "#D8469D",
+      "question": "#D84652",
+      "practice": "#D88546",
+      "success": "#D8D046",
+      "info": "#94D846",
+      "note": "#48D846",
+      "quote": "#46D88F",
+      "abstract": "#46D5D8"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-005-ледяной-рывок",
+    "name": "ледяной рывок — фон",
+    "label": "ледяной рывок — фон",
+    "group": "Спортивные и энергичные",
+    "light": "radial-gradient(ellipse at 46% 40%, #341A70 0%, transparent 52%), linear-gradient(186deg, #0C2532, #0D194A 48%, #341A70)",
+    "dark": "radial-gradient(ellipse at 46% 40%, #341A70 0%, transparent 52%), linear-gradient(186deg, #0C2532, #0D194A 48%, #341A70)",
+    "textColor": "#F9F5F0",
+    "darkTextColor": "#F9F5F0",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-005-ледяной-рывок",
+    "name": "ледяной рывок — учебные блоки",
+    "description": "Динамичные контрастные поверхности с выразительными рамками.",
+    "category": "Спортивные и энергичные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
