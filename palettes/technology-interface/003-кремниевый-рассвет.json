@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-003-кремниевый-рассвет",
+    "name": "кремниевый рассвет",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Цифровая глубина и спектральная энергия",
+    "description": "ESDS v5 · уникальный цифровой градиент, яркие спектральные акценты, контрастные семантические роли и карточки; фон закреплён независимо от темы устройства.",
+    "swatches": [
+      "#142F39",
+      "#152051",
+      "#54198F",
+      "#C25AF6",
+      "#EA535F",
+      "#488D25"
+    ],
+    "defaultBackground": "bg-custom-003-кремниевый-рассвет",
+    "defaultBlocks": "user-blocks-003-кремниевый-рассвет",
+    "roles": {
+      "en": "#C25AF6",
+      "letter": "#BCD9F1",
+      "ipa": "#EA535F",
+      "translation": "#DCEBFF",
+      "term": "#C25AF6",
+      "definition": "#EA535F",
+      "focus": "#E64CD9",
+      "secondary": "#EA535F",
+      "soft": "#488D25",
+      "heading": "#BCD9F1",
+      "ink": "#F4F2FF"
+    },
+    "callouts": {
+      "rule": [
+        71,
+        186,
+        225
+      ],
+      "example": [
+        71,
+        107,
+        225
+      ],
+      "important": [
+        114,
+        71,
+        225
+      ],
+      "tip": [
+        194,
+        71,
+        225
+      ],
+      "warning": [
+        225,
+        71,
+        176
+      ],
+      "question": [
+        225,
+        71,
+        96
+      ],
+      "practice": [
+        225,
+        125,
+        71
+      ],
+      "success": [
+        225,
+        204,
+        71
+      ],
+      "info": [
+        166,
+        225,
+        71
+      ],
+      "note": [
+        86,
+        225,
+        71
+      ],
+      "quote": [
+        71,
+        225,
+        135
+      ],
+      "abstract": [
+        71,
+        225,
+        215
+      ]
+    },
+    "calloutFills": {
+      "rule": "#143743",
+      "example": "#141F43",
+      "important": "#211443",
+      "tip": "#3A1443",
+      "warning": "#431434",
+      "question": "#43141B",
+      "practice": "#432414",
+      "success": "#433D14",
+      "info": "#314314",
+      "note": "#184314",
+      "quote": "#144327",
+      "abstract": "#144340"
+    },
+    "calloutTexts": {
+      "rule": "#F7F9FF",
+      "example": "#F7F9FF",
+      "important": "#F7F9FF",
+      "tip": "#F7F9FF",
+      "warning": "#F7F9FF",
+      "question": "#F7F9FF",
+      "practice": "#F7F9FF",
+      "success": "#F7F9FF",
+      "info": "#F7F9FF",
+      "note": "#F7F9FF",
+      "quote": "#F7F9FF",
+      "abstract": "#F7F9FF"
+    },
+    "calloutBorders": {
+      "rule": "#47BAE1",
+      "example": "#476BE1",
+      "important": "#7247E1",
+      "tip": "#C247E1",
+      "warning": "#E147B0",
+      "question": "#E14760",
+      "practice": "#E17D47",
+      "success": "#E1CC47",
+      "info": "#A6E147",
+      "note": "#56E147",
+      "quote": "#47E187",
+      "abstract": "#47E1D7"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-003-кремниевый-рассвет",
+    "name": "кремниевый рассвет — фон",
+    "label": "кремниевый рассвет — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(ellipse at 82% 18%, #54198F 0%, transparent 45%), linear-gradient(145deg, #142F39, #152051, #54198F)",
+    "dark": "radial-gradient(ellipse at 82% 18%, #54198F 0%, transparent 45%), linear-gradient(145deg, #142F39, #152051, #54198F)",
+    "textColor": "#F4F2FF",
+    "darkTextColor": "#F4F2FF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-003-кремниевый-рассвет",
+    "name": "кремниевый рассвет — учебные блоки",
+    "description": "Контрастные цифровые поверхности и выразительные рамки.",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.9,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
