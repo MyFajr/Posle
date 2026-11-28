@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------",
+    "name": "Лагуна сумерек",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Сине-фиолетовая лагуна, закатное отражение и бархатная ночь",
+    "description": "Авторская палитра путешествий «Лагуна сумерек». Сине-фиолетовая лагуна, закатное отражение и бархатная ночь. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#E6E9FF",
+      "#D1DCFF",
+      "#D5FFF0",
+      "#E2FFF8",
+      "#B0B5FF"
+    ],
+    "defaultBackground": "bg-custom-travel---------------",
+    "defaultBlocks": "user-blocks-travel---------------",
+    "roles": {
+      "en": "#E6E9FF",
+      "letter": "#E6E9FF",
+      "ipa": "#D1DCFF",
+      "translation": "#D5FFF0",
+      "term": "#E2FFF8",
+      "definition": "#DCE8FF",
+      "focus": "#EDF4FF",
+      "secondary": "#E8FFF2",
+      "soft": "#D4E5FF",
+      "heading": "#E6EEFF",
+      "ink": "#F5F9FF"
+    },
+    "callouts": {
+      "rule": [
+        156,
+        168,
+        249
+      ],
+      "example": [
+        167,
+        179,
+        255
+      ],
+      "important": [
+        178,
+        190,
+        255
+      ],
+      "tip": [
+        189,
+        201,
+        241
+      ],
+      "warning": [
+        159,
+        171,
+        252
+      ],
+      "question": [
+        170,
+        182,
+        255
+      ],
+      "practice": [
+        181,
+        193,
+        255
+      ],
+      "success": [
+        192,
+        163,
+        244
+      ],
+      "info": [
+        162,
+        174,
+        255
+      ],
+      "note": [
+        173,
+        185,
+        255
+      ],
+      "quote": [
+        184,
+        196,
+        236
+      ],
+      "abstract": [
+        195,
+        166,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        28,
+        30,
+        45
+      ],
+      "example": [
+        30,
+        32,
+        46
+      ],
+      "important": [
+        32,
+        34,
+        46
+      ],
+      "tip": [
+        34,
+        36,
+        43
+      ],
+      "warning": [
+        29,
+        31,
+        45
+      ],
+      "question": [
+        31,
+        33,
+        46
+      ],
+      "practice": [
+        33,
+        35,
+        46
+      ],
+      "success": [
+        35,
+        29,
+        44
+      ],
+      "info": [
+        29,
+        31,
+        46
+      ],
+      "note": [
+        31,
+        33,
+        46
+      ],
+      "quote": [
+        33,
+        35,
+        42
+      ],
+      "abstract": [
+        35,
+        30,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        156,
+        168,
+        249
+      ],
+      "example": [
+        167,
+        179,
+        255
+      ],
+      "important": [
+        178,
+        190,
+        255
+      ],
+      "tip": [
+        189,
+        201,
+        241
+      ],
+      "warning": [
+        159,
+        171,
+        252
+      ],
+      "question": [
+        170,
+        182,
+        255
+      ],
+      "practice": [
+        181,
+        193,
+        255
+      ],
+      "success": [
+        192,
+        163,
+        244
+      ],
+      "info": [
+        162,
+        174,
+        255
+      ],
+      "note": [
+        173,
+        185,
+        255
+      ],
+      "quote": [
+        184,
+        196,
+        236
+      ],
+      "abstract": [
+        195,
+        166,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------",
+    "name": "Лагуна сумерек — фон",
+    "label": "Лагуна сумерек — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 80% 20%, #40317B 0%, transparent 43%), linear-gradient(135deg, #0A1124, #1B2948 56%, #0B1429)",
+    "dark": "radial-gradient(circle at 80% 20%, #40317B 0%, transparent 43%), linear-gradient(135deg, #0A1124, #1B2948 56%, #0B1429)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------",
+    "name": "Лагуна сумерек — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Лагуна сумерек",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
