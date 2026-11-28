@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-неоновый-ток",
+    "name": "Неоновый ток",
+    "mood": "Неоновые и электрические: настроение «Неоновый ток»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Неоновые и электрические",
+    "source": "user",
+    "swatches": [
+      "#47233c",
+      "#2b1120",
+      "#9adc74",
+      "#eacde1",
+      "#f1eaef",
+      "#e887ab"
+    ],
+    "defaultBackground": "bg-custom-неоновый-ток",
+    "defaultBlocks": "user-blocks-неоновый-ток",
+    "roles": {
+      "en": "#aedd92",
+      "letter": "#8eb5d7",
+      "ipa": "#c5e8b0",
+      "translation": "#9adfc6",
+      "term": "#d0a6e7",
+      "definition": "#c4abbd",
+      "focus": "#e887ab",
+      "secondary": "#e49598",
+      "soft": "#afb1de",
+      "heading": "#eacde1",
+      "ink": "#f1eaef"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        147
+      ],
+      "example": [
+        212,
+        113,
+        104
+      ],
+      "important": [
+        212,
+        165,
+        104
+      ],
+      "tip": [
+        207,
+        212,
+        104
+      ],
+      "warning": [
+        154,
+        212,
+        104
+      ],
+      "question": [
+        104,
+        212,
+        106
+      ],
+      "practice": [
+        104,
+        212,
+        158
+      ],
+      "success": [
+        104,
+        212,
+        211
+      ],
+      "info": [
+        104,
+        162,
+        212
+      ],
+      "note": [
+        104,
+        109,
+        212
+      ],
+      "quote": [
+        151,
+        104,
+        212
+      ],
+      "abstract": [
+        203,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f2d",
+      "example": "#42221f",
+      "important": "#42331f",
+      "tip": "#40421f",
+      "warning": "#2f421f",
+      "question": "#1f4220",
+      "practice": "#1f4230",
+      "success": "#1f4241",
+      "info": "#1f3242",
+      "note": "#1f2142",
+      "quote": "#2e1f42",
+      "abstract": "#3f1f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060b",
+      "example": "#120706",
+      "important": "#120d06",
+      "tip": "#111206",
+      "warning": "#0b1206",
+      "question": "#061206",
+      "practice": "#06120c",
+      "success": "#061212",
+      "info": "#060c12",
+      "note": "#060612",
+      "quote": "#0b0612",
+      "abstract": "#110612"
+    },
+    "calloutBorders": {
+      "rule": "#c95e89",
+      "example": "#c9675e",
+      "important": "#c99b5e",
+      "tip": "#c4c95e",
+      "warning": "#90c95e",
+      "question": "#5ec960",
+      "practice": "#5ec994",
+      "success": "#5ec9c8",
+      "info": "#5e97c9",
+      "note": "#5e64c9",
+      "quote": "#8d5ec9",
+      "abstract": "#c15ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-неоновый-ток",
+    "name": "Неоновый ток — фон",
+    "label": "Неоновый ток — фон",
+    "group": "Неоновые и электрические",
+    "light": "radial-gradient(ellipse at 15% 85%, #236aa9 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #2b1120 0%, transparent 30%), linear-gradient(140deg, #47233c, #0b0407)",
+    "dark": "radial-gradient(ellipse at 15% 85%, #236aa9 0%, transparent 55%), conic-gradient(from 300deg at 80% 20%, #2b1120 0%, transparent 30%), linear-gradient(140deg, #47233c, #0b0407)",
+    "textColor": "#f1eaef",
+    "darkTextColor": "#f1eaef",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-неоновый-ток",
+    "name": "Неоновый ток — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Неоновые и электрические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

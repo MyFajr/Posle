@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-воздушный-замок",
+    "name": "Воздушный замок",
+    "mood": "Светлые и воздушные: настроение «Воздушный замок»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Светлые и воздушные",
+    "source": "user",
+    "swatches": [
+      "#f1edea",
+      "#e3d9cb",
+      "#27a58b",
+      "#5f3b1c",
+      "#281e15",
+      "#695711"
+    ],
+    "defaultBackground": "bg-custom-воздушный-замок",
+    "defaultBlocks": "user-blocks-воздушный-замок",
+    "roles": {
+      "en": "#1b6555",
+      "letter": "#572574",
+      "ipa": "#21695a",
+      "translation": "#223477",
+      "term": "#8b2338",
+      "definition": "#6c5a4b",
+      "focus": "#695711",
+      "secondary": "#535c14",
+      "soft": "#8d3a83",
+      "heading": "#5f3b1c",
+      "ink": "#281e15"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        141,
+        43
+      ],
+      "example": [
+        140,
+        171,
+        43
+      ],
+      "important": [
+        78,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        70
+      ],
+      "warning": [
+        43,
+        171,
+        132
+      ],
+      "question": [
+        43,
+        149,
+        171
+      ],
+      "practice": [
+        43,
+        87,
+        171
+      ],
+      "success": [
+        61,
+        43,
+        171
+      ],
+      "info": [
+        123,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        157
+      ],
+      "quote": [
+        171,
+        43,
+        95
+      ],
+      "abstract": [
+        171,
+        53,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f1df",
+      "example": "#f0f6df",
+      "important": "#e5f6df",
+      "tip": "#dff6e4",
+      "warning": "#dff6ef",
+      "question": "#dff2f6",
+      "practice": "#dfe7f6",
+      "success": "#e2dff6",
+      "info": "#eddff6",
+      "note": "#f6dff4",
+      "quote": "#f6dfe8",
+      "abstract": "#f6e1df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0d09",
+      "example": "#0d0e09",
+      "important": "#0b0e09",
+      "tip": "#090e0a",
+      "warning": "#090e0d",
+      "question": "#090d0e",
+      "practice": "#090b0e",
+      "success": "#0a090e",
+      "info": "#0c090e",
+      "note": "#0e090e",
+      "quote": "#0e090b",
+      "abstract": "#0e0a09"
+    },
+    "calloutBorders": {
+      "rule": "#b59636",
+      "example": "#96b536",
+      "important": "#59b536",
+      "tip": "#36b551",
+      "warning": "#36b58e",
+      "question": "#369eb5",
+      "practice": "#3661b5",
+      "success": "#4836b5",
+      "info": "#8536b5",
+      "note": "#b536a7",
+      "quote": "#b53669",
+      "abstract": "#b54036"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-воздушный-замок",
+    "name": "Воздушный замок — фон",
+    "label": "Воздушный замок — фон",
+    "group": "Светлые и воздушные",
+    "light": "radial-gradient(circle at 60% 25%, #8eebd8 0%, transparent 35%), linear-gradient(190deg, #e3d9cb, #f1edea 40%, #d6caa9)",
+    "dark": "radial-gradient(circle at 60% 25%, #8eebd8 0%, transparent 35%), linear-gradient(190deg, #e3d9cb, #f1edea 40%, #d6caa9)",
+    "textColor": "#281e15",
+    "darkTextColor": "#281e15",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-воздушный-замок",
+    "name": "Воздушный замок — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Светлые и воздушные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-персиковый-крем",
+    "name": "Персиковый крем",
+    "mood": "Пастельные: настроение «Персиковый крем»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Пастельные",
+    "source": "user",
+    "swatches": [
+      "#eae8d2",
+      "#e0e2ad",
+      "#2789a5",
+      "#5f581c",
+      "#282615",
+      "#4b5c0f"
+    ],
+    "defaultBackground": "bg-custom-персиковый-крем",
+    "defaultBlocks": "user-blocks-персиковый-крем",
+    "roles": {
+      "en": "#21687d",
+      "letter": "#742570",
+      "ipa": "#256274",
+      "translation": "#352277",
+      "term": "#8b3a23",
+      "definition": "#636045",
+      "focus": "#4b5c0f",
+      "secondary": "#3b6917",
+      "soft": "#983e66",
+      "heading": "#5f581c",
+      "ink": "#282615"
+    },
+    "callouts": {
+      "rule": [
+        147,
+        171,
+        43
+      ],
+      "example": [
+        84,
+        171,
+        43
+      ],
+      "important": [
+        43,
+        171,
+        63
+      ],
+      "tip": [
+        43,
+        171,
+        126
+      ],
+      "warning": [
+        43,
+        155,
+        171
+      ],
+      "question": [
+        43,
+        93,
+        171
+      ],
+      "practice": [
+        55,
+        43,
+        171
+      ],
+      "success": [
+        117,
+        43,
+        171
+      ],
+      "info": [
+        171,
+        43,
+        164
+      ],
+      "note": [
+        171,
+        43,
+        102
+      ],
+      "quote": [
+        171,
+        46,
+        43
+      ],
+      "abstract": [
+        171,
+        108,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f2f6df",
+      "example": "#e7f6df",
+      "important": "#dff6e3",
+      "tip": "#dff6ee",
+      "warning": "#dff3f6",
+      "question": "#dfe8f6",
+      "practice": "#e1dff6",
+      "success": "#ecdff6",
+      "info": "#f6dff5",
+      "note": "#f6dfea",
+      "quote": "#f6e0df",
+      "abstract": "#f6ebdf"
+    },
+    "calloutTexts": {
+      "rule": "#0d0e09",
+      "example": "#0b0e09",
+      "important": "#090e0a",
+      "tip": "#090e0c",
+      "warning": "#090e0e",
+      "question": "#090b0e",
+      "practice": "#0a090e",
+      "success": "#0c090e",
+      "info": "#0e090e",
+      "note": "#0e090c",
+      "quote": "#0e0909",
+      "abstract": "#0e0c09"
+    },
+    "calloutBorders": {
+      "rule": "#9cb536",
+      "example": "#5fb536",
+      "important": "#36b54a",
+      "tip": "#36b587",
+      "warning": "#36a5b5",
+      "question": "#3667b5",
+      "practice": "#4236b5",
+      "success": "#7f36b5",
+      "info": "#b536ad",
+      "note": "#b53670",
+      "quote": "#b53936",
+      "abstract": "#b57736"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-персиковый-крем",
+    "name": "Персиковый крем — фон",
+    "label": "Персиковый крем — фон",
+    "group": "Пастельные",
+    "light": "linear-gradient(45deg, #eae8d2, #e0e2ad 40%, #cdda87 90%)",
+    "dark": "linear-gradient(45deg, #eae8d2, #e0e2ad 40%, #cdda87 90%)",
+    "textColor": "#282615",
+    "darkTextColor": "#282615",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-персиковый-крем",
+    "name": "Персиковый крем — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Пастельные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

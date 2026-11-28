@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-арбузная-долька",
+    "name": "Арбузная долька",
+    "mood": "Фруктовые и ягодные: настроение «Арбузная долька»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Фруктовые и ягодные",
+    "source": "user",
+    "swatches": [
+      "#c2e8d6",
+      "#9ae1c9",
+      "#9427a5",
+      "#1c5f3f",
+      "#15281f",
+      "#0f5c52"
+    ],
+    "defaultBackground": "bg-custom-арбузная-долька",
+    "defaultBlocks": "user-blocks-арбузная-долька",
+    "roles": {
+      "en": "#7b2489",
+      "letter": "#695321",
+      "ipa": "#7e2c8c",
+      "translation": "#77222e",
+      "term": "#24661a",
+      "definition": "#3f5a4d",
+      "focus": "#0f5c52",
+      "secondary": "#175969",
+      "soft": "#4d5723",
+      "heading": "#1c5f3f",
+      "ink": "#15281f"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        150
+      ],
+      "example": [
+        43,
+        131,
+        171
+      ],
+      "important": [
+        43,
+        69,
+        171
+      ],
+      "tip": [
+        79,
+        43,
+        171
+      ],
+      "warning": [
+        141,
+        43,
+        171
+      ],
+      "question": [
+        171,
+        43,
+        140
+      ],
+      "practice": [
+        171,
+        43,
+        78
+      ],
+      "success": [
+        171,
+        70,
+        43
+      ],
+      "info": [
+        171,
+        132,
+        43
+      ],
+      "note": [
+        148,
+        171,
+        43
+      ],
+      "quote": [
+        86,
+        171,
+        43
+      ],
+      "abstract": [
+        43,
+        171,
+        62
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6f2",
+      "example": "#dfeff6",
+      "important": "#dfe4f6",
+      "tip": "#e6dff6",
+      "warning": "#f1dff6",
+      "question": "#f6dff0",
+      "practice": "#f6dfe5",
+      "success": "#f6e4df",
+      "info": "#f6efdf",
+      "note": "#f2f6df",
+      "quote": "#e7f6df",
+      "abstract": "#dff6e3"
+    },
+    "calloutTexts": {
+      "rule": "#090e0d",
+      "example": "#090d0e",
+      "important": "#090a0e",
+      "tip": "#0b090e",
+      "warning": "#0d090e",
+      "question": "#0e090d",
+      "practice": "#0e090b",
+      "success": "#0e0a09",
+      "info": "#0e0d09",
+      "note": "#0d0e09",
+      "quote": "#0b0e09",
+      "abstract": "#090e0a"
+    },
+    "calloutBorders": {
+      "rule": "#36b59f",
+      "example": "#368db5",
+      "important": "#3650b5",
+      "tip": "#5936b5",
+      "warning": "#9736b5",
+      "question": "#b53695",
+      "practice": "#b53658",
+      "success": "#b55136",
+      "info": "#b58e36",
+      "note": "#9eb536",
+      "quote": "#61b536",
+      "abstract": "#36b549"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-арбузная-долька",
+    "name": "Арбузная долька — фон",
+    "label": "Арбузная долька — фон",
+    "group": "Фруктовые и ягодные",
+    "light": "radial-gradient(ellipse at 50% 120%, #de8eeb 0%, transparent 60%), linear-gradient(170deg, #c2e8d6, #9ae1c9 45%, #71dcc7)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #de8eeb 0%, transparent 60%), linear-gradient(170deg, #c2e8d6, #9ae1c9 45%, #71dcc7)",
+    "textColor": "#15281f",
+    "darkTextColor": "#15281f",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-арбузная-долька",
+    "name": "Арбузная долька — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Фруктовые и ягодные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

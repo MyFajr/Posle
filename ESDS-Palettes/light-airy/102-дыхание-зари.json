@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-дыхание-зари",
+    "name": "Дыхание зари",
+    "mood": "Светлые и воздушные: настроение «Дыхание зари»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Светлые и воздушные",
+    "source": "user",
+    "swatches": [
+      "#eedfe1",
+      "#e2bcbd",
+      "#27a53b",
+      "#5f1c27",
+      "#281519",
+      "#912b18"
+    ],
+    "defaultBackground": "bg-custom-дыхание-зари",
+    "defaultBlocks": "user-blocks-дыхание-зари",
+    "roles": {
+      "en": "#185922",
+      "letter": "#252574",
+      "ipa": "#1a5123",
+      "translation": "#1c545f",
+      "term": "#8b237a",
+      "definition": "#63454a",
+      "focus": "#912b18",
+      "secondary": "#693f17",
+      "soft": "#633a8d",
+      "heading": "#5f1c27",
+      "ink": "#281519"
+    },
+    "callouts": {
+      "rule": [
+        171,
+        60,
+        43
+      ],
+      "example": [
+        171,
+        122,
+        43
+      ],
+      "important": [
+        159,
+        171,
+        43
+      ],
+      "tip": [
+        97,
+        171,
+        43
+      ],
+      "warning": [
+        43,
+        171,
+        51
+      ],
+      "question": [
+        43,
+        171,
+        113
+      ],
+      "practice": [
+        43,
+        168,
+        171
+      ],
+      "success": [
+        43,
+        105,
+        171
+      ],
+      "info": [
+        43,
+        43,
+        171
+      ],
+      "note": [
+        105,
+        43,
+        171
+      ],
+      "quote": [
+        167,
+        43,
+        171
+      ],
+      "abstract": [
+        171,
+        43,
+        114
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6e2df",
+      "example": "#f6eddf",
+      "important": "#f4f6df",
+      "tip": "#e9f6df",
+      "warning": "#dff6e1",
+      "question": "#dff6ec",
+      "practice": "#dff5f6",
+      "success": "#dfeaf6",
+      "info": "#dfdff6",
+      "note": "#eadff6",
+      "quote": "#f5dff6",
+      "abstract": "#f6dfec"
+    },
+    "calloutTexts": {
+      "rule": "#0e0a09",
+      "example": "#0e0c09",
+      "important": "#0e0e09",
+      "tip": "#0b0e09",
+      "warning": "#090e09",
+      "question": "#090e0c",
+      "practice": "#090e0e",
+      "success": "#090c0e",
+      "info": "#09090e",
+      "note": "#0c090e",
+      "quote": "#0e090e",
+      "abstract": "#0e090c"
+    },
+    "calloutBorders": {
+      "rule": "#b54636",
+      "example": "#b58436",
+      "important": "#a8b536",
+      "tip": "#6bb536",
+      "warning": "#36b53e",
+      "question": "#36b57b",
+      "practice": "#36b1b5",
+      "success": "#3674b5",
+      "info": "#3636b5",
+      "note": "#7336b5",
+      "quote": "#b036b5",
+      "abstract": "#b5367c"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-дыхание-зари",
+    "name": "Дыхание зари — фон",
+    "label": "Дыхание зари — фон",
+    "group": "Светлые и воздушные",
+    "light": "radial-gradient(circle at 15% 20%, #8eeb9d 0%, transparent 55%), linear-gradient(150deg, #eedfe1, #e2bcbd 55%, #d99e98)",
+    "dark": "radial-gradient(circle at 15% 20%, #8eeb9d 0%, transparent 55%), linear-gradient(150deg, #eedfe1, #e2bcbd 55%, #d99e98)",
+    "textColor": "#281519",
+    "darkTextColor": "#281519",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-дыхание-зари",
+    "name": "Дыхание зари — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Светлые и воздушные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

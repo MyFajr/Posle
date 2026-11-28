@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-малиновый-джем",
+    "name": "Малиновый джем",
+    "mood": "Фруктовые и ягодные: настроение «Малиновый джем»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Фруктовые и ягодные",
+    "source": "user",
+    "swatches": [
+      "#94dcab",
+      "#68db9c",
+      "#7927a5",
+      "#18532b",
+      "#15281b",
+      "#0f5c41"
+    ],
+    "defaultBackground": "bg-custom-малиновый-джем",
+    "defaultBlocks": "user-blocks-малиновый-джем",
+    "roles": {
+      "en": "#662489",
+      "letter": "#694421",
+      "ipa": "#6a2c8c",
+      "translation": "#772240",
+      "term": "#2e5a16",
+      "definition": "#385140",
+      "focus": "#0f5c41",
+      "secondary": "#114f4f",
+      "soft": "#4c4b1f",
+      "heading": "#18532b",
+      "ink": "#15281b"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        123
+      ],
+      "example": [
+        43,
+        158,
+        171
+      ],
+      "important": [
+        43,
+        96,
+        171
+      ],
+      "tip": [
+        52,
+        43,
+        171
+      ],
+      "warning": [
+        114,
+        43,
+        171
+      ],
+      "question": [
+        171,
+        43,
+        167
+      ],
+      "practice": [
+        171,
+        43,
+        105
+      ],
+      "success": [
+        171,
+        43,
+        43
+      ],
+      "info": [
+        171,
+        105,
+        43
+      ],
+      "note": [
+        171,
+        168,
+        43
+      ],
+      "quote": [
+        113,
+        171,
+        43
+      ],
+      "abstract": [
+        51,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6ed",
+      "example": "#dff4f6",
+      "important": "#dfe9f6",
+      "tip": "#e1dff6",
+      "warning": "#ecdff6",
+      "question": "#f6dff5",
+      "practice": "#f6dfea",
+      "success": "#f6dfdf",
+      "info": "#f6eadf",
+      "note": "#f6f5df",
+      "quote": "#ecf6df",
+      "abstract": "#e1f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0c",
+      "example": "#090e0e",
+      "important": "#090b0e",
+      "tip": "#0a090e",
+      "warning": "#0c090e",
+      "question": "#0e090e",
+      "practice": "#0e090c",
+      "success": "#0e0909",
+      "info": "#0e0c09",
+      "note": "#0e0e09",
+      "quote": "#0c0e09",
+      "abstract": "#090e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b585",
+      "example": "#36a8b5",
+      "important": "#366ab5",
+      "tip": "#3f36b5",
+      "warning": "#7c36b5",
+      "question": "#b536b0",
+      "practice": "#b53673",
+      "success": "#b53636",
+      "info": "#b57436",
+      "note": "#b5b136",
+      "quote": "#7bb536",
+      "abstract": "#3eb536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-малиновый-джем",
+    "name": "Малиновый джем — фон",
+    "label": "Малиновый джем — фон",
+    "group": "Фруктовые и ягодные",
+    "light": "conic-gradient(from 220deg at 65% 35%, #68db9c 0%, transparent 40%), linear-gradient(160deg, #94dcab, #3cd998)",
+    "dark": "conic-gradient(from 220deg at 65% 35%, #68db9c 0%, transparent 40%), linear-gradient(160deg, #94dcab, #3cd998)",
+    "textColor": "#15281b",
+    "darkTextColor": "#15281b",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-малиновый-джем",
+    "name": "Малиновый джем — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Фруктовые и ягодные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

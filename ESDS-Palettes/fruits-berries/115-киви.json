@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-киви",
+    "name": "Киви",
+    "mood": "Фруктовые и ягодные: настроение «Киви»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Фруктовые и ягодные",
+    "source": "user",
+    "swatches": [
+      "#b7e2e7",
+      "#8ecfe2",
+      "#a52770",
+      "#1c595f",
+      "#152628",
+      "#134c76"
+    ],
+    "defaultBackground": "bg-custom-киви",
+    "defaultBlocks": "user-blocks-киви",
+    "roles": {
+      "en": "#89245e",
+      "letter": "#43511a",
+      "ipa": "#80285b",
+      "translation": "#6b3f1f",
+      "term": "#165a33",
+      "definition": "#384f51",
+      "focus": "#134c76",
+      "secondary": "#1c3582",
+      "soft": "#305723",
+      "heading": "#1c595f",
+      "ink": "#152628"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        121,
+        171
+      ],
+      "example": [
+        43,
+        59,
+        171
+      ],
+      "important": [
+        89,
+        43,
+        171
+      ],
+      "tip": [
+        151,
+        43,
+        171
+      ],
+      "warning": [
+        171,
+        43,
+        130
+      ],
+      "question": [
+        171,
+        43,
+        68
+      ],
+      "practice": [
+        171,
+        80,
+        43
+      ],
+      "success": [
+        171,
+        142,
+        43
+      ],
+      "info": [
+        138,
+        171,
+        43
+      ],
+      "note": [
+        76,
+        171,
+        43
+      ],
+      "quote": [
+        43,
+        171,
+        72
+      ],
+      "abstract": [
+        43,
+        171,
+        134
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfedf6",
+      "example": "#dfe2f6",
+      "important": "#e7dff6",
+      "tip": "#f2dff6",
+      "warning": "#f6dfef",
+      "question": "#f6dfe4",
+      "practice": "#f6e6df",
+      "success": "#f6f1df",
+      "info": "#f0f6df",
+      "note": "#e5f6df",
+      "quote": "#dff6e4",
+      "abstract": "#dff6ef"
+    },
+    "calloutTexts": {
+      "rule": "#090c0e",
+      "example": "#090a0e",
+      "important": "#0b090e",
+      "tip": "#0d090e",
+      "warning": "#0e090d",
+      "question": "#0e090a",
+      "practice": "#0e0b09",
+      "success": "#0e0d09",
+      "info": "#0d0e09",
+      "note": "#0a0e09",
+      "quote": "#090e0a",
+      "abstract": "#090e0d"
+    },
+    "calloutBorders": {
+      "rule": "#3683b5",
+      "example": "#3646b5",
+      "important": "#6336b5",
+      "tip": "#a036b5",
+      "warning": "#b5368c",
+      "question": "#b5364e",
+      "practice": "#b55b36",
+      "success": "#b59836",
+      "info": "#94b536",
+      "note": "#57b536",
+      "quote": "#36b552",
+      "abstract": "#36b58f"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-киви",
+    "name": "Киви — фон",
+    "label": "Киви — фон",
+    "group": "Фруктовые и ягодные",
+    "light": "radial-gradient(circle at 25% 30%, #eb8ec4 0%, transparent 30%), radial-gradient(circle at 70% 60%, #cfe788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8ec4 0%, transparent 25%), linear-gradient(125deg, #b7e2e7, #8ecfe2 55%, #64b3de)",
+    "dark": "radial-gradient(circle at 25% 30%, #eb8ec4 0%, transparent 30%), radial-gradient(circle at 70% 60%, #cfe788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8ec4 0%, transparent 25%), linear-gradient(125deg, #b7e2e7, #8ecfe2 55%, #64b3de)",
+    "textColor": "#152628",
+    "darkTextColor": "#152628",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-киви",
+    "name": "Киви — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Фруктовые и ягодные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

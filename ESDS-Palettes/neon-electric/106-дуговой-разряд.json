@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-дуговой-разряд",
+    "name": "Дуговой разряд",
+    "mood": "Неоновые и электрические: настроение «Дуговой разряд»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Неоновые и электрические",
+    "source": "user",
+    "swatches": [
+      "#28182c",
+      "#0f0710",
+      "#cddc74",
+      "#e4cdea",
+      "#efeaf1",
+      "#e887da"
+    ],
+    "defaultBackground": "bg-custom-дуговой-разряд",
+    "defaultBlocks": "user-blocks-дуговой-разряд",
+    "roles": {
+      "en": "#d2dd92",
+      "letter": "#8ed7d6",
+      "ipa": "#e0e8b0",
+      "translation": "#9adfa4",
+      "term": "#b0a6e7",
+      "definition": "#c0abc4",
+      "focus": "#e887da",
+      "secondary": "#e495bf",
+      "soft": "#afc8de",
+      "heading": "#e4cdea",
+      "ink": "#efeaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        200
+      ],
+      "example": [
+        212,
+        104,
+        148
+      ],
+      "important": [
+        212,
+        112,
+        104
+      ],
+      "tip": [
+        212,
+        165,
+        104
+      ],
+      "warning": [
+        208,
+        212,
+        104
+      ],
+      "question": [
+        155,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        105
+      ],
+      "success": [
+        104,
+        212,
+        157
+      ],
+      "info": [
+        104,
+        212,
+        210
+      ],
+      "note": [
+        104,
+        162,
+        212
+      ],
+      "quote": [
+        104,
+        110,
+        212
+      ],
+      "abstract": [
+        150,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f3e",
+      "example": "#421f2d",
+      "important": "#42221f",
+      "tip": "#42331f",
+      "warning": "#40421f",
+      "question": "#30421f",
+      "practice": "#1f421f",
+      "success": "#1f4230",
+      "info": "#1f4241",
+      "note": "#1f3242",
+      "quote": "#1f2142",
+      "abstract": "#2e1f42"
+    },
+    "calloutTexts": {
+      "rule": "#120610",
+      "example": "#12060b",
+      "important": "#120706",
+      "tip": "#120c06",
+      "warning": "#111206",
+      "question": "#0b1206",
+      "practice": "#061206",
+      "success": "#06120c",
+      "info": "#061212",
+      "note": "#060c12",
+      "quote": "#060612",
+      "abstract": "#0b0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95ebe",
+      "example": "#c95e8a",
+      "important": "#c9675e",
+      "tip": "#c99a5e",
+      "warning": "#c5c95e",
+      "question": "#91c95e",
+      "practice": "#5ec95f",
+      "success": "#5ec993",
+      "info": "#5ec9c7",
+      "note": "#5e98c9",
+      "quote": "#5e64c9",
+      "abstract": "#8c5ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-дуговой-разряд",
+    "name": "Дуговой разряд — фон",
+    "label": "Дуговой разряд — фон",
+    "group": "Неоновые и электрические",
+    "light": "linear-gradient(45deg, #28182c, #0f0710 40%, #0b040b 90%)",
+    "dark": "linear-gradient(45deg, #28182c, #0f0710 40%, #0b040b 90%)",
+    "textColor": "#efeaf1",
+    "darkTextColor": "#efeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-дуговой-разряд",
+    "name": "Дуговой разряд — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Неоновые и электрические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
