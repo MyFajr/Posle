@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-26-rosy-dream",
     "name": "Rosy Dream — Розовый сон",
-    "mood": "Романтические и нежные: Розовый сон. Градиентный фон с эффектом «soft-mesh».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Розовый сон. Градиентный фон с эффектом «horizon».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rosy Dream — Розовый сон — фон",
     "label": "Rosy Dream — Розовый сон — фон",
     "group": "Романтические и нежные",
-    "light": "radial-gradient(circle at 20% 30%, #BFE2B6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #B6E4A0 0%, transparent 45%), linear-gradient(215deg, #E8F7EA 0%, #CDEAD8 100%)",
-    "dark": "radial-gradient(circle at 20% 30%, #BFE2B6 0%, transparent 40%), radial-gradient(circle at 75% 70%, #B6E4A0 0%, transparent 45%), linear-gradient(215deg, #E8F7EA 0%, #CDEAD8 100%)",
+    "light": "linear-gradient(0deg, #E8F7EA 0%, #E8F7EA 55%, #CDEAD8 55%, #CDEAD8 100%), radial-gradient(ellipse at 50% 55%, #B6E4A0 0%, transparent 45%)",
+    "dark": "linear-gradient(0deg, #E8F7EA 0%, #E8F7EA 55%, #CDEAD8 55%, #CDEAD8 100%), radial-gradient(ellipse at 50% 55%, #B6E4A0 0%, transparent 45%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

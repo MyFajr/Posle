@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-19-gentle-mist",
     "name": "Gentle Mist — Мягкий дымка",
-    "mood": "Романтические и нежные: Мягкий дымка. Градиентный фон с эффектом «aurora».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Мягкий дымка. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Gentle Mist — Мягкий дымка — фон",
     "label": "Gentle Mist — Мягкий дымка — фон",
     "group": "Романтические и нежные",
-    "light": "radial-gradient(ellipse at 50% 0%, #878426 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #535822 0%, transparent 55%), linear-gradient(180deg, #27401C 0%, #1E2A0F 100%)",
-    "dark": "radial-gradient(ellipse at 50% 0%, #878426 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #535822 0%, transparent 55%), linear-gradient(180deg, #27401C 0%, #1E2A0F 100%)",
+    "light": "radial-gradient(ellipse at 50% 50%, #27401C 0%, #1E2A0F 55%, #05060a 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #27401C 0%, #1E2A0F 55%, #05060a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-27-tender-dream",
     "name": "Tender Dream — Нежный сон",
-    "mood": "Романтические и нежные: Нежный сон. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Нежный сон. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Tender Dream — Нежный сон — фон",
     "label": "Tender Dream — Нежный сон — фон",
     "group": "Романтические и нежные",
-    "light": "linear-gradient(0deg, #1C402E 0%, #1C402E 55%, #0F2A15 55%, #0F2A15 100%), radial-gradient(ellipse at 50% 55%, #3D8726 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #1C402E 0%, #1C402E 55%, #0F2A15 55%, #0F2A15 100%), radial-gradient(ellipse at 50% 55%, #3D8726 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #285822 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #3D8726 0%, transparent 55%), linear-gradient(238deg, #1C402E 0%, #0F2A15 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #285822 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #3D8726 0%, transparent 55%), linear-gradient(238deg, #1C402E 0%, #0F2A15 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

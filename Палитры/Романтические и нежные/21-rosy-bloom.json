@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-21-rosy-bloom",
     "name": "Rosy Bloom — Розовый цветение",
-    "mood": "Романтические и нежные: Розовый цветение. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Розовый цветение. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rosy Bloom — Розовый цветение — фон",
     "label": "Rosy Bloom — Розовый цветение — фон",
     "group": "Романтические и нежные",
-    "light": "repeating-linear-gradient(145deg, #EEF7E8 0px, #EEF7E8 26px, #D0EACD 26px, #D0EACD 52px), linear-gradient(100deg, #D9E4A0 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #EEF7E8 0px, #EEF7E8 26px, #D0EACD 26px, #D0EACD 52px), linear-gradient(100deg, #D9E4A0 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #EEF7E8 0%, #D0EACD 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #EEF7E8 0%, #D0EACD 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

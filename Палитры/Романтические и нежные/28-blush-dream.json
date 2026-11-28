@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-28-blush-dream",
     "name": "Blush Dream — Румяный сон",
-    "mood": "Романтические и нежные: Румяный сон. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Румяный сон. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Blush Dream — Румяный сон — фон",
     "label": "Blush Dream — Румяный сон — фон",
     "group": "Романтические и нежные",
-    "light": "conic-gradient(from 351deg at 70% 70%, #0F2A18 0%, #1C4032 25%, #338726 50%, #1C4032 75%, #0F2A18 100%)",
-    "dark": "conic-gradient(from 351deg at 70% 70%, #0F2A18 0%, #1C4032 25%, #338726 50%, #1C4032 75%, #0F2A18 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #338726 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #225822 0%, transparent 45%), linear-gradient(261deg, #1C4032 0%, #0F2A18 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #338726 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #225822 0%, transparent 45%), linear-gradient(261deg, #1C4032 0%, #0F2A18 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
