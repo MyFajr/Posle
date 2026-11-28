@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface--------------",
+    "name": "Медный нейрон",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Теплая медь, световые дорожки и глубокий техно-коричневый",
+    "description": "Авторская технологическая палитра «Медный нейрон». Теплая медь, световые дорожки и глубокий техно-коричневый. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#FFEBCB",
+      "#FFDFAE",
+      "#FFE6D0",
+      "#FFF0D8",
+      "#F2B36C"
+    ],
+    "defaultBackground": "bg-custom-tech--------------",
+    "defaultBlocks": "user-blocks-tech--------------",
+    "roles": {
+      "en": "#FFEBCB",
+      "letter": "#FFEBCB",
+      "ipa": "#FFDFAE",
+      "translation": "#FFE6D0",
+      "term": "#FFF0D8",
+      "definition": "#FCE9CB",
+      "focus": "#FFF4E4",
+      "secondary": "#FFF0D0",
+      "soft": "#FFE6CF",
+      "heading": "#FFF0DC",
+      "ink": "#FFF8E8"
+    },
+    "callouts": {
+      "rule": [
+        222,
+        166,
+        102
+      ],
+      "example": [
+        233,
+        177,
+        113
+      ],
+      "important": [
+        244,
+        188,
+        124
+      ],
+      "tip": [
+        255,
+        199,
+        94
+      ],
+      "warning": [
+        225,
+        169,
+        105
+      ],
+      "question": [
+        236,
+        180,
+        116
+      ],
+      "practice": [
+        247,
+        191,
+        127
+      ],
+      "success": [
+        255,
+        161,
+        97
+      ],
+      "info": [
+        228,
+        172,
+        108
+      ],
+      "note": [
+        239,
+        183,
+        119
+      ],
+      "quote": [
+        250,
+        194,
+        89
+      ],
+      "abstract": [
+        255,
+        164,
+        100
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        40,
+        30,
+        18
+      ],
+      "example": [
+        42,
+        32,
+        20
+      ],
+      "important": [
+        44,
+        34,
+        22
+      ],
+      "tip": [
+        46,
+        36,
+        17
+      ],
+      "warning": [
+        41,
+        30,
+        19
+      ],
+      "question": [
+        42,
+        32,
+        21
+      ],
+      "practice": [
+        44,
+        34,
+        23
+      ],
+      "success": [
+        46,
+        29,
+        17
+      ],
+      "info": [
+        41,
+        31,
+        19
+      ],
+      "note": [
+        43,
+        33,
+        21
+      ],
+      "quote": [
+        45,
+        35,
+        16
+      ],
+      "abstract": [
+        46,
+        30,
+        18
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        222,
+        166,
+        102
+      ],
+      "example": [
+        233,
+        177,
+        113
+      ],
+      "important": [
+        244,
+        188,
+        124
+      ],
+      "tip": [
+        255,
+        199,
+        94
+      ],
+      "warning": [
+        225,
+        169,
+        105
+      ],
+      "question": [
+        236,
+        180,
+        116
+      ],
+      "practice": [
+        247,
+        191,
+        127
+      ],
+      "success": [
+        255,
+        161,
+        97
+      ],
+      "info": [
+        228,
+        172,
+        108
+      ],
+      "note": [
+        239,
+        183,
+        119
+      ],
+      "quote": [
+        250,
+        194,
+        89
+      ],
+      "abstract": [
+        255,
+        164,
+        100
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech--------------",
+    "name": "Медный нейрон — фон",
+    "label": "Медный нейрон — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 28% 12%, #62401E 0%, transparent 44%), linear-gradient(145deg, #140C08, #2B1C10 58%, #160D08)",
+    "dark": "radial-gradient(circle at 28% 12%, #62401E 0%, transparent 44%), linear-gradient(145deg, #140C08, #2B1C10 58%, #160D08)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech--------------",
+    "name": "Медный нейрон — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Медный нейрон",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
