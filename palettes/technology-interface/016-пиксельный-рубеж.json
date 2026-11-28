@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-----------------",
+    "id": "technology-interface-pixel-frontier",
     "name": "Пиксельный рубеж",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#FFEED8",
       "#FFBE52"
     ],
-    "defaultBackground": "bg-custom-tech-----------------",
-    "defaultBlocks": "user-blocks-tech-----------------",
+    "defaultBackground": "bg-custom-tech-pixel-frontier",
+    "defaultBlocks": "user-blocks-tech-pixel-frontier",
     "roles": {
       "en": "#FFE9B8",
       "letter": "#FFE9B8",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-----------------",
+    "id": "bg-custom-tech-pixel-frontier",
     "name": "Пиксельный рубеж — фон",
     "label": "Пиксельный рубеж — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-----------------",
+    "id": "user-blocks-tech-pixel-frontier",
     "name": "Пиксельный рубеж — блоки",
     "description": "Совместимый с ESDS стиль блоков для Пиксельный рубеж",
     "category": "Технологические и интерфейсные",
