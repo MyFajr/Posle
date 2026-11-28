@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface--------------",
+    "id": "technology-interface-terminal-night",
     "name": "Терминал: ночь",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#B8FFE6",
       "#42D8D8"
     ],
-    "defaultBackground": "bg-custom-tech--------------",
-    "defaultBlocks": "user-blocks-tech--------------",
+    "defaultBackground": "bg-custom-tech-terminal-night",
+    "defaultBlocks": "user-blocks-tech-terminal-night",
     "roles": {
       "en": "#C0F8FF",
       "letter": "#C0F8FF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech--------------",
+    "id": "bg-custom-tech-terminal-night",
     "name": "Терминал: ночь — фон",
     "label": "Терминал: ночь — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech--------------",
+    "id": "user-blocks-tech-terminal-night",
     "name": "Терминал: ночь — блоки",
     "description": "Совместимый с ESDS стиль блоков для Терминал: ночь",
     "category": "Технологические и интерфейсные",
