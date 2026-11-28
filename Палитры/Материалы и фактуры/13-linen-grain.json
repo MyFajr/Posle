@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-13-linen-grain",
     "name": "Linen Grain — Льняной зерно",
-    "mood": "Материалы и фактуры: Льняной зерно. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Льняной зерно. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Linen Grain — Льняной зерно — фон",
     "label": "Linen Grain — Льняной зерно — фон",
     "group": "Материалы и фактуры",
-    "light": "linear-gradient(0deg, #203C23 0%, #203C23 55%, #152711 55%, #152711 100%), radial-gradient(ellipse at 50% 55%, #617F2F 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #203C23 0%, #203C23 55%, #152711 55%, #152711 100%), radial-gradient(ellipse at 50% 55%, #617F2F 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #3D5228 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #617F2F 0%, transparent 55%), linear-gradient(276deg, #203C23 0%, #152711 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #3D5228 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #617F2F 0%, transparent 55%), linear-gradient(276deg, #203C23 0%, #152711 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

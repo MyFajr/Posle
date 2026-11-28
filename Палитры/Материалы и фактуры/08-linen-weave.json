@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-08-linen-weave",
     "name": "Linen Weave — Льняной плетение",
-    "mood": "Материалы и фактуры: Льняной плетение. Градиентный фон с эффектом «depth».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Льняной плетение. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Linen Weave — Льняной плетение — фон",
     "label": "Linen Weave — Льняной плетение — фон",
     "group": "Материалы и фактуры",
-    "light": "linear-gradient(180deg, #2D3C20 0%, #212711 70%, #04050A 100%)",
-    "dark": "linear-gradient(180deg, #2D3C20 0%, #212711 70%, #04050A 100%)",
+    "light": "radial-gradient(circle at 85% 15%, #7F6D2F 0%, transparent 45%), linear-gradient(161deg, #2D3C20 0%, #212711 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #7F6D2F 0%, transparent 45%), linear-gradient(161deg, #2D3C20 0%, #212711 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-10-slate-weave",
     "name": "Slate Weave — Сланцевый плетение",
-    "mood": "Материалы и фактуры: Сланцевый плетение. Градиентный фон с эффектом «light-shaft».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Сланцевый плетение. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Slate Weave — Сланцевый плетение — фон",
     "label": "Slate Weave — Сланцевый плетение — фон",
     "group": "Материалы и фактуры",
-    "light": "linear-gradient(160deg, transparent 0%, #7D7F2F 30%, transparent 42%), linear-gradient(207deg, #273C20 0%, #1C2711 100%)",
-    "dark": "linear-gradient(160deg, transparent 0%, #7D7F2F 30%, transparent 42%), linear-gradient(207deg, #273C20 0%, #1C2711 100%)",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #1C2711 41%, #273C20 100%), radial-gradient(ellipse at 50% 45%, #7D7F2F 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #1C2711 41%, #273C20 100%), radial-gradient(ellipse at 50% 45%, #7D7F2F 0%, transparent 38%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

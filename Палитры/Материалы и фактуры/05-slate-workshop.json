@@ -4,8 +4,8 @@
   "palette": {
     "id": "materials-textures-05-slate-workshop",
     "name": "Slate Workshop — Сланцевый мастерская",
-    "mood": "Материалы и фактуры: Сланцевый мастерская. Градиентный фон с эффектом «aurora».",
-    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Материалы и фактуры: Сланцевый мастерская. Градиентный фон с эффектом «vignette».",
+    "description": "Авторская палитра ESDS категории «Материалы и фактуры». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Материалы и фактуры",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Slate Workshop — Сланцевый мастерская — фон",
     "label": "Slate Workshop — Сланцевый мастерская — фон",
     "group": "Материалы и фактуры",
-    "light": "radial-gradient(ellipse at 50% 0%, #7F512F 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #524028 0%, transparent 55%), linear-gradient(180deg, #373C20 0%, #272511 100%)",
-    "dark": "radial-gradient(ellipse at 50% 0%, #7F512F 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #524028 0%, transparent 55%), linear-gradient(180deg, #373C20 0%, #272511 100%)",
+    "light": "radial-gradient(ellipse at 50% 50%, #373C20 0%, #272511 55%, #05060a 100%)",
+    "dark": "radial-gradient(ellipse at 50% 50%, #373C20 0%, #272511 55%, #05060a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
