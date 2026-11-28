@@ -19,121 +19,121 @@
     "defaultBackground": "bg-custom-пастельный-абрикос",
     "defaultBlocks": "user-blocks-пастельный-абрикос",
     "roles": {
-      "en": "#824517",
-      "letter": "#151019",
-      "ipa": "#151019",
-      "translation": "#151019",
-      "term": "#174282",
-      "definition": "#221782",
-      "focus": "#7B1782",
-      "secondary": "#821742",
-      "soft": "#826017",
+      "en": "#160B04",
+      "letter": "#0D0A10",
+      "ipa": "#0D0A10",
+      "translation": "#0D0A10",
+      "term": "#040B16",
+      "definition": "#060416",
+      "focus": "#150416",
+      "secondary": "#16040B",
+      "soft": "#161004",
       "heading": "#151019",
       "ink": "#151019"
     },
     "callouts": {
       "rule": [
-        138,
-        68,
-        15
+        121,
+        65,
+        21
       ],
       "example": [
-        138,
-        132,
-        15
+        121,
+        116,
+        21
       ],
       "important": [
-        81,
-        138,
-        15
+        74,
+        121,
+        21
       ],
       "tip": [
-        17,
-        138,
-        15
+        23,
+        121,
+        21
       ],
       "warning": [
-        15,
-        138,
-        77
+        21,
+        121,
+        71
       ],
       "question": [
-        15,
-        136,
-        138
+        21,
+        119,
+        121
       ],
       "practice": [
-        15,
-        72,
-        138
+        21,
+        68,
+        121
       ],
       "success": [
+        26,
         21,
-        15,
-        138
+        121
       ],
       "info": [
-        85,
-        15,
-        138
+        78,
+        21,
+        121
       ],
       "note": [
-        138,
-        15,
-        128
+        121,
+        21,
+        113
       ],
       "quote": [
-        138,
-        15,
-        64
+        121,
+        21,
+        61
       ],
       "abstract": [
-        138,
-        30,
-        15
+        121,
+        33,
+        21
       ]
     },
     "calloutFills": {
-      "rule": "#A5581D",
-      "example": "#A59E1D",
-      "important": "#65A51D",
-      "tip": "#1FA51D",
-      "warning": "#1DA561",
-      "question": "#1DA2A5",
-      "practice": "#1D5CA5",
-      "success": "#241DA5",
-      "info": "#6A1DA5",
-      "note": "#A51D99",
-      "quote": "#A51D53",
-      "abstract": "#A52D1D"
+      "rule": "#160C04",
+      "example": "#161504",
+      "important": "#0D1604",
+      "tip": "#041604",
+      "warning": "#04160D",
+      "question": "#041516",
+      "practice": "#040C16",
+      "success": "#050416",
+      "info": "#0E0416",
+      "note": "#160414",
+      "quote": "#16040B",
+      "abstract": "#160604"
     },
     "calloutTexts": {
-      "rule": "#151019",
-      "example": "#151019",
-      "important": "#151019",
-      "tip": "#151019",
-      "warning": "#151019",
-      "question": "#151019",
-      "practice": "#151019",
+      "rule": "#FFFFFF",
+      "example": "#FFFFFF",
+      "important": "#FFFFFF",
+      "tip": "#FFFFFF",
+      "warning": "#FFFFFF",
+      "question": "#FFFFFF",
+      "practice": "#FFFFFF",
       "success": "#FFFFFF",
       "info": "#FFFFFF",
-      "note": "#151019",
+      "note": "#FFFFFF",
       "quote": "#FFFFFF",
-      "abstract": "#151019"
+      "abstract": "#FFFFFF"
     },
     "calloutBorders": {
-      "rule": "#8A440F",
-      "example": "#8A840F",
-      "important": "#518A0F",
-      "tip": "#118A0F",
-      "warning": "#0F8A4D",
-      "question": "#0F888A",
-      "practice": "#0F488A",
-      "success": "#150F8A",
-      "info": "#550F8A",
-      "note": "#8A0F80",
-      "quote": "#8A0F40",
-      "abstract": "#8A1E0F"
+      "rule": "#794115",
+      "example": "#797415",
+      "important": "#4A7915",
+      "tip": "#177915",
+      "warning": "#157947",
+      "question": "#157779",
+      "practice": "#154479",
+      "success": "#1A1579",
+      "info": "#4E1579",
+      "note": "#791571",
+      "quote": "#79153D",
+      "abstract": "#792115"
     },
     "calloutFrames": {
       "rule": {
