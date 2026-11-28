@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-14-jukebox-poster",
     "name": "Jukebox Poster — Джукбокс постер",
-    "mood": "Ретро, винтаж и поп-арт: Джукбокс постер. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Джукбокс постер. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Jukebox Poster — Джукбокс постер — фон",
     "label": "Jukebox Poster — Джукбокс постер — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "conic-gradient(from 29deg at 70% 70%, #122F0A 0%, #134916 25%, #6E9717 50%, #134916 75%, #122F0A 100%)",
-    "dark": "conic-gradient(from 29deg at 70% 70%, #122F0A 0%, #134916 25%, #6E9717 50%, #134916 75%, #122F0A 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #6E9717 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #416317 0%, transparent 45%), linear-gradient(299deg, #134916 0%, #122F0A 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #6E9717 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #416317 0%, transparent 45%), linear-gradient(299deg, #134916 0%, #122F0A 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

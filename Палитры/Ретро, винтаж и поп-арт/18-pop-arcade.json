@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-18-pop-arcade",
     "name": "Pop Arcade — Поп-арт аркада",
-    "mood": "Ретро, винтаж и поп-арт: Поп-арт аркада. Градиентный фон с эффектом «bevel».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «bevel» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Поп-арт аркада. Градиентный фон с эффектом «aurora».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «aurora» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Pop Arcade — Поп-арт аркада — фон",
     "label": "Pop Arcade — Поп-арт аркада — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "linear-gradient(31deg, #0A2F13 0%, #13492F 45%, #329717 100%)",
-    "dark": "linear-gradient(31deg, #0A2F13 0%, #13492F 45%, #329717 100%)",
+    "light": "radial-gradient(ellipse at 50% 0%, #329717 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #1E6317 0%, transparent 55%), linear-gradient(180deg, #13492F 0%, #0A2F13 100%)",
+    "dark": "radial-gradient(ellipse at 50% 0%, #329717 0%, transparent 60%), radial-gradient(ellipse at 90% 90%, #1E6317 0%, transparent 55%), linear-gradient(180deg, #13492F 0%, #0A2F13 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

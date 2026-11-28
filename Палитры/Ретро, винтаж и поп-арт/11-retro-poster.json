@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-11-retro-poster",
     "name": "Retro Poster — Ретро постер",
-    "mood": "Ретро, винтаж и поп-арт: Ретро постер. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Ретро постер. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Retro Poster — Ретро постер — фон",
     "label": "Retro Poster — Ретро постер — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #F1FAE6 41%, #D3F0C7 100%), radial-gradient(ellipse at 50% 45%, #EFEC95 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #F1FAE6 41%, #D3F0C7 100%), radial-gradient(ellipse at 50% 45%, #EFEC95 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #E5ECAC 0%, transparent 40%), radial-gradient(circle at 75% 70%, #EFEC95 0%, transparent 45%), linear-gradient(230deg, #F1FAE6 0%, #D3F0C7 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #E5ECAC 0%, transparent 40%), radial-gradient(circle at 75% 70%, #EFEC95 0%, transparent 45%), linear-gradient(230deg, #F1FAE6 0%, #D3F0C7 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

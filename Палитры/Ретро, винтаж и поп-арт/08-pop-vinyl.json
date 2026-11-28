@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-08-pop-vinyl",
     "name": "Pop Vinyl — Поп-арт пластинка",
-    "mood": "Ретро, винтаж и поп-арт: Поп-арт пластинка. Градиентный фон с эффектом «depth».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Поп-арт пластинка. Градиентный фон с эффектом «corner-glow».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «corner-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Pop Vinyl — Поп-арт пластинка — фон",
     "label": "Pop Vinyl — Поп-арт пластинка — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "linear-gradient(180deg, #364913 0%, #2B2F0A 70%, #04050A 100%)",
-    "dark": "linear-gradient(180deg, #364913 0%, #2B2F0A 70%, #04050A 100%)",
+    "light": "radial-gradient(circle at 85% 15%, #976617 0%, transparent 45%), linear-gradient(161deg, #364913 0%, #2B2F0A 100%)",
+    "dark": "radial-gradient(circle at 85% 15%, #976617 0%, transparent 45%), linear-gradient(161deg, #364913 0%, #2B2F0A 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

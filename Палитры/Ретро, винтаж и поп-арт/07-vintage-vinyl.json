@@ -4,8 +4,8 @@
   "palette": {
     "id": "retro-vintage-pop-07-vintage-vinyl",
     "name": "Vintage Vinyl — Винтажный пластинка",
-    "mood": "Ретро, винтаж и поп-арт: Винтажный пластинка. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Ретро, винтаж и поп-арт: Винтажный пластинка. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Ретро, винтаж и поп-арт». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Ретро, винтаж и поп-арт",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Vintage Vinyl — Винтажный пластинка — фон",
     "label": "Vintage Vinyl — Винтажный пластинка — фон",
     "group": "Ретро, винтаж и поп-арт",
-    "light": "repeating-linear-gradient(183deg, #2F2D0A 0px, #2F2D0A 26px, #3C4913 26px, #3C4913 52px), linear-gradient(138deg, #975717 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(183deg, #2F2D0A 0px, #2F2D0A 26px, #3C4913 26px, #3C4913 52px), linear-gradient(138deg, #975717 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #3C4913 0%, #2F2D0A 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #3C4913 0%, #2F2D0A 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
