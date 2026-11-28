@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "materials-textures-------------",
+    "name": "Аква-мозаика",
+    "category": "Материалы и фактуры",
+    "source": "user",
+    "mood": "Мозаика из водных оттенков, бирюза и морская фактура",
+    "description": "Авторская палитра материалов и фактур «Аква-мозаика». Мозаика из водных оттенков, бирюза и морская фактура. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#D8F7FF",
+      "#C4ECFF",
+      "#C8FFE9",
+      "#D8FFF5",
+      "#70E2D2"
+    ],
+    "defaultBackground": "bg-custom-material-------------",
+    "defaultBlocks": "user-blocks-material-------------",
+    "roles": {
+      "en": "#D8F7FF",
+      "letter": "#D8F7FF",
+      "ipa": "#C4ECFF",
+      "translation": "#C8FFE9",
+      "term": "#D8FFF5",
+      "definition": "#D1F3FF",
+      "focus": "#E9FBFF",
+      "secondary": "#E5FFF0",
+      "soft": "#CDEFFF",
+      "heading": "#E1FAFF",
+      "ink": "#F4FCFF"
+    },
+    "callouts": {
+      "rule": [
+        92,
+        213,
+        204
+      ],
+      "example": [
+        103,
+        224,
+        215
+      ],
+      "important": [
+        114,
+        235,
+        226
+      ],
+      "tip": [
+        125,
+        246,
+        196
+      ],
+      "warning": [
+        95,
+        216,
+        207
+      ],
+      "question": [
+        106,
+        227,
+        218
+      ],
+      "practice": [
+        117,
+        238,
+        229
+      ],
+      "success": [
+        128,
+        208,
+        199
+      ],
+      "info": [
+        98,
+        219,
+        210
+      ],
+      "note": [
+        109,
+        230,
+        221
+      ],
+      "quote": [
+        120,
+        241,
+        191
+      ],
+      "abstract": [
+        131,
+        211,
+        202
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        17,
+        38,
+        37
+      ],
+      "example": [
+        19,
+        40,
+        39
+      ],
+      "important": [
+        21,
+        42,
+        41
+      ],
+      "tip": [
+        23,
+        44,
+        35
+      ],
+      "warning": [
+        17,
+        39,
+        37
+      ],
+      "question": [
+        19,
+        41,
+        39
+      ],
+      "practice": [
+        21,
+        43,
+        41
+      ],
+      "success": [
+        23,
+        37,
+        36
+      ],
+      "info": [
+        18,
+        39,
+        38
+      ],
+      "note": [
+        20,
+        41,
+        40
+      ],
+      "quote": [
+        22,
+        43,
+        34
+      ],
+      "abstract": [
+        24,
+        38,
+        36
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        92,
+        213,
+        204
+      ],
+      "example": [
+        103,
+        224,
+        215
+      ],
+      "important": [
+        114,
+        235,
+        226
+      ],
+      "tip": [
+        125,
+        246,
+        196
+      ],
+      "warning": [
+        95,
+        216,
+        207
+      ],
+      "question": [
+        106,
+        227,
+        218
+      ],
+      "practice": [
+        117,
+        238,
+        229
+      ],
+      "success": [
+        128,
+        208,
+        199
+      ],
+      "info": [
+        98,
+        219,
+        210
+      ],
+      "note": [
+        109,
+        230,
+        221
+      ],
+      "quote": [
+        120,
+        241,
+        191
+      ],
+      "abstract": [
+        131,
+        211,
+        202
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-material-------------",
+    "name": "Аква-мозаика — фон",
+    "label": "Аква-мозаика — фон",
+    "group": "Материалы и фактуры",
+    "light": "radial-gradient(circle at 18% 82%, #15536A 0%, transparent 44%), linear-gradient(135deg, #061722, #103747 58%, #071D29)",
+    "dark": "radial-gradient(circle at 18% 82%, #15536A 0%, transparent 44%), linear-gradient(135deg, #061722, #103747 58%, #071D29)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-material-------------",
+    "name": "Аква-мозаика — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Аква-мозаика",
+    "category": "Материалы и фактуры",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
