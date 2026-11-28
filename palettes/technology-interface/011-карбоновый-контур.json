@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface------------------",
+    "id": "technology-interface-carbon-outline",
     "name": "Карбоновый контур",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#F2DDEB",
       "#B8D7EE"
     ],
-    "defaultBackground": "bg-custom-tech------------------",
-    "defaultBlocks": "user-blocks-tech------------------",
+    "defaultBackground": "bg-custom-tech-carbon-outline",
+    "defaultBlocks": "user-blocks-tech-carbon-outline",
     "roles": {
       "en": "#F0F5F8",
       "letter": "#F0F5F8",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech------------------",
+    "id": "bg-custom-tech-carbon-outline",
     "name": "Карбоновый контур — фон",
     "label": "Карбоновый контур — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech------------------",
+    "id": "user-blocks-tech-carbon-outline",
     "name": "Карбоновый контур — блоки",
     "description": "Совместимый с ESDS стиль блоков для Карбоновый контур",
     "category": "Технологические и интерфейсные",
