@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure----------------",
+    "name": "Каскад водопада",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Влажная зелень, поток воды и прохладный бирюзовый туман",
+    "description": "Авторская палитра путешествий «Каскад водопада». Влажная зелень, поток воды и прохладный бирюзовый туман. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#D9FFF0",
+      "#C6F8E2",
+      "#C8FFE9",
+      "#D8FFF5",
+      "#78E8C0"
+    ],
+    "defaultBackground": "bg-custom-travel----------------",
+    "defaultBlocks": "user-blocks-travel----------------",
+    "roles": {
+      "en": "#D9FFF0",
+      "letter": "#D9FFF0",
+      "ipa": "#C6F8E2",
+      "translation": "#C8FFE9",
+      "term": "#D8FFF5",
+      "definition": "#D2F9EF",
+      "focus": "#E9FFF8",
+      "secondary": "#E5FFF0",
+      "soft": "#CFFFF0",
+      "heading": "#E1FFF7",
+      "ink": "#F4FFFA"
+    },
+    "callouts": {
+      "rule": [
+        100,
+        219,
+        186
+      ],
+      "example": [
+        111,
+        230,
+        197
+      ],
+      "important": [
+        122,
+        241,
+        208
+      ],
+      "tip": [
+        133,
+        252,
+        178
+      ],
+      "warning": [
+        103,
+        222,
+        189
+      ],
+      "question": [
+        114,
+        233,
+        200
+      ],
+      "practice": [
+        125,
+        244,
+        211
+      ],
+      "success": [
+        136,
+        214,
+        181
+      ],
+      "info": [
+        106,
+        225,
+        192
+      ],
+      "note": [
+        117,
+        236,
+        203
+      ],
+      "quote": [
+        128,
+        247,
+        173
+      ],
+      "abstract": [
+        139,
+        217,
+        184
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        18,
+        39,
+        33
+      ],
+      "example": [
+        20,
+        41,
+        35
+      ],
+      "important": [
+        22,
+        43,
+        37
+      ],
+      "tip": [
+        24,
+        45,
+        32
+      ],
+      "warning": [
+        19,
+        40,
+        34
+      ],
+      "question": [
+        21,
+        42,
+        36
+      ],
+      "practice": [
+        23,
+        44,
+        38
+      ],
+      "success": [
+        24,
+        39,
+        33
+      ],
+      "info": [
+        19,
+        41,
+        35
+      ],
+      "note": [
+        21,
+        42,
+        37
+      ],
+      "quote": [
+        23,
+        44,
+        31
+      ],
+      "abstract": [
+        25,
+        39,
+        33
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        100,
+        219,
+        186
+      ],
+      "example": [
+        111,
+        230,
+        197
+      ],
+      "important": [
+        122,
+        241,
+        208
+      ],
+      "tip": [
+        133,
+        252,
+        178
+      ],
+      "warning": [
+        103,
+        222,
+        189
+      ],
+      "question": [
+        114,
+        233,
+        200
+      ],
+      "practice": [
+        125,
+        244,
+        211
+      ],
+      "success": [
+        136,
+        214,
+        181
+      ],
+      "info": [
+        106,
+        225,
+        192
+      ],
+      "note": [
+        117,
+        236,
+        203
+      ],
+      "quote": [
+        128,
+        247,
+        173
+      ],
+      "abstract": [
+        139,
+        217,
+        184
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel----------------",
+    "name": "Каскад водопада — фон",
+    "label": "Каскад водопада — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 18% 82%, #155B4A 0%, transparent 44%), linear-gradient(135deg, #071B17, #153C32 58%, #09231D)",
+    "dark": "radial-gradient(circle at 18% 82%, #155B4A 0%, transparent 44%), linear-gradient(135deg, #071B17, #153C32 58%, #09231D)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel----------------",
+    "name": "Каскад водопада — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Каскад водопада",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
