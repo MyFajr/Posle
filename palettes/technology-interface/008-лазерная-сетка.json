@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface---------------",
+    "name": "Лазерная сетка",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Кислотный лайм, лазерные линии и графитовый экран",
+    "description": "Авторская технологическая палитра «Лазерная сетка». Кислотный лайм, лазерные линии и графитовый экран. Фоновый градиент автономен от темы Obsidian; цвета семантических ролей и Callout адаптированы под контраст.",
+    "swatches": [
+      "#D9FFB8",
+      "#B6F48A",
+      "#A1EFC0",
+      "#B9FFDC",
+      "#5CFF89"
+    ],
+    "defaultBackground": "bg-custom-tech---------------",
+    "defaultBlocks": "user-blocks-tech---------------",
+    "roles": {
+      "en": "#D9FFB8",
+      "letter": "#D9FFB8",
+      "ipa": "#B6F48A",
+      "translation": "#A1EFC0",
+      "term": "#B9FFDC",
+      "definition": "#A7E9FF",
+      "focus": "#C7F3FF",
+      "secondary": "#F0FFBA",
+      "soft": "#C2FFD9",
+      "heading": "#D1F8FF",
+      "ink": "#F6FFE8"
+    },
+    "callouts": {
+      "rule": [
+        72,
+        242,
+        131
+      ],
+      "example": [
+        83,
+        253,
+        142
+      ],
+      "important": [
+        94,
+        255,
+        153
+      ],
+      "tip": [
+        105,
+        255,
+        123
+      ],
+      "warning": [
+        75,
+        245,
+        134
+      ],
+      "question": [
+        86,
+        255,
+        145
+      ],
+      "practice": [
+        97,
+        255,
+        156
+      ],
+      "success": [
+        108,
+        237,
+        126
+      ],
+      "info": [
+        78,
+        248,
+        137
+      ],
+      "note": [
+        89,
+        255,
+        148
+      ],
+      "quote": [
+        100,
+        255,
+        118
+      ],
+      "abstract": [
+        111,
+        240,
+        129
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        13,
+        44,
+        24
+      ],
+      "example": [
+        15,
+        46,
+        26
+      ],
+      "important": [
+        17,
+        46,
+        28
+      ],
+      "tip": [
+        19,
+        46,
+        22
+      ],
+      "warning": [
+        14,
+        44,
+        24
+      ],
+      "question": [
+        15,
+        46,
+        26
+      ],
+      "practice": [
+        17,
+        46,
+        28
+      ],
+      "success": [
+        19,
+        43,
+        23
+      ],
+      "info": [
+        14,
+        45,
+        25
+      ],
+      "note": [
+        16,
+        46,
+        27
+      ],
+      "quote": [
+        18,
+        46,
+        21
+      ],
+      "abstract": [
+        20,
+        43,
+        23
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        72,
+        242,
+        131
+      ],
+      "example": [
+        83,
+        253,
+        142
+      ],
+      "important": [
+        94,
+        255,
+        153
+      ],
+      "tip": [
+        105,
+        255,
+        123
+      ],
+      "warning": [
+        75,
+        245,
+        134
+      ],
+      "question": [
+        86,
+        255,
+        145
+      ],
+      "practice": [
+        97,
+        255,
+        156
+      ],
+      "success": [
+        108,
+        237,
+        126
+      ],
+      "info": [
+        78,
+        248,
+        137
+      ],
+      "note": [
+        89,
+        255,
+        148
+      ],
+      "quote": [
+        100,
+        255,
+        118
+      ],
+      "abstract": [
+        111,
+        240,
+        129
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech---------------",
+    "name": "Лазерная сетка — фон",
+    "label": "Лазерная сетка — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 18% 22%, #203F1C 0%, transparent 42%), linear-gradient(135deg, #07120D, #14221A 52%, #07120D)",
+    "dark": "radial-gradient(circle at 18% 22%, #203F1C 0%, transparent 42%), linear-gradient(135deg, #07120D, #14221A 52%, #07120D)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech---------------",
+    "name": "Лазерная сетка — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Лазерная сетка",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
