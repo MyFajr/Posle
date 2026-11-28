@@ -19,121 +19,121 @@
     "defaultBackground": "bg-custom-солнечный-муслин",
     "defaultBlocks": "user-blocks-солнечный-муслин",
     "roles": {
-      "en": "#151019",
-      "letter": "#151019",
-      "ipa": "#151019",
-      "translation": "#176982",
-      "term": "#1E1782",
-      "definition": "#541782",
-      "focus": "#821757",
-      "secondary": "#821E17",
-      "soft": "#151019",
+      "en": "#0D0A10",
+      "letter": "#0D0A10",
+      "ipa": "#0D0A10",
+      "translation": "#041216",
+      "term": "#050416",
+      "definition": "#0E0416",
+      "focus": "#16040E",
+      "secondary": "#160504",
+      "soft": "#0D0A10",
       "heading": "#151019",
       "ink": "#151019"
     },
     "callouts": {
       "rule": [
-        138,
-        125,
-        15
+        121,
+        111,
+        21
       ],
       "example": [
-        87,
-        138,
-        15
+        79,
+        121,
+        21
       ],
       "important": [
-        23,
-        138,
-        15
+        28,
+        121,
+        21
       ],
       "tip": [
-        15,
-        138,
-        70
+        21,
+        121,
+        66
       ],
       "warning": [
-        15,
-        138,
-        134
+        21,
+        121,
+        118
       ],
       "question": [
-        15,
-        79,
-        138
+        21,
+        73,
+        121
       ],
       "practice": [
-        15,
-        15,
-        138
+        21,
+        21,
+        121
       ],
       "success": [
-        79,
-        15,
-        138
+        73,
+        21,
+        121
       ],
       "info": [
-        138,
-        15,
-        134
+        121,
+        21,
+        118
       ],
       "note": [
-        138,
-        15,
-        70
+        121,
+        21,
+        66
       ],
       "quote": [
-        138,
-        23,
-        15
+        121,
+        28,
+        21
       ],
       "abstract": [
-        138,
-        87,
-        15
+        121,
+        79,
+        21
       ]
     },
     "calloutFills": {
-      "rule": "#A5971D",
-      "example": "#6CA51D",
-      "important": "#26A51D",
-      "tip": "#1DA55A",
-      "warning": "#1DA5A0",
-      "question": "#1D63A5",
-      "practice": "#1D1DA5",
-      "success": "#631DA5",
-      "info": "#A51DA0",
-      "note": "#A51D5A",
-      "quote": "#A5261D",
-      "abstract": "#A56C1D"
+      "rule": "#161404",
+      "example": "#0E1604",
+      "important": "#051604",
+      "tip": "#04160C",
+      "warning": "#041615",
+      "question": "#040D16",
+      "practice": "#040416",
+      "success": "#0D0416",
+      "info": "#160415",
+      "note": "#16040C",
+      "quote": "#160504",
+      "abstract": "#160E04"
     },
     "calloutTexts": {
-      "rule": "#151019",
-      "example": "#151019",
-      "important": "#151019",
-      "tip": "#151019",
-      "warning": "#151019",
-      "question": "#151019",
+      "rule": "#FFFFFF",
+      "example": "#FFFFFF",
+      "important": "#FFFFFF",
+      "tip": "#FFFFFF",
+      "warning": "#FFFFFF",
+      "question": "#FFFFFF",
       "practice": "#FFFFFF",
       "success": "#FFFFFF",
-      "info": "#151019",
-      "note": "#151019",
-      "quote": "#151019",
-      "abstract": "#151019"
+      "info": "#FFFFFF",
+      "note": "#FFFFFF",
+      "quote": "#FFFFFF",
+      "abstract": "#FFFFFF"
     },
     "calloutBorders": {
-      "rule": "#8A7D0F",
-      "example": "#578A0F",
-      "important": "#178A0F",
-      "tip": "#0F8A46",
-      "warning": "#0F8A86",
-      "question": "#0F4F8A",
-      "practice": "#0F0F8A",
-      "success": "#4F0F8A",
-      "info": "#8A0F86",
-      "note": "#8A0F46",
-      "quote": "#8A170F",
-      "abstract": "#8A570F"
+      "rule": "#796F15",
+      "example": "#4F7915",
+      "important": "#1C7915",
+      "tip": "#157942",
+      "warning": "#157976",
+      "question": "#154979",
+      "practice": "#151579",
+      "success": "#491579",
+      "info": "#791576",
+      "note": "#791542",
+      "quote": "#791C15",
+      "abstract": "#794F15"
     },
     "calloutFrames": {
       "rule": {
