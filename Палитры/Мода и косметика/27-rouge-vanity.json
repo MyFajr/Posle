@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-27-rouge-vanity",
     "name": "Rouge Vanity — Розовый туалетный столик",
-    "mood": "Мода и косметика: Розовый туалетный столик. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Розовый туалетный столик. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rouge Vanity — Розовый туалетный столик — фон",
     "label": "Rouge Vanity — Розовый туалетный столик — фон",
     "group": "Мода и косметика",
-    "light": "linear-gradient(0deg, #184320 0%, #184320 55%, #102B0D 55%, #102B0D 100%), radial-gradient(ellipse at 50% 55%, #5E8D20 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #184320 0%, #184320 55%, #102B0D 55%, #102B0D 100%), radial-gradient(ellipse at 50% 55%, #5E8D20 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #395C1E 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #5E8D20 0%, transparent 55%), linear-gradient(238deg, #184320 0%, #102B0D 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #395C1E 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #5E8D20 0%, transparent 55%), linear-gradient(238deg, #184320 0%, #102B0D 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

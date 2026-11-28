@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-21-velvet-silk",
     "name": "Velvet Silk — Бархатный шёлк",
-    "mood": "Мода и косметика: Бархатный шёлк. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Бархатный шёлк. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Velvet Silk — Бархатный шёлк — фон",
     "label": "Velvet Silk — Бархатный шёлк — фон",
     "group": "Мода и косметика",
-    "light": "repeating-linear-gradient(145deg, #F3F8E7 0px, #F3F8E7 26px, #D9ECCB 26px, #D9ECCB 52px), linear-gradient(100deg, #E8DC9B 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(145deg, #F3F8E7 0px, #F3F8E7 26px, #D9ECCB 26px, #D9ECCB 52px), linear-gradient(100deg, #E8DC9B 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #F3F8E7 0%, #D9ECCB 70%, #edeae2 100%)",
+    "dark": "linear-gradient(180deg, #F3F8E7 0%, #D9ECCB 70%, #edeae2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

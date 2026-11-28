@@ -4,8 +4,8 @@
   "palette": {
     "id": "fashion-cosmetics-24-glossy-silk",
     "name": "Glossy Silk — Глянцевый шёлк",
-    "mood": "Мода и косметика: Глянцевый шёлк. Градиентный фон с эффектом «light-shaft».",
-    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Мода и косметика: Глянцевый шёлк. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Мода и косметика». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Мода и косметика",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Glossy Silk — Глянцевый шёлк — фон",
     "label": "Glossy Silk — Глянцевый шёлк — фон",
     "group": "Мода и косметика",
-    "light": "linear-gradient(160deg, transparent 0%, #7F8D20 30%, transparent 42%), linear-gradient(169deg, #1E4318 0%, #192B0D 100%)",
-    "dark": "linear-gradient(160deg, transparent 0%, #7F8D20 30%, transparent 42%), linear-gradient(169deg, #1E4318 0%, #192B0D 100%)",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #192B0D 41%, #1E4318 100%), radial-gradient(ellipse at 50% 45%, #7F8D20 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #192B0D 41%, #1E4318 100%), radial-gradient(ellipse at 50% 45%, #7F8D20 0%, transparent 38%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
