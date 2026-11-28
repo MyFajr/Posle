@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-11-neon-grid",
     "name": "Neon Grid — Неоновый сетка",
-    "mood": "Технологические и интерфейсные: Неоновый сетка. Градиентный фон с эффектом «ring».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Неоновый сетка. Градиентный фон с эффектом «soft-mesh».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «soft-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Neon Grid — Неоновый сетка — фон",
     "label": "Neon Grid — Неоновый сетка — фон",
     "group": "Технологические и интерфейсные",
-    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #E5E6FB 41%, #CEC4F2 100%), radial-gradient(ellipse at 50% 45%, #91C5F3 0%, transparent 38%)",
-    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #E5E6FB 41%, #CEC4F2 100%), radial-gradient(ellipse at 50% 45%, #91C5F3 0%, transparent 38%)",
+    "light": "radial-gradient(circle at 20% 30%, #A9C5EF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #91C5F3 0%, transparent 45%), linear-gradient(230deg, #E5E6FB 0%, #CEC4F2 100%)",
+    "dark": "radial-gradient(circle at 20% 30%, #A9C5EF 0%, transparent 40%), radial-gradient(circle at 75% 70%, #91C5F3 0%, transparent 45%), linear-gradient(230deg, #E5E6FB 0%, #CEC4F2 100%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"

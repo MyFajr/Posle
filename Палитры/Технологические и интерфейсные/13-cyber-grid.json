@@ -4,8 +4,8 @@
   "palette": {
     "id": "tech-interface-13-cyber-grid",
     "name": "Cyber Grid — Кибер сетка",
-    "mood": "Технологические и интерфейсные: Кибер сетка. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Технологические и интерфейсные: Кибер сетка. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Технологические и интерфейсные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Технологические и интерфейсные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Cyber Grid — Кибер сетка — фон",
     "label": "Cyber Grid — Кибер сетка — фон",
     "group": "Технологические и интерфейсные",
-    "light": "linear-gradient(0deg, #26114B 0%, #26114B 55%, #0C0830 55%, #0C0830 100%), radial-gradient(ellipse at 50% 55%, #11449C 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #26114B 0%, #26114B 55%, #0C0830 55%, #0C0830 100%), radial-gradient(ellipse at 50% 55%, #11449C 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #142767 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #11449C 0%, transparent 55%), linear-gradient(276deg, #26114B 0%, #0C0830 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #142767 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #11449C 0%, transparent 55%), linear-gradient(276deg, #26114B 0%, #0C0830 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"
