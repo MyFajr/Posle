@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface---------------",
+    "id": "technology-interface-scarlet-algorithm",
     "name": "Алгоритм: алого",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#FFDCEB",
       "#FF8B99"
     ],
-    "defaultBackground": "bg-custom-tech---------------",
-    "defaultBlocks": "user-blocks-tech---------------",
+    "defaultBackground": "bg-custom-tech-scarlet-algorithm",
+    "defaultBlocks": "user-blocks-tech-scarlet-algorithm",
     "roles": {
       "en": "#FFE1E2",
       "letter": "#FFE1E2",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech---------------",
+    "id": "bg-custom-tech-scarlet-algorithm",
     "name": "Алгоритм: алого — фон",
     "label": "Алгоритм: алого — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech---------------",
+    "id": "user-blocks-tech-scarlet-algorithm",
     "name": "Алгоритм: алого — блоки",
     "description": "Совместимый с ESDS стиль блоков для Алгоритм: алого",
     "category": "Технологические и интерфейсные",
