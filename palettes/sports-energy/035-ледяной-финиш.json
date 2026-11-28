@@ -346,8 +346,8 @@
     "name": "Ледяной финиш — фон",
     "label": "Ледяной финиш — фон",
     "group": "Спортивные и энергичные",
-    "light": "radial-gradient(circle at 78% 15%, #315B7A 0% transparent 44%), linear-gradient(135deg, #102334, #28475E 58%, #142C40)",
-    "dark": "radial-gradient(circle at 78% 15%, #315B7A 0% transparent 44%), linear-gradient(135deg, #102334, #28475E 58%, #142C40)",
+    "light": "radial-gradient(circle at 78% 15%, #315B7A 0%, transparent 44%), linear-gradient(135deg, #102334, #28475E 58%, #142C40)",
+    "dark": "radial-gradient(circle at 78% 15%, #315B7A 0%, transparent 44%), linear-gradient(135deg, #102334, #28475E 58%, #142C40)",
     "textColor": "#FFFFFF",
     "darkTextColor": "#FFFFFF",
     "source": "user"
