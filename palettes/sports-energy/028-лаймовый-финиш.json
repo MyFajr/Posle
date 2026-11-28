@@ -346,8 +346,8 @@
     "name": "Лаймовый финиш — фон",
     "label": "Лаймовый финиш — фон",
     "group": "Спортивные и энергичные",
-    "light": "radial-gradient(circle at 20% 80%, #164D2A 0% transparent 44%), linear-gradient(135deg, #07120E, #10241D 58%, #081510)",
-    "dark": "radial-gradient(circle at 20% 80%, #164D2A 0% transparent 44%), linear-gradient(135deg, #07120E, #10241D 58%, #081510)",
+    "light": "radial-gradient(circle at 20% 80%, #164D2A 0%, transparent 44%), linear-gradient(135deg, #07120E, #10241D 58%, #081510)",
+    "dark": "radial-gradient(circle at 20% 80%, #164D2A 0%, transparent 44%), linear-gradient(135deg, #07120E, #10241D 58%, #081510)",
     "textColor": "#FFFFFF",
     "darkTextColor": "#FFFFFF",
     "source": "user"
