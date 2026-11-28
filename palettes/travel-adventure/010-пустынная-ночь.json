@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "travel-adventure---------------",
+    "name": "Пустынная ночь",
+    "category": "Путешествия и приключения",
+    "source": "user",
+    "mood": "Темное небо над дюнами, звездная прохлада и лунное золото",
+    "description": "Авторская палитра путешествий «Пустынная ночь». Темное небо над дюнами, звездная прохлада и лунное золото. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F3EDDB",
+      "#E8DCC2",
+      "#D9F9ED",
+      "#F4E2D6",
+      "#E8C77A"
+    ],
+    "defaultBackground": "bg-custom-travel---------------",
+    "defaultBlocks": "user-blocks-travel---------------",
+    "roles": {
+      "en": "#F3EDDB",
+      "letter": "#F3EDDB",
+      "ipa": "#E8DCC2",
+      "translation": "#D9F9ED",
+      "term": "#F4E2D6",
+      "definition": "#E8E3D0",
+      "focus": "#F7F2E6",
+      "secondary": "#F5EAD0",
+      "soft": "#E6E0D0",
+      "heading": "#F2E8D8",
+      "ink": "#FAF5EA"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        186,
+        116
+      ],
+      "example": [
+        223,
+        197,
+        127
+      ],
+      "important": [
+        234,
+        208,
+        138
+      ],
+      "tip": [
+        245,
+        219,
+        108
+      ],
+      "warning": [
+        215,
+        189,
+        119
+      ],
+      "question": [
+        226,
+        200,
+        130
+      ],
+      "practice": [
+        237,
+        211,
+        141
+      ],
+      "success": [
+        248,
+        181,
+        111
+      ],
+      "info": [
+        218,
+        192,
+        122
+      ],
+      "note": [
+        229,
+        203,
+        133
+      ],
+      "quote": [
+        240,
+        214,
+        103
+      ],
+      "abstract": [
+        251,
+        184,
+        114
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        38,
+        33,
+        21
+      ],
+      "example": [
+        40,
+        35,
+        23
+      ],
+      "important": [
+        42,
+        37,
+        25
+      ],
+      "tip": [
+        44,
+        39,
+        19
+      ],
+      "warning": [
+        39,
+        34,
+        21
+      ],
+      "question": [
+        41,
+        36,
+        23
+      ],
+      "practice": [
+        43,
+        38,
+        25
+      ],
+      "success": [
+        45,
+        33,
+        20
+      ],
+      "info": [
+        39,
+        35,
+        22
+      ],
+      "note": [
+        41,
+        37,
+        24
+      ],
+      "quote": [
+        43,
+        39,
+        19
+      ],
+      "abstract": [
+        45,
+        33,
+        21
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        212,
+        186,
+        116
+      ],
+      "example": [
+        223,
+        197,
+        127
+      ],
+      "important": [
+        234,
+        208,
+        138
+      ],
+      "tip": [
+        245,
+        219,
+        108
+      ],
+      "warning": [
+        215,
+        189,
+        119
+      ],
+      "question": [
+        226,
+        200,
+        130
+      ],
+      "practice": [
+        237,
+        211,
+        141
+      ],
+      "success": [
+        248,
+        181,
+        111
+      ],
+      "info": [
+        218,
+        192,
+        122
+      ],
+      "note": [
+        229,
+        203,
+        133
+      ],
+      "quote": [
+        240,
+        214,
+        103
+      ],
+      "abstract": [
+        251,
+        184,
+        114
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-travel---------------",
+    "name": "Пустынная ночь — фон",
+    "label": "Пустынная ночь — фон",
+    "group": "Путешествия и приключения",
+    "light": "radial-gradient(circle at 70% 12%, #51432B 0%, transparent 42%), linear-gradient(140deg, #10121D, #282537 58%, #131522)",
+    "dark": "radial-gradient(circle at 70% 12%, #51432B 0%, transparent 42%), linear-gradient(140deg, #10121D, #282537 58%, #131522)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-travel---------------",
+    "name": "Пустынная ночь — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Пустынная ночь",
+    "category": "Путешествия и приключения",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
