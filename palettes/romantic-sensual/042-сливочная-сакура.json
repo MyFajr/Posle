@@ -19,121 +19,121 @@
     "defaultBackground": "bg-custom-сливочная-сакура",
     "defaultBlocks": "user-blocks-сливочная-сакура",
     "roles": {
-      "en": "#823917",
-      "letter": "#151019",
-      "ipa": "#151019",
-      "translation": "#151019",
-      "term": "#174E82",
-      "definition": "#171982",
-      "focus": "#6E1782",
-      "secondary": "#82174E",
-      "soft": "#825417",
+      "en": "#160A04",
+      "letter": "#0D0A10",
+      "ipa": "#0D0A10",
+      "translation": "#0D0A10",
+      "term": "#040D16",
+      "definition": "#040416",
+      "focus": "#120416",
+      "secondary": "#16040D",
+      "soft": "#160E04",
       "heading": "#151019",
       "ink": "#151019"
     },
     "callouts": {
       "rule": [
-        138,
-        54,
-        15
+        121,
+        53,
+        21
       ],
       "example": [
-        138,
-        117,
-        15
+        121,
+        105,
+        21
       ],
       "important": [
-        95,
-        138,
-        15
+        86,
+        121,
+        21
       ],
       "tip": [
-        32,
-        138,
-        15
+        35,
+        121,
+        21
       ],
       "warning": [
-        15,
-        138,
-        62
+        21,
+        121,
+        60
       ],
       "question": [
-        15,
-        138,
-        125
+        21,
+        121,
+        111
       ],
       "practice": [
-        15,
-        87,
-        138
+        21,
+        79,
+        121
       ],
       "success": [
-        15,
-        23,
-        138
+        21,
+        28,
+        121
       ],
       "info": [
-        70,
-        15,
-        138
+        66,
+        21,
+        121
       ],
       "note": [
-        134,
-        15,
-        138
+        118,
+        21,
+        121
       ],
       "quote": [
-        138,
-        15,
-        79
+        121,
+        21,
+        73
       ],
       "abstract": [
-        138,
-        15,
-        15
+        121,
+        21,
+        21
       ]
     },
     "calloutFills": {
-      "rule": "#A5481D",
-      "example": "#A58E1D",
-      "important": "#75A51D",
-      "tip": "#2FA51D",
-      "warning": "#1DA551",
-      "question": "#1DA597",
-      "practice": "#1D6CA5",
-      "success": "#1D26A5",
-      "info": "#5A1DA5",
-      "note": "#A01DA5",
-      "quote": "#A51D63",
-      "abstract": "#A51D1D"
+      "rule": "#160904",
+      "example": "#161304",
+      "important": "#0F1604",
+      "tip": "#061604",
+      "warning": "#04160B",
+      "question": "#041614",
+      "practice": "#040E16",
+      "success": "#040516",
+      "info": "#0C0416",
+      "note": "#150416",
+      "quote": "#16040D",
+      "abstract": "#160404"
     },
     "calloutTexts": {
-      "rule": "#151019",
-      "example": "#151019",
-      "important": "#151019",
-      "tip": "#151019",
-      "warning": "#151019",
-      "question": "#151019",
-      "practice": "#151019",
+      "rule": "#FFFFFF",
+      "example": "#FFFFFF",
+      "important": "#FFFFFF",
+      "tip": "#FFFFFF",
+      "warning": "#FFFFFF",
+      "question": "#FFFFFF",
+      "practice": "#FFFFFF",
       "success": "#FFFFFF",
       "info": "#FFFFFF",
-      "note": "#151019",
-      "quote": "#151019",
+      "note": "#FFFFFF",
+      "quote": "#FFFFFF",
       "abstract": "#FFFFFF"
     },
     "calloutBorders": {
-      "rule": "#8A360F",
-      "example": "#8A750F",
-      "important": "#5F8A0F",
-      "tip": "#208A0F",
-      "warning": "#0F8A3E",
-      "question": "#0F8A7D",
-      "practice": "#0F578A",
-      "success": "#0F178A",
-      "info": "#460F8A",
-      "note": "#860F8A",
-      "quote": "#8A0F4F",
-      "abstract": "#8A0F0F"
+      "rule": "#793515",
+      "example": "#796915",
+      "important": "#567915",
+      "tip": "#237915",
+      "warning": "#15793C",
+      "question": "#15796F",
+      "practice": "#154F79",
+      "success": "#151C79",
+      "info": "#421579",
+      "note": "#761579",
+      "quote": "#791549",
+      "abstract": "#791515"
     },
     "calloutFrames": {
       "rule": {
