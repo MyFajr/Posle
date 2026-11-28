@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "music-nightlife----------------",
+    "name": "Кислотный пульс",
+    "category": "Музыка и ночная жизнь",
+    "source": "user",
+    "mood": "Кислотный желтый, яркий клубный ритм и черно-зеленая ночь",
+    "description": "Авторская музыкальная палитра «Кислотный пульс». Кислотный желтый, яркий клубный ритм и черно-зеленая ночь. Фоновый градиент автономен от темы Obsidian.",
+    "swatches": [
+      "#F1FFD0",
+      "#DFFF9F",
+      "#D0FFE9",
+      "#D8FFF5",
+      "#D0F45C"
+    ],
+    "defaultBackground": "bg-custom-music----------------",
+    "defaultBlocks": "user-blocks-music----------------",
+    "roles": {
+      "en": "#F1FFD0",
+      "letter": "#F1FFD0",
+      "ipa": "#DFFF9F",
+      "translation": "#D0FFE9",
+      "term": "#D8FFF5",
+      "definition": "#D8FFD8",
+      "focus": "#EDFFEA",
+      "secondary": "#E8FFE2",
+      "soft": "#CFFFF0",
+      "heading": "#E4FFF0",
+      "ink": "#F5FFF6"
+    },
+    "callouts": {
+      "rule": [
+        188,
+        231,
+        86
+      ],
+      "example": [
+        199,
+        242,
+        97
+      ],
+      "important": [
+        210,
+        253,
+        108
+      ],
+      "tip": [
+        221,
+        255,
+        78
+      ],
+      "warning": [
+        191,
+        234,
+        89
+      ],
+      "question": [
+        202,
+        245,
+        100
+      ],
+      "practice": [
+        213,
+        255,
+        111
+      ],
+      "success": [
+        224,
+        226,
+        81
+      ],
+      "info": [
+        194,
+        237,
+        92
+      ],
+      "note": [
+        205,
+        248,
+        103
+      ],
+      "quote": [
+        216,
+        255,
+        73
+      ],
+      "abstract": [
+        227,
+        229,
+        84
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        34,
+        42,
+        15
+      ],
+      "example": [
+        36,
+        44,
+        17
+      ],
+      "important": [
+        38,
+        46,
+        19
+      ],
+      "tip": [
+        40,
+        46,
+        14
+      ],
+      "warning": [
+        34,
+        42,
+        16
+      ],
+      "question": [
+        36,
+        44,
+        18
+      ],
+      "practice": [
+        38,
+        46,
+        20
+      ],
+      "success": [
+        40,
+        41,
+        15
+      ],
+      "info": [
+        35,
+        43,
+        17
+      ],
+      "note": [
+        37,
+        45,
+        19
+      ],
+      "quote": [
+        39,
+        46,
+        13
+      ],
+      "abstract": [
+        41,
+        41,
+        15
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        188,
+        231,
+        86
+      ],
+      "example": [
+        199,
+        242,
+        97
+      ],
+      "important": [
+        210,
+        253,
+        108
+      ],
+      "tip": [
+        221,
+        255,
+        78
+      ],
+      "warning": [
+        191,
+        234,
+        89
+      ],
+      "question": [
+        202,
+        245,
+        100
+      ],
+      "practice": [
+        213,
+        255,
+        111
+      ],
+      "success": [
+        224,
+        226,
+        81
+      ],
+      "info": [
+        194,
+        237,
+        92
+      ],
+      "note": [
+        205,
+        248,
+        103
+      ],
+      "quote": [
+        216,
+        255,
+        73
+      ],
+      "abstract": [
+        227,
+        229,
+        84
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-music----------------",
+    "name": "Кислотный пульс — фон",
+    "label": "Кислотный пульс — фон",
+    "group": "Музыка и ночная жизнь",
+    "light": "radial-gradient(circle at 20% 80%, #3D5417 0%, transparent 44%), linear-gradient(135deg, #08110A, #1C2913 58%, #0A160C)",
+    "dark": "radial-gradient(circle at 20% 80%, #3D5417 0%, transparent 44%), linear-gradient(135deg, #08110A, #1C2913 58%, #0A160C)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-music----------------",
+    "name": "Кислотный пульс — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Кислотный пульс",
+    "category": "Музыка и ночная жизнь",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
