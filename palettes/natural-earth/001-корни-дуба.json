@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-корни-дуба",
+    "name": "Корни дуба",
+    "mood": "Природные и земные: настроение «Корни дуба»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Природные и земные",
+    "source": "user",
+    "swatches": [
+      "#a0c99d",
+      "#76c37b",
+      "#4a27a5",
+      "#184715",
+      "#162815",
+      "#0b421a"
+    ],
+    "defaultBackground": "bg-custom-корни-дуба",
+    "defaultBlocks": "user-blocks-корни-дуба",
+    "roles": {
+      "en": "#402489",
+      "letter": "#692921",
+      "ipa": "#462c8c",
+      "translation": "#6b1f56",
+      "term": "#344110",
+      "definition": "#334832",
+      "focus": "#0b421a",
+      "secondary": "#0f432f",
+      "soft": "#4c3a1f",
+      "heading": "#184715",
+      "ink": "#162815"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        74
+      ],
+      "example": [
+        43,
+        171,
+        136
+      ],
+      "important": [
+        43,
+        144,
+        171
+      ],
+      "tip": [
+        43,
+        82,
+        171
+      ],
+      "warning": [
+        66,
+        43,
+        171
+      ],
+      "question": [
+        128,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        153
+      ],
+      "success": [
+        171,
+        43,
+        91
+      ],
+      "info": [
+        171,
+        57,
+        43
+      ],
+      "note": [
+        171,
+        119,
+        43
+      ],
+      "quote": [
+        162,
+        171,
+        43
+      ],
+      "abstract": [
+        99,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6e5",
+      "example": "#dff6f0",
+      "important": "#dff1f6",
+      "tip": "#dfe6f6",
+      "warning": "#e3dff6",
+      "question": "#eedff6",
+      "practice": "#f6dff3",
+      "success": "#f6dfe8",
+      "info": "#f6e2df",
+      "note": "#f6eddf",
+      "quote": "#f4f6df",
+      "abstract": "#e9f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0a",
+      "example": "#090e0d",
+      "important": "#090d0e",
+      "tip": "#090b0e",
+      "warning": "#0a090e",
+      "question": "#0d090e",
+      "practice": "#0e090e",
+      "success": "#0e090b",
+      "info": "#0e0a09",
+      "note": "#0e0c09",
+      "quote": "#0e0e09",
+      "abstract": "#0b0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b555",
+      "example": "#36b592",
+      "important": "#369ab5",
+      "tip": "#365db5",
+      "warning": "#4c36b5",
+      "question": "#8a36b5",
+      "practice": "#b536a2",
+      "success": "#b53665",
+      "info": "#b54436",
+      "note": "#b58136",
+      "quote": "#abb536",
+      "abstract": "#6eb536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-корни-дуба",
+    "name": "Корни дуба — фон",
+    "label": "Корни дуба — фон",
+    "group": "Природные и земные",
+    "light": "linear-gradient(45deg, #a0c99d, #76c37b 40%, #4ebc65 90%)",
+    "dark": "linear-gradient(45deg, #a0c99d, #76c37b 40%, #4ebc65 90%)",
+    "textColor": "#162815",
+    "darkTextColor": "#162815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-корни-дуба",
+    "name": "Корни дуба — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Природные и земные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

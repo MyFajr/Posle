@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-речная-галька",
+    "name": "Речная галька",
+    "mood": "Природные и земные: настроение «Речная галька»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Природные и земные",
+    "source": "user",
+    "swatches": [
+      "#c8e0c9",
+      "#a4d6ac",
+      "#5327a5",
+      "#1c5f1c",
+      "#152816",
+      "#0f5c2a"
+    ],
+    "defaultBackground": "bg-custom-речная-галька",
+    "defaultBlocks": "user-blocks-речная-галька",
+    "roles": {
+      "en": "#472489",
+      "letter": "#743325",
+      "ipa": "#4d2c8c",
+      "translation": "#772259",
+      "term": "#425a16",
+      "definition": "#3f5a3f",
+      "focus": "#0f5c2a",
+      "secondary": "#145c45",
+      "soft": "#624f28",
+      "heading": "#1c5f1c",
+      "ink": "#152816"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        83
+      ],
+      "example": [
+        43,
+        171,
+        145
+      ],
+      "important": [
+        43,
+        135,
+        171
+      ],
+      "tip": [
+        43,
+        73,
+        171
+      ],
+      "warning": [
+        75,
+        43,
+        171
+      ],
+      "question": [
+        137,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        144
+      ],
+      "success": [
+        171,
+        43,
+        82
+      ],
+      "info": [
+        171,
+        66,
+        43
+      ],
+      "note": [
+        171,
+        128,
+        43
+      ],
+      "quote": [
+        153,
+        171,
+        43
+      ],
+      "abstract": [
+        90,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6e6",
+      "example": "#dff6f1",
+      "important": "#dff0f6",
+      "tip": "#dfe5f6",
+      "warning": "#e5dff6",
+      "question": "#f0dff6",
+      "practice": "#f6dff1",
+      "success": "#f6dfe6",
+      "info": "#f6e3df",
+      "note": "#f6eedf",
+      "quote": "#f3f6df",
+      "abstract": "#e8f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0b",
+      "example": "#090e0d",
+      "important": "#090d0e",
+      "tip": "#090a0e",
+      "warning": "#0a090e",
+      "question": "#0d090e",
+      "practice": "#0e090d",
+      "success": "#0e090b",
+      "info": "#0e0a09",
+      "note": "#0e0d09",
+      "quote": "#0e0e09",
+      "abstract": "#0b0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b55e",
+      "example": "#36b59b",
+      "important": "#3691b5",
+      "tip": "#3654b5",
+      "warning": "#5536b5",
+      "question": "#9236b5",
+      "practice": "#b5369a",
+      "success": "#b5365c",
+      "info": "#b54d36",
+      "note": "#b58a36",
+      "quote": "#a2b536",
+      "abstract": "#65b536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-речная-галька",
+    "name": "Речная галька — фон",
+    "label": "Речная галька — фон",
+    "group": "Природные и земные",
+    "light": "radial-gradient(ellipse at 50% 120%, #ae8eeb 0%, transparent 60%), linear-gradient(170deg, #c8e0c9, #a4d6ac 45%, #7fcd95)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #ae8eeb 0%, transparent 60%), linear-gradient(170deg, #c8e0c9, #a4d6ac 45%, #7fcd95)",
+    "textColor": "#152816",
+    "darkTextColor": "#152816",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-речная-галька",
+    "name": "Речная галька — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Природные и земные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

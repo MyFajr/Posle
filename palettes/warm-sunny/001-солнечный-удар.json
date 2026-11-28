@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-солнечный-удар",
+    "name": "Солнечный удар",
+    "mood": "Тёплые и солнечные: настроение «Солнечный удар»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Тёплые и солнечные",
+    "source": "user",
+    "swatches": [
+      "#cce2ee",
+      "#a4c7e8",
+      "#a5274e",
+      "#1c475f",
+      "#152128",
+      "#1a439e"
+    ],
+    "defaultBackground": "bg-custom-солнечный-удар",
+    "defaultBlocks": "user-blocks-солнечный-удар",
+    "roles": {
+      "en": "#892444",
+      "letter": "#34511a",
+      "ipa": "#8c2c4a",
+      "translation": "#5f4a1c",
+      "term": "#165a45",
+      "definition": "#3f505a",
+      "focus": "#1a439e",
+      "secondary": "#1f1c82",
+      "soft": "#235725",
+      "heading": "#1c475f",
+      "ink": "#152128"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        87,
+        171
+      ],
+      "example": [
+        61,
+        43,
+        171
+      ],
+      "important": [
+        123,
+        43,
+        171
+      ],
+      "tip": [
+        171,
+        43,
+        158
+      ],
+      "warning": [
+        171,
+        43,
+        96
+      ],
+      "question": [
+        171,
+        52,
+        43
+      ],
+      "practice": [
+        171,
+        114,
+        43
+      ],
+      "success": [
+        166,
+        171,
+        43
+      ],
+      "info": [
+        104,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        44
+      ],
+      "quote": [
+        43,
+        171,
+        106
+      ],
+      "abstract": [
+        43,
+        171,
+        168
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dfe7f6",
+      "example": "#e2dff6",
+      "important": "#eddff6",
+      "tip": "#f6dff4",
+      "warning": "#f6dfe9",
+      "question": "#f6e1df",
+      "practice": "#f6ecdf",
+      "success": "#f5f6df",
+      "info": "#eaf6df",
+      "note": "#dff6df",
+      "quote": "#dff6ea",
+      "abstract": "#dff6f5"
+    },
+    "calloutTexts": {
+      "rule": "#090b0e",
+      "example": "#0a090e",
+      "important": "#0c090e",
+      "tip": "#0e090e",
+      "warning": "#0e090b",
+      "question": "#0e0a09",
+      "practice": "#0e0c09",
+      "success": "#0e0e09",
+      "info": "#0c0e09",
+      "note": "#090e09",
+      "quote": "#090e0c",
+      "abstract": "#090e0e"
+    },
+    "calloutBorders": {
+      "rule": "#3661b5",
+      "example": "#4836b5",
+      "important": "#8536b5",
+      "tip": "#b536a7",
+      "warning": "#b5366a",
+      "question": "#b53f36",
+      "practice": "#b57c36",
+      "success": "#b0b536",
+      "info": "#72b536",
+      "note": "#36b537",
+      "quote": "#36b574",
+      "abstract": "#36b5b1"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-солнечный-удар",
+    "name": "Солнечный удар — фон",
+    "label": "Солнечный удар — фон",
+    "group": "Тёплые и солнечные",
+    "light": "radial-gradient(circle at 25% 30%, #eb8eab 0%, transparent 30%), radial-gradient(circle at 70% 60%, #b5e788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8eab 0%, transparent 25%), linear-gradient(125deg, #cce2ee, #a4c7e8 55%, #7ba2e3)",
+    "dark": "radial-gradient(circle at 25% 30%, #eb8eab 0%, transparent 30%), radial-gradient(circle at 70% 60%, #b5e788 0%, transparent 35%), radial-gradient(circle at 90% 10%, #eb8eab 0%, transparent 25%), linear-gradient(125deg, #cce2ee, #a4c7e8 55%, #7ba2e3)",
+    "textColor": "#152128",
+    "darkTextColor": "#152128",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-солнечный-удар",
+    "name": "Солнечный удар — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Тёплые и солнечные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

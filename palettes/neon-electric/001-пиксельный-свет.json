@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-пиксельный-свет",
+    "name": "Пиксельный свет",
+    "mood": "Неоновые и электрические: настроение «Пиксельный свет»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Неоновые и электрические",
+    "source": "user",
+    "swatches": [
+      "#412334",
+      "#261019",
+      "#8cdc74",
+      "#eacddd",
+      "#f1eaee",
+      "#e8879d"
+    ],
+    "defaultBackground": "bg-custom-пиксельный-свет",
+    "defaultBlocks": "user-blocks-пиксельный-свет",
+    "roles": {
+      "en": "#a3dd92",
+      "letter": "#8eabd7",
+      "ipa": "#bde8b0",
+      "translation": "#9adfd0",
+      "term": "#d9a6e7",
+      "definition": "#c4abb9",
+      "focus": "#e8879d",
+      "secondary": "#e49d95",
+      "soft": "#b4afde",
+      "heading": "#eacddd",
+      "ink": "#f1eaee"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        132
+      ],
+      "example": [
+        212,
+        128,
+        104
+      ],
+      "important": [
+        212,
+        181,
+        104
+      ],
+      "tip": [
+        192,
+        212,
+        104
+      ],
+      "warning": [
+        139,
+        212,
+        104
+      ],
+      "question": [
+        104,
+        212,
+        121
+      ],
+      "practice": [
+        104,
+        212,
+        173
+      ],
+      "success": [
+        104,
+        199,
+        212
+      ],
+      "info": [
+        104,
+        147,
+        212
+      ],
+      "note": [
+        114,
+        104,
+        212
+      ],
+      "quote": [
+        166,
+        104,
+        212
+      ],
+      "abstract": [
+        212,
+        104,
+        206
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f28",
+      "example": "#42271f",
+      "important": "#42381f",
+      "tip": "#3b421f",
+      "warning": "#2a421f",
+      "question": "#1f4224",
+      "practice": "#1f4235",
+      "success": "#1f3e42",
+      "info": "#1f2d42",
+      "note": "#221f42",
+      "quote": "#331f42",
+      "abstract": "#421f40"
+    },
+    "calloutTexts": {
+      "rule": "#120609",
+      "example": "#120806",
+      "important": "#120e06",
+      "tip": "#101206",
+      "warning": "#0a1206",
+      "question": "#061208",
+      "practice": "#06120d",
+      "success": "#061012",
+      "info": "#060a12",
+      "note": "#070612",
+      "quote": "#0d0612",
+      "abstract": "#120611"
+    },
+    "calloutBorders": {
+      "rule": "#c95e7a",
+      "example": "#c9765e",
+      "important": "#c9aa5e",
+      "tip": "#b5c95e",
+      "warning": "#81c95e",
+      "question": "#5ec96f",
+      "practice": "#5ec9a3",
+      "success": "#5ebcc9",
+      "info": "#5e88c9",
+      "note": "#685ec9",
+      "quote": "#9c5ec9",
+      "abstract": "#c95ec3"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-пиксельный-свет",
+    "name": "Пиксельный свет — фон",
+    "label": "Пиксельный свет — фон",
+    "group": "Неоновые и электрические",
+    "light": "radial-gradient(circle at 25% 30%, #42b620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #2358a9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #42b620 0%, transparent 25%), linear-gradient(125deg, #412334, #261019 55%, #0b0406)",
+    "dark": "radial-gradient(circle at 25% 30%, #42b620 0%, transparent 30%), radial-gradient(circle at 70% 60%, #2358a9 0%, transparent 35%), radial-gradient(circle at 90% 10%, #42b620 0%, transparent 25%), linear-gradient(125deg, #412334, #261019 55%, #0b0406)",
+    "textColor": "#f1eaee",
+    "darkTextColor": "#f1eaee",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-пиксельный-свет",
+    "name": "Пиксельный свет — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Неоновые и электрические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

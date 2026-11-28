@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-дельфин",
+    "name": "Дельфин",
+    "mood": "Морские и водные: настроение «Дельфин»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Морские и водные",
+    "source": "user",
+    "swatches": [
+      "#b9e0a9",
+      "#8ddc80",
+      "#2e27a5",
+      "#295318",
+      "#1b2815",
+      "#0f5c13"
+    ],
+    "defaultBackground": "bg-custom-дельфин",
+    "defaultBlocks": "user-blocks-дельфин",
+    "roles": {
+      "en": "#2a2489",
+      "letter": "#74252e",
+      "ipa": "#312c8c",
+      "translation": "#772272",
+      "term": "#4a4e13",
+      "definition": "#3f5138",
+      "focus": "#0f5c13",
+      "secondary": "#145c30",
+      "soft": "#6d452c",
+      "heading": "#295318",
+      "ink": "#1b2815"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        45
+      ],
+      "example": [
+        43,
+        171,
+        108
+      ],
+      "important": [
+        43,
+        171,
+        170
+      ],
+      "tip": [
+        43,
+        111,
+        171
+      ],
+      "warning": [
+        43,
+        49,
+        171
+      ],
+      "question": [
+        99,
+        43,
+        171
+      ],
+      "practice": [
+        161,
+        43,
+        171
+      ],
+      "success": [
+        171,
+        43,
+        120
+      ],
+      "info": [
+        171,
+        43,
+        57
+      ],
+      "note": [
+        171,
+        90,
+        43
+      ],
+      "quote": [
+        171,
+        153,
+        43
+      ],
+      "abstract": [
+        128,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6e0",
+      "example": "#dff6eb",
+      "important": "#dff6f6",
+      "tip": "#dfebf6",
+      "warning": "#dfe0f6",
+      "question": "#e9dff6",
+      "practice": "#f4dff6",
+      "success": "#f6dfed",
+      "info": "#f6dfe2",
+      "note": "#f6e8df",
+      "quote": "#f6f3df",
+      "abstract": "#eef6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e09",
+      "example": "#090e0c",
+      "important": "#090e0e",
+      "tip": "#090c0e",
+      "warning": "#09090e",
+      "question": "#0b090e",
+      "practice": "#0e090e",
+      "success": "#0e090c",
+      "info": "#0e090a",
+      "note": "#0e0b09",
+      "quote": "#0e0e09",
+      "abstract": "#0d0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b538",
+      "example": "#36b576",
+      "important": "#36b5b3",
+      "tip": "#3679b5",
+      "warning": "#363cb5",
+      "question": "#6d36b5",
+      "practice": "#ab36b5",
+      "success": "#b53682",
+      "info": "#b53644",
+      "note": "#b56536",
+      "quote": "#b5a236",
+      "abstract": "#8ab536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-дельфин",
+    "name": "Дельфин — фон",
+    "label": "Дельфин — фон",
+    "group": "Морские и водные",
+    "light": "linear-gradient(160deg, #57d855, #8ddc80 50%, #b9e0a9)",
+    "dark": "linear-gradient(160deg, #57d855, #8ddc80 50%, #b9e0a9)",
+    "textColor": "#1b2815",
+    "darkTextColor": "#1b2815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-дельфин",
+    "name": "Дельфин — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Морские и водные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

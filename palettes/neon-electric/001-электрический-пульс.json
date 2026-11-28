@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-электрический-пульс",
+    "name": "Электрический пульс",
+    "mood": "Неоновые и электрические: настроение «Электрический пульс»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Неоновые и электрические",
+    "source": "user",
+    "swatches": [
+      "#251730",
+      "#0f0713",
+      "#dcce74",
+      "#dccdea",
+      "#edeaf1",
+      "#db87e8"
+    ],
+    "defaultBackground": "bg-custom-электрический-пульс",
+    "defaultBlocks": "user-blocks-электрический-пульс",
+    "roles": {
+      "en": "#ddd392",
+      "letter": "#8ed7c1",
+      "ipa": "#e8e0b0",
+      "translation": "#a4df9a",
+      "term": "#a6afe7",
+      "definition": "#b8abc4",
+      "focus": "#db87e8",
+      "secondary": "#e495d5",
+      "soft": "#afd5de",
+      "heading": "#dccdea",
+      "ink": "#edeaf1"
+    },
+    "callouts": {
+      "rule": [
+        194,
+        104,
+        212
+      ],
+      "example": [
+        212,
+        104,
+        178
+      ],
+      "important": [
+        212,
+        104,
+        126
+      ],
+      "tip": [
+        212,
+        134,
+        104
+      ],
+      "warning": [
+        212,
+        187,
+        104
+      ],
+      "question": [
+        186,
+        212,
+        104
+      ],
+      "practice": [
+        133,
+        212,
+        104
+      ],
+      "success": [
+        104,
+        212,
+        127
+      ],
+      "info": [
+        104,
+        212,
+        179
+      ],
+      "note": [
+        104,
+        193,
+        212
+      ],
+      "quote": [
+        104,
+        140,
+        212
+      ],
+      "abstract": [
+        120,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#3c1f42",
+      "example": "#421f37",
+      "important": "#421f26",
+      "tip": "#42291f",
+      "warning": "#423a1f",
+      "question": "#39421f",
+      "practice": "#28421f",
+      "success": "#1f4226",
+      "info": "#1f4237",
+      "note": "#1f3c42",
+      "quote": "#1f2b42",
+      "abstract": "#241f42"
+    },
+    "calloutTexts": {
+      "rule": "#100612",
+      "example": "#12060e",
+      "important": "#120608",
+      "tip": "#120906",
+      "warning": "#120f06",
+      "question": "#0f1206",
+      "practice": "#091206",
+      "success": "#061208",
+      "info": "#06120e",
+      "note": "#061012",
+      "quote": "#060a12",
+      "abstract": "#070612"
+    },
+    "calloutBorders": {
+      "rule": "#b75ec9",
+      "example": "#c95ea8",
+      "important": "#c95e74",
+      "tip": "#c97c5e",
+      "warning": "#c9b05e",
+      "question": "#afc95e",
+      "practice": "#7bc95e",
+      "success": "#5ec975",
+      "info": "#5ec9a9",
+      "note": "#5eb6c9",
+      "quote": "#5e82c9",
+      "abstract": "#6e5ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-электрический-пульс",
+    "name": "Электрический пульс — фон",
+    "label": "Электрический пульс — фон",
+    "group": "Неоновые и электрические",
+    "light": "radial-gradient(circle at 15% 20%, #b6a220 0%, transparent 55%), linear-gradient(150deg, #251730, #0f0713 55%, #0a040c)",
+    "dark": "radial-gradient(circle at 15% 20%, #b6a220 0%, transparent 55%), linear-gradient(150deg, #251730, #0f0713 55%, #0a040c)",
+    "textColor": "#edeaf1",
+    "darkTextColor": "#edeaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-электрический-пульс",
+    "name": "Электрический пульс — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Неоновые и электрические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

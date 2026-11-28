@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-сосновая-кора",
+    "name": "Сосновая кора",
+    "mood": "Природные и земные: настроение «Сосновая кора»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Природные и земные",
+    "source": "user",
+    "swatches": [
+      "#a6cba9",
+      "#7fc48e",
+      "#5b27a5",
+      "#154719",
+      "#152817",
+      "#0d4f28"
+    ],
+    "defaultBackground": "bg-custom-сосновая-кора",
+    "defaultBlocks": "user-blocks-сосновая-кора",
+    "roles": {
+      "en": "#4e2489",
+      "letter": "#693321",
+      "ipa": "#542c8c",
+      "translation": "#772254",
+      "term": "#2d4110",
+      "definition": "#324834",
+      "focus": "#0d4f28",
+      "secondary": "#0f4336",
+      "soft": "#4c411f",
+      "heading": "#154719",
+      "ink": "#152817"
+    },
+    "callouts": {
+      "rule": [
+        43,
+        171,
+        92
+      ],
+      "example": [
+        43,
+        171,
+        154
+      ],
+      "important": [
+        43,
+        126,
+        171
+      ],
+      "tip": [
+        43,
+        64,
+        171
+      ],
+      "warning": [
+        84,
+        43,
+        171
+      ],
+      "question": [
+        146,
+        43,
+        171
+      ],
+      "practice": [
+        171,
+        43,
+        135
+      ],
+      "success": [
+        171,
+        43,
+        73
+      ],
+      "info": [
+        171,
+        75,
+        43
+      ],
+      "note": [
+        171,
+        137,
+        43
+      ],
+      "quote": [
+        144,
+        171,
+        43
+      ],
+      "abstract": [
+        81,
+        171,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#dff6e8",
+      "example": "#dff6f3",
+      "important": "#dfeef6",
+      "tip": "#dfe3f6",
+      "warning": "#e6dff6",
+      "question": "#f1dff6",
+      "practice": "#f6dff0",
+      "success": "#f6dfe5",
+      "info": "#f6e5df",
+      "note": "#f6f0df",
+      "quote": "#f1f6df",
+      "abstract": "#e6f6df"
+    },
+    "calloutTexts": {
+      "rule": "#090e0b",
+      "example": "#090e0e",
+      "important": "#090d0e",
+      "tip": "#090a0e",
+      "warning": "#0b090e",
+      "question": "#0d090e",
+      "practice": "#0e090d",
+      "success": "#0e090a",
+      "info": "#0e0a09",
+      "note": "#0e0d09",
+      "quote": "#0d0e09",
+      "abstract": "#0b0e09"
+    },
+    "calloutBorders": {
+      "rule": "#36b567",
+      "example": "#36b5a4",
+      "important": "#3688b5",
+      "tip": "#364bb5",
+      "warning": "#5e36b5",
+      "question": "#9b36b5",
+      "practice": "#b53691",
+      "success": "#b53654",
+      "info": "#b55636",
+      "note": "#b59336",
+      "quote": "#99b536",
+      "abstract": "#5cb536"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-сосновая-кора",
+    "name": "Сосновая кора — фон",
+    "label": "Сосновая кора — фон",
+    "group": "Природные и земные",
+    "light": "conic-gradient(from 45deg at 20% 80%, #7fc48e 0%, #a6cba9 25%, #7fc48e 50%, #a6cba9 75%, #7fc48e 100%)",
+    "dark": "conic-gradient(from 45deg at 20% 80%, #7fc48e 0%, #a6cba9 25%, #7fc48e 50%, #a6cba9 75%, #7fc48e 100%)",
+    "textColor": "#152817",
+    "darkTextColor": "#152817",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-сосновая-кора",
+    "name": "Сосновая кора — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Природные и земные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

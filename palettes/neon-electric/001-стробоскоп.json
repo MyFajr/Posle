@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-стробоскоп",
+    "name": "Стробоскоп",
+    "mood": "Неоновые и электрические: настроение «Стробоскоп»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Неоновые и электрические",
+    "source": "user",
+    "swatches": [
+      "#412740",
+      "#271324",
+      "#b8dc74",
+      "#eacde9",
+      "#f1eaf1",
+      "#e887c6"
+    ],
+    "defaultBackground": "bg-custom-стробоскоп",
+    "defaultBlocks": "user-blocks-стробоскоп",
+    "roles": {
+      "en": "#c2dd92",
+      "letter": "#8ecad7",
+      "ipa": "#d4e8b0",
+      "translation": "#9adfb3",
+      "term": "#bda6e7",
+      "definition": "#c4abc4",
+      "focus": "#e887c6",
+      "secondary": "#e495ae",
+      "soft": "#afbede",
+      "heading": "#eacde9",
+      "ink": "#f1eaf1"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        178
+      ],
+      "example": [
+        212,
+        104,
+        125
+      ],
+      "important": [
+        212,
+        135,
+        104
+      ],
+      "tip": [
+        212,
+        187,
+        104
+      ],
+      "warning": [
+        185,
+        212,
+        104
+      ],
+      "question": [
+        132,
+        212,
+        104
+      ],
+      "practice": [
+        104,
+        212,
+        128
+      ],
+      "success": [
+        104,
+        212,
+        180
+      ],
+      "info": [
+        104,
+        192,
+        212
+      ],
+      "note": [
+        104,
+        140,
+        212
+      ],
+      "quote": [
+        120,
+        104,
+        212
+      ],
+      "abstract": [
+        173,
+        104,
+        212
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f37",
+      "example": "#421f26",
+      "important": "#42291f",
+      "tip": "#423a1f",
+      "warning": "#39421f",
+      "question": "#28421f",
+      "practice": "#1f4227",
+      "success": "#1f4238",
+      "info": "#1f3b42",
+      "note": "#1f2b42",
+      "quote": "#241f42",
+      "abstract": "#351f42"
+    },
+    "calloutTexts": {
+      "rule": "#12060e",
+      "example": "#120608",
+      "important": "#120906",
+      "tip": "#120f06",
+      "warning": "#0f1206",
+      "question": "#091206",
+      "practice": "#061208",
+      "success": "#06120e",
+      "info": "#061012",
+      "note": "#060a12",
+      "quote": "#080612",
+      "abstract": "#0d0612"
+    },
+    "calloutBorders": {
+      "rule": "#c95ea7",
+      "example": "#c95e73",
+      "important": "#c97d5e",
+      "tip": "#c9b15e",
+      "warning": "#aec95e",
+      "question": "#7bc95e",
+      "practice": "#5ec976",
+      "success": "#5ec9aa",
+      "info": "#5eb5c9",
+      "note": "#5e82c9",
+      "quote": "#6f5ec9",
+      "abstract": "#a35ec9"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-стробоскоп",
+    "name": "Стробоскоп — фон",
+    "label": "Стробоскоп — фон",
+    "group": "Неоновые и электрические",
+    "light": "radial-gradient(circle at 30% 15%, #81b620 0%, transparent 40%), radial-gradient(circle at 75% 70%, #2390a9 0%, transparent 45%), linear-gradient(135deg, #412740, #0b0409)",
+    "dark": "radial-gradient(circle at 30% 15%, #81b620 0%, transparent 40%), radial-gradient(circle at 75% 70%, #2390a9 0%, transparent 45%), linear-gradient(135deg, #412740, #0b0409)",
+    "textColor": "#f1eaf1",
+    "darkTextColor": "#f1eaf1",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-стробоскоп",
+    "name": "Стробоскоп — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Неоновые и электрические",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
