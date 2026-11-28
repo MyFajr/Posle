@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "type": "esds-palette",
   "palette": {
-    "id": "technology-interface-----------------",
+    "id": "technology-interface-quantum-spectrum",
     "name": "Квантовый спектр",
     "category": "Технологические и интерфейсные",
     "source": "user",
@@ -15,8 +15,8 @@
       "#FFD6F8",
       "#C88CFF"
     ],
-    "defaultBackground": "bg-custom-tech-----------------",
-    "defaultBlocks": "user-blocks-tech-----------------",
+    "defaultBackground": "bg-custom-tech-quantum-spectrum",
+    "defaultBlocks": "user-blocks-tech-quantum-spectrum",
     "roles": {
       "en": "#F0D8FF",
       "letter": "#F0D8FF",
@@ -342,7 +342,7 @@
     }
   },
   "background": {
-    "id": "bg-custom-tech-----------------",
+    "id": "bg-custom-tech-quantum-spectrum",
     "name": "Квантовый спектр — фон",
     "label": "Квантовый спектр — фон",
     "group": "Технологические и интерфейсные",
@@ -353,7 +353,7 @@
     "source": "user"
   },
   "blockStyle": {
-    "id": "user-blocks-tech-----------------",
+    "id": "user-blocks-tech-quantum-spectrum",
     "name": "Квантовый спектр — блоки",
     "description": "Совместимый с ESDS стиль блоков для Квантовый спектр",
     "category": "Технологические и интерфейсные",
