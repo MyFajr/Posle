@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-07-tender-whisper",
     "name": "Tender Whisper — Нежный шёпот",
-    "mood": "Романтические и нежные: Нежный шёпот. Градиентный фон с эффектом «beams».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «beams» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Нежный шёпот. Градиентный фон с эффектом «depth».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «depth» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Tender Whisper — Нежный шёпот — фон",
     "label": "Tender Whisper — Нежный шёпот — фон",
     "group": "Романтические и нежные",
-    "light": "repeating-linear-gradient(183deg, #2A150F 0px, #2A150F 26px, #402E1C 26px, #402E1C 52px), linear-gradient(138deg, #87263D 0%, transparent 70%)",
-    "dark": "repeating-linear-gradient(183deg, #2A150F 0px, #2A150F 26px, #402E1C 26px, #402E1C 52px), linear-gradient(138deg, #87263D 0%, transparent 70%)",
+    "light": "linear-gradient(180deg, #402E1C 0%, #2A150F 70%, #04050a 100%)",
+    "dark": "linear-gradient(180deg, #402E1C 0%, #2A150F 70%, #04050a 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

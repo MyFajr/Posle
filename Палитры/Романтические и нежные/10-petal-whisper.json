@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-10-petal-whisper",
     "name": "Petal Whisper — Лепестковый шёпот",
-    "mood": "Романтические и нежные: Лепестковый шёпот. Градиентный фон с эффектом «light-shaft».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «light-shaft» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Лепестковый шёпот. Градиентный фон с эффектом «ring».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «ring» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Petal Whisper — Лепестковый шёпот — фон",
     "label": "Petal Whisper — Лепестковый шёпот — фон",
     "group": "Романтические и нежные",
-    "light": "linear-gradient(160deg, transparent 0%, #872D26 30%, transparent 42%), linear-gradient(207deg, #40391C 0%, #2A1D0F 100%)",
-    "dark": "linear-gradient(160deg, transparent 0%, #872D26 30%, transparent 42%), linear-gradient(207deg, #40391C 0%, #2A1D0F 100%)",
+    "light": "radial-gradient(circle at 50% 45%, transparent 40%, #2A1D0F 41%, #40391C 100%), radial-gradient(ellipse at 50% 45%, #872D26 0%, transparent 38%)",
+    "dark": "radial-gradient(circle at 50% 45%, transparent 40%, #2A1D0F 41%, #40391C 100%), radial-gradient(ellipse at 50% 45%, #872D26 0%, transparent 38%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

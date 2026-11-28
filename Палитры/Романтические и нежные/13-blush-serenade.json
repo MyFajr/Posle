@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-13-blush-serenade",
     "name": "Blush Serenade — Румяный серенада",
-    "mood": "Романтические и нежные: Румяный серенада. Градиентный фон с эффектом «horizon».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «horizon» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Румяный серенада. Градиентный фон с эффектом «prism-mesh».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «prism-mesh» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Blush Serenade — Румяный серенада — фон",
     "label": "Blush Serenade — Румяный серенада — фон",
     "group": "Романтические и нежные",
-    "light": "linear-gradient(0deg, #3D401C 0%, #3D401C 55%, #2A250F 55%, #2A250F 100%), radial-gradient(ellipse at 50% 55%, #874A26 0%, transparent 45%)",
-    "dark": "linear-gradient(0deg, #3D401C 0%, #3D401C 55%, #2A250F 55%, #2A250F 100%), radial-gradient(ellipse at 50% 55%, #874A26 0%, transparent 45%)",
+    "light": "radial-gradient(ellipse at 30% 30%, #583D22 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #874A26 0%, transparent 55%), linear-gradient(276deg, #3D401C 0%, #2A250F 100%)",
+    "dark": "radial-gradient(ellipse at 30% 30%, #583D22 0%, transparent 50%), radial-gradient(ellipse at 70% 75%, #874A26 0%, transparent 55%), linear-gradient(276deg, #3D401C 0%, #2A250F 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

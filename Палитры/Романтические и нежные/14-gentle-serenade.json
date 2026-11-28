@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-14-gentle-serenade",
     "name": "Gentle Serenade — Мягкий серенада",
-    "mood": "Романтические и нежные: Мягкий серенада. Градиентный фон с эффектом «prism».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «prism» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Мягкий серенада. Градиентный фон с эффектом «twin-glow».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «twin-glow» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Gentle Serenade — Мягкий серенада — фон",
     "label": "Gentle Serenade — Мягкий серенада — фон",
     "group": "Романтические и нежные",
-    "light": "conic-gradient(from 29deg at 70% 70%, #2A280F 0%, #39401C 25%, #875326 50%, #39401C 75%, #2A280F 100%)",
-    "dark": "conic-gradient(from 29deg at 70% 70%, #2A280F 0%, #39401C 25%, #875326 50%, #39401C 75%, #2A280F 100%)",
+    "light": "radial-gradient(ellipse at 25% 80%, #875326 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #584322 0%, transparent 45%), linear-gradient(299deg, #39401C 0%, #2A280F 100%)",
+    "dark": "radial-gradient(ellipse at 25% 80%, #875326 0%, transparent 50%), radial-gradient(ellipse at 78% 22%, #584322 0%, transparent 45%), linear-gradient(299deg, #39401C 0%, #2A280F 100%)",
     "textColor": "#F7F8FC",
     "darkTextColor": "#F7F8FC",
     "source": "user"

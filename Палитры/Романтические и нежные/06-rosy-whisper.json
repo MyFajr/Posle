@@ -4,8 +4,8 @@
   "palette": {
     "id": "romantic-gentle-06-rosy-whisper",
     "name": "Rosy Whisper — Розовый шёпот",
-    "mood": "Романтические и нежные: Розовый шёпот. Градиентный фон с эффектом «vignette».",
-    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «vignette» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
+    "mood": "Романтические и нежные: Розовый шёпот. Градиентный фон с эффектом «spotlight».",
+    "description": "Авторская палитра ESDS категории «Романтические и нежные». Индивидуальный фон с эффектом «spotlight» (многослойный градиент); 11 семантических ролей и 12 самостоятельных цветовых Callout. Цветовая схема фиксирована и не зависит от темы Obsidian.",
     "category": "Романтические и нежные",
     "source": "user",
     "swatches": [
@@ -346,8 +346,8 @@
     "name": "Rosy Whisper — Розовый шёпот — фон",
     "label": "Rosy Whisper — Розовый шёпот — фон",
     "group": "Романтические и нежные",
-    "light": "radial-gradient(ellipse at 50% 50%, #EAD8CD 0%, #F7EAE8 60%, #F2EFE8 100%)",
-    "dark": "radial-gradient(ellipse at 50% 50%, #EAD8CD 0%, #F7EAE8 60%, #F2EFE8 100%)",
+    "light": "linear-gradient(160deg, #ffffff 0%, #edeae2 100%), radial-gradient(ellipse at 50% 45%, #E4A0B6 0%, transparent 60%)",
+    "dark": "linear-gradient(160deg, #ffffff 0%, #edeae2 100%), radial-gradient(ellipse at 50% 45%, #E4A0B6 0%, transparent 60%)",
     "textColor": "#23262F",
     "darkTextColor": "#23262F",
     "source": "user"
