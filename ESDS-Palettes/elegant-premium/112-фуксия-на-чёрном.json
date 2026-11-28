@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-фуксия-на-чёрном",
+    "name": "Фуксия на чёрном",
+    "mood": "Элегантные и премиальные: настроение «Фуксия на чёрном»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Элегантные и премиальные",
+    "source": "user",
+    "swatches": [
+      "#332520",
+      "#19120c",
+      "#74dcb4",
+      "#ead5cd",
+      "#f1ecea",
+      "#e8c387"
+    ],
+    "defaultBackground": "bg-custom-фуксия-на-чёрном",
+    "defaultBlocks": "user-blocks-фуксия-на-чёрном",
+    "roles": {
+      "en": "#92ddc0",
+      "letter": "#af8ed7",
+      "ipa": "#b0e8d2",
+      "translation": "#9ab5df",
+      "term": "#e7a6c0",
+      "definition": "#c4b2ab",
+      "focus": "#e8c387",
+      "secondary": "#e4e095",
+      "soft": "#dcafde",
+      "heading": "#ead5cd",
+      "ink": "#f1ecea"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        167,
+        104
+      ],
+      "example": [
+        205,
+        212,
+        104
+      ],
+      "important": [
+        153,
+        212,
+        104
+      ],
+      "tip": [
+        104,
+        212,
+        107
+      ],
+      "warning": [
+        104,
+        212,
+        160
+      ],
+      "question": [
+        104,
+        212,
+        212
+      ],
+      "practice": [
+        104,
+        160,
+        212
+      ],
+      "success": [
+        104,
+        108,
+        212
+      ],
+      "info": [
+        152,
+        104,
+        212
+      ],
+      "note": [
+        205,
+        104,
+        212
+      ],
+      "quote": [
+        212,
+        104,
+        168
+      ],
+      "abstract": [
+        212,
+        104,
+        115
+      ]
+    },
+    "calloutFills": {
+      "rule": "#42331f",
+      "example": "#40421f",
+      "important": "#2f421f",
+      "tip": "#1f4220",
+      "warning": "#1f4231",
+      "question": "#1f4242",
+      "practice": "#1f3142",
+      "success": "#1f2042",
+      "info": "#2f1f42",
+      "note": "#3f1f42",
+      "quote": "#421f33",
+      "abstract": "#421f23"
+    },
+    "calloutTexts": {
+      "rule": "#120d06",
+      "example": "#111206",
+      "important": "#0b1206",
+      "tip": "#061206",
+      "warning": "#06120c",
+      "question": "#061212",
+      "practice": "#060c12",
+      "success": "#060612",
+      "info": "#0b0612",
+      "note": "#110612",
+      "quote": "#12060d",
+      "abstract": "#120607"
+    },
+    "calloutBorders": {
+      "rule": "#c99c5e",
+      "example": "#c3c95e",
+      "important": "#8fc95e",
+      "tip": "#5ec962",
+      "warning": "#5ec995",
+      "question": "#5ec9c9",
+      "practice": "#5e96c9",
+      "success": "#5e62c9",
+      "info": "#8e5ec9",
+      "note": "#c25ec9",
+      "quote": "#c95e9d",
+      "abstract": "#c95e69"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-фуксия-на-чёрном",
+    "name": "Фуксия на чёрном — фон",
+    "label": "Фуксия на чёрном — фон",
+    "group": "Элегантные и премиальные",
+    "light": "linear-gradient(120deg, #332520, #19120c 30%, #0b0805 65%, #19120c 90%)",
+    "dark": "linear-gradient(120deg, #332520, #19120c 30%, #0b0805 65%, #19120c 90%)",
+    "textColor": "#f1ecea",
+    "darkTextColor": "#f1ecea",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-фуксия-на-чёрном",
+    "name": "Фуксия на чёрном — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Элегантные и премиальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

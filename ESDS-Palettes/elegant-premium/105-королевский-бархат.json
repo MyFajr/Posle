@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-королевский-бархат",
+    "name": "Королевский бархат",
+    "mood": "Элегантные и премиальные: настроение «Королевский бархат»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Элегантные и премиальные",
+    "source": "user",
+    "swatches": [
+      "#4d3339",
+      "#361d1f",
+      "#74dc81",
+      "#eacdd3",
+      "#f1eaeb",
+      "#e89387"
+    ],
+    "defaultBackground": "bg-custom-королевский-бархат",
+    "defaultBlocks": "user-blocks-королевский-бархат",
+    "roles": {
+      "en": "#92dd9c",
+      "letter": "#8e91d7",
+      "ipa": "#b0e8b7",
+      "translation": "#9ad7df",
+      "term": "#e7a6df",
+      "definition": "#c4abb0",
+      "focus": "#e89387",
+      "secondary": "#e4b995",
+      "soft": "#c5afde",
+      "heading": "#eacdd3",
+      "ink": "#f1eaeb"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        114,
+        104
+      ],
+      "example": [
+        212,
+        166,
+        104
+      ],
+      "important": [
+        206,
+        212,
+        104
+      ],
+      "tip": [
+        154,
+        212,
+        104
+      ],
+      "warning": [
+        104,
+        212,
+        106
+      ],
+      "question": [
+        104,
+        212,
+        159
+      ],
+      "practice": [
+        104,
+        212,
+        211
+      ],
+      "success": [
+        104,
+        161,
+        212
+      ],
+      "info": [
+        104,
+        109,
+        212
+      ],
+      "note": [
+        152,
+        104,
+        212
+      ],
+      "quote": [
+        204,
+        104,
+        212
+      ],
+      "abstract": [
+        212,
+        104,
+        168
+      ]
+    },
+    "calloutFills": {
+      "rule": "#42221f",
+      "example": "#42331f",
+      "important": "#40421f",
+      "tip": "#2f421f",
+      "warning": "#1f4220",
+      "question": "#1f4231",
+      "practice": "#1f4242",
+      "success": "#1f3142",
+      "info": "#1f2142",
+      "note": "#2e1f42",
+      "quote": "#3f1f42",
+      "abstract": "#421f34"
+    },
+    "calloutTexts": {
+      "rule": "#120706",
+      "example": "#120d06",
+      "important": "#111206",
+      "tip": "#0b1206",
+      "warning": "#061206",
+      "question": "#06120c",
+      "practice": "#061212",
+      "success": "#060c12",
+      "info": "#060612",
+      "note": "#0b0612",
+      "quote": "#110612",
+      "abstract": "#12060d"
+    },
+    "calloutBorders": {
+      "rule": "#c9685e",
+      "example": "#c99c5e",
+      "important": "#c3c95e",
+      "tip": "#90c95e",
+      "warning": "#5ec961",
+      "question": "#5ec995",
+      "practice": "#5ec9c8",
+      "success": "#5e97c9",
+      "info": "#5e63c9",
+      "note": "#8d5ec9",
+      "quote": "#c15ec9",
+      "abstract": "#c95e9e"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-королевский-бархат",
+    "name": "Королевский бархат — фон",
+    "label": "Королевский бархат — фон",
+    "group": "Элегантные и премиальные",
+    "light": "radial-gradient(circle at 85% 85%, #20b633 0%, transparent 45%), radial-gradient(circle at 10% 90%, #2329a9 0%, transparent 40%), linear-gradient(100deg, #4d3339, #361d1f 60%, #190c0c)",
+    "dark": "radial-gradient(circle at 85% 85%, #20b633 0%, transparent 45%), radial-gradient(circle at 10% 90%, #2329a9 0%, transparent 40%), linear-gradient(100deg, #4d3339, #361d1f 60%, #190c0c)",
+    "textColor": "#f1eaeb",
+    "darkTextColor": "#f1eaeb",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-королевский-бархат",
+    "name": "Королевский бархат — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Элегантные и премиальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

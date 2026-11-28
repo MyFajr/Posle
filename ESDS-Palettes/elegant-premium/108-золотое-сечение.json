@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-золотое-сечение",
+    "name": "Золотое сечение",
+    "mood": "Элегантные и премиальные: настроение «Золотое сечение»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Элегантные и премиальные",
+    "source": "user",
+    "swatches": [
+      "#342424",
+      "#1b110f",
+      "#74dc97",
+      "#eacdcd",
+      "#f1eaea",
+      "#e8a787"
+    ],
+    "defaultBackground": "bg-custom-золотое-сечение",
+    "defaultBlocks": "user-blocks-золотое-сечение",
+    "roles": {
+      "en": "#92ddab",
+      "letter": "#9a8ed7",
+      "ipa": "#b0e8c3",
+      "translation": "#9ac8df",
+      "term": "#e7a6d2",
+      "definition": "#c4abab",
+      "focus": "#e8a787",
+      "secondary": "#e4ca95",
+      "soft": "#cfafde",
+      "heading": "#eacdcd",
+      "ink": "#f1eaea"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        136,
+        104
+      ],
+      "example": [
+        212,
+        189,
+        104
+      ],
+      "important": [
+        183,
+        212,
+        104
+      ],
+      "tip": [
+        131,
+        212,
+        104
+      ],
+      "warning": [
+        104,
+        212,
+        129
+      ],
+      "question": [
+        104,
+        212,
+        182
+      ],
+      "practice": [
+        104,
+        191,
+        212
+      ],
+      "success": [
+        104,
+        138,
+        212
+      ],
+      "info": [
+        122,
+        104,
+        212
+      ],
+      "note": [
+        174,
+        104,
+        212
+      ],
+      "quote": [
+        212,
+        104,
+        198
+      ],
+      "abstract": [
+        212,
+        104,
+        145
+      ]
+    },
+    "calloutFills": {
+      "rule": "#42291f",
+      "example": "#423a1f",
+      "important": "#39421f",
+      "tip": "#28421f",
+      "warning": "#1f4227",
+      "question": "#1f4238",
+      "practice": "#1f3b42",
+      "success": "#1f2a42",
+      "info": "#251f42",
+      "note": "#361f42",
+      "quote": "#421f3d",
+      "abstract": "#421f2c"
+    },
+    "calloutTexts": {
+      "rule": "#120906",
+      "example": "#120f06",
+      "important": "#0f1206",
+      "tip": "#091206",
+      "warning": "#061208",
+      "question": "#06120e",
+      "practice": "#060f12",
+      "success": "#060912",
+      "info": "#080612",
+      "note": "#0e0612",
+      "quote": "#120610",
+      "abstract": "#12060a"
+    },
+    "calloutBorders": {
+      "rule": "#c97e5e",
+      "example": "#c9b25e",
+      "important": "#adc95e",
+      "tip": "#79c95e",
+      "warning": "#5ec977",
+      "question": "#5ec9ab",
+      "practice": "#5eb4c9",
+      "success": "#5e80c9",
+      "info": "#705ec9",
+      "note": "#a45ec9",
+      "quote": "#c95ebb",
+      "abstract": "#c95e87"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-золотое-сечение",
+    "name": "Золотое сечение — фон",
+    "label": "Золотое сечение — фон",
+    "group": "Элегантные и премиальные",
+    "light": "conic-gradient(from 45deg at 20% 80%, #1b110f 0%, #342424 25%, #1b110f 50%, #342424 75%, #1b110f 100%)",
+    "dark": "conic-gradient(from 45deg at 20% 80%, #1b110f 0%, #342424 25%, #1b110f 50%, #342424 75%, #1b110f 100%)",
+    "textColor": "#f1eaea",
+    "darkTextColor": "#f1eaea",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-золотое-сечение",
+    "name": "Золотое сечение — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Элегантные и премиальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

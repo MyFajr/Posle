@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-мраморный-зал",
+    "name": "Мраморный зал",
+    "mood": "Элегантные и премиальные: настроение «Мраморный зал»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Элегантные и премиальные",
+    "source": "user",
+    "swatches": [
+      "#332028",
+      "#190c10",
+      "#7ddc74",
+      "#eacdd9",
+      "#f1eaed",
+      "#e8878f"
+    ],
+    "defaultBackground": "bg-custom-мраморный-зал",
+    "defaultBlocks": "user-blocks-мраморный-зал",
+    "roles": {
+      "en": "#99dd92",
+      "letter": "#8ea0d7",
+      "ipa": "#b5e8b0",
+      "translation": "#9adfd9",
+      "term": "#e2a6e7",
+      "definition": "#c4abb6",
+      "focus": "#e8878f",
+      "secondary": "#e4a995",
+      "soft": "#bbafde",
+      "heading": "#eacdd9",
+      "ink": "#f1eaed"
+    },
+    "callouts": {
+      "rule": [
+        212,
+        104,
+        117
+      ],
+      "example": [
+        212,
+        143,
+        104
+      ],
+      "important": [
+        212,
+        196,
+        104
+      ],
+      "tip": [
+        177,
+        212,
+        104
+      ],
+      "warning": [
+        124,
+        212,
+        104
+      ],
+      "question": [
+        104,
+        212,
+        136
+      ],
+      "practice": [
+        104,
+        212,
+        188
+      ],
+      "success": [
+        104,
+        184,
+        212
+      ],
+      "info": [
+        104,
+        131,
+        212
+      ],
+      "note": [
+        129,
+        104,
+        212
+      ],
+      "quote": [
+        181,
+        104,
+        212
+      ],
+      "abstract": [
+        212,
+        104,
+        191
+      ]
+    },
+    "calloutFills": {
+      "rule": "#421f23",
+      "example": "#422c1f",
+      "important": "#423d1f",
+      "tip": "#36421f",
+      "warning": "#26421f",
+      "question": "#1f4229",
+      "practice": "#1f423a",
+      "success": "#1f3942",
+      "info": "#1f2842",
+      "note": "#271f42",
+      "quote": "#381f42",
+      "abstract": "#421f3b"
+    },
+    "calloutTexts": {
+      "rule": "#120607",
+      "example": "#120a06",
+      "important": "#121006",
+      "tip": "#0e1206",
+      "warning": "#081206",
+      "question": "#061209",
+      "practice": "#06120f",
+      "success": "#060f12",
+      "info": "#060912",
+      "note": "#080612",
+      "quote": "#0e0612",
+      "abstract": "#12060f"
+    },
+    "calloutBorders": {
+      "rule": "#c95e6b",
+      "example": "#c9855e",
+      "important": "#c9b95e",
+      "tip": "#a6c95e",
+      "warning": "#72c95e",
+      "question": "#5ec97e",
+      "practice": "#5ec9b2",
+      "success": "#5eadc9",
+      "info": "#5e79c9",
+      "note": "#775ec9",
+      "quote": "#ab5ec9",
+      "abstract": "#c95eb4"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-мраморный-зал",
+    "name": "Мраморный зал — фон",
+    "label": "Мраморный зал — фон",
+    "group": "Элегантные и премиальные",
+    "light": "radial-gradient(circle at 15% 20%, #2db620 0%, transparent 55%), linear-gradient(150deg, #332028, #190c10 55%, #0b0506)",
+    "dark": "radial-gradient(circle at 15% 20%, #2db620 0%, transparent 55%), linear-gradient(150deg, #332028, #190c10 55%, #0b0506)",
+    "textColor": "#f1eaed",
+    "darkTextColor": "#f1eaed",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-мраморный-зал",
+    "name": "Мраморный зал — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Элегантные и премиальные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

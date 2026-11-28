@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-воздушный-шарик",
+    "name": "Воздушный шарик",
+    "mood": "Игровые и мультяшные: настроение «Воздушный шарик»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Игровые и мультяшные",
+    "source": "user",
+    "swatches": [
+      "#f2ecdb",
+      "#ebe3b4",
+      "#279fa5",
+      "#5f4c1c",
+      "#282315",
+      "#595c0f"
+    ],
+    "defaultBackground": "bg-custom-воздушный-шарик",
+    "defaultBlocks": "user-blocks-воздушный-шарик",
+    "roles": {
+      "en": "#1e6d71",
+      "letter": "#6b2574",
+      "ipa": "#216569",
+      "translation": "#262277",
+      "term": "#8b2823",
+      "definition": "#635b45",
+      "focus": "#595c0f",
+      "secondary": "#4a6917",
+      "soft": "#983e76",
+      "heading": "#5f4c1c",
+      "ink": "#282315"
+    },
+    "callouts": {
+      "rule": [
+        170,
+        171,
+        43
+      ],
+      "example": [
+        108,
+        171,
+        43
+      ],
+      "important": [
+        45,
+        171,
+        43
+      ],
+      "tip": [
+        43,
+        171,
+        102
+      ],
+      "warning": [
+        43,
+        171,
+        165
+      ],
+      "question": [
+        43,
+        116,
+        171
+      ],
+      "practice": [
+        43,
+        54,
+        171
+      ],
+      "success": [
+        94,
+        43,
+        171
+      ],
+      "info": [
+        156,
+        43,
+        171
+      ],
+      "note": [
+        171,
+        43,
+        125
+      ],
+      "quote": [
+        171,
+        43,
+        63
+      ],
+      "abstract": [
+        171,
+        85,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#f6f6df",
+      "example": "#ebf6df",
+      "important": "#e0f6df",
+      "tip": "#dff6ea",
+      "warning": "#dff6f5",
+      "question": "#dfecf6",
+      "practice": "#dfe1f6",
+      "success": "#e8dff6",
+      "info": "#f3dff6",
+      "note": "#f6dfee",
+      "quote": "#f6dfe3",
+      "abstract": "#f6e7df"
+    },
+    "calloutTexts": {
+      "rule": "#0e0e09",
+      "example": "#0c0e09",
+      "important": "#090e09",
+      "tip": "#090e0c",
+      "warning": "#090e0e",
+      "question": "#090c0e",
+      "practice": "#090a0e",
+      "success": "#0b090e",
+      "info": "#0e090e",
+      "note": "#0e090c",
+      "quote": "#0e090a",
+      "abstract": "#0e0b09"
+    },
+    "calloutBorders": {
+      "rule": "#b3b536",
+      "example": "#76b536",
+      "important": "#38b536",
+      "tip": "#36b571",
+      "warning": "#36b5ae",
+      "question": "#367eb5",
+      "practice": "#3641b5",
+      "success": "#6836b5",
+      "info": "#a536b5",
+      "note": "#b53687",
+      "quote": "#b53649",
+      "abstract": "#b56036"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-воздушный-шарик",
+    "name": "Воздушный шарик — фон",
+    "label": "Воздушный шарик — фон",
+    "group": "Игровые и мультяшные",
+    "light": "radial-gradient(ellipse at 50% 120%, #8ee7eb 0%, transparent 60%), linear-gradient(170deg, #f2ecdb, #ebe3b4 45%, #e6e48b)",
+    "dark": "radial-gradient(ellipse at 50% 120%, #8ee7eb 0%, transparent 60%), linear-gradient(170deg, #f2ecdb, #ebe3b4 45%, #e6e48b)",
+    "textColor": "#282315",
+    "darkTextColor": "#282315",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-воздушный-шарик",
+    "name": "Воздушный шарик — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Игровые и мультяшные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

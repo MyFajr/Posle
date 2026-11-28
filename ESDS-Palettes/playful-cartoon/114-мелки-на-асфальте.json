@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-мелки-на-асфальте",
+    "name": "Мелки на асфальте",
+    "mood": "Игровые и мультяшные: настроение «Мелки на асфальте»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Игровые и мультяшные",
+    "source": "user",
+    "swatches": [
+      "#dbe7ad",
+      "#c3e581",
+      "#2761a5",
+      "#515f1c",
+      "#242815",
+      "#3a6911"
+    ],
+    "defaultBackground": "bg-custom-мелки-на-асфальте",
+    "defaultBlocks": "user-blocks-мелки-на-асфальте",
+    "roles": {
+      "en": "#245389",
+      "letter": "#742557",
+      "ipa": "#2c588c",
+      "translation": "#502277",
+      "term": "#7e5320",
+      "definition": "#555a3f",
+      "focus": "#3a6911",
+      "secondary": "#226917",
+      "soft": "#983e4a",
+      "heading": "#515f1c",
+      "ink": "#242815"
+    },
+    "callouts": {
+      "rule": [
+        107,
+        171,
+        43
+      ],
+      "example": [
+        45,
+        171,
+        43
+      ],
+      "important": [
+        43,
+        171,
+        103
+      ],
+      "tip": [
+        43,
+        171,
+        165
+      ],
+      "warning": [
+        43,
+        115,
+        171
+      ],
+      "question": [
+        43,
+        53,
+        171
+      ],
+      "practice": [
+        95,
+        43,
+        171
+      ],
+      "success": [
+        157,
+        43,
+        171
+      ],
+      "info": [
+        171,
+        43,
+        124
+      ],
+      "note": [
+        171,
+        43,
+        62
+      ],
+      "quote": [
+        171,
+        86,
+        43
+      ],
+      "abstract": [
+        171,
+        148,
+        43
+      ]
+    },
+    "calloutFills": {
+      "rule": "#ebf6df",
+      "example": "#dff6df",
+      "important": "#dff6ea",
+      "tip": "#dff6f5",
+      "warning": "#dfecf6",
+      "question": "#dfe1f6",
+      "practice": "#e8dff6",
+      "success": "#f3dff6",
+      "info": "#f6dfee",
+      "note": "#f6dfe3",
+      "quote": "#f6e7df",
+      "abstract": "#f6f2df"
+    },
+    "calloutTexts": {
+      "rule": "#0c0e09",
+      "example": "#090e09",
+      "important": "#090e0c",
+      "tip": "#090e0e",
+      "warning": "#090c0e",
+      "question": "#090a0e",
+      "practice": "#0b090e",
+      "success": "#0e090e",
+      "info": "#0e090c",
+      "note": "#0e090a",
+      "quote": "#0e0b09",
+      "abstract": "#0e0d09"
+    },
+    "calloutBorders": {
+      "rule": "#75b536",
+      "example": "#38b536",
+      "important": "#36b571",
+      "tip": "#36b5af",
+      "warning": "#367db5",
+      "question": "#3640b5",
+      "practice": "#6936b5",
+      "success": "#a636b5",
+      "info": "#b53686",
+      "note": "#b53649",
+      "quote": "#b56136",
+      "abstract": "#b59e36"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-мелки-на-асфальте",
+    "name": "Мелки на асфальте — фон",
+    "label": "Мелки на асфальте — фон",
+    "group": "Игровые и мультяшные",
+    "light": "linear-gradient(160deg, #a0e355, #c3e581 50%, #dbe7ad)",
+    "dark": "linear-gradient(160deg, #a0e355, #c3e581 50%, #dbe7ad)",
+    "textColor": "#242815",
+    "darkTextColor": "#242815",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-мелки-на-асфальте",
+    "name": "Мелки на асфальте — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Игровые и мультяшные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}

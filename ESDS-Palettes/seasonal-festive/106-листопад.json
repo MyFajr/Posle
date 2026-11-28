@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "user-листопад",
+    "name": "Листопад",
+    "mood": "Сезонные и праздничные: настроение «Листопад»",
+    "description": "ESDS v5: собственный градиентный фон с цветовыми эффектами, 11 семантических ролей и 12 Callout; фон закреплён и не зависит от темы телефона.",
+    "category": "Сезонные и праздничные",
+    "source": "user",
+    "swatches": [
+      "#7e8ec9",
+      "#525cc7",
+      "#a53527",
+      "#e3e8f7",
+      "#e8eaf3",
+      "#efedfc"
+    ],
+    "defaultBackground": "bg-custom-листопад",
+    "defaultBlocks": "user-blocks-листопад",
+    "roles": {
+      "en": "#f9e9e7",
+      "letter": "#daf3d8",
+      "ipa": "#f6e6e4",
+      "translation": "#e8edc0",
+      "term": "#ceeff3",
+      "definition": "#eaebf0",
+      "focus": "#efedfc",
+      "secondary": "#efe6f9",
+      "soft": "#dbf0e4",
+      "heading": "#e3e8f7",
+      "ink": "#e8eaf3"
+    },
+    "callouts": {
+      "rule": [
+        53,
+        43,
+        171
+      ],
+      "example": [
+        115,
+        43,
+        171
+      ],
+      "important": [
+        171,
+        43,
+        166
+      ],
+      "tip": [
+        171,
+        43,
+        104
+      ],
+      "warning": [
+        171,
+        44,
+        43
+      ],
+      "question": [
+        171,
+        106,
+        43
+      ],
+      "practice": [
+        171,
+        168,
+        43
+      ],
+      "success": [
+        112,
+        171,
+        43
+      ],
+      "info": [
+        50,
+        171,
+        43
+      ],
+      "note": [
+        43,
+        171,
+        98
+      ],
+      "quote": [
+        43,
+        171,
+        160
+      ],
+      "abstract": [
+        43,
+        121,
+        171
+      ]
+    },
+    "calloutFills": {
+      "rule": "#e1dff6",
+      "example": "#ecdff6",
+      "important": "#f6dff5",
+      "tip": "#f6dfea",
+      "warning": "#f6dfdf",
+      "question": "#f6eadf",
+      "practice": "#f6f5df",
+      "success": "#ecf6df",
+      "info": "#e0f6df",
+      "note": "#dff6e9",
+      "quote": "#dff6f4",
+      "abstract": "#dfedf6"
+    },
+    "calloutTexts": {
+      "rule": "#0a090e",
+      "example": "#0c090e",
+      "important": "#0e090e",
+      "tip": "#0e090c",
+      "warning": "#0e0909",
+      "question": "#0e0c09",
+      "practice": "#0e0e09",
+      "success": "#0c0e09",
+      "info": "#090e09",
+      "note": "#090e0b",
+      "quote": "#090e0e",
+      "abstract": "#090c0e"
+    },
+    "calloutBorders": {
+      "rule": "#4036b5",
+      "example": "#7d36b5",
+      "important": "#b536af",
+      "tip": "#b53672",
+      "warning": "#b53736",
+      "question": "#b57436",
+      "practice": "#b5b236",
+      "success": "#7ab536",
+      "info": "#3db536",
+      "note": "#36b56c",
+      "quote": "#36b5a9",
+      "abstract": "#3683b5"
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.4,
+        "radius": 9
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 2.0999999999999996,
+        "radius": 14
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 1.7999999999999998,
+        "radius": 10
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.5,
+        "radius": 15
+      },
+      "warning": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 11
+      },
+      "question": {
+        "preset": "top",
+        "width": 1.9,
+        "radius": 16
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.5999999999999999,
+        "radius": 12
+      },
+      "success": {
+        "preset": "classic",
+        "width": 2.3,
+        "radius": 17
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2,
+        "radius": 13
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.7,
+        "radius": 9
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.4,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.0999999999999996,
+        "radius": 10
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-листопад",
+    "name": "Листопад — фон",
+    "label": "Листопад — фон",
+    "group": "Сезонные и праздничные",
+    "light": "linear-gradient(45deg, #7e8ec9, #525cc7 40%, #3832b8 90%)",
+    "dark": "linear-gradient(45deg, #7e8ec9, #525cc7 40%, #3832b8 90%)",
+    "textColor": "#e8eaf3",
+    "darkTextColor": "#e8eaf3",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-листопад",
+    "name": "Листопад — учебные блоки",
+    "description": "Контрастные поверхности, основной текст Medium, заголовки Semibold, текст блоков чуть крупнее основного.",
+    "category": "Сезонные и праздничные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.78,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.2,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.84,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.82,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
