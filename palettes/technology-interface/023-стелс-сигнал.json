@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 5,
+  "type": "esds-palette",
+  "palette": {
+    "id": "technology-interface-------------",
+    "name": "Стелс-сигнал",
+    "category": "Технологические и интерфейсные",
+    "source": "user",
+    "mood": "Черный матовый корпус, минимализм и точечный фиолетовый индикатор",
+    "description": "Авторская технологическая палитра «Стелс-сигнал». Черный матовый корпус, минимализм и точечный фиолетовый индикатор. Фоновый градиент автономен от темы Obsidian, семантические роли и Callout согласованы с ним.",
+    "swatches": [
+      "#F0EFFF",
+      "#DDD9FF",
+      "#D9F9ED",
+      "#F0DFFF",
+      "#A99BFF"
+    ],
+    "defaultBackground": "bg-custom-tech-------------",
+    "defaultBlocks": "user-blocks-tech-------------",
+    "roles": {
+      "en": "#F0EFFF",
+      "letter": "#F0EFFF",
+      "ipa": "#DDD9FF",
+      "translation": "#D9F9ED",
+      "term": "#F0DFFF",
+      "definition": "#E4E2F8",
+      "focus": "#F1F0FF",
+      "secondary": "#F3E9D7",
+      "soft": "#D9E5F8",
+      "heading": "#EAE7FF",
+      "ink": "#F5F4FF"
+    },
+    "callouts": {
+      "rule": [
+        149,
+        142,
+        249
+      ],
+      "example": [
+        160,
+        153,
+        255
+      ],
+      "important": [
+        171,
+        164,
+        255
+      ],
+      "tip": [
+        182,
+        175,
+        241
+      ],
+      "warning": [
+        152,
+        145,
+        252
+      ],
+      "question": [
+        163,
+        156,
+        255
+      ],
+      "practice": [
+        174,
+        167,
+        255
+      ],
+      "success": [
+        185,
+        137,
+        244
+      ],
+      "info": [
+        155,
+        148,
+        255
+      ],
+      "note": [
+        166,
+        159,
+        255
+      ],
+      "quote": [
+        177,
+        170,
+        236
+      ],
+      "abstract": [
+        188,
+        140,
+        247
+      ]
+    },
+    "calloutFills": {
+      "rule": [
+        27,
+        26,
+        45
+      ],
+      "example": [
+        29,
+        28,
+        46
+      ],
+      "important": [
+        31,
+        30,
+        46
+      ],
+      "tip": [
+        33,
+        32,
+        43
+      ],
+      "warning": [
+        27,
+        26,
+        45
+      ],
+      "question": [
+        29,
+        28,
+        46
+      ],
+      "practice": [
+        31,
+        30,
+        46
+      ],
+      "success": [
+        33,
+        25,
+        44
+      ],
+      "info": [
+        28,
+        27,
+        46
+      ],
+      "note": [
+        30,
+        29,
+        46
+      ],
+      "quote": [
+        32,
+        31,
+        42
+      ],
+      "abstract": [
+        34,
+        25,
+        44
+      ]
+    },
+    "calloutTexts": {
+      "rule": [
+        240,
+        248,
+        255
+      ],
+      "example": [
+        240,
+        248,
+        255
+      ],
+      "important": [
+        240,
+        248,
+        255
+      ],
+      "tip": [
+        240,
+        248,
+        255
+      ],
+      "warning": [
+        240,
+        248,
+        255
+      ],
+      "question": [
+        240,
+        248,
+        255
+      ],
+      "practice": [
+        240,
+        248,
+        255
+      ],
+      "success": [
+        240,
+        248,
+        255
+      ],
+      "info": [
+        240,
+        248,
+        255
+      ],
+      "note": [
+        240,
+        248,
+        255
+      ],
+      "quote": [
+        240,
+        248,
+        255
+      ],
+      "abstract": [
+        240,
+        248,
+        255
+      ]
+    },
+    "calloutBorders": {
+      "rule": [
+        149,
+        142,
+        249
+      ],
+      "example": [
+        160,
+        153,
+        255
+      ],
+      "important": [
+        171,
+        164,
+        255
+      ],
+      "tip": [
+        182,
+        175,
+        241
+      ],
+      "warning": [
+        152,
+        145,
+        252
+      ],
+      "question": [
+        163,
+        156,
+        255
+      ],
+      "practice": [
+        174,
+        167,
+        255
+      ],
+      "success": [
+        185,
+        137,
+        244
+      ],
+      "info": [
+        155,
+        148,
+        255
+      ],
+      "note": [
+        166,
+        159,
+        255
+      ],
+      "quote": [
+        177,
+        170,
+        236
+      ],
+      "abstract": [
+        188,
+        140,
+        247
+      ]
+    },
+    "calloutFrames": {
+      "rule": {
+        "preset": "classic",
+        "width": 1.6,
+        "radius": 10
+      },
+      "example": {
+        "preset": "dashed",
+        "width": 1.9000000000000001,
+        "radius": 12
+      },
+      "important": {
+        "preset": "dotted",
+        "width": 2.2,
+        "radius": 14
+      },
+      "tip": {
+        "preset": "double",
+        "width": 1.6,
+        "radius": 16
+      },
+      "warning": {
+        "preset": "left",
+        "width": 1.9000000000000001,
+        "radius": 10
+      },
+      "question": {
+        "preset": "top",
+        "width": 2.2,
+        "radius": 12
+      },
+      "practice": {
+        "preset": "none",
+        "width": 1.6,
+        "radius": 14
+      },
+      "success": {
+        "preset": "classic",
+        "width": 1.9000000000000001,
+        "radius": 16
+      },
+      "info": {
+        "preset": "dashed",
+        "width": 2.2,
+        "radius": 10
+      },
+      "note": {
+        "preset": "dotted",
+        "width": 1.6,
+        "radius": 12
+      },
+      "quote": {
+        "preset": "double",
+        "width": 1.9000000000000001,
+        "radius": 14
+      },
+      "abstract": {
+        "preset": "left",
+        "width": 2.2,
+        "radius": 16
+      }
+    }
+  },
+  "background": {
+    "id": "bg-custom-tech-------------",
+    "name": "Стелс-сигнал — фон",
+    "label": "Стелс-сигнал — фон",
+    "group": "Технологические и интерфейсные",
+    "light": "radial-gradient(circle at 65% 18%, #333041 0%, transparent 40%), linear-gradient(135deg, #070709, #17161C 56%, #08090C)",
+    "dark": "radial-gradient(circle at 65% 18%, #333041 0%, transparent 40%), linear-gradient(135deg, #070709, #17161C 56%, #08090C)",
+    "textColor": "#FFFFFF",
+    "darkTextColor": "#FFFFFF",
+    "source": "user"
+  },
+  "blockStyle": {
+    "id": "user-blocks-tech-------------",
+    "name": "Стелс-сигнал — блоки",
+    "description": "Совместимый с ESDS стиль блоков для Стелс-сигнал",
+    "category": "Технологические и интерфейсные",
+    "base": "rich",
+    "framePreset": "classic",
+    "frameOverrides": {
+      "important": "double",
+      "warning": "left",
+      "question": "top",
+      "example": "dashed"
+    },
+    "style": {
+      "light": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      },
+      "dark": {
+        "backgroundOpacity": 0.28,
+        "borderWidth": 1.6,
+        "borderOpacity": 0.9,
+        "borderRadius": 14,
+        "paddingY": 11,
+        "paddingX": 13,
+        "gap": 8,
+        "titleWeight": 650,
+        "titleSize": 15.5,
+        "bodySize": 16.5,
+        "bodyWeight": 500,
+        "shadow": "none"
+      }
+    },
+    "calloutOverrides": {
+      "important": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      },
+      "warning": {
+        "light": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        },
+        "dark": {
+          "backgroundOpacity": 0.93,
+          "borderWidth": 2.2
+        }
+      }
+    },
+    "colors": {
+      "light": {},
+      "dark": {}
+    },
+    "previewCallouts": [
+      "rule",
+      "example",
+      "important",
+      "tip",
+      "warning",
+      "question",
+      "practice",
+      "success",
+      "info",
+      "note",
+      "quote",
+      "abstract"
+    ]
+  }
+}
